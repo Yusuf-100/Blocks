@@ -83,60 +83,56 @@
     return out;
   }
 
-  // Parses ==yellow exam highlighter==, !!red warning!!, @@navy concept@@, ++green therapy++, **bold**
-  function formatInlineBoldAndAbbr(seg, lid, seen) {
-    const boldRe = /\*\*((?:[^*]|\*(?!\*))+)\*\*/g;
-    let out = "";
-    let last = 0;
-    let m;
-    while ((m = boldRe.exec(seg)) !== null) {
-      if (m.index > last) {
-        out += annotatePlainSegment(seg.slice(last, m.index), lid, seen);
-      }
-      out += `<strong>${annotatePlainSegment(m[1], lid, seen)}</strong>`;
-      last = m.index + m[0].length;
-    }
-    if (last < seg.length) {
-      out += annotatePlainSegment(seg.slice(last), lid, seen);
-    }
-    return out;
-  }
-
-  function formatRichText(rawStr, lid, seenSet) {
+  // Parses ==yellow highlighter==, !!red warning!!, @@navy concept@@, ++green therapy++, **bold**, *italic*, `code`
+  function formatInlineTokens(rawStr, lid, seen, depth) {
     if (rawStr === null || rawStr === undefined) return "";
     const str = String(rawStr);
-    const seen = seenSet || new Set();
-    const markRe = /(==[^=]+==|!![^!]+!!|@@[^@]+@@|\+\+[^+]+\+\+)/g;
+    const d = depth || 0;
+    if (d > 4) return annotatePlainSegment(str, lid, seen);
+
+    const tokenRe = /(==[^=]+==|!![^!]+!!|@@[^@]+@@|\+\+[^+]+\+\+|`[^`\n]+`|\*\*(?:[^*]|\*(?!\*))+?\*\*|(?<![A-Za-z0-9\*])\*(?!\s|\*)((?:[^*\n]|\*\*(?:[^*]|\*(?!\*))+?\*\*)+?)(?<!\s)\*(?![A-Za-z0-9\*]))/g;
     let html = "";
     let last = 0;
     let m;
-    while ((m = markRe.exec(str)) !== null) {
+    while ((m = tokenRe.exec(str)) !== null) {
       if (m.index > last) {
-        html += formatInlineBoldAndAbbr(str.slice(last, m.index), lid, seen);
+        html += annotatePlainSegment(str.slice(last, m.index), lid, seen);
       }
       const token = m[0];
-      const inner = token.slice(2, -2);
-      const innerHtml = formatInlineBoldAndAbbr(inner, lid, seen);
       if (token.startsWith("==")) {
-        html += `<mark class="exam-hl" title="近年考古高度相關">${innerHtml}</mark>`;
+        html += `<mark class="exam-hl" title="近年考古高度相關">${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1)}</mark>`;
       } else if (token.startsWith("!!")) {
-        html += `<span class="ink-red">${innerHtml}</span>`;
+        html += `<span class="ink-red">${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1)}</span>`;
       } else if (token.startsWith("@@")) {
-        html += `<span class="ink-navy">${innerHtml}</span>`;
+        html += `<span class="ink-navy">${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1)}</span>`;
       } else if (token.startsWith("++")) {
-        html += `<span class="ink-green">${innerHtml}</span>`;
+        html += `<span class="ink-green">${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1)}</span>`;
+      } else if (token.startsWith("`")) {
+        html += `<code class="inline-code">${annotatePlainSegment(token.slice(1, -1), lid, seen)}</code>`;
+      } else if (token.startsWith("**")) {
+        html += `<strong>${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1)}</strong>`;
+      } else if (token.startsWith("*")) {
+        html += `<em>${formatInlineTokens(token.slice(1, -1), lid, seen, d + 1)}</em>`;
       }
       last = m.index + token.length;
     }
     if (last < str.length) {
-      html += formatInlineBoldAndAbbr(str.slice(last), lid, seen);
+      html += annotatePlainSegment(str.slice(last), lid, seen);
     }
-    return html.replace(/\n/g, "<br>");
+    return html;
+  }
+
+  function formatRichText(rawStr, lid, seenSet) {
+    if (rawStr === null || rawStr === undefined) return "";
+    const seen = seenSet || new Set();
+    return formatInlineTokens(String(rawStr), lid, seen, 0).replace(/\n/g, "<br>");
   }
 
   function stripMarkup(rawStr) {
     if (!rawStr) return "";
-    return String(rawStr).replace(/(==|!!|@@|\+\+|\*\*)/g, "");
+    return String(rawStr)
+      .replace(/(==|!!|@@|\+\+|\*\*|`)/g, "")
+      .replace(/(?<![A-Za-z0-9\*])\*(?!\s)([^*\n]+?)(?<!\s)\*(?![A-Za-z0-9\*])/g, "$1");
   }
 
   function collectLectureAbbrs(lec) {

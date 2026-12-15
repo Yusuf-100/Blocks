@@ -6,56 +6,79 @@
   <title>NYCU 大四上｜互動式醫學講義總入口</title>
   <style>
     :root {
-      --bg: #f6f4ee;
-      --paper: #ffffff;
-      --paper-alt: #faf8f3;
-      --ink: #1a1917;
-      --ink-soft: #4c4943;
-      --ink-muted: #6f6a61;
-      --rule: #d9d3c7;
-      --neuro: #1e3a5f;
-      --psy: #991b1b;
-      --derm: #115e59;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --neuro: #1d4ed8;
+      --neuro-soft: #eff6ff;
+      --psy: #d97706;
+      --psy-soft: #fffbeb;
+      --derm: #0f766e;
+      --derm-soft: #f0fdfa;
+      --radius: 14px;
+      --shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      padding: 48px 24px 64px;
       background: var(--bg);
-      color: var(--ink);
-      font-family: "Times New Roman", Times, "DFKai-SB", "BiauKai", "標楷體", "Kaiti TC", serif;
-      line-height: 1.75;
+      color: var(--text);
+      font-family: "Microsoft JhengHei", "PingFang TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 2px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-badge {
+      background: linear-gradient(135deg, #1d4ed8, #0f766e);
+      color: #fff;
+      font-weight: 800;
+      padding: 6px 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      letter-spacing: 0.5px;
+    }
+    .brand-title {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .brand-sub {
+      font-size: 13px;
+      color: var(--muted);
     }
     .wrap {
-      max-width: 940px;
+      max-width: 1220px;
       margin: 0 auto;
-    }
-    header {
-      border-bottom: 2px solid var(--ink);
-      padding-bottom: 14px;
-      margin-bottom: 28px;
-    }
-    .kicker {
-      font-size: 14px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      color: var(--ink-muted);
-      margin-bottom: 4px;
-    }
-    h1 {
-      margin: 0;
-      font-size: 30px;
-      line-height: 1.3;
-    }
-    .subtitle {
-      margin-top: 6px;
-      font-size: 16.5px;
-      color: var(--ink-soft);
+      padding: 28px 20px 64px;
     }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-      gap: 20px;
+      gap: 18px;
     }
     a.block-card {
       display: flex;
@@ -63,67 +86,88 @@
       justify-content: space-between;
       text-decoration: none;
       color: inherit;
-      background: var(--paper);
-      border: 1px solid var(--rule);
+      background: var(--surface);
+      border: 1.5px solid var(--border);
       border-top: 5px solid var(--neuro);
-      padding: 24px 26px;
-      transition: border-color 0.14s, background 0.14s;
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
-    a.block-card.psy {
-      border-top-color: var(--psy);
-    }
-    a.block-card.derm {
-      border-top-color: var(--derm);
-    }
+    a.block-card.psy { border-top-color: var(--psy); }
+    a.block-card.derm { border-top-color: var(--derm); }
     a.block-card:hover {
-      border-color: var(--ink);
-      background: #fffdfa;
+      transform: translateY(-3px);
+      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.10);
     }
     .block-tag {
-      font-size: 14.5px;
-      font-weight: 700;
+      display: inline-block;
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: var(--neuro-soft);
       color: var(--neuro);
-      margin-bottom: 6px;
+      margin-bottom: 10px;
     }
-    .block-card.psy .block-tag {
-      color: var(--psy);
+    a.block-card.psy .block-tag {
+      background: var(--psy-soft);
+      color: #b45309;
     }
-    .block-card.derm .block-tag {
+    a.block-card.derm .block-tag {
+      background: var(--derm-soft);
       color: var(--derm);
     }
     h2 {
-      margin: 0 0 10px;
-      font-size: 24px;
+      margin: 2px 0 8px;
+      font-size: 21px;
+      font-weight: 800;
       line-height: 1.35;
+      color: var(--text);
     }
     .desc {
       margin: 0 0 18px;
-      font-size: 16.5px;
-      color: var(--ink-soft);
+      font-size: 14.5px;
+      color: var(--muted);
+      background: #f8fafc;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
     }
     .foot {
-      padding-top: 12px;
-      border-top: 1px dotted var(--rule);
       display: flex;
       justify-content: space-between;
       align-items: center;
-      font-size: 15.5px;
+      font-size: 14px;
       font-weight: 700;
     }
-    .progress-note {
-      color: var(--ink-muted);
-      font-weight: 400;
+    .progress-pill {
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
     }
+    a.block-card .go-link { color: var(--neuro); }
+    a.block-card.psy .go-link { color: #b45309; }
+    a.block-card.derm .go-link { color: var(--derm); }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <div class="kicker">NYCU M4 INTERACTIVE STUDY PORTAL</div>
-      <h1>陽明交大醫學系大四上｜互動式教學講義總入口</h1>
-      <div class="subtitle">點選下方區段即可直接進入閱讀（各區段之學習進度、作答與縮寫偏好獨立儲存於瀏覽器本機）。</div>
-    </header>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">M4 BLOCKS</span>
+        <div>
+          <h1 class="brand-title">陽明交大醫學系大四上｜互動式教學講義總入口</h1>
+          <div class="brand-sub">依今年授課重點 × 考古風向分類排序 × 雙語醫學縮寫懸浮查閱（各區段進度獨立儲存於瀏覽器本機）</div>
+        </div>
+      </div>
+    </div>
+  </header>
 
+  <div class="wrap">
     <main class="grid">
       <a class="block-card" href="./neuro/index.html">
         <div>
@@ -134,8 +178,8 @@
           </p>
         </div>
         <div class="foot">
-          <span class="progress-note" id="neuro-prog">已學會 0 / 21 堂</span>
-          <span>進入神經學 →</span>
+          <span class="progress-pill" id="neuro-prog">已學會 0 / 21 堂</span>
+          <span class="go-link">進入神經學 →</span>
         </div>
       </a>
 
@@ -144,12 +188,12 @@
           <div class="block-tag">PSYCHIATRY &amp; PM&amp;R（共 24 堂）</div>
           <h2>精神醫學與復健醫學</h2>
           <p class="desc">
-            包含精神科學三大考古類別（20 堂）與獨立復健醫學類別（4 堂），採 Editorial Design 版式、黃色螢光筆重點、選項下方獨立逐項詳解與頁面內關鍵字跳轉搜尋。
+            包含精神科學三大考古類別（20 堂）與獨立復健醫學類別（4 堂），採單欄卡片式閱讀、黃色螢光筆重點、選項下方獨立逐項詳解與頁面內關鍵字跳轉搜尋。
           </p>
         </div>
         <div class="foot">
-          <span class="progress-note" id="psy-prog">已讀完 0 / 24 堂</span>
-          <span>進入精神與復健醫學 →</span>
+          <span class="progress-pill" id="psy-prog">已讀完 0 / 24 堂</span>
+          <span class="go-link">進入精神與復健醫學 →</span>
         </div>
       </a>
 
@@ -162,8 +206,8 @@
           </p>
         </div>
         <div class="foot">
-          <span class="progress-note" id="derm-prog">已讀完 0 / 14 堂</span>
-          <span>進入皮膚科學 →</span>
+          <span class="progress-pill" id="derm-prog">已讀完 0 / 14 堂</span>
+          <span class="go-link">進入皮膚科學 →</span>
         </div>
       </a>
     </main>
