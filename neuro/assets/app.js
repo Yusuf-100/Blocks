@@ -605,6 +605,40 @@
     }
   }
 
+  function showTopbar() {
+    if (typeof document !== "undefined" && document.body && document.body.classList) {
+      document.body.classList.remove("topbar-is-hidden");
+    }
+  }
+
+  function initSmartTopbar() {
+    if (typeof window === "undefined" || typeof window.addEventListener !== "function") return;
+    let lastScrollY = Math.max(0, window.scrollY || window.pageYOffset || 0);
+    let ticking = false;
+    function update() {
+      const curY = Math.max(0, window.scrollY || window.pageYOffset || 0);
+      if (curY <= 24) {
+        document.body.classList.remove("topbar-is-hidden");
+      } else if (curY - lastScrollY > 8 && curY > 72) {
+        document.body.classList.add("topbar-is-hidden");
+      } else if (lastScrollY - curY > 8) {
+        document.body.classList.remove("topbar-is-hidden");
+      }
+      lastScrollY = curY;
+      ticking = false;
+    }
+    window.addEventListener("scroll", () => {
+      if (!ticking) {
+        ticking = true;
+        if (typeof window.requestAnimationFrame === "function") {
+          window.requestAnimationFrame(update);
+        } else {
+          update();
+        }
+      }
+    }, { passive: true });
+  }
+
   window.openLecture = function (id) {
     state.view = "lecture";
     state.lectureId = id;
@@ -612,12 +646,14 @@
     state.glossarySearch = "";
     const cat = Number(((window.NEURO_LECTURES || {})[id] || { meta: {} }).meta.category);
     state.cramAll = (cat === 3);
+    showTopbar();
     renderLecture();
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   window.setMode = function (m) {
     state.mode = m;
+    showTopbar();
     renderLecture();
   };
 
@@ -625,6 +661,7 @@
     const lec = (window.NEURO_LECTURES || {})[state.lectureId];
     if (!lec) return;
     state.slideIdx = Math.max(0, Math.min(lec.slides.length - 1, i));
+    showTopbar();
     renderLecture();
   };
 
@@ -652,10 +689,12 @@
 
   document.getElementById("btn-home").addEventListener("click", () => {
     state.view = "home";
+    showTopbar();
     renderHome();
   });
   document.getElementById("btn-back-home").addEventListener("click", () => {
     state.view = "home";
+    showTopbar();
     renderHome();
   });
   document.getElementById("btn-toggle-abbr").addEventListener("click", () => {
@@ -688,5 +727,6 @@
 
   updateProgressBadge();
   updateAbbrBtn();
+  initSmartTopbar();
   renderHome();
 })();

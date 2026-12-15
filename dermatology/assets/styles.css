@@ -19,9 +19,7 @@
   --cat3-soft: #f0fdfa;
   --cat3-line: #5eead4;
 
-  /* Semantic inks & highlights */
-  --hl-yellow: #fef08a;
-  --hl-yellow-line: #eab308;
+  /* Semantic inks (no yellow highlighter) */
   --search-hit: #fed7aa;
   --search-active: #ea580c;
   --ink-red: #be123c;
@@ -35,8 +33,8 @@
 
   --radius: 14px;
   --shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
-  --font-main: "Microsoft JhengHei", "PingFang TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  --font-main: "Microsoft JhengHei", "微軟正黑體", sans-serif;
+  --font-mono: "Microsoft JhengHei", "微軟正黑體", sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -45,16 +43,19 @@ html {
   scroll-behavior: smooth;
 }
 
+body, button, input, select, textarea, code, pre {
+  font-family: var(--font-main);
+}
+
 body {
   margin: 0;
-  font-family: var(--font-main);
   font-size: 16px;
   line-height: 1.7;
   color: var(--ink);
   background: var(--bg);
 }
 
-/* Header Bar — matching Neuro translucent sticky topbar */
+/* Header Bar — translucent sticky topbar with iPad auto-hide on scroll down */
 .topbar {
   position: sticky;
   top: 0;
@@ -62,6 +63,12 @@ body {
   background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(8px);
   border-bottom: 2px solid var(--rule);
+  transition: transform 0.22s ease;
+  will-change: transform;
+}
+
+body.topbar-is-hidden .topbar {
+  transform: translateY(-100%);
 }
 
 .topbar-inner {
@@ -171,13 +178,10 @@ body {
   color: var(--ink-muted);
 }
 
-/* Semantic Highlighting, Ink Colors & Inline Code */
-mark.exam-hl {
-  background: var(--hl-yellow);
-  color: inherit;
-  padding: 1px 4px;
-  border-radius: 4px;
-  box-shadow: inset 0 -2px 0 var(--hl-yellow-line);
+/* Semantic Emphasis, Ink Colors, Inline Code & Markdown Blocks */
+.exam-key {
+  font-weight: 800;
+  color: var(--ink);
 }
 
 .ink-red {
@@ -196,13 +200,59 @@ mark.exam-hl {
 }
 
 code.inline-code {
-  font-family: var(--font-mono);
-  font-size: 0.88em;
+  font-family: var(--font-main);
+  font-size: 0.9em;
+  font-weight: 600;
   background: #f1f5f9;
   color: #0f172a;
   border: 1px solid #cbd5e1;
   border-radius: 5px;
   padding: 1px 6px;
+}
+
+pre.code-block {
+  font-family: var(--font-main);
+  font-size: 14px;
+  line-height: 1.55;
+  background: #f1f5f9;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  padding: 10px 14px;
+  margin: 8px 0;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+.md-list,
+.md-olist {
+  margin: 6px 0 8px;
+  padding-left: 22px;
+  line-height: 1.65;
+}
+
+.md-list li,
+.md-olist li {
+  margin-bottom: 4px;
+}
+
+.md-list li:last-child,
+.md-olist li:last-child {
+  margin-bottom: 0;
+}
+
+.md-sublist {
+  margin: 4px 0 4px;
+  padding-left: 18px;
+  list-style-type: circle;
+}
+
+.md-para {
+  margin: 0 0 6px;
+}
+
+.md-para:last-child {
+  margin-bottom: 0;
 }
 
 mark.search-hit {
@@ -546,15 +596,20 @@ mark.search-hit.is-current {
 /* Sticky In-Page Search Strip (Notes & Quiz) */
 .inpage-search-bar {
   position: sticky;
-  top: 72px;
+  top: 68px;
   z-index: 40;
   background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(8px);
   border: 1.5px solid var(--rule-strong);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
-  padding: 12px 16px;
-  margin-bottom: 18px;
+  padding: 10px 16px;
+  margin-bottom: 16px;
+  transition: top 0.22s ease;
+}
+
+body.topbar-is-hidden .inpage-search-bar {
+  top: 10px;
 }
 
 .inpage-search-row {
@@ -621,8 +676,9 @@ mark.search-hit.is-current {
 }
 
 .jump-link:hover, .jump-link.is-active {
-  background: var(--hl-yellow);
-  border-color: #ca8a04;
+  background: #dbeafe;
+  border-color: #2563eb;
+  color: #1e40af;
 }
 
 /* Complete Notes Workspace Layout — Clean Single-Column Centered (NO left TOC) */
@@ -632,14 +688,15 @@ mark.search-hit.is-current {
   margin: 0 auto;
 }
 
-/* Note Sheets styled like Neuro Slide Canvas */
+/* Note Sheets styled like Neuro Slide Canvas, sized for iPad landscape */
 .note-sheet {
   background: #fff;
   border: 1.5px solid var(--rule-strong);
   border-radius: var(--radius);
   box-shadow: 0 8px 26px rgba(15, 23, 42, 0.07);
-  padding: 26px 32px;
-  margin-bottom: 22px;
+  padding: 22px 28px;
+  margin-bottom: 18px;
+  scroll-margin-top: 84px;
 }
 
 .note-sheet-head {
@@ -648,9 +705,9 @@ mark.search-hit.is-current {
   justify-content: space-between;
   align-items: baseline;
   gap: 10px;
-  padding-bottom: 12px;
+  padding-bottom: 10px;
   border-bottom: 3px solid var(--cat1);
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
 .cat-1-sheet .note-sheet-head { border-bottom-color: var(--cat1); }
@@ -659,9 +716,120 @@ mark.search-hit.is-current {
 
 .note-sheet-title {
   margin: 0;
-  font-size: 22px;
+  font-size: 21px;
   font-weight: 800;
   line-height: 1.3;
+}
+
+/* Neuro-Style 2-Page Intro (Cover & Exam Strategy) */
+.intro-banner-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 14px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink-soft);
+}
+
+.intro-meta-pill {
+  background: #f1f5f9;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 3px 12px;
+}
+
+.intro-cols-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  align-items: stretch;
+}
+
+@media (max-width: 820px) {
+  .intro-cols-2 { grid-template-columns: 1fr; }
+}
+
+.intro-box {
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  border-left: 5px solid #0284c7;
+  border-radius: 12px;
+  padding: 15px 18px;
+  font-size: 15px;
+  line-height: 1.68;
+}
+
+.intro-box.is-basic {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  border-left-color: #2563eb;
+}
+
+.intro-box.is-exam {
+  background: var(--err-bg);
+  border-color: #fecdd3;
+  border-left-color: #e11d48;
+}
+
+.intro-box.is-cat3 {
+  background: var(--ok-bg);
+  border-color: #a7f3d0;
+  border-left-color: #059669;
+}
+
+.intro-box.is-skip {
+  background: var(--ok-bg);
+  border-color: #a7f3d0;
+  border-left-color: #059669;
+}
+
+.intro-box.is-route {
+  margin-top: 14px;
+  background: #fffbeb;
+  border-color: #fde68a;
+  border-left-color: #d97706;
+}
+
+.intro-box h4 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.intro-box p {
+  margin: 0 0 8px;
+}
+
+.intro-box p:last-child {
+  margin-bottom: 0;
+}
+
+/* Dedicated iPad Landscape Figure Gallery Pages */
+.figure-gallery-1 {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.figure-gallery-1 .figure-plate img {
+  max-height: 460px;
+}
+
+.figure-gallery-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.figure-gallery-2 .figure-plate img {
+  max-height: 360px;
+}
+
+@media (max-width: 760px) {
+  .figure-gallery-2 { grid-template-columns: 1fr; }
 }
 
 .page-folio {
@@ -798,7 +966,8 @@ mark.search-hit.is-current {
 }
 
 .ed-list li {
-  margin-bottom: 10px;
+  margin-bottom: 7px;
+  line-height: 1.68;
 }
 
 .ed-list li:last-child {
@@ -969,6 +1138,7 @@ mark.search-hit.is-current {
   padding: 20px 24px;
   margin-bottom: 18px;
   box-shadow: var(--shadow);
+  scroll-margin-top: 84px;
 }
 
 .quiz-card-head {

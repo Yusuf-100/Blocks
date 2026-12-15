@@ -21,11 +21,13 @@
       --shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
     }
     * { box-sizing: border-box; }
+    body, button, input, select, textarea {
+      font-family: "Microsoft JhengHei", "微軟正黑體", sans-serif;
+    }
     body {
       margin: 0;
       background: var(--bg);
       color: var(--text);
-      font-family: "Microsoft JhengHei", "PingFang TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       line-height: 1.65;
     }
     .topbar {
@@ -35,6 +37,11 @@
       background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(8px);
       border-bottom: 2px solid var(--border);
+      transition: transform 0.22s ease;
+      will-change: transform;
+    }
+    body.topbar-is-hidden .topbar {
+      transform: translateY(-100%);
     }
     .topbar-inner {
       max-width: 1220px;
@@ -188,7 +195,7 @@
           <div class="block-tag">PSYCHIATRY &amp; PM&amp;R（共 24 堂）</div>
           <h2>精神醫學與復健醫學</h2>
           <p class="desc">
-            包含精神科學三大考古類別（20 堂）與獨立復健醫學類別（4 堂），採單欄卡片式閱讀、黃色螢光筆重點、選項下方獨立逐項詳解與頁面內關鍵字跳轉搜尋。
+            包含精神科學三大考古類別（20 堂）與獨立復健醫學類別（4 堂），採 iPad 橫向螢幕分頁設計、開頭兩頁考情導讀與學習安排、選項下方獨立逐項詳解及頁面內跳轉搜尋。
           </p>
         </div>
         <div class="foot">
@@ -202,7 +209,7 @@
           <div class="block-tag">DERMATOLOGY（共 14 堂）</div>
           <h2>皮膚科學 Dermatology</h2>
           <p class="desc">
-            依今年授課內容與三大考古類別排序（最不考古 6 堂／相對考古 5 堂／完全考古 3 堂），收錄臨床病灶彩圖、黃色螢光筆高頻考點、年份由近到遠完整考古題與頁面內跳轉搜尋。
+            依今年授課內容與三大考古類別排序（最不考古 6 堂／相對考古 5 堂／完全考古 3 堂），採 iPad 橫向分頁與圖說專頁、年份由近到遠完整考古題與頁面內跳轉搜尋。
           </p>
         </div>
         <div class="foot">
@@ -230,6 +237,32 @@
         var dDone = Object.values(dMap).filter(Boolean).length;
         document.getElementById("derm-prog").textContent = "已讀完 " + dDone + " / 14 堂";
       } catch (e) {}
+
+      // Auto-hide topbar when scrolling down, show at top or when scrolling up
+      var lastY = Math.max(0, window.scrollY || window.pageYOffset || 0);
+      var ticking = false;
+      function onScrollUpdate() {
+        var curY = Math.max(0, window.scrollY || window.pageYOffset || 0);
+        if (curY <= 24) {
+          document.body.classList.remove("topbar-is-hidden");
+        } else if (curY - lastY > 8 && curY > 72) {
+          document.body.classList.add("topbar-is-hidden");
+        } else if (lastY - curY > 8) {
+          document.body.classList.remove("topbar-is-hidden");
+        }
+        lastY = curY;
+        ticking = false;
+      }
+      window.addEventListener("scroll", function () {
+        if (!ticking) {
+          ticking = true;
+          if (typeof window.requestAnimationFrame === "function") {
+            window.requestAnimationFrame(onScrollUpdate);
+          } else {
+            onScrollUpdate();
+          }
+        }
+      }, { passive: true });
     })();
   </script>
 </body>

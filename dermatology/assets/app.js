@@ -83,14 +83,14 @@
     return out;
   }
 
-  // Parses ==yellow highlighter==, !!red warning!!, @@navy concept@@, ++green therapy++, **bold**, *italic*, `code`
+  // Parses ==important key== (bold, no yellow highlighter), !!red warning!!, @@navy concept@@, ++green therapy++, **bold**, *italic*, _italic_, `code`
   function formatInlineTokens(rawStr, lid, seen, depth) {
     if (rawStr === null || rawStr === undefined) return "";
     const str = String(rawStr);
     const d = depth || 0;
     if (d > 4) return annotatePlainSegment(str, lid, seen);
 
-    const tokenRe = /(==[^=]+==|!![^!]+!!|@@[^@]+@@|\+\+[^+]+\+\+|`[^`\n]+`|\*\*(?:[^*]|\*(?!\*))+?\*\*|(?<![A-Za-z0-9\*])\*(?!\s|\*)((?:[^*\n]|\*\*(?:[^*]|\*(?!\*))+?\*\*)+?)(?<!\s)\*(?![A-Za-z0-9\*]))/g;
+    const tokenRe = /(==[^=]+==|!![^!]+!!|@@[^@]+@@|\+\+[^+]+\+\+|`[^`\n]+`|\*\*(?:[^*]|\*(?!\*))+?\*\*|(?<![A-Za-z0-9\*])\*(?!\s|\*)((?:[^*\n]|\*\*(?:[^*]|\*(?!\*))+?\*\*)+?)(?<!\s)\*(?![A-Za-z0-9\*])|(?<![A-Za-z0-9_])_(?!\s|_)([^_\n]+?)(?<!\s)_(?![A-Za-z0-9_]))/g;
     let html = "";
     let last = 0;
     let m;
@@ -100,7 +100,7 @@
       }
       const token = m[0];
       if (token.startsWith("==")) {
-        html += `<mark class="exam-hl" title="近年考古高度相關">${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1)}</mark>`;
+        html += `<strong class="exam-key">${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1)}</strong>`;
       } else if (token.startsWith("!!")) {
         html += `<span class="ink-red">${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1)}</span>`;
       } else if (token.startsWith("@@")) {
@@ -111,7 +111,7 @@
         html += `<code class="inline-code">${annotatePlainSegment(token.slice(1, -1), lid, seen)}</code>`;
       } else if (token.startsWith("**")) {
         html += `<strong>${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1)}</strong>`;
-      } else if (token.startsWith("*")) {
+      } else if (token.startsWith("*") || token.startsWith("_")) {
         html += `<em>${formatInlineTokens(token.slice(1, -1), lid, seen, d + 1)}</em>`;
       }
       last = m.index + token.length;
@@ -122,17 +122,121 @@
     return html;
   }
 
+  function renderTextBlockSegment(segStr, lid, seen) {
+    if (!segStr) return "";
+    if (!segStr.includes("\n")) {
+      return formatInlineTokens(segStr, lid, seen, 0);
+    }
+    const lines = segStr.split("\n");
+    const blocks = [];
+    let current = null;
+    const ulRe = /^([ \t\u3000]*)(?:[•●▪▫]|[-–—*])\s+(.+)$/;
+    const olRe = /^([ \t\u3000]*)(\d{1,2})[.)]\s+(.+)$/;
+
+    for (const line of lines) {
+      if (!line.trim()) {
+        current = null;
+        continue;
+      }
+      const ulM = ulRe.exec(line);
+      if (ulM) {
+        const indentLen = ulM[1].replace(/\t/g, "  ").replace(/\u3000/g, "  ").length;
+        const itemHtml = formatInlineTokens(ulM[2], lid, seen, 0);
+        if (current && (current.kind === "ul" || current.kind === "ol") && indentLen > current.baseIndent && current.items.length > 0) {
+          current.items[current.items.length - 1].subItems.push(itemHtml);
+        } else if (current && current.kind === "ul") {
+          current.baseIndent = Math.min(current.baseIndent, indentLen);
+          current.items.push({ html: itemHtml, subItems: [] });
+        } else {
+          current = { kind: "ul", baseIndent: indentLen, items: [{ html: itemHtml, subItems: [] }] };
+          blocks.push(current);
+        }
+        continue;
+      }
+      const olM = olRe.exec(line);
+      if (olM) {
+        const indentLen = olM[1].replace(/\t/g, "  ").replace(/\u3000/g, "  ").length;
+        const num = Number(olM[2]);
+        const itemHtml = formatInlineTokens(olM[3], lid, seen, 0);
+        if (current && current.kind === "ol") {
+          current.items.push({ html: itemHtml, subItems: [] });
+        } else {
+          current = { kind: "ol", start: num, baseIndent: indentLen, items: [{ html: itemHtml, subItems: [] }] };
+          blocks.push(current);
+        }
+        continue;
+      }
+      const proseHtml = formatInlineTokens(line, lid, seen, 0);
+      if (current && current.kind === "prose") {
+        current.lines.push(proseHtml);
+      } else {
+        current = { kind: "prose", lines: [proseHtml] };
+        blocks.push(current);
+      }
+    }
+
+    if (!blocks.length) return "";
+    const hasLists = blocks.some(b => b.kind !== "prose");
+    if (!hasLists) {
+      return blocks.map(b => b.lines.join("<br>")).join("<br><br>");
+    }
+    return blocks.map(b => {
+      if (b.kind === "prose") {
+        return `<div class="md-para">${b.lines.join("<br>")}</div>`;
+      }
+      const inner = b.items.map(it => {
+        const sub = it.subItems.length
+          ? `<ul class="md-sublist">${it.subItems.map(s => `<li>${s}</li>`).join("")}</ul>`
+          : "";
+        return `<li>${it.html}${sub}</li>`;
+      }).join("");
+      if (b.kind === "ol") {
+        return `<ol class="md-olist"${b.start !== 1 ? ` start="${b.start}"` : ""}>${inner}</ol>`;
+      }
+      return `<ul class="md-list">${inner}</ul>`;
+    }).join("");
+  }
+
   function formatRichText(rawStr, lid, seenSet) {
     if (rawStr === null || rawStr === undefined) return "";
     const seen = seenSet || new Set();
-    return formatInlineTokens(String(rawStr), lid, seen, 0).replace(/\n/g, "<br>");
+    const str = String(rawStr).replace(/\r\n/g, "\n");
+    if (!str.includes("\n") && !str.includes("```")) {
+      return formatInlineTokens(str, lid, seen, 0);
+    }
+    if (!str.includes("```")) {
+      return renderTextBlockSegment(str, lid, seen);
+    }
+    const fenceRe = /```[A-Za-z0-9_+-]*\n([\s\S]*?)```/g;
+    let out = "";
+    let last = 0;
+    let m;
+    while ((m = fenceRe.exec(str)) !== null) {
+      if (m.index > last) {
+        const seg = renderTextBlockSegment(str.slice(last, m.index), lid, seen);
+        out += (seg && !seg.startsWith("<div") && !seg.startsWith("<ul") && !seg.startsWith("<ol"))
+          ? `<div class="md-para">${seg}</div>`
+          : seg;
+      }
+      out += `<pre class="code-block"><code>${esc(m[1].replace(/\n$/, ""))}</code></pre>`;
+      last = m.index + m[0].length;
+    }
+    if (last < str.length) {
+      const tail = renderTextBlockSegment(str.slice(last), lid, seen);
+      out += (tail && !tail.startsWith("<div") && !tail.startsWith("<ul") && !tail.startsWith("<ol"))
+        ? `<div class="md-para">${tail}</div>`
+        : tail;
+    }
+    return out;
   }
 
   function stripMarkup(rawStr) {
     if (!rawStr) return "";
     return String(rawStr)
+      .replace(/```[A-Za-z0-9_+-]*\n?/g, "")
       .replace(/(==|!!|@@|\+\+|\*\*|`)/g, "")
-      .replace(/(?<![A-Za-z0-9\*])\*(?!\s)([^*\n]+?)(?<!\s)\*(?![A-Za-z0-9\*])/g, "$1");
+      .replace(/(?<![A-Za-z0-9\*])\*(?!\s)([^*\n]+?)(?<!\s)\*(?![A-Za-z0-9\*])/g, "$1")
+      .replace(/(?<![A-Za-z0-9_])_(?!\s|_)([^_\n]+?)(?<!\s)_(?![A-Za-z0-9_])/g, "$1");
   }
 
   function collectLectureAbbrs(lec) {
@@ -324,6 +428,290 @@
     </figure>`;
   }
 
+  function extractFigs(sec) {
+    const out = [];
+    if (Array.isArray(sec.figures) && sec.figures.length) {
+      sec.figures.forEach(f => {
+        if (f && (f.image || f.src)) out.push({ image: f.image || f.src, caption: f.caption || "" });
+      });
+    } else if (sec.image) {
+      out.push({ image: sec.image, caption: sec.caption || "" });
+    }
+    return out;
+  }
+
+  function textLen(val) {
+    if (!val) return 0;
+    if (typeof val === "string") return stripMarkup(val).replace(/\s+/g, " ").trim().length;
+    if (Array.isArray(val)) return val.reduce((acc, x) => acc + textLen(x), 0);
+    if (typeof val === "object") {
+      let sum = 0;
+      for (const [k, v] of Object.entries(val)) {
+        if (!["layout", "image", "src", "kind", "fig_pos", "fig_grid", "source_ref"].includes(k)) {
+          sum += textLen(v);
+        }
+      }
+      return sum;
+    }
+    return 0;
+  }
+
+  function chunkItems(items, maxItems, maxChars) {
+    if (!items || !items.length) return [];
+    const chunks = [];
+    let cur = [];
+    let curChars = 0;
+    for (const it of items) {
+      const len = textLen(it);
+      if (cur.length && (cur.length >= maxItems || curChars + len > maxChars)) {
+        chunks.push(cur);
+        cur = [it];
+        curChars = len;
+      } else {
+        cur.push(it);
+        curChars += len;
+      }
+    }
+    if (cur.length) chunks.push(cur);
+    return chunks;
+  }
+
+  function pushFigureGalleryPages(pages, figs, baseTitle, baseSubtitle, sourceRef) {
+    if (!figs || !figs.length) return;
+    const total = Math.ceil(figs.length / 2);
+    for (let i = 0; i < figs.length; i += 2) {
+      const group = figs.slice(i, i + 2);
+      const gi = Math.floor(i / 2);
+      pages.push({
+        layout: "figure_gallery",
+        title: `${baseTitle}｜重要圖表與圖說${total > 1 ? ` (${gi + 1}/${total})` : ""}`,
+        subtitle: baseSubtitle || "點擊任一圖片可放大檢視高解析原圖與完整圖說",
+        source_ref: sourceRef || "",
+        figures: group
+      });
+    }
+  }
+
+  // Paginates sections for comfortable iPad landscape reading & expands editorial_lead into Neuro-style 2 intro pages
+  function paginateSections(rawSections, meta, quizzes) {
+    const pages = [];
+    const list = Array.isArray(rawSections) ? rawSections : [];
+
+    for (let idx = 0; idx < list.length; idx++) {
+      const sec = list[idx];
+      if (!sec) continue;
+      const layout = sec.layout || "narrative_figure";
+
+      if (layout === "editorial_lead") {
+        const paragraphs = Array.isArray(sec.paragraphs) ? sec.paragraphs : (sec.overview ? [sec.overview] : []);
+        const allBullets = Array.isArray(sec.bullets) ? sec.bullets : [];
+        let p1Bullets = [];
+        let p2Bullets = [];
+        if (allBullets.length) {
+          if (allBullets.length <= 3 && textLen(paragraphs) + textLen(allBullets) <= 460) {
+            p1Bullets = allBullets;
+          } else {
+            p2Bullets = allBullets;
+          }
+        }
+        pages.push({
+          layout: "intro_cover",
+          title: sec.title || meta.title,
+          subtitle: sec.subtitle || "零基礎單元導讀與今年考情總覽",
+          source_ref: sec.source_ref || "",
+          paragraphs,
+          bullets: p1Bullets,
+          quizCount: (quizzes || []).length
+        });
+        const topicOutline = list.slice(1).map(s => stripMarkup(s.title || "")).filter(Boolean);
+        pages.push({
+          layout: "intro_strategy",
+          title: "今年考情攻略：必讀核心、可略過範圍與學習安排",
+          subtitle: "先看懂考試熱區與老師提示不考／僅供參考內容，再進入各頁知識重點",
+          source_ref: sec.source_ref || "",
+          exam_focus: sec.exam_focus || meta.exam_trend || "",
+          skip_scope: sec.skip_scope || "本堂授課老師未另行刪除範圍，請優先熟讀左側必讀核心與重要附圖，其餘細節依考古年份斟酌即可。",
+          study_route: sec.study_route || "",
+          extra_bullets: p2Bullets,
+          topic_outline: topicOutline
+        });
+        continue;
+      }
+
+      if (layout === "narrative_figure" || layout === "figure_study") {
+        const figs = extractFigs(sec);
+        const bullets = Array.isArray(sec.bullets) ? sec.bullets : [];
+        const hasCallout = Boolean(sec.callout && (sec.callout.title || sec.callout.body));
+        const bodyChars = textLen(sec.prose) + textLen(bullets) + textLen(sec.callout);
+
+        if (figs.length === 1 && bullets.length <= 4 && bodyChars <= 520) {
+          pages.push({ ...sec });
+        } else if (figs.length === 0 && bullets.length <= 5 && bodyChars <= 680) {
+          pages.push({ ...sec });
+        } else {
+          const hasText = Boolean((sec.prose && String(sec.prose).trim()) || bullets.length || hasCallout);
+          if (hasText) {
+            const chunks = bullets.length ? chunkItems(bullets, 4, 540) : [[]];
+            const textSubtitle = sec.subtitle || (layout === "figure_study" && sec.panel_title ? sec.panel_title : "");
+            chunks.forEach((ch, ci) => {
+              pages.push({
+                layout: "narrative_figure",
+                title: (sec.title || meta.title) + (chunks.length > 1 ? ` (${ci + 1}/${chunks.length})` : ""),
+                subtitle: textSubtitle,
+                source_ref: sec.source_ref || "",
+                prose: ci === 0 ? (sec.prose || "") : "",
+                bullets: ch,
+                callout: ci === chunks.length - 1 ? sec.callout : null
+              });
+            });
+          }
+          if (figs.length) {
+            pushFigureGalleryPages(pages, figs, sec.title || meta.title, sec.subtitle || sec.panel_title || "", sec.source_ref);
+          }
+        }
+        continue;
+      }
+
+      if (layout === "comparison_table") {
+        const rows = Array.isArray(sec.rows) ? sec.rows : [];
+        const rowChars = textLen(rows);
+        if (rows.length <= 5 && rowChars <= 820) {
+          pages.push({ ...sec });
+        } else {
+          const chunks = chunkItems(rows, 5, 760);
+          chunks.forEach((ch, ci) => {
+            pages.push({
+              layout: "comparison_table",
+              title: (sec.title || meta.title) + (chunks.length > 1 ? ` (${ci + 1}/${chunks.length})` : ""),
+              subtitle: sec.subtitle || "",
+              source_ref: sec.source_ref || "",
+              headers: sec.headers || [],
+              rows: ch,
+              footer: ci === chunks.length - 1 ? sec.footer : null
+            });
+          });
+        }
+        continue;
+      }
+
+      if (layout === "pathway_steps") {
+        const steps = Array.isArray(sec.steps) ? sec.steps : [];
+        if (steps.length <= 4 && textLen(steps) + textLen(sec.prose) <= 680) {
+          pages.push({ ...sec });
+        } else {
+          const chunks = chunkItems(steps, 4, 580);
+          chunks.forEach((ch, ci) => {
+            pages.push({
+              layout: "pathway_steps",
+              title: (sec.title || meta.title) + (chunks.length > 1 ? ` (${ci + 1}/${chunks.length})` : ""),
+              subtitle: sec.subtitle || "",
+              source_ref: sec.source_ref || "",
+              prose: ci === 0 ? (sec.prose || "") : "",
+              steps: ch,
+              footer: ci === chunks.length - 1 ? sec.footer : null
+            });
+          });
+        }
+        continue;
+      }
+
+      if (layout === "criteria_checklist") {
+        const bullets = Array.isArray(sec.bullets) ? sec.bullets : [];
+        if (bullets.length <= 5 && textLen(bullets) + textLen(sec.trap) <= 680) {
+          pages.push({ ...sec });
+        } else {
+          const chunks = chunkItems(bullets, 5, 580);
+          chunks.forEach((ch, ci) => {
+            pages.push({
+              layout: "criteria_checklist",
+              title: (sec.title || meta.title) + (chunks.length > 1 ? ` (${ci + 1}/${chunks.length})` : ""),
+              subtitle: sec.subtitle || "",
+              source_ref: sec.source_ref || "",
+              criteria_meta: ci === 0 ? (sec.criteria_meta || "") : (sec.criteria_meta ? `${sec.criteria_meta}（續）` : ""),
+              bullets: ch,
+              trap: ci === chunks.length - 1 ? sec.trap : null
+            });
+          });
+        }
+        continue;
+      }
+
+      if (layout === "contrast_columns") {
+        const cols = Array.isArray(sec.columns) ? sec.columns : [];
+        const maxBullets = cols.reduce((m, c) => Math.max(m, (c.bullets || []).length), 0);
+        const tot = textLen(cols) + textLen(sec.footer);
+        if (cols.length <= 2 && maxBullets <= 4 && tot <= 780) {
+          pages.push({ ...sec });
+        } else {
+          const splitPages = [];
+          cols.forEach((c) => {
+            const cb = Array.isArray(c.bullets) ? c.bullets : [];
+            const colChunks = cb.length ? chunkItems(cb, 5, 560) : [[]];
+            colChunks.forEach((ch, ci) => {
+              splitPages.push({
+                layout: "narrative_figure",
+                title: `${sec.title || meta.title}｜${c.title || ""}${colChunks.length > 1 ? ` (${ci + 1}/${colChunks.length})` : ""}`,
+                subtitle: sec.subtitle || "",
+                source_ref: sec.source_ref || "",
+                prose: ci === 0 ? (c.prose || "") : "",
+                bullets: ch,
+                callout: null
+              });
+            });
+          });
+          if (splitPages.length && sec.footer) {
+            splitPages[splitPages.length - 1].callout = sec.footer;
+          }
+          pages.push(...splitPages);
+        }
+        continue;
+      }
+
+      if (layout === "clinical_takeaways") {
+        const th = Array.isArray(sec.take_homes) ? sec.take_homes : (Array.isArray(sec.bullets) ? sec.bullets : []);
+        const mn = sec.mnemonics || "";
+        if (th.length <= 5 && textLen(th) <= 520 && textLen(mn) <= 320) {
+          pages.push({ ...sec });
+        } else {
+          const thChunks = th.length ? chunkItems(th, 5, 540) : [[]];
+          thChunks.forEach((ch, ci) => {
+            pages.push({
+              layout: "narrative_figure",
+              title: `${sec.title || "考前最後檢核"}｜考前檢核重點${thChunks.length > 1 ? ` (${ci + 1}/${thChunks.length})` : ""}`,
+              subtitle: sec.subtitle || "",
+              source_ref: sec.source_ref || "",
+              bullets: ch
+            });
+          });
+          if (mn) {
+            pages.push({
+              layout: "narrative_figure",
+              title: `${sec.title || "記憶錨點"}｜${sec.mnemonic_title || "高頻記憶錨點與口訣"}`,
+              subtitle: sec.subtitle || "",
+              source_ref: sec.source_ref || "",
+              callout: { kind: "mnemonic", title: sec.mnemonic_title || "高頻記憶錨點與口訣", body: mn }
+            });
+          }
+        }
+        continue;
+      }
+
+      if (layout === "magic_drill") {
+        const figs = extractFigs(sec);
+        if (figs.length >= 2) {
+          pages.push({ ...sec, figures: [], image: "", caption: "" });
+          pushFigureGalleryPages(pages, figs, sec.title || "完全考古／魔法題目", sec.year || "", sec.source_ref);
+        } else {
+          pages.push({ ...sec });
+        }
+        continue;
+      }
+
+      pages.push({ ...sec });
+    }
+    return pages;
+  }
+
   function renderFiguresStack(sec, lid) {
     if (Array.isArray(sec.figures) && sec.figures.length) {
       const cls = sec.fig_grid ? "fig-grid-2" : "multi-fig-stack";
@@ -341,6 +729,67 @@
     const lid = meta.id;
     const cat = Number(meta.category);
     const layout = sec.layout || "narrative_figure";
+
+    if (layout === "intro_cover") {
+      const paragraphs = Array.isArray(sec.paragraphs) ? sec.paragraphs : [];
+      const trendKind = cat === 3 ? "is-cat3" : "is-exam";
+      const catLabel = meta.cat_label || `類別 ${cat}`;
+      return `
+        <div class="intro-banner-meta">
+          <span class="intro-meta-pill">${esc(catLabel)}</span>
+          <span class="intro-meta-pill">閱讀順序 #${esc(lid)}</span>
+          <span class="intro-meta-pill">今年教師：${esc(meta.teacher)} 醫師</span>
+          <span class="intro-meta-pill">難度：${starsText(meta.difficulty)}</span>
+          <span class="intro-meta-pill">建議考古年份：${esc(meta.recommended_years || "近年")}</span>
+          <span class="intro-meta-pill">收錄考古題：${Number(sec.quizCount || 0)} 題</span>
+        </div>
+        <div class="intro-cols-2">
+          <div class="intro-box is-basic">
+            <h4>◆ 零基礎單元導讀與核心目標</h4>
+            ${paragraphs.map(p => `<p>${formatRichText(p, lid)}</p>`).join("")}
+            ${sec.bullets && sec.bullets.length ? renderBullets(sec.bullets, lid) : ""}
+          </div>
+          <div class="intro-box ${trendKind}">
+            <h4>${cat === 3 ? "✓" : "★"} 今年考情風向與應試策略</h4>
+            <div>${formatRichText(meta.exam_trend || "請配合右側必讀核心與考古年份循序掌握。", lid)}</div>
+          </div>
+        </div>`;
+    }
+
+    if (layout === "intro_strategy") {
+      const routeContent = sec.study_route
+        ? `<div>${formatRichText(sec.study_route, lid)}</div>`
+        : (sec.topic_outline && sec.topic_outline.length
+          ? `<ol class="md-olist">${sec.topic_outline.slice(0, 8).map(t => `<li>${formatRichText(t, lid)}</li>`).join("")}</ol>`
+          : "");
+      return `
+        <div class="intro-cols-2">
+          <div class="intro-box is-exam">
+            <h4>★ 今年考情與必讀核心（一定要會）</h4>
+            <div>${formatRichText(sec.exam_focus || meta.exam_trend || "", lid)}</div>
+          </div>
+          <div class="intro-box is-skip">
+            <h4>✓ 老師明示可跳過／僅供參考範圍</h4>
+            <div>${formatRichText(sec.skip_scope || "", lid)}</div>
+          </div>
+        </div>
+        ${(routeContent || (sec.extra_bullets && sec.extra_bullets.length)) ? `
+          <div class="intro-box is-route">
+            <h4>▶ 如何學習本單元（本教學的學習安排）</h4>
+            ${routeContent}
+            ${sec.extra_bullets && sec.extra_bullets.length ? `<div style="margin-top:8px;">${renderBullets(sec.extra_bullets, lid)}</div>` : ""}
+          </div>` : ""}`;
+    }
+
+    if (layout === "figure_gallery") {
+      const figs = sec.figures || [];
+      if (figs.length === 1) {
+        return `<div class="figure-gallery-1">${renderFigurePlate(figs[0].image || figs[0].src, figs[0].caption, lid)}</div>`;
+      }
+      return `<div class="figure-gallery-2">` +
+        figs.map(f => renderFigurePlate(f.image || f.src, f.caption, lid)).join("") +
+        `</div>`;
+    }
 
     if (layout === "editorial_lead") {
       const paragraphs = Array.isArray(sec.paragraphs) ? sec.paragraphs : (sec.overview ? [sec.overview] : []);
@@ -808,8 +1257,8 @@
     const meta = lec.meta;
     const lid = meta.id;
     const cat = Number(meta.category);
-    const sections = lec.sections || [];
     const quizzes = lec.quizzes || [];
+    const sections = paginateSections(lec.sections || [], meta, quizzes);
     const lecAbbrs = collectLectureAbbrs(lec);
     const isDone = !!state.mastered[lid];
     const totalCount = (window.DERM_CATALOG || []).length || 14;
@@ -960,6 +1409,40 @@
     }
   }
 
+  function showTopbar() {
+    if (typeof document !== "undefined" && document.body && document.body.classList) {
+      document.body.classList.remove("topbar-is-hidden");
+    }
+  }
+
+  function initSmartTopbar() {
+    if (typeof window === "undefined" || typeof window.addEventListener !== "function") return;
+    let lastScrollY = Math.max(0, window.scrollY || window.pageYOffset || 0);
+    let ticking = false;
+    function update() {
+      const curY = Math.max(0, window.scrollY || window.pageYOffset || 0);
+      if (curY <= 24) {
+        document.body.classList.remove("topbar-is-hidden");
+      } else if (curY - lastScrollY > 8 && curY > 72) {
+        document.body.classList.add("topbar-is-hidden");
+      } else if (lastScrollY - curY > 8) {
+        document.body.classList.remove("topbar-is-hidden");
+      }
+      lastScrollY = curY;
+      ticking = false;
+    }
+    window.addEventListener("scroll", () => {
+      if (!ticking) {
+        ticking = true;
+        if (typeof window.requestAnimationFrame === "function") {
+          window.requestAnimationFrame(update);
+        } else {
+          update();
+        }
+      }
+    }, { passive: true });
+  }
+
   window.openLecture = function (id) {
     state.view = "lecture";
     state.lectureId = id;
@@ -970,6 +1453,7 @@
     state.glossarySearch = "";
     const cat = Number(((window.DERM_LECTURES || {})[id] || { meta: {} }).meta.category);
     state.showAllExplain = (cat === 3);
+    showTopbar();
     renderLecture();
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
@@ -977,6 +1461,7 @@
   window.setMode = function (m) {
     state.mode = m;
     state.inPageCurHit = 0;
+    showTopbar();
     renderLecture();
   };
 
@@ -1012,10 +1497,12 @@
 
   document.getElementById("btn-home").addEventListener("click", () => {
     state.view = "home";
+    showTopbar();
     renderHome();
   });
   document.getElementById("btn-back-home").addEventListener("click", () => {
     state.view = "home";
+    showTopbar();
     renderHome();
   });
   document.getElementById("btn-toggle-abbr").addEventListener("click", () => {
@@ -1048,5 +1535,6 @@
 
   updateProgressBadge();
   updateAbbrBtn();
+  initSmartTopbar();
   renderHome();
 })();
