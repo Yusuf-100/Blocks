@@ -951,10 +951,15 @@ body.topbar-is-hidden .inpage-search-bar {
 .fig-grid-2 {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
+  gap: 14px;
+  align-items: start;
 }
 
-@media (max-width: 680px) {
+.fig-grid-2 .figure-plate img {
+  max-height: 290px;
+}
+
+@media (max-width: 720px) {
   .fig-grid-2 { grid-template-columns: 1fr; }
 }
 
@@ -1011,7 +1016,7 @@ body.topbar-is-hidden .inpage-search-bar {
   background: var(--cat1);
   color: #fff;
   text-align: left;
-  padding: 10px 12px;
+  padding: 8px 11px;
   font-weight: 700;
 }
 
@@ -1019,7 +1024,7 @@ body.topbar-is-hidden .inpage-search-bar {
 .cat-3-sheet .book-table th { background: var(--cat3); }
 
 .book-table td {
-  padding: 10px 12px;
+  padding: 8px 11px;
   border-bottom: 1px solid var(--rule);
   vertical-align: top;
 }

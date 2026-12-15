@@ -605,6 +605,24 @@
     }
   }
 
+  function updateTopbarVisibility() {
+    if (typeof window === "undefined" || typeof document === "undefined" || !document.body || !document.body.classList) return;
+    const curY = Math.max(0, window.scrollY || window.pageYOffset || 0);
+    const docEl = document.documentElement;
+    const scrollH = Math.max(
+      docEl ? docEl.scrollHeight : 0,
+      document.body ? document.body.scrollHeight : 0
+    );
+    const viewH = window.innerHeight || (docEl ? docEl.clientHeight : 800);
+    const atTop = curY <= 36;
+    const atBottom = (curY + viewH) >= (scrollH - 64);
+    if (atTop || atBottom) {
+      document.body.classList.remove("topbar-is-hidden");
+    } else {
+      document.body.classList.add("topbar-is-hidden");
+    }
+  }
+
   function showTopbar() {
     if (typeof document !== "undefined" && document.body && document.body.classList) {
       document.body.classList.remove("topbar-is-hidden");
@@ -613,30 +631,24 @@
 
   function initSmartTopbar() {
     if (typeof window === "undefined" || typeof window.addEventListener !== "function") return;
-    let lastScrollY = Math.max(0, window.scrollY || window.pageYOffset || 0);
     let ticking = false;
-    function update() {
-      const curY = Math.max(0, window.scrollY || window.pageYOffset || 0);
-      if (curY <= 24) {
-        document.body.classList.remove("topbar-is-hidden");
-      } else if (curY - lastScrollY > 8 && curY > 72) {
-        document.body.classList.add("topbar-is-hidden");
-      } else if (lastScrollY - curY > 8) {
-        document.body.classList.remove("topbar-is-hidden");
-      }
-      lastScrollY = curY;
-      ticking = false;
-    }
-    window.addEventListener("scroll", () => {
+    function schedule() {
       if (!ticking) {
         ticking = true;
+        const run = () => {
+          updateTopbarVisibility();
+          ticking = false;
+        };
         if (typeof window.requestAnimationFrame === "function") {
-          window.requestAnimationFrame(update);
+          window.requestAnimationFrame(run);
         } else {
-          update();
+          run();
         }
       }
-    }, { passive: true });
+    }
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule, { passive: true });
+    updateTopbarVisibility();
   }
 
   window.openLecture = function (id) {

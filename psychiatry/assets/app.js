@@ -142,13 +142,15 @@
       if (ulM) {
         const indentLen = ulM[1].replace(/\t/g, "  ").replace(/\u3000/g, "  ").length;
         const itemHtml = formatInlineTokens(ulM[2], lid, seen, 0);
-        if (current && (current.kind === "ul" || current.kind === "ol") && indentLen > current.baseIndent && current.items.length > 0) {
-          current.items[current.items.length - 1].subItems.push(itemHtml);
+        const parentItem = current && current.items && current.items.length > 0 ? current.items[current.items.length - 1] : null;
+        const parentEndsColon = current && current.kind === "ol" && parentItem && /[：:]$/.test(parentItem.raw.trim());
+        if (current && (current.kind === "ul" || current.kind === "ol") && parentItem && (indentLen > current.baseIndent || parentEndsColon)) {
+          parentItem.subItems.push(itemHtml);
         } else if (current && current.kind === "ul") {
           current.baseIndent = Math.min(current.baseIndent, indentLen);
-          current.items.push({ html: itemHtml, subItems: [] });
+          current.items.push({ html: itemHtml, raw: ulM[2], subItems: [] });
         } else {
-          current = { kind: "ul", baseIndent: indentLen, items: [{ html: itemHtml, subItems: [] }] };
+          current = { kind: "ul", baseIndent: indentLen, items: [{ html: itemHtml, raw: ulM[2], subItems: [] }] };
           blocks.push(current);
         }
         continue;
@@ -159,9 +161,9 @@
         const num = Number(olM[2]);
         const itemHtml = formatInlineTokens(olM[3], lid, seen, 0);
         if (current && current.kind === "ol") {
-          current.items.push({ html: itemHtml, subItems: [] });
+          current.items.push({ html: itemHtml, raw: olM[3], subItems: [] });
         } else {
-          current = { kind: "ol", start: num, baseIndent: indentLen, items: [{ html: itemHtml, subItems: [] }] };
+          current = { kind: "ol", start: num, baseIndent: indentLen, items: [{ html: itemHtml, raw: olM[3], subItems: [] }] };
           blocks.push(current);
         }
         continue;
@@ -200,7 +202,10 @@
   function formatRichText(rawStr, lid, seenSet) {
     if (rawStr === null || rawStr === undefined) return "";
     const seen = seenSet || new Set();
-    const str = String(rawStr).replace(/\r\n/g, "\n");
+    const normalized = Array.isArray(rawStr)
+      ? rawStr.filter(x => x !== null && x !== undefined && String(x).trim() !== "").join("\n")
+      : String(rawStr);
+    const str = normalized.replace(/\r\n/g, "\n");
     if (!str.includes("\n") && !str.includes("```")) {
       return formatInlineTokens(str, lid, seen, 0);
     }
@@ -232,7 +237,8 @@
 
   function stripMarkup(rawStr) {
     if (!rawStr) return "";
-    return String(rawStr)
+    const s = Array.isArray(rawStr) ? rawStr.join(" ") : String(rawStr);
+    return s
       .replace(/```[A-Za-z0-9_+-]*\n?/g, "")
       .replace(/(==|!!|@@|\+\+|\*\*|`)/g, "")
       .replace(/(?<![A-Za-z0-9\*])\*(?!\s)([^*\n]+?)(?<!\s)\*(?![A-Za-z0-9\*])/g, "$1")
@@ -409,7 +415,9 @@
   }
 
   function renderCallout(c, lid) {
-    if (!c || (!c.title && !c.body)) return "";
+    if (!c) return "";
+    const hasBody = Array.isArray(c.body) ? c.body.length > 0 : Boolean(c.body);
+    if (!c.title && !hasBody) return "";
     const kind = c.kind || "basic";
     const seen = new Set();
     return `<div class="ed-callout ${esc(kind)}">
@@ -492,7 +500,7 @@
     }
   }
 
-  // Paginates sections for comfortable iPad landscape reading & expands editorial_lead into Neuro-style 2 intro pages
+  // Expands editorial_lead into Neuro-style 2 intro pages; only splits sections when many figures each need explanation
   function paginateSections(rawSections, meta, quizzes) {
     const pages = [];
     const list = Array.isArray(rawSections) ? rawSections : [];
@@ -541,164 +549,65 @@
       if (layout === "narrative_figure" || layout === "figure_study") {
         const figs = extractFigs(sec);
         const bullets = Array.isArray(sec.bullets) ? sec.bullets : [];
-        const hasCallout = Boolean(sec.callout && (sec.callout.title || sec.callout.body));
+        const hasCallout = Boolean(sec.callout && (sec.callout.title || (Array.isArray(sec.callout.body) ? sec.callout.body.length : sec.callout.body)));
+        const hasText = Boolean((sec.prose && String(sec.prose).trim()) || bullets.length || hasCallout);
         const bodyChars = textLen(sec.prose) + textLen(bullets) + textLen(sec.callout);
+        const capChars = figs.reduce((acc, f) => acc + textLen(f.caption), 0);
 
-        if (figs.length === 1 && bullets.length <= 4 && bodyChars <= 520) {
+        // Keep 0-fig or 1-fig sections as a single full page
+        if (figs.length <= 1) {
           pages.push({ ...sec });
-        } else if (figs.length === 0 && bullets.length <= 5 && bodyChars <= 680) {
-          pages.push({ ...sec });
-        } else {
-          const hasText = Boolean((sec.prose && String(sec.prose).trim()) || bullets.length || hasCallout);
-          if (hasText) {
-            const chunks = bullets.length ? chunkItems(bullets, 4, 540) : [[]];
-            const textSubtitle = sec.subtitle || (layout === "figure_study" && sec.panel_title ? sec.panel_title : "");
-            chunks.forEach((ch, ci) => {
+          continue;
+        }
+
+        // 2 figures: keep together on 1 full page (text top + 2-col figures below) unless both text and captions are heavy
+        if (figs.length === 2) {
+          if (bodyChars >= 480 && (bodyChars + capChars > 860)) {
+            if (hasText) {
               pages.push({
                 layout: "narrative_figure",
-                title: (sec.title || meta.title) + (chunks.length > 1 ? ` (${ci + 1}/${chunks.length})` : ""),
-                subtitle: textSubtitle,
+                title: sec.title || meta.title,
+                subtitle: sec.subtitle || (layout === "figure_study" && sec.panel_title ? sec.panel_title : ""),
                 source_ref: sec.source_ref || "",
-                prose: ci === 0 ? (sec.prose || "") : "",
-                bullets: ch,
-                callout: ci === chunks.length - 1 ? sec.callout : null
+                prose: sec.prose || "",
+                bullets,
+                callout: sec.callout || null
               });
-            });
-          }
-          if (figs.length) {
+            }
             pushFigureGalleryPages(pages, figs, sec.title || meta.title, sec.subtitle || sec.panel_title || "", sec.source_ref);
+          } else {
+            pages.push({ ...sec, fig_pos: "bottom", fig_grid: true, figures: figs });
           }
+          continue;
         }
-        continue;
-      }
 
-      if (layout === "comparison_table") {
-        const rows = Array.isArray(sec.rows) ? sec.rows : [];
-        const rowChars = textLen(rows);
-        if (rows.length <= 5 && rowChars <= 820) {
-          pages.push({ ...sec });
+        // >= 3 figures: preserve complete text on page 1, pairing figures when balanced so no sparse pages occur
+        if (!hasText) {
+          pushFigureGalleryPages(pages, figs, sec.title || meta.title, sec.subtitle || sec.panel_title || "", sec.source_ref);
+        } else if (bodyChars < 360) {
+          pages.push({ ...sec, fig_pos: "bottom", fig_grid: true, figures: figs.slice(0, 2) });
+          pushFigureGalleryPages(pages, figs.slice(2), sec.title || meta.title, sec.subtitle || sec.panel_title || "", sec.source_ref);
+        } else if (bodyChars <= 680 && figs.length % 2 === 1) {
+          pages.push({ ...sec, figures: [figs[0]], image: "", caption: "" });
+          pushFigureGalleryPages(pages, figs.slice(1), sec.title || meta.title, sec.subtitle || sec.panel_title || "", sec.source_ref);
         } else {
-          const chunks = chunkItems(rows, 5, 760);
-          chunks.forEach((ch, ci) => {
-            pages.push({
-              layout: "comparison_table",
-              title: (sec.title || meta.title) + (chunks.length > 1 ? ` (${ci + 1}/${chunks.length})` : ""),
-              subtitle: sec.subtitle || "",
-              source_ref: sec.source_ref || "",
-              headers: sec.headers || [],
-              rows: ch,
-              footer: ci === chunks.length - 1 ? sec.footer : null
-            });
+          pages.push({
+            layout: "narrative_figure",
+            title: sec.title || meta.title,
+            subtitle: sec.subtitle || (layout === "figure_study" && sec.panel_title ? sec.panel_title : ""),
+            source_ref: sec.source_ref || "",
+            prose: sec.prose || "",
+            bullets,
+            callout: sec.callout || null
           });
-        }
-        continue;
-      }
-
-      if (layout === "pathway_steps") {
-        const steps = Array.isArray(sec.steps) ? sec.steps : [];
-        if (steps.length <= 4 && textLen(steps) + textLen(sec.prose) <= 680) {
-          pages.push({ ...sec });
-        } else {
-          const chunks = chunkItems(steps, 4, 580);
-          chunks.forEach((ch, ci) => {
-            pages.push({
-              layout: "pathway_steps",
-              title: (sec.title || meta.title) + (chunks.length > 1 ? ` (${ci + 1}/${chunks.length})` : ""),
-              subtitle: sec.subtitle || "",
-              source_ref: sec.source_ref || "",
-              prose: ci === 0 ? (sec.prose || "") : "",
-              steps: ch,
-              footer: ci === chunks.length - 1 ? sec.footer : null
-            });
-          });
-        }
-        continue;
-      }
-
-      if (layout === "criteria_checklist") {
-        const bullets = Array.isArray(sec.bullets) ? sec.bullets : [];
-        if (bullets.length <= 5 && textLen(bullets) + textLen(sec.trap) <= 680) {
-          pages.push({ ...sec });
-        } else {
-          const chunks = chunkItems(bullets, 5, 580);
-          chunks.forEach((ch, ci) => {
-            pages.push({
-              layout: "criteria_checklist",
-              title: (sec.title || meta.title) + (chunks.length > 1 ? ` (${ci + 1}/${chunks.length})` : ""),
-              subtitle: sec.subtitle || "",
-              source_ref: sec.source_ref || "",
-              criteria_meta: ci === 0 ? (sec.criteria_meta || "") : (sec.criteria_meta ? `${sec.criteria_meta}（續）` : ""),
-              bullets: ch,
-              trap: ci === chunks.length - 1 ? sec.trap : null
-            });
-          });
-        }
-        continue;
-      }
-
-      if (layout === "contrast_columns") {
-        const cols = Array.isArray(sec.columns) ? sec.columns : [];
-        const maxBullets = cols.reduce((m, c) => Math.max(m, (c.bullets || []).length), 0);
-        const tot = textLen(cols) + textLen(sec.footer);
-        if (cols.length <= 2 && maxBullets <= 4 && tot <= 780) {
-          pages.push({ ...sec });
-        } else {
-          const splitPages = [];
-          cols.forEach((c) => {
-            const cb = Array.isArray(c.bullets) ? c.bullets : [];
-            const colChunks = cb.length ? chunkItems(cb, 5, 560) : [[]];
-            colChunks.forEach((ch, ci) => {
-              splitPages.push({
-                layout: "narrative_figure",
-                title: `${sec.title || meta.title}｜${c.title || ""}${colChunks.length > 1 ? ` (${ci + 1}/${colChunks.length})` : ""}`,
-                subtitle: sec.subtitle || "",
-                source_ref: sec.source_ref || "",
-                prose: ci === 0 ? (c.prose || "") : "",
-                bullets: ch,
-                callout: null
-              });
-            });
-          });
-          if (splitPages.length && sec.footer) {
-            splitPages[splitPages.length - 1].callout = sec.footer;
-          }
-          pages.push(...splitPages);
-        }
-        continue;
-      }
-
-      if (layout === "clinical_takeaways") {
-        const th = Array.isArray(sec.take_homes) ? sec.take_homes : (Array.isArray(sec.bullets) ? sec.bullets : []);
-        const mn = sec.mnemonics || "";
-        if (th.length <= 5 && textLen(th) <= 520 && textLen(mn) <= 320) {
-          pages.push({ ...sec });
-        } else {
-          const thChunks = th.length ? chunkItems(th, 5, 540) : [[]];
-          thChunks.forEach((ch, ci) => {
-            pages.push({
-              layout: "narrative_figure",
-              title: `${sec.title || "考前最後檢核"}｜考前檢核重點${thChunks.length > 1 ? ` (${ci + 1}/${thChunks.length})` : ""}`,
-              subtitle: sec.subtitle || "",
-              source_ref: sec.source_ref || "",
-              bullets: ch
-            });
-          });
-          if (mn) {
-            pages.push({
-              layout: "narrative_figure",
-              title: `${sec.title || "記憶錨點"}｜${sec.mnemonic_title || "高頻記憶錨點與口訣"}`,
-              subtitle: sec.subtitle || "",
-              source_ref: sec.source_ref || "",
-              callout: { kind: "mnemonic", title: sec.mnemonic_title || "高頻記憶錨點與口訣", body: mn }
-            });
-          }
+          pushFigureGalleryPages(pages, figs, sec.title || meta.title, sec.subtitle || sec.panel_title || "", sec.source_ref);
         }
         continue;
       }
 
       if (layout === "magic_drill") {
         const figs = extractFigs(sec);
-        if (figs.length >= 2) {
+        if (figs.length >= 3) {
           pages.push({ ...sec, figures: [], image: "", caption: "" });
           pushFigureGalleryPages(pages, figs, sec.title || "完全考古／魔法題目", sec.year || "", sec.source_ref);
         } else {
@@ -707,6 +616,7 @@
         continue;
       }
 
+      // Never split pure-text or non-figure sections (comparison_table, pathway_steps, criteria_checklist, contrast_columns, clinical_takeaways)
       pages.push({ ...sec });
     }
     return pages;
@@ -714,7 +624,8 @@
 
   function renderFiguresStack(sec, lid) {
     if (Array.isArray(sec.figures) && sec.figures.length) {
-      return `<div class="multi-fig-stack">` +
+      const cls = sec.fig_grid ? "fig-grid-2" : "multi-fig-stack";
+      return `<div class="${cls}">` +
         sec.figures.map(f => renderFigurePlate(f.image || f.src, f.caption, lid)).join("") +
         `</div>`;
     }
@@ -815,6 +726,9 @@
         renderBullets(sec.bullets, lid) +
         renderCallout(sec.callout, lid);
       if (!figHtml) return proseHtml;
+      if (sec.fig_pos === "bottom") {
+        return `<div>${proseHtml}<div style="margin-top:14px;">${figHtml}</div></div>`;
+      }
       if (sec.fig_pos === "left") {
         return `<div class="split-asymmetric"><div>${figHtml}</div><div>${proseHtml}</div></div>`;
       }
@@ -829,6 +743,10 @@
         ${renderBullets(sec.bullets, lid)}
         ${renderCallout(sec.callout, lid)}
       </div>`;
+      if (!figHtml) return notesHtml;
+      if (sec.fig_pos === "bottom") {
+        return `<div>${notesHtml}<div style="margin-top:14px;">${figHtml}</div></div>`;
+      }
       return `<div class="split-figure-focus"><div>${figHtml}</div><div>${notesHtml}</div></div>`;
     }
 
@@ -1408,6 +1326,24 @@
     }
   }
 
+  function updateTopbarVisibility() {
+    if (typeof window === "undefined" || typeof document === "undefined" || !document.body || !document.body.classList) return;
+    const curY = Math.max(0, window.scrollY || window.pageYOffset || 0);
+    const docEl = document.documentElement;
+    const scrollH = Math.max(
+      docEl ? docEl.scrollHeight : 0,
+      document.body ? document.body.scrollHeight : 0
+    );
+    const viewH = window.innerHeight || (docEl ? docEl.clientHeight : 800);
+    const atTop = curY <= 36;
+    const atBottom = (curY + viewH) >= (scrollH - 64);
+    if (atTop || atBottom) {
+      document.body.classList.remove("topbar-is-hidden");
+    } else {
+      document.body.classList.add("topbar-is-hidden");
+    }
+  }
+
   function showTopbar() {
     if (typeof document !== "undefined" && document.body && document.body.classList) {
       document.body.classList.remove("topbar-is-hidden");
@@ -1416,30 +1352,24 @@
 
   function initSmartTopbar() {
     if (typeof window === "undefined" || typeof window.addEventListener !== "function") return;
-    let lastScrollY = Math.max(0, window.scrollY || window.pageYOffset || 0);
     let ticking = false;
-    function update() {
-      const curY = Math.max(0, window.scrollY || window.pageYOffset || 0);
-      if (curY <= 24) {
-        document.body.classList.remove("topbar-is-hidden");
-      } else if (curY - lastScrollY > 8 && curY > 72) {
-        document.body.classList.add("topbar-is-hidden");
-      } else if (lastScrollY - curY > 8) {
-        document.body.classList.remove("topbar-is-hidden");
-      }
-      lastScrollY = curY;
-      ticking = false;
-    }
-    window.addEventListener("scroll", () => {
+    function schedule() {
       if (!ticking) {
         ticking = true;
+        const run = () => {
+          updateTopbarVisibility();
+          ticking = false;
+        };
         if (typeof window.requestAnimationFrame === "function") {
-          window.requestAnimationFrame(update);
+          window.requestAnimationFrame(run);
         } else {
-          update();
+          run();
         }
       }
-    }, { passive: true });
+    }
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule, { passive: true });
+    updateTopbarVisibility();
   }
 
   window.openLecture = function (id) {
