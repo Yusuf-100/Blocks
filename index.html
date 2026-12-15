@@ -15,6 +15,7 @@
       --rule: #d9d3c7;
       --neuro: #1e3a5f;
       --psy: #991b1b;
+      --derm: #115e59;
     }
     * { box-sizing: border-box; }
     body {
@@ -71,6 +72,9 @@
     a.block-card.psy {
       border-top-color: var(--psy);
     }
+    a.block-card.derm {
+      border-top-color: var(--derm);
+    }
     a.block-card:hover {
       border-color: var(--ink);
       background: #fffdfa;
@@ -83,6 +87,9 @@
     }
     .block-card.psy .block-tag {
       color: var(--psy);
+    }
+    .block-card.derm .block-tag {
+      color: var(--derm);
     }
     h2 {
       margin: 0 0 10px;
@@ -145,6 +152,20 @@
           <span>進入精神與復健醫學 →</span>
         </div>
       </a>
+
+      <a class="block-card derm" href="./dermatology/index.html">
+        <div>
+          <div class="block-tag">DERMATOLOGY（共 14 堂）</div>
+          <h2>皮膚科學 Dermatology</h2>
+          <p class="desc">
+            依今年授課內容與三大考古類別排序（最不考古 6 堂／相對考古 5 堂／完全考古 3 堂），收錄臨床病灶彩圖、黃色螢光筆高頻考點、年份由近到遠完整考古題與頁面內跳轉搜尋。
+          </p>
+        </div>
+        <div class="foot">
+          <span class="progress-note" id="derm-prog">已讀完 0 / 14 堂</span>
+          <span>進入皮膚科學 →</span>
+        </div>
+      </a>
     </main>
   </div>
 
@@ -159,6 +180,11 @@
         var pMap = JSON.parse(localStorage.getItem("m4_psy_mastered_v1") || "{}");
         var pDone = Object.values(pMap).filter(Boolean).length;
         document.getElementById("psy-prog").textContent = "已讀完 " + pDone + " / 24 堂";
+      } catch (e) {}
+      try {
+        var dMap = JSON.parse(localStorage.getItem("m4_derm_mastered_v1") || "{}");
+        var dDone = Object.values(dMap).filter(Boolean).length;
+        document.getElementById("derm-prog").textContent = "已讀完 " + dDone + " / 14 堂";
       } catch (e) {}
     })();
   </script>

@@ -1,0 +1,1056 @@
+(function () {
+  const STORAGE_KEY = "m4_derm_mastered_v1";
+  const ABBR_MODE_KEY = "m4_derm_abbr_inline_v1";
+
+  // Supports multi-word/hyphenated/Greek/numeric dermatologic abbreviations without broken \b boundaries
+  const ABBR_PAT = /(?<![A-Za-z0-9])(?:HLA-B\*1502|HLA-B\*5801|HLA-A\*3101|HLA-B1502|HLA-B5801|HLA-B5701|HLA-B1301|HLA-B51|HLA-DQ2|HLA-DQ8|HLA-B27|HLA-Cw6|HLA-DR|IL-12\/23|IL-17AF|IL-17RA|IL-17A|IL-17F|IL-17|IL-23A|IL-23|IL-31RA|IL-31R|IL-31|IL-36R|IL36RN|IL-36|IL-4R|IL-4|IL-5|IL-8|IL-10|IL-12|IL-13|IL-15|IL-18|IL-20|IL-22|IL-25|IL-33|IL-1|IL-2|IL-6|TNF-α|TNF-a|IFN-γ|INF-gamma|IFN-α|TGF-β|TIF1-γ|5α-R|Nd:YAG|Er:YAG|KTP|PDL|IPL|CO2|TiO2|ZnO|UVA-PF|UVA1|UVA2|UVA|UVB|UVC|UVR|UV400|UV|SPF|MED|PPD|TEWL|25\(OH\)D|1,25\(OH\)2D|BP180|BP230|BPAG1|Dsg1|Dsg3|Dsc|NC16A|TG3|TG2|Col VII|IgG4|IgG|IgA|IgE|IgM|C3|Th17|Th22|Th1|Th2|TH17|Treg|CD4\+|CD8\+|CD1d|CD14|CD20|NK|NKT|NKG2D|MHC|APC|APCs|LC|LCs|DCs|FLG|NMF|AMPs|JAK1|JAK2|JAK3|TYK2|JAKi|JAK|STAT|PDE4i|PDE4|SJS|TEN|DRESS|DIHS|AGEP|FDE|SCARs|SCAR|MPE|HFS|HFSR|EGFRi|EGFR|VEGFR3|VEGFR|MKIs|MKI|ICIs|ICI|PD-1|PD-L1|CTLA-4|CTLA4|BRAF|MEK|SLE|CLE|ACLE|SCLE|CCLE|DLE|DM|CADM|MSAs|MSA|MAA|SSc|lcSSc|dcSSc|CREST|ANA|ENA|AOSD|EM|CSU|CIndU|UAS7|UCT|NSAIDs|NSAID|ACEi|ARB|BCCs|BCC|SCCs|SCC|MCC|MCPyV|AKs|AK|BD|KAs|KA|SKs|SK|DF|PG|CMN|DN|SSM|NM|LMM|ALM|SLNB|MMS|RT|CT|MRI|PET|DIF|IIF|ELISA|KOH|PAS|H&E|AFB|PCR|VDRL|RPR|TPHA|G6PD|HBsAg|anti-HBc|HBV|HCV|HIV|HPV|HSV-1|HSV-2|HSV|VZV|HZ|PHN|HHV-6|HHV-7|HHV-8|EBV|CMV|MRSA|MSSA|GAS|TSS|SSSS|NF|NTM|MAC|TB|BCG|LP|PR|PL|PLC|PLEVA|MF|CTCL|PsA|PASI|BSA|DLQI|EASI|SCORAD|IGA|AD|ACD|ICD|SD|LSC|NCD|AGA|AA|AT|AU|TE|AE|SAHA|PCOS|DHT|HS|OCA1A|OCA1B|OCA1|OCA2|OCA3|OCA4|OCA|TYR|TYRP1|TRP-1|TRP-2|MATP|MSH|ACTH|POMC|ET-1|SCF|PIH|PIE|NB-UVB|NBUVB|BB-UVB|PUVA|PDT|ALA|MAL|BTX|BoNT-A|HA|PLLA|CaHA|HIFU|RF|PAOD|ABI|CKD|ESRD|PCT|UROD|NF1|TSC|MEN|PJS|HNPCC|GI|GU|CNS|CVA|MI|FDA|EU|WHO|AAD|EADV|JAAD|JEADV|NCCN|ACAM2000|MVA-BN|5-FU|FU|BMP-4|DKK-1|COX-1|PAR-2|TLR-2|TLR-7|TRPV1|IGF-1|MMP-1|CN5-1|PI3K-AKT|CXCL9|CXCL10|CXCL8|CXCR3|DOPAquinone|DOPA|anti-Jo-1|anti-MDA5|RP-ILD|ILD|PAH|EMPD|LJM11|DPP-4i|DPP-4|DHI|DHICA|NLRP1|NALP1|PTPN22|FOXC2|PTCH1|STK11|LKB1|CYP2R1|CYP27B1|ALAS2|ALAD|CYLD1|AKT1|PMS2|MSH2|MSH6|MLH1|PAX3|MITF|MBL2|ULBP3|IHs|IH|[A-Z]{2,}[A-Za-z0-9\-]*)(?![A-Za-z0-9αβγ])/g;
+
+  let state = {
+    view: "home",
+    lectureId: null,
+    mode: "notes", // notes | quiz | glossary
+    homeSearch: "",
+    inPageQuery: "",
+    inPageFilterQuiz: false,
+    inPageCurHit: 0,
+    inPageMatches: [],
+    glossarySearch: "",
+    dictSearch: "",
+    showAllExplain: false,
+    inlineAbbr: localStorage.getItem(ABBR_MODE_KEY) === "1",
+    quizAnswers: {},
+    mastered: JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}")
+  };
+
+  function saveMastered() {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state.mastered));
+    updateProgressBadge();
+  }
+
+  function updateProgressBadge() {
+    const count = Object.values(state.mastered).filter(Boolean).length;
+    const total = (window.DERM_CATALOG || []).length || 14;
+    const el = document.getElementById("global-progress");
+    if (el) el.textContent = `已讀完 ${count} / ${total} 堂`;
+  }
+
+  function updateAbbrBtn() {
+    const btn = document.getElementById("btn-toggle-abbr");
+    if (!btn) return;
+    btn.textContent = state.inlineAbbr ? "內文展開縮寫：開" : "內文展開縮寫：關";
+    btn.classList.toggle("is-active", state.inlineAbbr);
+  }
+
+  function esc(str) {
+    if (str === null || str === undefined) return "";
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function resolveAbbr(tok, lid) {
+    const db = window.DERM_ABBR || { global: {}, overrides: {} };
+    if (lid && db.overrides && db.overrides[lid] && db.overrides[lid][tok]) {
+      return { ...db.overrides[lid][tok], isOverride: true };
+    }
+    if (db.global && db.global[tok]) {
+      return { ...db.global[tok], isOverride: false };
+    }
+    return null;
+  }
+
+  function annotatePlainSegment(plainStr, lid, seen) {
+    let out = "";
+    let last = 0;
+    ABBR_PAT.lastIndex = 0;
+    let m;
+    while ((m = ABBR_PAT.exec(plainStr)) !== null) {
+      const tok = m[0];
+      const info = resolveAbbr(tok, lid);
+      if (!info) continue;
+      out += esc(plainStr.slice(last, m.index));
+      const tip = `${tok}: ${info.en}（${info.zh}）`;
+      out += `<span class="abbr-term" data-tok="${esc(tok)}" data-lec="${esc(lid || "")}" title="${esc(tip)}">${esc(tok)}</span>`;
+      if (state.inlineAbbr && seen && !seen.has(tok)) {
+        seen.add(tok);
+        out += `<span class="abbr-inline-exp">${esc(info.en)}｜${esc(info.zh)}</span>`;
+      }
+      last = m.index + tok.length;
+    }
+    out += esc(plainStr.slice(last));
+    return out;
+  }
+
+  // Parses ==yellow exam highlighter==, !!red warning!!, @@navy concept@@, ++green therapy++, **bold**
+  function formatInlineBoldAndAbbr(seg, lid, seen) {
+    const boldRe = /\*\*((?:[^*]|\*(?!\*))+)\*\*/g;
+    let out = "";
+    let last = 0;
+    let m;
+    while ((m = boldRe.exec(seg)) !== null) {
+      if (m.index > last) {
+        out += annotatePlainSegment(seg.slice(last, m.index), lid, seen);
+      }
+      out += `<strong>${annotatePlainSegment(m[1], lid, seen)}</strong>`;
+      last = m.index + m[0].length;
+    }
+    if (last < seg.length) {
+      out += annotatePlainSegment(seg.slice(last), lid, seen);
+    }
+    return out;
+  }
+
+  function formatRichText(rawStr, lid, seenSet) {
+    if (rawStr === null || rawStr === undefined) return "";
+    const str = String(rawStr);
+    const seen = seenSet || new Set();
+    const markRe = /(==[^=]+==|!![^!]+!!|@@[^@]+@@|\+\+[^+]+\+\+)/g;
+    let html = "";
+    let last = 0;
+    let m;
+    while ((m = markRe.exec(str)) !== null) {
+      if (m.index > last) {
+        html += formatInlineBoldAndAbbr(str.slice(last, m.index), lid, seen);
+      }
+      const token = m[0];
+      const inner = token.slice(2, -2);
+      const innerHtml = formatInlineBoldAndAbbr(inner, lid, seen);
+      if (token.startsWith("==")) {
+        html += `<mark class="exam-hl" title="近年考古高度相關">${innerHtml}</mark>`;
+      } else if (token.startsWith("!!")) {
+        html += `<span class="ink-red">${innerHtml}</span>`;
+      } else if (token.startsWith("@@")) {
+        html += `<span class="ink-navy">${innerHtml}</span>`;
+      } else if (token.startsWith("++")) {
+        html += `<span class="ink-green">${innerHtml}</span>`;
+      }
+      last = m.index + token.length;
+    }
+    if (last < str.length) {
+      html += formatInlineBoldAndAbbr(str.slice(last), lid, seen);
+    }
+    return html.replace(/\n/g, "<br>");
+  }
+
+  function stripMarkup(rawStr) {
+    if (!rawStr) return "";
+    return String(rawStr).replace(/(==|!!|@@|\+\+|\*\*)/g, "");
+  }
+
+  function collectLectureAbbrs(lec) {
+    if (!lec || !lec.meta) return [];
+    const lid = lec.meta.id;
+    const found = [];
+    const seen = new Set();
+    function walk(obj) {
+      if (typeof obj === "string") {
+        const clean = stripMarkup(obj);
+        ABBR_PAT.lastIndex = 0;
+        let m;
+        while ((m = ABBR_PAT.exec(clean)) !== null) {
+          const tok = m[0];
+          if (seen.has(tok)) continue;
+          const info = resolveAbbr(tok, lid);
+          if (info) {
+            seen.add(tok);
+            found.push({ tok, ...info });
+          }
+        }
+      } else if (Array.isArray(obj)) {
+        obj.forEach(walk);
+      } else if (obj && typeof obj === "object") {
+        for (const [k, v] of Object.entries(obj)) {
+          if (!["layout", "image", "src", "kind", "id", "code", "label", "fig_pos", "fig_grid"].includes(k)) {
+            walk(v);
+          }
+        }
+      }
+    }
+    walk(lec.sections || []);
+    walk(lec.quizzes || []);
+    found.sort((a, b) => a.tok.localeCompare(b.tok));
+    return found;
+  }
+
+  function starsText(n) {
+    const k = Math.max(1, Math.min(5, Number(n) || 3));
+    return "★".repeat(k) + "☆".repeat(5 - k);
+  }
+
+  // Lightbox handlers
+  window.openLightbox = function (src, caption) {
+    const lb = document.getElementById("lightbox");
+    document.getElementById("lightbox-img").src = src;
+    document.getElementById("lightbox-caption").innerHTML = formatRichText(caption || "圖表檢視", state.lectureId);
+    lb.classList.remove("hidden");
+  };
+
+  window.closeLightbox = function () {
+    document.getElementById("lightbox").classList.add("hidden");
+  };
+
+  // Abbreviation Floating Popover
+  const popoverEl = document.getElementById("abbr-popover");
+  let activePopTarget = null;
+
+  function showPopoverFor(el) {
+    const tok = el.getAttribute("data-tok");
+    const lid = el.getAttribute("data-lec") || state.lectureId || "";
+    const info = resolveAbbr(tok, lid);
+    if (!info) return;
+    const ctxLabel = info.isOverride ? `第 ${lid} 堂專屬語境` : (lid ? `第 ${lid} 堂語境` : "皮膚科學縮寫");
+    popoverEl.innerHTML = `
+      <div class="abbr-popover-head">
+        <span class="abbr-popover-tok">${esc(tok)}</span>
+        <span class="abbr-popover-ctx">${esc(ctxLabel)}</span>
+      </div>
+      <div class="abbr-popover-en">${esc(info.en)}</div>
+      <div class="abbr-popover-zh">${esc(info.zh)}</div>
+    `;
+    popoverEl.classList.remove("hidden");
+    const r = el.getBoundingClientRect();
+    const pw = Math.min(400, window.innerWidth - 24);
+    const left = Math.max(12, Math.min(r.left, window.innerWidth - pw - 12));
+    const ph = popoverEl.offsetHeight || 110;
+    const top = (r.bottom + 8 + ph > window.innerHeight) ? Math.max(12, r.top - ph - 8) : (r.bottom + 8);
+    popoverEl.style.left = left + "px";
+    popoverEl.style.top = top + "px";
+    activePopTarget = el;
+  }
+
+  function hidePopover() {
+    popoverEl.classList.add("hidden");
+    activePopTarget = null;
+  }
+
+  document.addEventListener("mouseover", (e) => {
+    const t = e.target.closest(".abbr-term");
+    if (t) showPopoverFor(t);
+  });
+  document.addEventListener("mouseout", (e) => {
+    const t = e.target.closest(".abbr-term");
+    if (t && t === activePopTarget) {
+      const rel = e.relatedTarget;
+      if (!rel || (!rel.closest(".abbr-term") && !rel.closest("#abbr-popover"))) {
+        hidePopover();
+      }
+    }
+  });
+  document.addEventListener("click", (e) => {
+    const t = e.target.closest(".abbr-term");
+    if (t) {
+      e.stopPropagation();
+      showPopoverFor(t);
+      return;
+    }
+    if (!e.target.closest("#abbr-popover")) hidePopover();
+  });
+
+  // Global Dictionary Modal
+  function renderDictModal() {
+    const db = window.DERM_ABBR || { global: {}, overrides: {} };
+    const q = state.dictSearch.trim().toLowerCase();
+    const rows = [];
+    for (const [tok, info] of Object.entries(db.global || {})) {
+      const ovEntries = [];
+      for (const [lid, map] of Object.entries(db.overrides || {})) {
+        if (map[tok]) ovEntries.push({ lid, ...map[tok] });
+      }
+      const hay = [tok, info.en, info.zh, ...ovEntries.map(x => `${x.en} ${x.zh}`)].join(" ").toLowerCase();
+      if (!q || hay.includes(q)) rows.push({ tok, info, ovEntries });
+    }
+    rows.sort((a, b) => a.tok.localeCompare(b.tok));
+    const body = document.getElementById("dict-modal-body");
+    if (!rows.length) {
+      body.innerHTML = `<div style="padding:18px;color:var(--ink-muted);">查無符合「${esc(state.dictSearch)}」的醫學縮寫。</div>`;
+      return;
+    }
+    body.innerHTML = `<table class="book-table" style="border-top:none;">
+      <thead><tr><th style="width:150px;">縮寫</th><th style="width:42%;">英文原文（Full Name）</th><th>繁體中文解釋與跨堂語境</th></tr></thead>
+      <tbody>` + rows.slice(0, 350).map(r => {
+        const ovHtml = r.ovEntries.length
+          ? `<div style="margin-top:4px;font-size:13.5px;color:var(--cat2);">` +
+            r.ovEntries.map(o => `<span class="ctx-tag">#${esc(o.lid)}</span> ${esc(o.en)}｜${esc(o.zh)}`).join("<br>") +
+            `</div>`
+          : "";
+        return `<tr>
+          <td>${esc(r.tok)}</td>
+          <td>${esc(r.info.en)}</td>
+          <td>${esc(r.info.zh)}${ovHtml}</td>
+        </tr>`;
+      }).join("") + `</tbody></table>` +
+      (rows.length > 350 ? `<div style="padding:10px 14px;font-size:14px;color:var(--ink-muted);">目前顯示前 350 筆（共 ${rows.length} 筆），請輸入關鍵字進一步篩選。</div>` : "");
+  }
+
+  window.openDictModal = function () {
+    document.getElementById("dict-modal").classList.remove("hidden");
+    renderDictModal();
+    setTimeout(() => {
+      const inp = document.getElementById("dict-search-input");
+      if (inp) inp.focus();
+    }, 30);
+  };
+  window.closeDictModal = function () {
+    document.getElementById("dict-modal").classList.add("hidden");
+  };
+
+  // Helper renderers for Editorial Note Blocks
+  function renderBullets(items, lid) {
+    if (!items || !items.length) return "";
+    const seen = new Set();
+    return `<ul class="ed-list">` + items.map(it => {
+      if (typeof it === "string") return `<li>${formatRichText(it, lid, seen)}</li>`;
+      const cls = it.exam ? ' style="font-weight:700;"' : "";
+      const head = it.head ? `<strong>${formatRichText(it.head, lid, seen)}${it.body ? "：" : ""}</strong>` : "";
+      return `<li${cls}>${head}${formatRichText(it.body || "", lid, seen)}</li>`;
+    }).join("") + `</ul>`;
+  }
+
+  function renderCallout(c, lid) {
+    if (!c || (!c.title && !c.body)) return "";
+    const kind = c.kind || "basic";
+    const seen = new Set();
+    return `<div class="ed-callout ${esc(kind)}">
+      ${c.title ? `<h4>${formatRichText(c.title, lid, seen)}</h4>` : ""}
+      <div>${formatRichText(c.body || "", lid, seen)}</div>
+    </div>`;
+  }
+
+  function renderFigurePlate(imgRel, caption, lid) {
+    if (!imgRel) return "";
+    const src = imgRel.startsWith("assets/") ? imgRel : `assets/img/${imgRel}`;
+    const safeCap = String(caption || "").replace(/\\/g, "\\\\").replace(/'/g, "\\'");
+    return `<figure class="figure-plate" style="margin:0;">
+      <img src="${esc(src)}" alt="${esc(stripMarkup(caption || "皮膚科學臨床圖表"))}" loading="lazy" onclick="openLightbox('${esc(src)}', '${esc(safeCap)}')" />
+      ${caption ? `<figcaption class="figure-caption"><strong>圖說：</strong>${formatRichText(caption, lid)}</figcaption>` : ""}
+    </figure>`;
+  }
+
+  function renderFiguresStack(sec, lid) {
+    if (Array.isArray(sec.figures) && sec.figures.length) {
+      const cls = sec.fig_grid ? "fig-grid-2" : "multi-fig-stack";
+      return `<div class="${cls}">` +
+        sec.figures.map(f => renderFigurePlate(f.image || f.src, f.caption, lid)).join("") +
+        `</div>`;
+    }
+    if (sec.image) {
+      return renderFigurePlate(sec.image, sec.caption, lid);
+    }
+    return "";
+  }
+
+  function renderSectionBody(sec, meta) {
+    const lid = meta.id;
+    const cat = Number(meta.category);
+    const layout = sec.layout || "narrative_figure";
+
+    if (layout === "editorial_lead") {
+      const paragraphs = Array.isArray(sec.paragraphs) ? sec.paragraphs : (sec.overview ? [sec.overview] : []);
+      const leftHtml = `<div class="lead-prose">` +
+        paragraphs.map(p => `<p>${formatRichText(p, lid)}</p>`).join("") +
+        (sec.bullets ? renderBullets(sec.bullets, lid) : "") +
+        `</div>`;
+      const rightBoxes = [];
+      if (sec.exam_focus) {
+        rightBoxes.push(`<div class="dossier-box is-exam"><h4>今年考情與必讀核心</h4><div>${formatRichText(sec.exam_focus, lid)}</div></div>`);
+      }
+      if (sec.skip_scope) {
+        rightBoxes.push(`<div class="dossier-box is-skip" style="margin-top:12px;"><h4>老師明示可略過／僅供參考範圍</h4><div>${formatRichText(sec.skip_scope, lid)}</div></div>`);
+      }
+      if (sec.study_route) {
+        rightBoxes.push(`<div class="dossier-box" style="margin-top:12px;"><h4>零基礎速成學習動線</h4><div>${formatRichText(sec.study_route, lid)}</div></div>`);
+      }
+      return `<div class="lead-grid"><div>${leftHtml}</div><div>${rightBoxes.join("")}</div></div>`;
+    }
+
+    if (layout === "narrative_figure") {
+      const figHtml = renderFiguresStack(sec, lid);
+      const proseHtml = (sec.prose ? `<p style="margin:0 0 12px;">${formatRichText(sec.prose, lid)}</p>` : "") +
+        renderBullets(sec.bullets, lid) +
+        renderCallout(sec.callout, lid);
+      if (!figHtml) return proseHtml;
+      if (sec.fig_pos === "bottom") {
+        return `<div>${proseHtml}<div style="margin-top:16px;">${figHtml}</div></div>`;
+      }
+      if (sec.fig_pos === "left") {
+        return `<div class="split-asymmetric"><div>${figHtml}</div><div>${proseHtml}</div></div>`;
+      }
+      return `<div class="split-asymmetric"><div>${proseHtml}</div><div>${figHtml}</div></div>`;
+    }
+
+    if (layout === "figure_study") {
+      const figHtml = renderFiguresStack(sec, lid);
+      const notesHtml = `<div class="dossier-box" style="border-left-color:var(--cat${cat});">
+        <h4>${formatRichText(sec.panel_title || "圖表與臨床照片判讀要點", lid)}</h4>
+        ${sec.prose ? `<p style="margin:0 0 10px;">${formatRichText(sec.prose, lid)}</p>` : ""}
+        ${renderBullets(sec.bullets, lid)}
+        ${renderCallout(sec.callout, lid)}
+      </div>`;
+      return `<div class="split-figure-focus"><div>${figHtml}</div><div>${notesHtml}</div></div>`;
+    }
+
+    if (layout === "comparison_table") {
+      const ths = (sec.headers || []).map(h => `<th>${formatRichText(h, lid)}</th>`).join("");
+      const trs = (sec.rows || []).map(r =>
+        `<tr>` + r.map(cell => `<td>${formatRichText(cell, lid)}</td>`).join("") + `</tr>`
+      ).join("");
+      return `<div class="book-table-wrap"><table class="book-table"><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table></div>` +
+        renderCallout(sec.footer, lid);
+    }
+
+    if (layout === "pathway_steps") {
+      const steps = sec.steps || [];
+      return (sec.prose ? `<p style="margin:0 0 12px;">${formatRichText(sec.prose, lid)}</p>` : "") +
+        `<div class="pathway-list">` + steps.map((st, idx) => `
+          <div class="pathway-row">
+            <div class="pathway-step-num">${esc(st.step_label || ("步驟 " + (idx + 1)))}</div>
+            <div>
+              <div class="pathway-step-title">${formatRichText(st.title || "", lid)}</div>
+              <div>${formatRichText(st.detail || "", lid)}</div>
+            </div>
+          </div>`).join("") + `</div>` +
+        renderCallout(sec.footer, lid);
+    }
+
+    if (layout === "contrast_columns") {
+      const cols = (sec.columns || []).slice(0, 2);
+      return `<div class="contrast-grid">` + cols.map(c => `
+        <div class="contrast-col" style="border-top-color:var(--cat${cat});">
+          <h4>${formatRichText(c.title || "", lid)}</h4>
+          ${c.prose ? `<p style="margin:0 0 10px;">${formatRichText(c.prose, lid)}</p>` : ""}
+          ${renderBullets(c.bullets, lid)}
+        </div>`).join("") + `</div>` + renderCallout(sec.footer, lid);
+    }
+
+    if (layout === "criteria_checklist") {
+      return `<div class="criteria-box">
+        ${sec.criteria_meta ? `<div class="criteria-meta">${formatRichText(sec.criteria_meta, lid)}</div>` : ""}
+        ${renderBullets(sec.bullets, lid)}
+        ${renderCallout(sec.trap, lid)}
+      </div>`;
+    }
+
+    if (layout === "clinical_takeaways") {
+      return `<div class="contrast-grid">
+        <div class="contrast-col" style="border-top-color:var(--cat${cat});">
+          <h4>考前最後檢核重點</h4>
+          ${renderBullets(sec.take_homes || sec.bullets, lid)}
+        </div>
+        <div>
+          ${renderCallout({ kind: "mnemonic", title: sec.mnemonic_title || "高頻記憶錨點與口訣", body: sec.mnemonics || "" }, lid)}
+        </div>
+      </div>`;
+    }
+
+    // Allowed ONLY in Category 3 (完全考古／魔法題目)
+    if (layout === "magic_drill" && cat === 3) {
+      return `
+        <div class="ed-callout exam" style="margin-top:0;margin-bottom:14px;">
+          <h4>【${esc(sec.year || "完全考古／高頻必考題")}】</h4>
+          <div>${formatRichText(sec.stem || "", lid)}</div>
+        </div>
+        ${renderFiguresStack(sec, lid)}
+        <div style="margin-top:10px;">${renderBullets(sec.points || sec.bullets, lid)}</div>
+        ${sec.takeaway ? renderCallout({ kind: "answer", title: "正解鎖定與考點提示", body: sec.takeaway }, lid) : ""}
+      `;
+    }
+
+    return renderBullets(sec.bullets, lid) + renderCallout(sec.callout, lid);
+  }
+
+  // HOME PAGE (No top overview banner)
+  function renderHome() {
+    document.getElementById("btn-back-home").style.display = "none";
+    const cat = window.DERM_CATALOG || [];
+    const q = state.homeSearch.trim().toLowerCase();
+
+    const filtered = cat.filter(item => {
+      if (!q) return true;
+      const lec = (window.DERM_LECTURES || {})[item.id];
+      const hay = [
+        item.id, item.code, item.title, item.short_title, item.teacher,
+        item.exam_trend, item.recommended_years,
+        lec ? JSON.stringify(lec.sections) : "",
+        lec ? JSON.stringify(lec.quizzes) : ""
+      ].join(" ").toLowerCase();
+      return hay.includes(q);
+    });
+
+    const categories = [
+      { id: 1, title: "類別一｜最不考古（先建立完整病理觀念與圖像辨識）", desc: "老師不願重複出舊題、今年大改 PPT、或考題著重圖片判讀與深廣知識量。依難度由難到易排序：01 → 06" },
+      { id: 2, title: "類別二｜相對考古（緊抓老師標示考點與選項微調）", desc: "歷年核心考點高度穩定，部分題幹與選項會改寫或加入新藥／新臨床細節。依難度由難到易排序：07 → 11" },
+      { id: 3, title: "類別三｜完全考古／魔法題目（考前精準背誦穩拿全分）", desc: "授課老師明確依循歷屆題庫或花花綠綠重點重複命題，投資報酬率最高。依難度由難到易排序：12 → 14" }
+    ];
+
+    let html = `
+      <div class="home-toolbar">
+        <div class="home-search-wrap">
+          <input id="home-search-input" type="text" class="editorial-input" placeholder="全站搜尋課名、老師、疾病、藥物或波長（如 Melanoma, BP180, Auspitz, SJS, Scabies, 755nm）⋯⋯" value="${esc(state.homeSearch)}" />
+          ${state.homeSearch ? `<button class="tool-btn" type="button" onclick="clearHomeSearch()">清除</button>` : ""}
+        </div>
+        <div class="home-legend">
+          <span class="legend-item" onclick="scrollToCat(1)"><span class="legend-swatch" style="background:var(--cat1)"></span>類別一：最不考古 (6)</span>
+          <span class="legend-item" onclick="scrollToCat(2)"><span class="legend-swatch" style="background:var(--cat2)"></span>類別二：相對考古 (5)</span>
+          <span class="legend-item" onclick="scrollToCat(3)"><span class="legend-swatch" style="background:var(--cat3)"></span>類別三：完全考古/魔法 (3)</span>
+        </div>
+      </div>
+    `;
+
+    for (const c of categories) {
+      const list = filtered.filter(x => Number(x.category) === c.id);
+      html += `
+        <section class="cat-section" id="cat-sec-${c.id}">
+          <div class="cat-header cat-${c.id}">
+            <div>
+              <h2>${c.title}</h2>
+              <p class="cat-desc">${c.desc}</p>
+            </div>
+            <div class="cat-count">共 ${list.length} 堂課</div>
+          </div>
+      `;
+      if (!list.length) {
+        html += `<div class="muted-note" style="padding:10px 4px;">此類別沒有符合「${esc(state.homeSearch)}」的課程。</div>`;
+      } else {
+        html += `<div class="lec-grid">`;
+        for (const item of list) {
+          const isDone = !!state.mastered[item.id];
+          const lec = (window.DERM_LECTURES || {})[item.id];
+          const qCount = lec && lec.quizzes ? lec.quizzes.length : 0;
+          html += `
+            <article class="lec-card cat-${c.id} ${isDone ? "mastered" : ""}" onclick="openLecture('${esc(item.id)}')">
+              <div>
+                <div class="lec-card-top">
+                  <span class="order-tag">閱讀順序 #${esc(item.id)} ｜ ${esc(item.code)}</span>
+                  <span class="diff-text">難度 ${starsText(item.difficulty)}</span>
+                </div>
+                <h3 class="lec-card-title">${esc(item.title)}</h3>
+                <div class="lec-card-zh">${esc(item.short_title || "")}</div>
+                <div class="lec-card-meta">授課教師：${esc(item.teacher)} 醫師 ｜ 推薦年份：${esc(item.recommended_years || "近年")}</div>
+                <div class="lec-card-trend">${formatRichText(item.exam_trend || "", item.id)}</div>
+              </div>
+              <div class="lec-card-foot">
+                <span class="${isDone ? "done-mark" : "todo-mark"}">${isDone ? "✔ 已標記學會" : "尚未閱讀"}</span>
+                <span>進入筆記與 ${qCount} 題考古 →</span>
+              </div>
+            </article>
+          `;
+        }
+        html += `</div>`;
+      }
+      html += `</section>`;
+    }
+
+    document.getElementById("app-root").innerHTML = html;
+    const hInput = document.getElementById("home-search-input");
+    if (hInput) {
+      hInput.addEventListener("input", (e) => {
+        const pos = e.target.selectionStart;
+        state.homeSearch = e.target.value;
+        renderHome();
+        const ni = document.getElementById("home-search-input");
+        if (ni) { ni.focus(); ni.setSelectionRange(pos, pos); }
+      });
+    }
+  }
+
+  window.scrollToCat = function (cid) {
+    const el = document.getElementById(`cat-sec-${cid}`);
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
+  window.clearHomeSearch = function () {
+    state.homeSearch = "";
+    renderHome();
+  };
+
+  // DOM TreeWalker Highlighting for In-Page Search (Safe across .abbr-term spans)
+  function applyInPageHighlights() {
+    const rootId = state.mode === "notes" ? "notes-content" : "quiz-list-root";
+    const container = document.getElementById(rootId);
+    const counterEl = document.getElementById("inpage-counter");
+    const jumpEl = document.getElementById("inpage-jumps");
+
+    if (container) {
+      container.querySelectorAll("mark.search-hit").forEach(mk => {
+        const txtNode = document.createTextNode(mk.textContent);
+        mk.parentNode.replaceChild(txtNode, mk);
+      });
+      container.normalize();
+    }
+
+    state.inPageMatches = [];
+    const qRaw = state.inPageQuery.trim();
+    if (!qRaw || !container) {
+      if (counterEl) counterEl.textContent = qRaw ? "0 / 0 處" : "";
+      if (jumpEl) jumpEl.innerHTML = "";
+      return;
+    }
+
+    const qLower = qRaw.toLowerCase();
+    const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+        const p = node.parentElement;
+        if (!p || ["SCRIPT", "STYLE"].includes(p.tagName) || p.classList.contains("search-hit")) {
+          return NodeFilter.FILTER_REJECT;
+        }
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+
+    const textNodes = [];
+    let curNode;
+    while ((curNode = walker.nextNode())) {
+      if (curNode.nodeValue.toLowerCase().includes(qLower)) {
+        textNodes.push(curNode);
+      }
+    }
+
+    const hitTargets = new Map();
+    const marks = [];
+
+    for (const tn of textNodes) {
+      const val = tn.nodeValue;
+      const lowerVal = val.toLowerCase();
+      let idx = 0;
+      const frag = document.createDocumentFragment();
+      while (idx < val.length) {
+        const found = lowerVal.indexOf(qLower, idx);
+        if (found === -1) {
+          frag.appendChild(document.createTextNode(val.slice(idx)));
+          break;
+        }
+        if (found > idx) {
+          frag.appendChild(document.createTextNode(val.slice(idx, found)));
+        }
+        const mk = document.createElement("mark");
+        mk.className = "search-hit";
+        mk.textContent = val.slice(found, found + qRaw.length);
+        frag.appendChild(mk);
+        marks.push(mk);
+        idx = found + qRaw.length;
+      }
+      tn.parentNode.replaceChild(frag, tn);
+    }
+
+    marks.forEach((mk) => {
+      const host = mk.closest(".note-sheet, .quiz-card");
+      if (host && host.id) {
+        const label = host.getAttribute("data-jump-label") || host.id;
+        if (!hitTargets.has(host.id)) hitTargets.set(host.id, label);
+      }
+    });
+
+    state.inPageMatches = marks;
+    if (state.inPageCurHit >= marks.length) state.inPageCurHit = 0;
+
+    if (counterEl) {
+      counterEl.textContent = marks.length ? `第 ${state.inPageCurHit + 1} / ${marks.length} 處` : "查無相符";
+    }
+
+    if (jumpEl) {
+      if (hitTargets.size) {
+        const entries = Array.from(hitTargets.entries());
+        jumpEl.innerHTML = `<span class="muted-note">命中位置：</span>` +
+          entries.map(([id, lbl]) => `<button type="button" class="jump-link" onclick="jumpToSection('${esc(id)}')">${esc(lbl)}</button>`).join("");
+      } else {
+        jumpEl.innerHTML = `<span class="muted-note">找不到「${esc(qRaw)}」，請嘗試其他中英文關鍵字${state.mode === "quiz" && !state.showAllExplain ? "（或開啟「展開全部題目詳解」搜尋解析內容）" : ""}。</span>`;
+      }
+    }
+
+    focusCurrentSearchHit(false);
+  }
+
+  function focusCurrentSearchHit(shouldScroll) {
+    const marks = state.inPageMatches;
+    marks.forEach((m, idx) => m.classList.toggle("is-current", idx === state.inPageCurHit));
+    const counterEl = document.getElementById("inpage-counter");
+    if (counterEl && marks.length) {
+      counterEl.textContent = `第 ${state.inPageCurHit + 1} / ${marks.length} 處`;
+    }
+    if (shouldScroll && marks.length) {
+      marks[state.inPageCurHit].scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+  }
+
+  window.stepSearchHit = function (delta) {
+    const n = state.inPageMatches.length;
+    if (!n) return;
+    state.inPageCurHit = (state.inPageCurHit + delta + n) % n;
+    focusCurrentSearchHit(true);
+  };
+
+  window.jumpToSection = function (elId) {
+    const el = document.getElementById(elId);
+    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
+  window.clearInPageSearch = function () {
+    state.inPageQuery = "";
+    state.inPageFilterQuiz = false;
+    state.inPageCurHit = 0;
+    renderLecture();
+  };
+
+  function getQuizTagClass(yearStr) {
+    const y = String(yearStr || "");
+    if (y.includes("魔法")) return "is-magic";
+    if (y.includes("舊老師")) return "is-old";
+    return "";
+  }
+
+  function quizMatchesQuery(qObj, qLower) {
+    if (!qLower) return true;
+    const hay = [
+      qObj.year,
+      qObj.stem,
+      qObj.takeaway,
+      ...(qObj.options || []).map(o => `${o.label} ${o.text} ${o.explain}`)
+    ].join(" ").toLowerCase();
+    return hay.includes(qLower);
+  }
+
+  function renderQuizCard(q, qi, lid) {
+    const picked = state.quizAnswers[`${lid}_${qi}`];
+    const showExp = state.showAllExplain || picked !== undefined;
+    const ansLabels = (q.options || []).filter(o => o.correct).map(o => o.label).join("、");
+
+    // Collect attached quiz images (supports q.images array OR single q.image)
+    const imgs = [];
+    if (Array.isArray(q.images) && q.images.length) {
+      q.images.forEach(im => {
+        if (im && (im.image || im.src)) imgs.push({ image: im.image || im.src, caption: im.caption || "" });
+      });
+    } else if (q.image) {
+      imgs.push({ image: q.image, caption: q.caption || "" });
+    }
+
+    const figsHtml = imgs.length
+      ? `<div class="quiz-figures-box">` + imgs.map(im => renderFigurePlate(im.image, im.caption, lid)).join("") + `</div>`
+      : "";
+
+    // Options show ONLY label + text + status badge (NO inline explanations inside options)
+    const optsHtml = (q.options || []).map((o, oi) => {
+      let cls = "";
+      let badge = "";
+      if (showExp) {
+        if (o.correct) {
+          cls = "correct";
+          badge = `<span class="quiz-opt-status">✓ 正解</span>`;
+        } else if (picked === oi) {
+          cls = "wrong";
+          badge = `<span class="quiz-opt-status">✕ 所選錯誤</span>`;
+        }
+      }
+      return `<div class="quiz-opt ${cls}" onclick="pickOption('${esc(lid)}', ${qi}, ${oi})">
+        <div><strong>${esc(o.label)}</strong> ${formatRichText(o.text, lid)}</div>
+        ${badge}
+      </div>`;
+    }).join("");
+
+    // Dedicated per-question explanation panel BELOW all options
+    const explainHtml = showExp ? `
+      <div class="quiz-explain-panel">
+        <div class="quiz-explain-title">【逐項詳解與考點解析】正解：${esc(ansLabels || "見下述")}</div>
+        <ul class="quiz-explain-list">
+          ${(q.options || []).map(o => `
+            <li class="${o.correct ? "is-ans" : ""}">
+              <strong>${esc(o.label)} ${o.correct ? "[正解]" : "[解析]"}</strong>：${formatRichText(o.explain || "（詳見課文整理）", lid)}
+            </li>`).join("")}
+        </ul>
+        ${q.explain_image ? `<div style="margin-top:10px;">${renderFigurePlate(q.explain_image, q.explain_caption || "解析附圖", lid)}</div>` : ""}
+        ${q.takeaway ? `<div class="quiz-takeaway"><strong>考點提要：</strong>${formatRichText(q.takeaway, lid)}</div>` : ""}
+      </div>
+    ` : "";
+
+    return `
+      <article class="quiz-card" id="quiz-q-${qi + 1}" data-jump-label="Q${qi + 1} (${esc(q.year || "考古")})">
+        <div class="quiz-card-head">
+          <span class="quiz-year-tag ${getQuizTagClass(q.year)}">第 ${qi + 1} 題 ｜ ${esc(q.year || "歷屆考古")}</span>
+          ${imgs.length ? `<span class="muted-note">附考題圖片 ${imgs.length} 張（點擊可放大）</span>` : ""}
+        </div>
+        <div class="quiz-stem">${formatRichText(q.stem, lid)}</div>
+        ${figsHtml}
+        <div class="quiz-options-list">${optsHtml}</div>
+        ${explainHtml}
+      </article>
+    `;
+  }
+
+  function renderInPageSearchBar(placeholder) {
+    const isQuiz = state.mode === "quiz";
+    return `
+      <div class="inpage-search-bar">
+        <div class="inpage-search-row">
+          <input id="inpage-search-input" type="text" placeholder="${esc(placeholder)}" value="${esc(state.inPageQuery)}" />
+          <span class="search-counter" id="inpage-counter"></span>
+          <button type="button" class="tool-btn" onclick="stepSearchHit(-1)" title="上一筆 (Shift+Enter)">↑ 上一筆</button>
+          <button type="button" class="tool-btn" onclick="stepSearchHit(1)" title="下一筆 (Enter)">↓ 下一筆</button>
+          ${isQuiz ? `
+            <label class="search-filter-label" title="只顯示包含搜尋關鍵字的題目">
+              <input id="inpage-quiz-filter" type="checkbox" ${state.inPageFilterQuiz ? "checked" : ""} onchange="toggleQuizSearchFilter()" />
+              僅顯示符合題目
+            </label>` : ""}
+          <button type="button" class="tool-btn" id="btn-clear-inpage" style="${state.inPageQuery ? "" : "display:none;"}" onclick="clearInPageSearch()">清除</button>
+        </div>
+        <div class="search-jump-strip" id="inpage-jumps"></div>
+      </div>
+    `;
+  }
+
+  // LECTURE WORKSPACE (Notes | Quiz | Glossary) — NO left sidebar TOC
+  function renderLecture() {
+    document.getElementById("btn-back-home").style.display = "inline-block";
+    const lec = (window.DERM_LECTURES || {})[state.lectureId];
+    if (!lec) {
+      document.getElementById("app-root").innerHTML = `<div class="note-sheet">找不到課程 ${esc(state.lectureId)}</div>`;
+      return;
+    }
+
+    const meta = lec.meta;
+    const lid = meta.id;
+    const cat = Number(meta.category);
+    const sections = lec.sections || [];
+    const quizzes = lec.quizzes || [];
+    const lecAbbrs = collectLectureAbbrs(lec);
+    const isDone = !!state.mastered[lid];
+    const totalCount = (window.DERM_CATALOG || []).length || 14;
+    const prevId = Number(lid) > 1 ? String(Number(lid) - 1).padStart(2, "0") : null;
+    const nextId = Number(lid) < totalCount ? String(Number(lid) + 1).padStart(2, "0") : null;
+
+    let bodyHtml = "";
+
+    if (state.mode === "notes") {
+      const sheetsHtml = sections.map((s, i) => `
+        <section class="note-sheet cat-${cat}-sheet" id="sec-${i + 1}" data-jump-label="第 ${i + 1} 頁：${esc(stripMarkup(s.title || ""))}">
+          <div class="note-sheet-head">
+            <div>
+              <h2 class="note-sheet-title">${String(i + 1).padStart(2, "0")}. ${formatRichText(s.title || meta.title, lid)}</h2>
+              ${s.subtitle ? `<div class="note-subtitle">${formatRichText(s.subtitle, lid)}</div>` : ""}
+            </div>
+            <span class="page-folio">第 ${i + 1} / ${sections.length} 頁${s.source_ref ? ` ｜ ${esc(s.source_ref)}` : ""}</span>
+          </div>
+          ${renderSectionBody(s, meta)}
+        </section>`).join("");
+
+      bodyHtml = renderInPageSearchBar("頁面內搜尋本份筆記關鍵字、頁數主題、臨床徵象、藥物或機轉⋯⋯") + `
+        <div class="notes-workspace">
+          <div id="notes-content">${sheetsHtml}</div>
+        </div>
+      `;
+    } else if (state.mode === "quiz") {
+      const qLower = state.inPageQuery.trim().toLowerCase();
+      const visibleQuizzes = quizzes
+        .map((q, idx) => ({ q, idx }))
+        .filter(({ q }) => !state.inPageFilterQuiz || quizMatchesQuery(q, qLower));
+
+      bodyHtml = renderInPageSearchBar("在考古題庫內搜尋年份、題幹關鍵字、選項或詳解內容⋯⋯") + `
+        <div class="quiz-toolbar">
+          <div>
+            <strong>歷屆考古題完整練習（依年份由近到遠排序）</strong>
+            <span class="muted-note" style="margin-left:8px;">共收錄 ${quizzes.length} 題｜作答後於該題選項下方展開逐項詳解</span>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="tool-btn ${state.showAllExplain ? "is-active" : ""}" onclick="toggleShowAllExplain()">
+              ${state.showAllExplain ? "✔ 已展開全部詳解（考前速背模式）" : "展開全部題目詳解"}
+            </button>
+            <button type="button" class="tool-btn" onclick="resetQuiz('${esc(lid)}')">清除本堂作答</button>
+          </div>
+        </div>
+        <div id="quiz-list-root">
+          ${visibleQuizzes.length
+            ? visibleQuizzes.map(({ q, idx }) => renderQuizCard(q, idx, lid)).join("")
+            : `<div class="note-sheet muted-note">沒有符合「${esc(state.inPageQuery)}」的考古題。</div>`}
+        </div>
+      `;
+    } else if (state.mode === "glossary") {
+      const gq = state.glossarySearch.trim().toLowerCase();
+      const filteredAbbr = lecAbbrs.filter(a => !gq || `${a.tok} ${a.en} ${a.zh}`.toLowerCase().includes(gq));
+      bodyHtml = `
+        <section class="note-sheet">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;">
+            <div>
+              <h2 class="note-sheet-title" style="margin:0;">本堂英文縮寫原文與繁體中文對照表</h2>
+              <div class="muted-note">本堂共收錄 ${lecAbbrs.length} 個醫學縮寫（依本堂語境自動確認消歧義）</div>
+            </div>
+            <input id="lec-glossary-search" type="text" class="editorial-input" style="max-width:340px;" placeholder="篩選本堂縮寫、英文原文或中文⋯⋯" value="${esc(state.glossarySearch)}" />
+          </div>
+          <div class="book-table-wrap">
+            <table class="book-table">
+              <thead><tr><th style="width:160px;">縮寫</th><th style="width:42%;">英文原文（Full Name）</th><th>繁體中文解釋與重點</th></tr></thead>
+              <tbody>` + filteredAbbr.map(a => `
+                <tr>
+                  <td>${esc(a.tok)}${a.isOverride ? '<span class="ctx-tag">本堂專義</span>' : ""}</td>
+                  <td>${esc(a.en)}</td>
+                  <td>${esc(a.zh)}</td>
+                </tr>`).join("") + `
+              </tbody>
+            </table>
+          </div>
+        </section>
+      `;
+    }
+
+    const html = `
+      <header class="lec-mast cat-${cat}">
+        <div class="lec-mast-row">
+          <div>
+            <div class="lec-kicker">閱讀順序 #${esc(lid)} ｜ ${esc(meta.cat_label)} ｜ ${esc(meta.code)}</div>
+            <h1>${esc(meta.title)}</h1>
+            <div class="lec-mast-sub">今年授課教師：${esc(meta.teacher)} 醫師 ｜ 難度：${starsText(meta.difficulty)} ｜ 建議考古年份：${esc(meta.recommended_years || "近年")}</div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            ${prevId ? `<button type="button" class="tool-btn" onclick="openLecture('${prevId}')">← 上一堂 (#${prevId})</button>` : ""}
+            ${nextId ? `<button type="button" class="tool-btn" onclick="openLecture('${nextId}')">下一堂 (#${nextId}) →</button>` : ""}
+          </div>
+        </div>
+      </header>
+
+      <nav class="mode-bar">
+        <div class="tab-group">
+          <button type="button" class="mode-tab ${state.mode === "notes" ? "active" : ""}" onclick="setMode('notes')">完整講義筆記 (${sections.length} 頁)</button>
+          <button type="button" class="mode-tab ${state.mode === "quiz" ? "active" : ""}" onclick="setMode('quiz')">考古題練習 (${quizzes.length} 題)</button>
+          <button type="button" class="mode-tab ${state.mode === "glossary" ? "active" : ""}" onclick="setMode('glossary')">本堂縮寫總表 (${lecAbbrs.length} 個)</button>
+        </div>
+        <button type="button" class="mode-tab ${isDone ? "master-done" : ""}" onclick="toggleMastered('${esc(lid)}')">
+          ${isDone ? "✔ 已標記學會（點擊取消）" : "☐ 標記這堂課已讀完"}
+        </button>
+      </nav>
+
+      ${bodyHtml}
+    `;
+
+    document.getElementById("app-root").innerHTML = html;
+
+    const ipInput = document.getElementById("inpage-search-input");
+    if (ipInput) {
+      ipInput.addEventListener("input", (e) => {
+        const pos = e.target.selectionStart;
+        state.inPageQuery = e.target.value;
+        state.inPageCurHit = 0;
+        const clr = document.getElementById("btn-clear-inpage");
+        if (clr) clr.style.display = state.inPageQuery ? "" : "none";
+        if (state.mode === "quiz" && state.inPageFilterQuiz) {
+          renderLecture();
+          const ni = document.getElementById("inpage-search-input");
+          if (ni) { ni.focus(); ni.setSelectionRange(pos, pos); }
+        } else {
+          applyInPageHighlights();
+        }
+      });
+      ipInput.addEventListener("keydown", (e) => {
+        if (e.key === "Enter") {
+          e.preventDefault();
+          window.stepSearchHit(e.shiftKey ? -1 : 1);
+        }
+      });
+    }
+
+    const gs = document.getElementById("lec-glossary-search");
+    if (gs) {
+      gs.addEventListener("input", (e) => {
+        const pos = e.target.selectionStart;
+        state.glossarySearch = e.target.value;
+        renderLecture();
+        const ni = document.getElementById("lec-glossary-search");
+        if (ni) { ni.focus(); ni.setSelectionRange(pos, pos); }
+      });
+    }
+
+    if (state.inPageQuery && (state.mode === "notes" || state.mode === "quiz")) {
+      applyInPageHighlights();
+    }
+  }
+
+  window.openLecture = function (id) {
+    state.view = "lecture";
+    state.lectureId = id;
+    state.mode = "notes";
+    state.inPageQuery = "";
+    state.inPageFilterQuiz = false;
+    state.inPageCurHit = 0;
+    state.glossarySearch = "";
+    const cat = Number(((window.DERM_LECTURES || {})[id] || { meta: {} }).meta.category);
+    state.showAllExplain = (cat === 3);
+    renderLecture();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  window.setMode = function (m) {
+    state.mode = m;
+    state.inPageCurHit = 0;
+    renderLecture();
+  };
+
+  window.toggleMastered = function (id) {
+    state.mastered[id] = !state.mastered[id];
+    saveMastered();
+    renderLecture();
+  };
+
+  window.pickOption = function (lid, qi, oi) {
+    state.quizAnswers[`${lid}_${qi}`] = oi;
+    renderLecture();
+  };
+
+  window.toggleShowAllExplain = function () {
+    state.showAllExplain = !state.showAllExplain;
+    renderLecture();
+  };
+
+  window.toggleQuizSearchFilter = function () {
+    state.inPageFilterQuiz = !state.inPageFilterQuiz;
+    state.inPageCurHit = 0;
+    renderLecture();
+  };
+
+  window.resetQuiz = function (lid) {
+    Object.keys(state.quizAnswers).forEach(k => {
+      if (k.startsWith(lid + "_")) delete state.quizAnswers[k];
+    });
+    state.showAllExplain = false;
+    renderLecture();
+  };
+
+  document.getElementById("btn-home").addEventListener("click", () => {
+    state.view = "home";
+    renderHome();
+  });
+  document.getElementById("btn-back-home").addEventListener("click", () => {
+    state.view = "home";
+    renderHome();
+  });
+  document.getElementById("btn-toggle-abbr").addEventListener("click", () => {
+    state.inlineAbbr = !state.inlineAbbr;
+    localStorage.setItem(ABBR_MODE_KEY, state.inlineAbbr ? "1" : "0");
+    updateAbbrBtn();
+    if (state.view === "lecture") renderLecture();
+    else renderHome();
+  });
+  document.getElementById("btn-open-dict").addEventListener("click", () => window.openDictModal());
+  document.getElementById("dict-search-input").addEventListener("input", (e) => {
+    state.dictSearch = e.target.value;
+    renderDictModal();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      window.closeLightbox();
+      window.closeDictModal();
+      hidePopover();
+    } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "f" && state.view === "lecture" && (state.mode === "notes" || state.mode === "quiz")) {
+      const inp = document.getElementById("inpage-search-input");
+      if (inp) {
+        e.preventDefault();
+        inp.focus();
+        inp.select();
+      }
+    }
+  });
+
+  updateProgressBadge();
+  updateAbbrBtn();
+  renderHome();
+})();
