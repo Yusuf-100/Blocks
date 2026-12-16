@@ -86,6 +86,7 @@
   const LOW_PRIORITY_RE = /(?:不考|不太考|沒講|未教|未講|略過|快速帶過|僅供參考|僅供參|供參[）)]|舊老師|舊課綱|了解大意|了解即可|非重點|列入不考|已劃掉不考|不會考)/;
   const MUST_KEEP_RE = /(?:必考|務必讀熟|連年照考|直接考出|必會)/;
   const EXAM_PRIORITY_RE = /(?:考過|必考|上課重點|老師強調|老師親點|老師再三|星星頁|★|魔法|11[4-8]-\d+)/;
+  const HOT_EXAM_RE = /(?:11[3-8]|必考|考點|考過|正解|首選|禁忌|唯一|最常見|黃金|標準|星星|魔法|必背|秒殺|紅線|致命|絕不可|切記)/;
 
   function isLowPriorityText(rawStr) {
     const s = stripMarkup(rawStr || "");
@@ -101,8 +102,8 @@
     return EXAM_PRIORITY_RE.test(head) || /(?:連年必考|11[4-8]-\d+[^。；\n]{0,20}考|老師(?:強調|親點|再三|口頭))/.test(body);
   }
 
-  // Parses ==exam key==, !!warning or skip!!, @@emphasis@@, ++emphasis++, **bold**, *italic*, _italic_, `code`, and (skip notes)
-  function formatInlineTokens(rawStr, lid, seen, depth) {
+  // Parses ==important (blue) / hot exam (red)==, !!warning/skip!!, @@blue@@, ++slate++, **bold**, *italic*, `code`, (skip notes)
+  function formatInlineTokens(rawStr, lid, seen, depth, isHot) {
     if (rawStr === null || rawStr === undefined) return "";
     const str = String(rawStr);
     const d = depth || 0;
@@ -118,26 +119,30 @@
       }
       const token = m[0];
       if (token.startsWith("==")) {
-        html += `<strong class="exam-key">${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1)}</strong>`;
+        const innerRaw = token.slice(2, -2);
+        const plainInner = stripMarkup(innerRaw);
+        const useRed = HOT_EXAM_RE.test(plainInner) || (Boolean(isHot) && plainInner.length <= 28);
+        const cls = useRed ? "exam-key-hot" : "exam-key";
+        html += `<strong class="${cls}">${formatInlineTokens(innerRaw, lid, seen, d + 1, isHot)}</strong>`;
       } else if (token.startsWith("!!")) {
         const innerRaw = token.slice(2, -2);
         const cls = isLowPriorityText(innerRaw) ? "ink-skip" : "ink-red";
-        html += `<span class="${cls}">${formatInlineTokens(innerRaw, lid, seen, d + 1)}</span>`;
+        html += `<span class="${cls}">${formatInlineTokens(innerRaw, lid, seen, d + 1, isHot)}</span>`;
       } else if (token.startsWith("@@")) {
-        html += `<span class="ink-navy">${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1)}</span>`;
+        html += `<span class="ink-navy">${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1, isHot)}</span>`;
       } else if (token.startsWith("++")) {
-        html += `<span class="ink-green">${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1)}</span>`;
+        html += `<span class="ink-green">${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1, isHot)}</span>`;
       } else if (token.startsWith("`")) {
         html += `<code class="inline-code">${annotatePlainSegment(token.slice(1, -1), lid, seen)}</code>`;
       } else if (token.startsWith("**")) {
-        html += `<strong>${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1)}</strong>`;
+        html += `<strong>${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1, isHot)}</strong>`;
       } else if (token.startsWith("*") || token.startsWith("_")) {
-        html += `<em>${formatInlineTokens(token.slice(1, -1), lid, seen, d + 1)}</em>`;
+        html += `<em>${formatInlineTokens(token.slice(1, -1), lid, seen, d + 1, isHot)}</em>`;
       } else if (token.startsWith("（")) {
         if (MUST_KEEP_RE.test(token)) {
-          html += `（${formatInlineTokens(token.slice(1, -1), lid, seen, d + 1)}）`;
+          html += `（${formatInlineTokens(token.slice(1, -1), lid, seen, d + 1, isHot)}）`;
         } else {
-          html += `<span class="ink-skip-note">（${formatInlineTokens(token.slice(1, -1), lid, seen, d + 1)}）</span>`;
+          html += `<span class="ink-skip-note">（${formatInlineTokens(token.slice(1, -1), lid, seen, d + 1, isHot)}）</span>`;
         }
       }
       last = m.index + token.length;
@@ -280,10 +285,10 @@
     return line;
   }
 
-  function renderTextBlockSegment(segStr, lid, seen) {
+  function renderTextBlockSegment(segStr, lid, seen, isHot) {
     if (!segStr) return "";
     if (!segStr.includes("\n")) {
-      return formatInlineTokens(segStr, lid, seen, 0);
+      return formatInlineTokens(segStr, lid, seen, 0, isHot);
     }
     const lines = segStr.split("\n");
     const blocks = [];
@@ -299,7 +304,7 @@
       const ulM = ulRe.exec(line);
       if (ulM) {
         const indentLen = ulM[1].replace(/\t/g, "  ").replace(/\u3000/g, "  ").length;
-        const itemHtml = formatInlineTokens(ulM[2], lid, seen, 0);
+        const itemHtml = formatInlineTokens(ulM[2], lid, seen, 0, isHot);
         const parentItem = current && current.items && current.items.length > 0 ? current.items[current.items.length - 1] : null;
         const parentEndsColon = current && current.kind === "ol" && parentItem && /[：:]$/.test(parentItem.raw.trim());
         if (current && (current.kind === "ul" || current.kind === "ol") && parentItem && (indentLen > current.baseIndent || parentEndsColon)) {
@@ -317,7 +322,7 @@
       if (olM) {
         const indentLen = olM[1].replace(/\t/g, "  ").replace(/\u3000/g, "  ").length;
         const num = Number(olM[2]);
-        const itemHtml = formatInlineTokens(olM[3], lid, seen, 0);
+        const itemHtml = formatInlineTokens(olM[3], lid, seen, 0, isHot);
         if (current && current.kind === "ol") {
           current.items.push({ html: itemHtml, raw: olM[3], subItems: [] });
         } else {
@@ -326,7 +331,7 @@
         }
         continue;
       }
-      const proseHtml = formatInlineTokens(line, lid, seen, 0);
+      const proseHtml = formatInlineTokens(line, lid, seen, 0, isHot);
       if (current && current.kind === "prose") {
         current.lines.push(proseHtml);
       } else {
@@ -357,10 +362,10 @@
     }).join("");
   }
 
-  function renderBalancedSegment(rawSeg, lid, seen, inlineOnly) {
+  function renderBalancedSegment(rawSeg, lid, seen, inlineOnly, isHot) {
     if (!rawSeg) return "";
     if (inlineOnly && !rawSeg.includes("\n")) {
-      return formatInlineTokens(rawSeg, lid, seen, 0);
+      return formatInlineTokens(rawSeg, lid, seen, 0, isHot);
     }
     const expandedLines = [];
     for (const ln of rawSeg.split("\n")) {
@@ -369,20 +374,21 @@
     }
     const balancedStr = balanceSegmentDelimiters(expandedLines).join("\n");
     return balancedStr.includes("\n")
-      ? renderTextBlockSegment(balancedStr, lid, seen)
-      : formatInlineTokens(balancedStr, lid, seen, 0);
+      ? renderTextBlockSegment(balancedStr, lid, seen, isHot)
+      : formatInlineTokens(balancedStr, lid, seen, 0, isHot);
   }
 
   function formatRichText(rawStr, lid, seenSet, opts) {
     if (rawStr === null || rawStr === undefined) return "";
     const seen = seenSet || new Set();
     const inlineOnly = Boolean(opts && opts.inlineOnly);
+    const isHot = Boolean(opts && opts.hot);
     const normalized = Array.isArray(rawStr)
       ? rawStr.filter(x => x !== null && x !== undefined && String(x).trim() !== "").join("\n")
       : String(rawStr);
     const str = normalized.replace(/\r\n/g, "\n");
     if (!str.includes("```")) {
-      return renderBalancedSegment(str, lid, seen, inlineOnly);
+      return renderBalancedSegment(str, lid, seen, inlineOnly, isHot);
     }
     const fenceRe = /```[A-Za-z0-9_+-]*\n([\s\S]*?)```/g;
     let out = "";
@@ -390,7 +396,7 @@
     let m;
     while ((m = fenceRe.exec(str)) !== null) {
       if (m.index > last) {
-        const seg = renderBalancedSegment(str.slice(last, m.index), lid, seen, inlineOnly);
+        const seg = renderBalancedSegment(str.slice(last, m.index), lid, seen, inlineOnly, isHot);
         out += (seg && !seg.startsWith("<div") && !seg.startsWith("<ul") && !seg.startsWith("<ol"))
           ? `<div class="md-para">${seg}</div>`
           : seg;
@@ -399,7 +405,7 @@
       last = m.index + m[0].length;
     }
     if (last < str.length) {
-      const tail = renderBalancedSegment(str.slice(last), lid, seen, inlineOnly);
+      const tail = renderBalancedSegment(str.slice(last), lid, seen, inlineOnly, isHot);
       out += (tail && !tail.startsWith("<div") && !tail.startsWith("<ul") && !tail.startsWith("<ol"))
         ? `<div class="md-para">${tail}</div>`
         : tail;
@@ -574,22 +580,22 @@
     document.getElementById("dict-modal").classList.add("hidden");
   };
 
-  // Helper renderers for Editorial Note Blocks
+  // Helper renderers for Editorial Note Blocks (open scannable points, zero box clutter)
   function renderBullets(items, lid, opts) {
     if (!items || !items.length) return "";
     const seen = new Set();
+    const baseHot = Boolean(opts && opts.hot);
     const hasStruct = items.some(it => it && typeof it === "object");
     if (!hasStruct) {
       return `<ul class="ed-list">` + items.map(it => {
         const low = isLowPriorityText(it);
-        return `<li${low ? ' class="is-low-priority-li"' : ""}>${formatRichText(it, lid, seen)}</li>`;
+        return `<li${low ? ' class="is-low-priority-li"' : ""}>${formatRichText(it, lid, seen, { hot: baseHot })}</li>`;
       }).join("") + `</ul>`;
     }
-    const gridCls = (opts && opts.grid2) ? " cols-2" : "";
-    return `<div class="point-cards${gridCls}">` + items.map(it => {
+    return `<div class="point-cards">` + items.map(it => {
       if (typeof it === "string") {
         const low = isLowPriorityText(it);
-        return `<div class="point-card${low ? " is-low-priority" : ""}"><div class="point-card-body">${formatRichText(it, lid, seen)}</div></div>`;
+        return `<div class="point-card${low ? " is-low-priority" : ""}"><div class="point-card-body">${formatRichText(it, lid, seen, { hot: baseHot })}</div></div>`;
       }
       const headRaw = it.head || "";
       const isLow = isLowPriorityText(headRaw) || isLowPriorityText((it.body || "").slice(0, 60));
@@ -598,15 +604,16 @@
       const badge = isLow
         ? `<span class="card-badge is-skip">僅供參考／不考</span>`
         : (isExam ? `<span class="card-badge is-exam">★ 考點</span>` : "");
+      const hotFlag = !isLow && (baseHot || Boolean(it.exam));
       const headHtml = headRaw
-        ? `<div class="point-card-head"><span>${formatRichText(headRaw, lid, seen, { inlineOnly: true })}</span>${badge}</div>`
+        ? `<div class="point-card-head"><span>${formatRichText(headRaw, lid, seen, { inlineOnly: true, hot: hotFlag })}</span>${badge}</div>`
         : (badge ? `<div style="margin-bottom:4px;">${badge}</div>` : "");
       const examNoteHtml = (typeof it.exam === "string" && it.exam.trim())
-        ? `<div class="point-exam-note"><strong>★ 考點解析：</strong>${formatRichText(it.exam, lid, seen)}</div>`
+        ? `<div class="point-exam-note"><strong>★ 考點解析：</strong>${formatRichText(it.exam, lid, seen, { hot: true })}</div>`
         : "";
       return `<div class="${cardCls}">
         ${headHtml}
-        ${it.body ? `<div class="point-card-body">${formatRichText(it.body, lid, seen)}</div>` : ""}
+        ${it.body ? `<div class="point-card-body">${formatRichText(it.body, lid, seen, { hot: hotFlag })}</div>` : ""}
         ${examNoteHtml}
       </div>`;
     }).join("") + `</div>`;
@@ -620,10 +627,11 @@
     const seen = new Set();
     const bodyPreview = Array.isArray(c.body) ? c.body.slice(0, 2).join(" ") : String(c.body || "");
     const isLow = isLowPriorityText(c.title || "") || (/^(?:!!)?(?:課堂明確強調|鄭老師明示|老師明示|老師表示|共筆註記不考)/.test(stripMarkup(bodyPreview)) && isLowPriorityText(bodyPreview));
+    const hotFlag = !isLow && kind === "exam";
     const lowBadge = isLow ? `<span class="card-badge is-skip">僅供參考／老師提及不考</span>` : "";
     return `<div class="ed-callout ${esc(kind)}${isLow ? " is-low-priority" : ""}">
-      ${c.title ? `<h4><span>${formatRichText(c.title, lid, seen, { inlineOnly: true })}</span>${lowBadge}</h4>` : ""}
-      <div>${formatRichText(c.body || "", lid, seen)}</div>
+      ${c.title ? `<h4><span>${formatRichText(c.title, lid, seen, { inlineOnly: true, hot: hotFlag })}</span>${lowBadge}</h4>` : ""}
+      <div>${formatRichText(c.body || "", lid, seen, { hot: hotFlag })}</div>
     </div>`;
   }
 
@@ -1034,7 +1042,7 @@
         <div class="intro-cols-2">
           <div class="intro-box is-exam">
             <h4>★ 今年考情與必讀核心（一定要會）</h4>
-            <div>${formatRichText(sec.exam_focus || meta.exam_trend || "", lid)}</div>
+            <div>${formatRichText(sec.exam_focus || meta.exam_trend || "", lid, null, { hot: true })}</div>
           </div>
           <div class="intro-box is-skip">
             <h4>✓ 老師明示可跳過／僅供參考範圍</h4>
@@ -1083,7 +1091,7 @@
       const hasBullets = Array.isArray(sec.bullets) && sec.bullets.length > 0;
       const proseCls = hasBullets ? "prose-lead" : "";
       const proseHtml = (sec.prose ? `<div class="${proseCls}" style="${hasBullets ? "" : "margin:0 0 12px;"}">${formatRichText(sec.prose, lid)}</div>` : "") +
-        renderBullets(sec.bullets, lid, { grid2: !figHtml && Boolean(sec.use_grid2) }) +
+        renderBullets(sec.bullets, lid) +
         renderCallout(sec.callout, lid);
       if (!figHtml) return proseHtml;
       if (sec.fig_pos === "bottom") {
@@ -1097,7 +1105,7 @@
 
     if (layout === "figure_study") {
       const figHtml = renderFiguresStack(sec, lid);
-      const notesHtml = `<div class="dossier-box" style="border-left-color:var(--cat${cat});">
+      const notesHtml = `<div class="figure-notes-clean">
         <h4>${formatRichText(sec.panel_title || "圖表與臨床照片判讀要點", lid, null, { inlineOnly: true })}</h4>
         ${sec.prose ? `<div class="prose-lead">${formatRichText(sec.prose, lid)}</div>` : ""}
         ${renderBullets(sec.bullets, lid)}
@@ -1171,10 +1179,10 @@
       return `
         <div class="ed-callout exam" style="margin-top:0;margin-bottom:14px;">
           <h4>【${esc(sec.year || "完全考古／高頻必考題")}】</h4>
-          <div>${formatRichText(sec.stem || "", lid)}</div>
+          <div>${formatRichText(sec.stem || "", lid, null, { hot: true })}</div>
         </div>
         ${renderFiguresStack(sec, lid)}
-        <div style="margin-top:10px;">${renderBullets(sec.points || sec.bullets, lid)}</div>
+        <div style="margin-top:10px;">${renderBullets(sec.points || sec.bullets, lid, { hot: true })}</div>
         ${sec.takeaway ? renderCallout({ kind: "answer", title: "正解鎖定與考點提示", body: sec.takeaway }, lid) : ""}
       `;
     }
