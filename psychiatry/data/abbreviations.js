@@ -2889,6 +2889,51 @@ window.PSY_ABBR = {
       "en": "Dorsal Anterior Cingulate Cortex",
       "zh": "背側前扣帶迴皮質（Salience network 核心之一）",
       "tier": 2
+    },
+    "EPDS": {
+      "en": "Edinburgh Postnatal Depression Scale",
+      "zh": "愛丁堡產後憂鬱量表（10 題、滿分 30 分；≥13 分高度懷疑產後憂鬱症）",
+      "tier": 1
+    },
+    "PANS": {
+      "en": "Pediatric Acute-onset Neuropsychiatric Syndrome",
+      "zh": "兒童急性發作神經精神症候群（不限鏈球菌感染之急性突發強迫與抽動症候群）",
+      "tier": 2
+    },
+    "GAS": {
+      "en": "Group A Streptococcus",
+      "zh": "A 群鏈球菌（PANDAS 相關自體免疫觸發菌株）",
+      "tier": 2
+    },
+    "MVP": {
+      "en": "Mitral Valve Prolapse",
+      "zh": "二尖瓣脫垂（聽診偶見收縮期喀喇音 systolic click，常與恐慌或甲亢共存）",
+      "tier": 2
+    },
+    "SOC8": {
+      "en": "Standards of Care, Version 8 (WPATH)",
+      "zh": "跨性別健康照護標準第 8 版（2022 WPATH 國際臨床指引）",
+      "tier": 3
+    },
+    "GnRHa": {
+      "en": "Gonadotropin-Releasing Hormone Agonist",
+      "zh": "性腺釋放素促效劑（用於 Tanner 第 2 期後可逆性青春期抑制或難治型 PMDD）",
+      "tier": 2
+    },
+    "AMAB": {
+      "en": "Assigned Male at Birth",
+      "zh": "出生指定性別為男性",
+      "tier": 3
+    },
+    "REMS": {
+      "en": "Risk Evaluation and Mitigation Strategy",
+      "zh": "風險評估與減輕策略（FDA 對 Brexanolone 靜脈輸注鎮靜／意識喪失之強制監測規範）",
+      "tier": 3
+    },
+    "PVR": {
+      "en": "Post-Void Residual",
+      "zh": "排尿後餘尿量（神經性膀胱排尿日誌追蹤與上泌尿道風險評估指標）",
+      "tier": 2
     }
   },
   "overrides": {

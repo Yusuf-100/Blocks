@@ -8,8 +8,8 @@ window.PSY_CATALOG = [
     "short_title": "性別與精神健康",
     "teacher": "陳牧宏",
     "difficulty": 5,
-    "recommended_years": "117（新老師第二年，重荷爾蒙機制、PMDD 與產後用藥）",
-    "exam_trend": "陳牧宏老師自 117 級起接手並大幅改版（原舊師課程為 Women's mental health），期末僅佔 2 題但 116 以前舊考古完全無法對應今年講義。==117 級實考直接鎖定產後憂鬱症機轉藥 Brexanolone（GABA-A 正向異位調節劑）與 PMDD 實證治療（SSRI、drospirenone／EE 24/4 避孕藥）==。!!腦部結構性別差異（Topic 2）與落落長的盛行率大表老師口頭明示不考細節，重觀念理解即可!!。"
+    "recommended_years": "118 開示題幹＋117（鎖定 PMDD＋避孕、產後憂鬱 EPDS/新藥、青少年 Tanner G2 性別不安指引）",
+    "exam_trend": "陳牧宏老師自 117 級起接手並大幅改版，116 以前舊考古完全無法對應今年講義。==118 老師開示三大臨床題幹已實裝於本單元：1. PMDD 確診（≥2 週期前瞻日記）且有避孕需求 → drospirenone／EE 24/4 複方口服避孕藥（搭配 SSRI 知識）==；==2. 產後 6 週持續 4 週憂鬱且 EPDS 18（含被動自殺意念、無躁症精神病）→ 產後憂鬱症（PPD），專一藥 Brexanolone（60h IV 須 REMS 監測）／Zuranolone（14 天口服）皆為 GABA-A 正向異位調節劑（PAM）==；==3. 13 歲 AMAB 自幼女性認同、現達 Tanner stage G2 合併拒學與自傷意念（雙親陪同、完成安全評估後）→ 依 DSM-5-TR、ICD-11（Gender Incongruence）、2017 Endocrine Society 與 WPATH SOC8（2022），進行多專業心理社會評估與家長知情同意後，可啟動可逆性 GnRH agonist（GnRHa）青春期抑制==。!!腦部結構性別差異（Topic 2）與盛行率大表細節老師口頭明示不考，重觀念即可!!。"
   },
   {
     "id": "02",
@@ -32,8 +32,8 @@ window.PSY_CATALOG = [
     "short_title": "焦慮症與相關疾患",
     "teacher": "陳牧宏",
     "difficulty": 4,
-    "recommended_years": "117–113（高度聚焦神經迴路、GABA-A 次單元與各診斷細微差異）",
-    "exam_trend": "陳牧宏老師考題幾乎全以英文命題且題幹細緻變化多，不直接照搬舊題但考點核心高度集中於==今年 PPT 標星頁（P.4、10、13、18、20、26–27、30–31、34–35、53–57）==。歷屆必考==恐懼制約迴路（LA→CE→PAG/LH/PVN）、焦慮相關腦區（排除 NAc）、GABA-A 次單元（α1/α2/α5）、分離焦慮/選擇性緘默時間門檻、Panic 誘發劑、Williams syndrome、OCD 與 PTSD 診斷及 DST 比較==。"
+    "recommended_years": "118 開示題幹＋117–113（聚焦內科鑑別、兒童早發 OCD/PANS、PTSD HPA 軸與治療）",
+    "exam_trend": "==118 老師開示三大臨床情境題幹已實裝於本頁筆記與練習題==：① 恐慌發作合併體重減輕、怕熱、手抖、HR 112 與偶發 systolic click → 優先驗 ==TSH／free T4 排除甲狀腺亢進（MVP 多為伴隨良性發現）==；② 9 歲男童未確認 GAS 下突發污染強迫症＋輕微舞蹈樣動作（choreiform movements）→ 比較==兒童早發 vs 成人 OCD 差異（男多、遺傳率 45–65% 較高、共病 tic/ADHD、病識感較差）與 PANS／PANDAS 評估==；③ 消防員 PTSD 歷時 3 個月 → ==HPA 軸低基準皮質醇＋GR 敏感度上升（DST hyper-suppression）＋首選 SSRI／創傷聚焦心理治療／惡夢用 Prazosin、避免 BZD==。另歷屆核心集中於==PPT 標星頁（P.4、10、13、18、20、26–27、30–31、34–35、53–57）、恐懼制約迴路（LA→CE→PAG/LH/PVN）、GABA-A 次單元（α1/α2/α5）、Panic 誘發劑與 Williams syndrome==。"
   },
   {
     "id": "04",
@@ -248,8 +248,8 @@ window.PSY_CATALOG = [
     "short_title": "脊髓損傷復健",
     "teacher": "蔡昀岸",
     "difficulty": 5,
-    "recommended_years": "113–117（蔡昀岸老師命題核心固定，近年考神經解剖與自主神經節段應用）",
-    "exam_trend": "本科約佔 4–5 題，==80% 來自 PPT、20% 來自口頭補充與觀念應用==。113–115 年高度重複五大母題（==姿態性低血壓、ISNCSCI 完全損傷定義／sacral sparing、自主神經異常反射 AD、神經性膀胱目標、Para sports 原意==）；116–117 年加強==神經解剖與自主神經節段應用==（如 C5–C7 人工神經須接 ++corticospinal tract++、==T1–T4 上肢／T6–T10 下肢排汗與血管控制==、AIS A–E 細節）。!!Positive signs（如痙攣、神經痛）與早年舊題考過但近年未講的 DVT、HO、各節 key muscle 肌群名稱屬低優先參考。!!"
+    "recommended_years": "113–117（117 補齊 117-54–58 五題＋117-37；蔡昀岸老師命題核心固定，近年考神經解剖與自主神經節段應用）",
+    "exam_trend": "本科約佔 4–6 題（117 年實考 ==117-37 與 117-54–58==），==80% 來自 PPT、20% 來自口頭補充與觀念應用==。117-54–57 直接對應 111-96–99 經典母題（==ISNCSCI 三長徑配對、Brown-Séquard 肌力正常側 pin-prick、AD 快速短效血管擴張劑、神經性膀胱上泌尿道危險因子——即使老師課堂稱 p.21 危險因子表供參考仍實考！==），117-58 則再考 ==Para sports 不含聽能障礙（聽奧另辦）==；另有==姿態性低血壓交感節段（T1–4 上肢／T6–10 下肢／T3–4 心跳）、Sacral sparing 定義與 C5–C7 人工神經接 corticospinal tract==。!!Positive signs（如痙攣、神經痛）與早年舊題考過但近年未講的 DVT、HO、各節 key muscle 肌群名稱屬低優先參考。!!"
   },
   {
     "id": "22",
