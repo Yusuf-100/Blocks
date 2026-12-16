@@ -402,7 +402,7 @@ window.DERM_LECTURES["03"] = {
       callout: {
         kind: "trap",
         title: "雙重 LPP 縮寫消歧義提醒",
-        body: "在本堂課中，@@LPP@@ 可以指類乾癬中的 ==Large-plaque parapsoriasis（大斑塊型類乾癬，有 10%/10 年進展為 MF 淋巴瘤風險）@@，也可在討論扁平苔癬掉髮時指 ==Lichen planopilaris（毛髮扁平苔癬，導致疤痕性落髮）@@；作答時務必依題幹語境區分！"
+        body: "在本堂課中，@@LPP@@ 可以指類乾癬中的 ==Large-plaque parapsoriasis（大斑塊型類乾癬，有 10%/10 年進展為 MF 淋巴瘤風險）==，也可在討論扁平苔癬掉髮時指 ==Lichen planopilaris（毛髮扁平苔癬，導致疤痕性落髮）==；作答時務必依題幹語境區分！"
       }
     },
 

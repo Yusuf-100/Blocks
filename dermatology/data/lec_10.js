@@ -16,7 +16,7 @@ window.DERM_LECTURES["10"] = {
     {
       layout: "editorial_lead",
       title: "課程導覽與 2026 改版考情攻略",
-      subtitle: "對應洪千惠老師 2026 全新改版 50 張投影片｜先鎖定 14 項黃色螢光筆必考熱區",
+      subtitle: "對應洪千惠老師 2026 全新改版 50 張投影片｜先鎖定 14 項上課必考熱區",
       source_ref: "共筆 p.1–2；PPT p.1–2",
       paragraphs: [
         "本堂課自 116 學年起為全新開設課程，2026 年投影片全面重新編排為 50 張，並由三大主軸貫穿：@@Topic 1 認識光線分類及作用 → Topic 2 如何防曬與維生素 D 平衡 → Topic 3 皮膚屏障與個人化護膚（清潔、保濕、防曬）@@。",
@@ -186,7 +186,7 @@ window.DERM_LECTURES["10"] = {
     {
       layout: "narrative_figure",
       title: "==光免疫抑制（Photoimmunosuppression）三階段與免疫雙面刃==",
-      subtitle: "黃色螢光筆重點：Photophysics → Photochemistry → Photobiology 連鎖效應",
+      subtitle: "上課高頻重點：Photophysics → Photochemistry → Photobiology 連鎖效應",
       source_ref: "共筆 p.8–9；PPT p.12–13",
       fig_pos: "right",
       fig_grid: false,
@@ -212,7 +212,7 @@ window.DERM_LECTURES["10"] = {
     {
       layout: "comparison_table",
       title: "==紫外線對四大皮膚目標的作用（UV Effects on Skin Cells）==",
-      subtitle: "黃色螢光筆標示必看表格！掌握每種細胞的機轉與對應光療臨床應用",
+      subtitle: "上課必看表格！掌握每種細胞的機轉與對應光療臨床應用",
       source_ref: "共筆 p.9–10；PPT p.14",
       headers: ["作用目標", "紫外線與光療作用機轉", "臨床應用（Phototherapy）"],
       rows: [
@@ -307,7 +307,7 @@ window.DERM_LECTURES["10"] = {
     {
       layout: "comparison_table",
       title: "==防曬濾劑大解析：有機（化學）vs 無機（物理）濾劑與物理遮蔽==",
-      subtitle: "黃色螢光筆必背：ZnO 與 TiO2 屬無機濾劑；光不穩定性、光過敏與微粒化泛白",
+      subtitle: "上課必背重點：ZnO 與 TiO2 屬無機濾劑；光不穩定性、光過敏與微粒化泛白",
       source_ref: "共筆 p.12–13, 24；PPT p.20–22",
       headers: ["濾劑類型／代表成分", "主要防護波段", "光穩定度與副作用特色", "臨床配方重點"],
       rows: [
@@ -378,7 +378,7 @@ window.DERM_LECTURES["10"] = {
     {
       layout: "pathway_steps",
       title: "==維生素 D 合成與肝腎兩階段活化路徑==",
-      subtitle: "黃色螢光筆必考：UVB 驅動合成 → 肝臟轉 25(OH)D（主要指標）→ 腎臟轉活性 1,25(OH)2D",
+      subtitle: "上課必考重點：UVB 驅動合成 → 肝臟轉 25(OH)D（主要指標）→ 腎臟轉活性 1,25(OH)2D",
       source_ref: "共筆 p.8, 14–16；PPT p.11, 25–26",
       prose: "紫外線是一把雙面刃：它既是皮膚癌與光老化的元兇，也是人體自行製造維生素 D 的主要來源。認識完整生化路徑即可輕鬆應對所有代謝與臨床指標考題：",
       steps: [
@@ -471,7 +471,7 @@ window.DERM_LECTURES["10"] = {
     {
       layout: "criteria_checklist",
       title: "==乾性皮膚照護、產品 pH、成分相容性與包裝保存==",
-      subtitle: "黃色螢光筆必考：清潔品 pH 調控角質脫落；Retinol 與維生素 C 畏光怕空氣",
+      subtitle: "上課必考重點：清潔品 pH 調控角質脫落；Retinol 與維生素 C 畏光怕空氣",
       source_ref: "共筆 p.17–18, 25；PPT p.37–40",
       criteria_meta: "適用對象：乾性肌膚（D 型）、屏障受損者及多瓶保養品併用患者",
       bullets: [
@@ -521,7 +521,7 @@ window.DERM_LECTURES["10"] = {
     {
       layout: "narrative_figure",
       title: "==色素沉著、淡斑三機轉與肝斑（Melasma）可見光防護==",
-      subtitle: "黃色螢光筆必考：肝斑需兼顧紫外線與可見光，選含氧化鐵（Iron oxides）之有色廣效防曬",
+      subtitle: "上課必考重點：肝斑需兼顧紫外線與可見光，選含氧化鐵（Iron oxides）之有色廣效防曬",
       source_ref: "共筆 p.19–20；PPT p.44–46",
       fig_pos: "left",
       fig_grid: false,
@@ -544,13 +544,21 @@ window.DERM_LECTURES["10"] = {
       }
     },
     {
-      layout: "clinical_takeaways",
-      title: "抗氧化機轉、早晚五步驟護膚流程與考前 1 分鐘檢核",
-      subtitle: "整合抗氧化與日常順序，完整檢核本堂全部 14 個螢光筆高頻考點",
-      source_ref: "共筆 p.20–25；PPT p.47–50",
-      take_homes: [
+      layout: "narrative_figure",
+      title: "抗氧化機轉與標準早晚五步驟護膚流程",
+      subtitle: "自由基老化路徑、外用抗氧化劑與日常保養順序（PPT p.47–50）",
+      source_ref: "共筆 p.20；PPT p.47–50",
+      bullets: [
         { head: "自由基老化與抗氧化劑角色", body: "自由基損傷 DNA 與細胞膜、誘發膠原蛋白糖化（glycation），並==激活 MAPK 與下游 c-Jun 路徑使膠原蛋白酶（collagenase）上升==而降解膠原。常見外用抗氧化劑包括 ++Vit C（可同時刺激纖維母細胞合成膠原蛋白）、Vit E、Ferulic acid、CoQ10、Green tea、Phloretin、Pycnogenol、Resveratrol、Silymarin、Idebenone、Argan oil++。（研究顯示 genistein 與 NAC 前處理可阻斷部分反應；保護順序仍以防曬為先，再加抗氧化劑）。" },
-        { head: "標準早晚護膚五步驟（PPT p.50）", body: "① 清潔（早晚）→ ② 眼部護理（早晚，避刺激眼周）→ ③ 治療產品（酒糟/痘痘/肝斑/脂漏處方，依醫囑）→ ④ 保濕（早晚，維持屏障）→ ⑤ ==早上：防曬（Sunscreen）== ／ ==晚上：酸類（Retinoid，避光且依耐受度調整）==。" },
+        { head: "標準早晚護膚五步驟（PPT p.50）", body: "① 清潔（早晚）→ ② 眼部護理（早晚，避刺激眼周）→ ③ 治療產品（酒糟/痘痘/肝斑/脂漏處方，依醫囑）→ ④ 保濕（早晚，維持屏障）→ ⑤ ==早上：防曬（Sunscreen）== ／ ==晚上：酸類（Retinoid，避光且依耐受度調整）==。" }
+      ]
+    },
+    {
+      layout: "clinical_takeaways",
+      title: "考前 1 分鐘重點回顧與考場秒殺口訣",
+      subtitle: "完整檢核本堂全部 14 項高頻考點與 30 秒速記口訣",
+      source_ref: "共筆 p.20–25；全堂核心統整",
+      take_homes: [
         { head: "==光譜與光生物學必檢清單==", body: "UVC (100–290 nm) 臭氧全吸收；UVB (290–315 nm) 致紅斑曬傷/癌化/Vit D (297 nm)/窗玻璃阻隔；UVA (315–400 nm; A2/A1) 達真皮/光老化/即時黑/穿透部分窗玻璃；光生物學因子隨波段/劑量/細胞/時間而變；UV 4 細胞（Mast cell、Collagen、KC 光適應、Melanocyte）。", exam: true },
         { head: "==防曬指標、Vit D 與護膚必檢清單==", body: "SPF 測試 2 mg/cm²、不足時非線性暴跌；UVA-PF ≧ 1/3 SPF、臨界波長 ≧ 370 nm（90% 吸光面積）；ZnO/TiO2 屬無機濾劑；Vit D 經肝 25(OH)D（主要指標，50 nmol/L = 20 ng/mL）→ 腎 1,25(OH)2D；屏障 1:1:1 受損使 TEWL 上升；乾肌重 pH 溫和清潔；肝斑加用含氧化鐵有色防曬。", exam: true }
       ],

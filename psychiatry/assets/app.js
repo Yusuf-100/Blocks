@@ -83,14 +83,33 @@
     return out;
   }
 
-  // Parses ==important key== (bold, no yellow highlighter), !!red warning!!, @@navy concept@@, ++green therapy++, **bold**, *italic*, _italic_, `code`
+  const LOW_PRIORITY_RE = /(?:不考|不太考|沒講|未教|未講|略過|快速帶過|僅供參考|僅供參|供參[）)]|舊老師|舊課綱|了解大意|了解即可|非重點|列入不考|已劃掉不考|不會考)/;
+  const MUST_KEEP_RE = /(?:必考|務必讀熟|連年照考|直接考出|必會)/;
+  const EXAM_PRIORITY_RE = /(?:考過|必考|上課重點|老師強調|老師親點|老師再三|星星頁|★|魔法|11[4-8]-\d+)/;
+
+  function isLowPriorityText(rawStr) {
+    const s = stripMarkup(rawStr || "");
+    return LOW_PRIORITY_RE.test(s) && !MUST_KEEP_RE.test(s);
+  }
+
+  function isExamPriorityItem(it) {
+    if (!it || typeof it !== "object") return false;
+    const head = stripMarkup(it.head || "");
+    const body = stripMarkup(it.body || "");
+    const combined = `${head} ${body}`;
+    if (isLowPriorityText(head)) return false;
+    if (it.exam) return true;
+    return EXAM_PRIORITY_RE.test(head) || /(?:連年必考|11[4-8]-\d+[^。；\n]{0,20}考|老師(?:強調|親點|再三|口頭))/.test(body);
+  }
+
+  // Parses ==exam key==, !!warning or skip!!, @@emphasis@@, ++emphasis++, **bold**, *italic*, _italic_, `code`, and (skip notes)
   function formatInlineTokens(rawStr, lid, seen, depth) {
     if (rawStr === null || rawStr === undefined) return "";
     const str = String(rawStr);
     const d = depth || 0;
     if (d > 4) return annotatePlainSegment(str, lid, seen);
 
-    const tokenRe = /(==[^=]+==|!![^!]+!!|@@[^@]+@@|\+\+[^+]+\+\+|`[^`\n]+`|\*\*(?:[^*]|\*(?!\*))+?\*\*|(?<![A-Za-z0-9\*])\*(?!\s|\*)((?:[^*\n]|\*\*(?:[^*]|\*(?!\*))+?\*\*)+?)(?<!\s)\*(?![A-Za-z0-9\*])|(?<![A-Za-z0-9_])_(?!\s|_)([^_\n]+?)(?<!\s)_(?![A-Za-z0-9_]))/g;
+    const tokenRe = /(==(?:[^=\n]|=(?!=))+?==|!!(?:[^!\n]|!(?!!))+?!!|@@(?:[^@\n]|@(?!@))+?@@|\+\+(?:[^+\n]|\+(?!\+))+?\+\+|`[^`\n]+`|\*\*(?:[^*]|\*(?!\*))+?\*\*|(?<![A-Za-z0-9\*])\*(?!\s|\*)((?:[^*\n]|\*\*(?:[^*]|\*(?!\*))+?\*\*)+?)(?<!\s)\*(?![A-Za-z0-9\*])|(?<![A-Za-z0-9_])_(?!\s|_)([^_\n]+?)(?<!\s)_(?![A-Za-z0-9_])|（[^（）\n]{1,45}?(?:不考|不太考|未教|未講|沒講|僅供參考|僅供參|供參|了解即可|了解大意|快速帶過|可略過)[^（）\n]{0,20}?）)/g;
     let html = "";
     let last = 0;
     let m;
@@ -102,7 +121,9 @@
       if (token.startsWith("==")) {
         html += `<strong class="exam-key">${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1)}</strong>`;
       } else if (token.startsWith("!!")) {
-        html += `<span class="ink-red">${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1)}</span>`;
+        const innerRaw = token.slice(2, -2);
+        const cls = isLowPriorityText(innerRaw) ? "ink-skip" : "ink-red";
+        html += `<span class="${cls}">${formatInlineTokens(innerRaw, lid, seen, d + 1)}</span>`;
       } else if (token.startsWith("@@")) {
         html += `<span class="ink-navy">${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1)}</span>`;
       } else if (token.startsWith("++")) {
@@ -113,6 +134,12 @@
         html += `<strong>${formatInlineTokens(token.slice(2, -2), lid, seen, d + 1)}</strong>`;
       } else if (token.startsWith("*") || token.startsWith("_")) {
         html += `<em>${formatInlineTokens(token.slice(1, -1), lid, seen, d + 1)}</em>`;
+      } else if (token.startsWith("（")) {
+        if (MUST_KEEP_RE.test(token)) {
+          html += `（${formatInlineTokens(token.slice(1, -1), lid, seen, d + 1)}）`;
+        } else {
+          html += `<span class="ink-skip-note">（${formatInlineTokens(token.slice(1, -1), lid, seen, d + 1)}）</span>`;
+        }
       }
       last = m.index + token.length;
     }
@@ -120,6 +147,143 @@
       html += annotatePlainSegment(str.slice(last), lid, seen);
     }
     return html;
+  }
+
+  function hasBalancedContext(prefixStr, checkParens) {
+    const btCount = (prefixStr.match(/`/g) || []).length;
+    if (btCount % 2 === 1) return false;
+    let corners = 0;
+    let parens = 0;
+    for (let i = 0; i < prefixStr.length; i++) {
+      const ch = prefixStr[i];
+      if (ch === "「") corners++;
+      else if (ch === "」") corners = Math.max(0, corners - 1);
+      else if (checkParens && (ch === "(" || ch === "（")) parens++;
+      else if (checkParens && (ch === ")" || ch === "）")) parens = Math.max(0, parens - 1);
+    }
+    return corners === 0 && (!checkParens || parens === 0);
+  }
+
+  function balanceSegmentDelimiters(parts) {
+    const delims = ["==", "!!", "@@", "++", "**"];
+    const active = new Set();
+    return parts.map((raw) => {
+      const prefix = active.size ? Array.from(active).join("") : "";
+      for (const d of delims) {
+        let count = 0;
+        let idx = 0;
+        while ((idx = raw.indexOf(d, idx)) !== -1) {
+          count++;
+          idx += d.length;
+        }
+        if (count % 2 === 1) {
+          if (active.has(d)) active.delete(d);
+          else active.add(d);
+        }
+      }
+      const suffix = active.size ? Array.from(active).reverse().join("") : "";
+      const lm = raw.match(/^([ \t\u3000]*(?:[•●▪▫]|[-–—*]|\d{1,2}[.)])\s+)(.*)$/);
+      if (lm) {
+        const body = lm[2];
+        return prefix && !body.trim() ? raw : `${lm[1]}${prefix}${body}${suffix}`;
+      }
+      return `${prefix}${raw}${suffix}`;
+    });
+  }
+
+  // Expands inline sequential enumerations ((1)...(2)..., ①...②..., 1)...2)..., 1....2....) into multi-line ordered lists
+  function expandInlineEnumerations(line) {
+    if (!line || line.length < 20) return line;
+    const trimL = line.trimStart();
+    if (/^(?:\d{1,2}[.)]\s|[•●▪▫]|[-–—*]\s)/.test(trimL)) {
+      // Even if bulleted line has >= 2 inline enumerations later, allow expansion below; only skip lines starting directly with 1. unless containing 2.
+    }
+
+    const families = [
+      { type: "circ", checkP: false, mk: (n) => new RegExp(String.fromCharCode(0x245f + n) + "\\s*", "g") },
+      { type: "paren", checkP: false, mk: (n) => new RegExp("[\\(（]" + n + "[\\)）]\\s*", "g") },
+      { type: "rp", checkP: true, mk: (n) => new RegExp("(?<![A-Za-z0-9.=≥≤<>±+\\-*/~(（])" + n + "\\)\\s*", "g") },
+      { type: "dot", checkP: true, mk: (n) => new RegExp("(?<![A-Za-z0-9.])" + n + "\\.\\s+", "g") }
+    ];
+
+    for (const fam of families) {
+      const re1 = fam.mk(1);
+      re1.lastIndex = 0;
+      let m1 = null;
+      let cand1;
+      while ((cand1 = re1.exec(line)) !== null) {
+        if (hasBalancedContext(line.slice(0, cand1.index), fam.checkP)) {
+          m1 = cand1;
+          break;
+        }
+      }
+      if (!m1) continue;
+
+      const positions = [{ start: m1.index, end: m1.index + m1[0].length }];
+      let n = 2;
+      let cursor = m1.index + m1[0].length;
+      while (n <= 9) {
+        const reN = fam.mk(n);
+        reN.lastIndex = cursor;
+        let found = null;
+        let cand;
+        while ((cand = reN.exec(line)) !== null) {
+          const between = line.slice(cursor, cand.index);
+          if (fam.type === "dot" && n === 2 && !/[；;，,、。\s]/.test(between.slice(-3))) {
+            continue;
+          }
+          if (between.replace(/\s+/g, "").length < 3) continue;
+          if (!hasBalancedContext(line.slice(0, cand.index), fam.checkP)) continue;
+          found = cand;
+          break;
+        }
+        if (!found) break;
+        positions.push({ start: found.index, end: found.index + found[0].length });
+        cursor = found.index + found[0].length;
+        n++;
+      }
+
+      if (positions.length < 2) continue;
+
+      const introRaw = line.slice(0, positions[0].start);
+      const rawItems = positions.map((pos, idx) => {
+        const nextStart = idx + 1 < positions.length ? positions[idx + 1].start : line.length;
+        let chunk = line.slice(pos.end, nextStart);
+        if (idx + 1 < positions.length) {
+          chunk = chunk
+            .replace(/(?:[，,；;、]\s*(?:以及|外加|及|與|或)\s*|[；;、，,→\s]+)$/, "")
+            .trim();
+        }
+        return chunk.trim();
+      });
+
+      if (rawItems.some(it => !it)) continue;
+
+      let introForBalance = introRaw;
+      const trMatch = introRaw.match(/((?:==|!!|@@|\+\+|\*\*)+)\s*$/);
+      if (trMatch && rawItems.length) {
+        introForBalance = introRaw.slice(0, trMatch.index);
+        rawItems[0] = trMatch[1] + rawItems[0];
+      }
+
+      let parts = [introForBalance, ...rawItems];
+      parts = balanceSegmentDelimiters(parts).map(s => s.replace(/(====|!!!!|@@@@|\+\+\+\+|\*\*\*\*)/g, ""));
+      let introClean = parts[0].trim();
+      const itemParts = parts.slice(1);
+
+      // If intro only held wrapper delimiters, drop empty intro
+      if (!stripMarkup(introClean).trim()) {
+        introClean = "";
+      }
+
+      const outLines = [];
+      if (introClean) outLines.push(introClean);
+      itemParts.forEach((it, idx) => {
+        outLines.push(`${idx + 1}. ${it}`);
+      });
+      return outLines.join("\n");
+    }
+    return line;
   }
 
   function renderTextBlockSegment(segStr, lid, seen) {
@@ -199,18 +363,32 @@
     }).join("");
   }
 
-  function formatRichText(rawStr, lid, seenSet) {
+  function renderBalancedSegment(rawSeg, lid, seen, inlineOnly) {
+    if (!rawSeg) return "";
+    if (inlineOnly && !rawSeg.includes("\n")) {
+      return formatInlineTokens(rawSeg, lid, seen, 0);
+    }
+    const expandedLines = [];
+    for (const ln of rawSeg.split("\n")) {
+      const ex = inlineOnly ? ln : expandInlineEnumerations(ln);
+      for (const sub of ex.split("\n")) expandedLines.push(sub);
+    }
+    const balancedStr = balanceSegmentDelimiters(expandedLines).join("\n");
+    return balancedStr.includes("\n")
+      ? renderTextBlockSegment(balancedStr, lid, seen)
+      : formatInlineTokens(balancedStr, lid, seen, 0);
+  }
+
+  function formatRichText(rawStr, lid, seenSet, opts) {
     if (rawStr === null || rawStr === undefined) return "";
     const seen = seenSet || new Set();
+    const inlineOnly = Boolean(opts && opts.inlineOnly);
     const normalized = Array.isArray(rawStr)
       ? rawStr.filter(x => x !== null && x !== undefined && String(x).trim() !== "").join("\n")
       : String(rawStr);
     const str = normalized.replace(/\r\n/g, "\n");
-    if (!str.includes("\n") && !str.includes("```")) {
-      return formatInlineTokens(str, lid, seen, 0);
-    }
     if (!str.includes("```")) {
-      return renderTextBlockSegment(str, lid, seen);
+      return renderBalancedSegment(str, lid, seen, inlineOnly);
     }
     const fenceRe = /```[A-Za-z0-9_+-]*\n([\s\S]*?)```/g;
     let out = "";
@@ -218,7 +396,7 @@
     let m;
     while ((m = fenceRe.exec(str)) !== null) {
       if (m.index > last) {
-        const seg = renderTextBlockSegment(str.slice(last, m.index), lid, seen);
+        const seg = renderBalancedSegment(str.slice(last, m.index), lid, seen, inlineOnly);
         out += (seg && !seg.startsWith("<div") && !seg.startsWith("<ul") && !seg.startsWith("<ol"))
           ? `<div class="md-para">${seg}</div>`
           : seg;
@@ -227,7 +405,7 @@
       last = m.index + m[0].length;
     }
     if (last < str.length) {
-      const tail = renderTextBlockSegment(str.slice(last), lid, seen);
+      const tail = renderBalancedSegment(str.slice(last), lid, seen, inlineOnly);
       out += (tail && !tail.startsWith("<div") && !tail.startsWith("<ul") && !tail.startsWith("<ol"))
         ? `<div class="md-para">${tail}</div>`
         : tail;
@@ -403,15 +581,41 @@
   };
 
   // Helper renderers for Editorial Note Blocks
-  function renderBullets(items, lid) {
+  function renderBullets(items, lid, opts) {
     if (!items || !items.length) return "";
     const seen = new Set();
-    return `<ul class="ed-list">` + items.map(it => {
-      if (typeof it === "string") return `<li>${formatRichText(it, lid, seen)}</li>`;
-      const cls = it.exam ? ' style="font-weight:700;"' : "";
-      const head = it.head ? `<strong>${formatRichText(it.head, lid, seen)}${it.body ? "：" : ""}</strong>` : "";
-      return `<li${cls}>${head}${formatRichText(it.body || "", lid, seen)}</li>`;
-    }).join("") + `</ul>`;
+    const hasStruct = items.some(it => it && typeof it === "object");
+    if (!hasStruct) {
+      return `<ul class="ed-list">` + items.map(it => {
+        const low = isLowPriorityText(it);
+        return `<li${low ? ' class="is-low-priority-li"' : ""}>${formatRichText(it, lid, seen)}</li>`;
+      }).join("") + `</ul>`;
+    }
+    const gridCls = (opts && opts.grid2) ? " cols-2" : "";
+    return `<div class="point-cards${gridCls}">` + items.map(it => {
+      if (typeof it === "string") {
+        const low = isLowPriorityText(it);
+        return `<div class="point-card${low ? " is-low-priority" : ""}"><div class="point-card-body">${formatRichText(it, lid, seen)}</div></div>`;
+      }
+      const headRaw = it.head || "";
+      const isLow = isLowPriorityText(headRaw) || isLowPriorityText((it.body || "").slice(0, 60));
+      const isExam = !isLow && isExamPriorityItem(it);
+      const cardCls = isLow ? "point-card is-low-priority" : (isExam ? "point-card is-exam-card" : "point-card");
+      const badge = isLow
+        ? `<span class="card-badge is-skip">僅供參考／不考</span>`
+        : (isExam ? `<span class="card-badge is-exam">★ 考點</span>` : "");
+      const headHtml = headRaw
+        ? `<div class="point-card-head"><span>${formatRichText(headRaw, lid, seen, { inlineOnly: true })}</span>${badge}</div>`
+        : (badge ? `<div style="margin-bottom:4px;">${badge}</div>` : "");
+      const examNoteHtml = (typeof it.exam === "string" && it.exam.trim())
+        ? `<div class="point-exam-note"><strong>★ 考點解析：</strong>${formatRichText(it.exam, lid, seen)}</div>`
+        : "";
+      return `<div class="${cardCls}">
+        ${headHtml}
+        ${it.body ? `<div class="point-card-body">${formatRichText(it.body, lid, seen)}</div>` : ""}
+        ${examNoteHtml}
+      </div>`;
+    }).join("") + `</div>`;
   }
 
   function renderCallout(c, lid) {
@@ -420,8 +624,11 @@
     if (!c.title && !hasBody) return "";
     const kind = c.kind || "basic";
     const seen = new Set();
-    return `<div class="ed-callout ${esc(kind)}">
-      ${c.title ? `<h4>${formatRichText(c.title, lid, seen)}</h4>` : ""}
+    const bodyPreview = Array.isArray(c.body) ? c.body.slice(0, 2).join(" ") : String(c.body || "");
+    const isLow = isLowPriorityText(c.title || "") || (/^(?:!!)?(?:課堂明確強調|鄭老師明示|老師明示|老師表示|共筆註記不考)/.test(stripMarkup(bodyPreview)) && isLowPriorityText(bodyPreview));
+    const lowBadge = isLow ? `<span class="card-badge is-skip">僅供參考／老師提及不考</span>` : "";
+    return `<div class="ed-callout ${esc(kind)}${isLow ? " is-low-priority" : ""}">
+      ${c.title ? `<h4><span>${formatRichText(c.title, lid, seen, { inlineOnly: true })}</span>${lowBadge}</h4>` : ""}
       <div>${formatRichText(c.body || "", lid, seen)}</div>
     </div>`;
   }
@@ -484,6 +691,44 @@
     return chunks;
   }
 
+  function balancedPartition(items, maxCharsPerPage, maxItemsPerPage) {
+    if (!Array.isArray(items) || items.length < 2) return items && items.length ? [items] : [];
+    const lens = items.map(it => textLen(it));
+    const tot = lens.reduce((a, b) => a + b, 0);
+    const k = Math.min(
+      items.length,
+      Math.max(Math.ceil(tot / maxCharsPerPage), Math.ceil(items.length / maxItemsPerPage))
+    );
+    if (k <= 1) return [items];
+    const chunks = [];
+    let idx = 0;
+    let remTotal = tot;
+    for (let g = 0; g < k; g++) {
+      const remGroups = k - g;
+      if (remGroups === 1) {
+        chunks.push(items.slice(idx));
+        break;
+      }
+      const target = remTotal / remGroups;
+      const maxEnd = Math.min(items.length - (remGroups - 1), idx + maxItemsPerPage);
+      let end = idx + 1;
+      let acc = lens[idx];
+      while (end < maxEnd) {
+        const nextAcc = acc + lens[end];
+        if (nextAcc <= target || Math.abs(nextAcc - target) <= Math.abs(acc - target)) {
+          acc = nextAcc;
+          end++;
+        } else {
+          break;
+        }
+      }
+      chunks.push(items.slice(idx, end));
+      remTotal -= acc;
+      idx = end;
+    }
+    return chunks;
+  }
+
   function pushFigureGalleryPages(pages, figs, baseTitle, baseSubtitle, sourceRef) {
     if (!figs || !figs.length) return;
     const total = Math.ceil(figs.length / 2);
@@ -500,7 +745,7 @@
     }
   }
 
-  // Expands editorial_lead into Neuro-style 2 intro pages; only splits sections when many figures each need explanation
+  // Expands editorial_lead into Neuro-style 2 intro pages, keeps final clinical_takeaways standalone, and balances dense text/figures across pages
   function paginateSections(rawSections, meta, quizzes) {
     const pages = [];
     const list = Array.isArray(rawSections) ? rawSections : [];
@@ -546,6 +791,11 @@
         continue;
       }
 
+      if (layout === "clinical_takeaways") {
+        pages.push({ ...sec });
+        continue;
+      }
+
       if (layout === "narrative_figure" || layout === "figure_study") {
         const figs = extractFigs(sec);
         const bullets = Array.isArray(sec.bullets) ? sec.bullets : [];
@@ -553,54 +803,169 @@
         const hasText = Boolean((sec.prose && String(sec.prose).trim()) || bullets.length || hasCallout);
         const bodyChars = textLen(sec.prose) + textLen(bullets) + textLen(sec.callout);
         const capChars = figs.reduce((acc, f) => acc + textLen(f.caption), 0);
+        const textSubtitle = sec.subtitle || (layout === "figure_study" && sec.panel_title ? sec.panel_title : "");
 
-        // Keep 0-fig or 1-fig sections as a single full page
-        if (figs.length <= 1) {
-          pages.push({ ...sec });
-          continue;
-        }
-
-        // 2 figures: keep together on 1 full page (text top + 2-col figures below) unless both text and captions are heavy
-        if (figs.length === 2) {
-          if (bodyChars >= 480 && (bodyChars + capChars > 860)) {
-            if (hasText) {
-              pages.push({
+        const emitTextPages = () => {
+          if (!hasText) return [];
+          const out = [];
+          if (bullets.length >= 4 && bodyChars > 920) {
+            const chunks = balancedPartition(bullets, 760, 5);
+            chunks.forEach((ch, ci) => {
+              out.push({
                 layout: "narrative_figure",
-                title: sec.title || meta.title,
-                subtitle: sec.subtitle || (layout === "figure_study" && sec.panel_title ? sec.panel_title : ""),
+                title: (sec.title || meta.title) + (chunks.length > 1 ? ` (${ci + 1}/${chunks.length})` : ""),
+                subtitle: textSubtitle,
                 source_ref: sec.source_ref || "",
-                prose: sec.prose || "",
-                bullets,
-                callout: sec.callout || null
+                prose: ci === 0 ? (sec.prose || "") : "",
+                bullets: ch,
+                use_grid2: ch.length >= 4 && textLen(ch) >= 340 && ci > 0,
+                callout: ci === chunks.length - 1 ? sec.callout : null
               });
-            }
-            pushFigureGalleryPages(pages, figs, sec.title || meta.title, sec.subtitle || sec.panel_title || "", sec.source_ref);
+            });
           } else {
-            pages.push({ ...sec, fig_pos: "bottom", fig_grid: true, figures: figs });
+            out.push({
+              layout: "narrative_figure",
+              title: sec.title || meta.title,
+              subtitle: textSubtitle,
+              source_ref: sec.source_ref || "",
+              prose: sec.prose || "",
+              bullets,
+              use_grid2: bullets.length >= 4 && bullets.length <= 6 && !sec.prose,
+              callout: sec.callout || null
+            });
+          }
+          return out;
+        };
+
+        if (figs.length === 0) {
+          if (bullets.length >= 4 && bodyChars > 960) {
+            pages.push(...emitTextPages());
+          } else {
+            pages.push({ ...sec, use_grid2: bullets.length >= 4 && bullets.length <= 6 && !sec.prose });
           }
           continue;
         }
 
-        // >= 3 figures: preserve complete text on page 1, pairing figures when balanced so no sparse pages occur
+        if (figs.length === 1) {
+          if (bodyChars <= 860 && bullets.length <= 5) {
+            pages.push({ ...sec });
+          } else {
+            pages.push(...emitTextPages());
+            pushFigureGalleryPages(pages, figs, sec.title || meta.title, textSubtitle, sec.source_ref);
+          }
+          continue;
+        }
+
+        if (figs.length === 2) {
+          if (bodyChars < 500 && (bodyChars + capChars <= 900)) {
+            pages.push({ ...sec, fig_pos: "bottom", fig_grid: true, figures: figs });
+          } else {
+            pages.push(...emitTextPages());
+            pushFigureGalleryPages(pages, figs, sec.title || meta.title, textSubtitle, sec.source_ref);
+          }
+          continue;
+        }
+
+        // >= 3 figures
         if (!hasText) {
-          pushFigureGalleryPages(pages, figs, sec.title || meta.title, sec.subtitle || sec.panel_title || "", sec.source_ref);
+          pushFigureGalleryPages(pages, figs, sec.title || meta.title, textSubtitle, sec.source_ref);
         } else if (bodyChars < 360) {
           pages.push({ ...sec, fig_pos: "bottom", fig_grid: true, figures: figs.slice(0, 2) });
-          pushFigureGalleryPages(pages, figs.slice(2), sec.title || meta.title, sec.subtitle || sec.panel_title || "", sec.source_ref);
+          pushFigureGalleryPages(pages, figs.slice(2), sec.title || meta.title, textSubtitle, sec.source_ref);
         } else if (bodyChars <= 680 && figs.length % 2 === 1) {
           pages.push({ ...sec, figures: [figs[0]], image: "", caption: "" });
-          pushFigureGalleryPages(pages, figs.slice(1), sec.title || meta.title, sec.subtitle || sec.panel_title || "", sec.source_ref);
+          pushFigureGalleryPages(pages, figs.slice(1), sec.title || meta.title, textSubtitle, sec.source_ref);
         } else {
-          pages.push({
-            layout: "narrative_figure",
-            title: sec.title || meta.title,
-            subtitle: sec.subtitle || (layout === "figure_study" && sec.panel_title ? sec.panel_title : ""),
-            source_ref: sec.source_ref || "",
-            prose: sec.prose || "",
-            bullets,
-            callout: sec.callout || null
+          pages.push(...emitTextPages());
+          pushFigureGalleryPages(pages, figs, sec.title || meta.title, textSubtitle, sec.source_ref);
+        }
+        continue;
+      }
+
+      if (layout === "comparison_table") {
+        const rows = Array.isArray(sec.rows) ? sec.rows : [];
+        const rowChars = textLen(rows);
+        if (rows.length <= 6 && rowChars <= 1050) {
+          pages.push({ ...sec });
+        } else {
+          const chunks = balancedPartition(rows, 880, 6);
+          chunks.forEach((ch, ci) => {
+            pages.push({
+              layout: "comparison_table",
+              title: (sec.title || meta.title) + (chunks.length > 1 ? ` (${ci + 1}/${chunks.length})` : ""),
+              subtitle: sec.subtitle || "",
+              source_ref: sec.source_ref || "",
+              headers: sec.headers || [],
+              rows: ch,
+              footer: ci === chunks.length - 1 ? sec.footer : null
+            });
           });
-          pushFigureGalleryPages(pages, figs, sec.title || meta.title, sec.subtitle || sec.panel_title || "", sec.source_ref);
+        }
+        continue;
+      }
+
+      if (layout === "pathway_steps") {
+        const steps = Array.isArray(sec.steps) ? sec.steps : [];
+        const totChars = textLen(sec.prose) + textLen(steps) + textLen(sec.footer);
+        if (steps.length <= 4 && totChars <= 1050) {
+          pages.push({ ...sec });
+        } else {
+          const chunks = balancedPartition(steps, 820, 4);
+          chunks.forEach((ch, ci) => {
+            pages.push({
+              layout: "pathway_steps",
+              title: (sec.title || meta.title) + (chunks.length > 1 ? ` (${ci + 1}/${chunks.length})` : ""),
+              subtitle: sec.subtitle || "",
+              source_ref: sec.source_ref || "",
+              prose: ci === 0 ? (sec.prose || "") : "",
+              steps: ch,
+              footer: ci === chunks.length - 1 ? sec.footer : null
+            });
+          });
+        }
+        continue;
+      }
+
+      if (layout === "criteria_checklist") {
+        const bullets = Array.isArray(sec.bullets) ? sec.bullets : [];
+        const totChars = textLen(sec.criteria_meta) + textLen(bullets) + textLen(sec.trap);
+        if (bullets.length <= 5 && totChars <= 980) {
+          pages.push({ ...sec });
+        } else {
+          const chunks = balancedPartition(bullets, 780, 5);
+          chunks.forEach((ch, ci) => {
+            pages.push({
+              layout: "criteria_checklist",
+              title: (sec.title || meta.title) + (chunks.length > 1 ? ` (${ci + 1}/${chunks.length})` : ""),
+              subtitle: sec.subtitle || "",
+              source_ref: sec.source_ref || "",
+              criteria_meta: ci === 0 ? (sec.criteria_meta || "") : (sec.criteria_meta ? `${sec.criteria_meta}（續）` : ""),
+              bullets: ch,
+              trap: ci === chunks.length - 1 ? sec.trap : null
+            });
+          });
+        }
+        continue;
+      }
+
+      if (layout === "contrast_columns") {
+        const cols = Array.isArray(sec.columns) ? sec.columns : [];
+        const totChars = textLen(cols) + textLen(sec.footer);
+        if (cols.length <= 1 || totChars <= 1250) {
+          pages.push({ ...sec });
+        } else {
+          cols.forEach((c, ci) => {
+            pages.push({
+              layout: "narrative_figure",
+              title: `${sec.title || meta.title}｜${c.title || `面向 ${ci + 1}`}`,
+              subtitle: sec.subtitle || "",
+              source_ref: sec.source_ref || "",
+              prose: c.prose || "",
+              bullets: c.bullets || [],
+              use_grid2: (c.bullets || []).length >= 4 && !c.prose,
+              callout: ci === cols.length - 1 ? sec.footer : null
+            });
+          });
         }
         continue;
       }
@@ -616,7 +981,6 @@
         continue;
       }
 
-      // Never split pure-text or non-figure sections (comparison_table, pathway_steps, criteria_checklist, contrast_columns, clinical_takeaways)
       pages.push({ ...sec });
     }
     return pages;
@@ -722,8 +1086,10 @@
 
     if (layout === "narrative_figure") {
       const figHtml = renderFiguresStack(sec, lid);
-      const proseHtml = (sec.prose ? `<p style="margin:0 0 12px;">${formatRichText(sec.prose, lid)}</p>` : "") +
-        renderBullets(sec.bullets, lid) +
+      const hasBullets = Array.isArray(sec.bullets) && sec.bullets.length > 0;
+      const proseCls = hasBullets ? "prose-lead" : "";
+      const proseHtml = (sec.prose ? `<div class="${proseCls}" style="${hasBullets ? "" : "margin:0 0 12px;"}">${formatRichText(sec.prose, lid)}</div>` : "") +
+        renderBullets(sec.bullets, lid, { grid2: !figHtml && Boolean(sec.use_grid2) }) +
         renderCallout(sec.callout, lid);
       if (!figHtml) return proseHtml;
       if (sec.fig_pos === "bottom") {
@@ -738,8 +1104,8 @@
     if (layout === "figure_study") {
       const figHtml = renderFiguresStack(sec, lid);
       const notesHtml = `<div class="dossier-box" style="border-left-color:var(--cat${cat});">
-        <h4>${formatRichText(sec.panel_title || "圖表判讀要點", lid)}</h4>
-        ${sec.prose ? `<p style="margin:0 0 10px;">${formatRichText(sec.prose, lid)}</p>` : ""}
+        <h4>${formatRichText(sec.panel_title || "圖表判讀要點", lid, null, { inlineOnly: true })}</h4>
+        ${sec.prose ? `<div class="prose-lead">${formatRichText(sec.prose, lid)}</div>` : ""}
         ${renderBullets(sec.bullets, lid)}
         ${renderCallout(sec.callout, lid)}
       </div>`;
@@ -751,10 +1117,13 @@
     }
 
     if (layout === "comparison_table") {
-      const ths = (sec.headers || []).map(h => `<th>${formatRichText(h, lid)}</th>`).join("");
-      const trs = (sec.rows || []).map(r =>
-        `<tr>` + r.map(cell => `<td>${formatRichText(cell, lid)}</td>`).join("") + `</tr>`
-      ).join("");
+      const ths = (sec.headers || []).map(h => `<th>${formatRichText(h, lid, null, { inlineOnly: true })}</th>`).join("");
+      const trs = (sec.rows || []).map(r => {
+        const firstLow = isLowPriorityText(r[0] || "");
+        const cellExplicitLow = r.some(c => /(?:老師表示不考|共筆註記不考|老師明示不考|列入不考|僅供參考)/.test(stripMarkup(c || "")));
+        const rowLow = firstLow || (cellExplicitLow && !r.some(c => MUST_KEEP_RE.test(stripMarkup(c || ""))));
+        return `<tr${rowLow ? ' class="is-low-priority-row"' : ""}>` + r.map(cell => `<td>${formatRichText(cell, lid)}</td>`).join("") + `</tr>`;
+      }).join("");
       return `<div class="book-table-wrap"><table class="book-table"><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table></div>` +
         renderCallout(sec.footer, lid);
     }
@@ -1189,8 +1558,8 @@
         <section class="note-sheet cat-${cat}-sheet" id="sec-${i + 1}" data-jump-label="第 ${i + 1} 頁：${esc(stripMarkup(s.title || ""))}">
           <div class="note-sheet-head">
             <div>
-              <h2 class="note-sheet-title">${String(i + 1).padStart(2, "0")}. ${formatRichText(s.title || meta.title, lid)}</h2>
-              ${s.subtitle ? `<div class="note-subtitle">${formatRichText(s.subtitle, lid)}</div>` : ""}
+              <h2 class="note-sheet-title">${String(i + 1).padStart(2, "0")}. ${formatRichText(s.title || meta.title, lid, null, { inlineOnly: true })}</h2>
+              ${s.subtitle ? `<div class="note-subtitle">${formatRichText(s.subtitle, lid, null, { inlineOnly: true })}</div>` : ""}
             </div>
             <span class="page-folio">第 ${i + 1} / ${sections.length} 頁${s.source_ref ? ` ｜ ${esc(s.source_ref)}` : ""}</span>
           </div>
