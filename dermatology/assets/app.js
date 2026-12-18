@@ -1561,7 +1561,8 @@
 
     if (state.mode === "notes") {
       const sheetsHtml = sections.map((s, i) => {
-        const isLowSheet = Boolean(s.low_priority) || isLowPriorityText(s.title || "");
+        const isIntroOrTakeaway = s.layout === "intro_cover" || s.layout === "intro_strategy" || s.layout === "clinical_takeaways";
+        const isLowSheet = !isIntroOrTakeaway && (Boolean(s.low_priority) || isLowPriorityText(s.title || ""));
         const skipBadge = isLowSheet ? `<span class="card-badge is-skip" style="margin-left:8px;vertical-align:middle;">僅供參考／今年略過或舊師範圍</span>` : "";
         return `
         <section class="note-sheet cat-${cat}-sheet${isLowSheet ? " is-low-priority-sheet" : ""}" id="sec-${i + 1}" data-jump-label="第 ${i + 1} 頁：${esc(stripMarkup(s.title || ""))}">
