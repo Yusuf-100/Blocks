@@ -83,10 +83,10 @@
     return out;
   }
 
-  const LOW_PRIORITY_RE = /(?:不考|不太考|沒講|未教|未講|略過|快速帶過|僅供參考|僅供參|供參[）)]|舊老師|舊課綱|了解大意|了解即可|非重點|列入不考|已劃掉不考|不會考)/;
+  const LOW_PRIORITY_RE = /(?:不考|不太考|沒講|未教|未講|未提|略過|跳過|快速帶過|飛快帶過|超速帶過|僅供參考|僅供參|供參[）)]|參考就好|看看就好|舊老師|舊師|前一位老師|舊課綱|115\s*以前|116\s*以前|了解大意|了解即可|非重點|列入不考|已劃掉不考|不會考)/;
   const MUST_KEEP_RE = /(?:必考|務必讀熟|連年照考|直接考出|必會)/;
   const EXAM_PRIORITY_RE = /(?:考過|必考|上課重點|老師強調|老師親點|老師再三|星星頁|★|魔法|11[4-8]-\d+)/;
-  const HOT_EXAM_RE = /(?:11[3-8]|必考|考點|考過|正解|首選|禁忌|唯一|最常見|黃金|標準|星星|魔法|必背|秒殺|紅線|致命|絕不可|切記)/;
+  const HOT_EXAM_RE = /(?:11[3-8]|必考|考點|考過|正解|首選|禁忌|唯一|最常見|黃金|標準|星星|魔法|必背|秒殺|紅線|致命|絕不可|切記|橘字|橘色|黃底|黃字|紅字|花花綠綠|老師強調|親點|重點中的重點|2026\s*新增|今年新增)/;
 
   function isLowPriorityText(rawStr) {
     const s = stripMarkup(rawStr || "");
@@ -109,7 +109,7 @@
     const d = depth || 0;
     if (d > 4) return annotatePlainSegment(str, lid, seen);
 
-    const tokenRe = /(==(?:[^=\n]|=(?!=))+?==|!!(?:[^!\n]|!(?!!))+?!!|@@(?:[^@\n]|@(?!@))+?@@|\+\+(?:[^+\n]|\+(?!\+))+?\+\+|`[^`\n]+`|\*\*(?:[^*]|\*(?!\*))+?\*\*|(?<![A-Za-z0-9\*])\*(?!\s|\*)((?:[^*\n]|\*\*(?:[^*]|\*(?!\*))+?\*\*)+?)(?<!\s)\*(?![A-Za-z0-9\*])|(?<![A-Za-z0-9_])_(?!\s|_)([^_\n]+?)(?<!\s)_(?![A-Za-z0-9_])|（[^（）\n]{1,45}?(?:不考|不太考|未教|未講|沒講|僅供參考|僅供參|供參|了解即可|了解大意|快速帶過|可略過)[^（）\n]{0,20}?）)/g;
+    const tokenRe = /(==(?:[^=\n]|=(?!=))+?==|!!(?:[^!\n]|!(?!!))+?!!|@@(?:[^@\n]|@(?!@))+?@@|\+\+(?:[^+\n]|\+(?!\+))+?\+\+|`[^`\n]+`|\*\*(?:[^*]|\*(?!\*))+?\*\*|(?<![A-Za-z0-9\*])\*(?!\s|\*)((?:[^*\n]|\*\*(?:[^*]|\*(?!\*))+?\*\*)+?)(?<!\s)\*(?![A-Za-z0-9\*])|(?<![A-Za-z0-9_])_(?!\s|_)([^_\n]+?)(?<!\s)_(?![A-Za-z0-9_])|（[^（）\n]{1,50}?(?:不考|不太考|未教|未講|未提|沒講|僅供參考|僅供參|供參|參考就好|看看就好|了解即可|了解大意|快速帶過|飛快帶過|超速帶過|可略過|跳過)[^（）\n]{0,25}?）)/g;
     let html = "";
     let last = 0;
     let m;
@@ -731,7 +731,7 @@
     return chunks;
   }
 
-  function pushFigureGalleryPages(pages, figs, baseTitle, baseSubtitle, sourceRef) {
+  function pushFigureGalleryPages(pages, figs, baseTitle, baseSubtitle, sourceRef, isLow) {
     if (!figs || !figs.length) return;
     const total = Math.ceil(figs.length / 2);
     for (let i = 0; i < figs.length; i += 2) {
@@ -742,6 +742,7 @@
         title: `${baseTitle}｜重要圖表與圖說${total > 1 ? ` (${gi + 1}/${total})` : ""}`,
         subtitle: baseSubtitle || "點擊任一圖片可放大檢視高解析原圖與完整圖說",
         source_ref: sourceRef || "",
+        low_priority: Boolean(isLow),
         figures: group
       });
     }
@@ -810,14 +811,15 @@
         const emitTextPages = () => {
           if (!hasText) return [];
           const out = [];
-          if (bullets.length >= 4 && bodyChars > 920) {
-            const chunks = balancedPartition(bullets, 760, 5);
+          if (bullets.length >= 5 && bodyChars > 1120) {
+            const chunks = balancedPartition(bullets, 900, 5);
             chunks.forEach((ch, ci) => {
               out.push({
                 layout: "narrative_figure",
                 title: (sec.title || meta.title) + (chunks.length > 1 ? ` (${ci + 1}/${chunks.length})` : ""),
                 subtitle: textSubtitle,
                 source_ref: sec.source_ref || "",
+                low_priority: Boolean(sec.low_priority),
                 prose: ci === 0 ? (sec.prose || "") : "",
                 bullets: ch,
                 use_grid2: ch.length >= 4 && textLen(ch) >= 340 && ci > 0,
@@ -830,6 +832,7 @@
               title: sec.title || meta.title,
               subtitle: textSubtitle,
               source_ref: sec.source_ref || "",
+              low_priority: Boolean(sec.low_priority),
               prose: sec.prose || "",
               bullets,
               use_grid2: bullets.length >= 4 && bullets.length <= 6 && !sec.prose,
@@ -840,7 +843,7 @@
         };
 
         if (figs.length === 0) {
-          if (bullets.length >= 4 && bodyChars > 960) {
+          if (bullets.length >= 5 && bodyChars > 1140) {
             pages.push(...emitTextPages());
           } else {
             pages.push({ ...sec, use_grid2: bullets.length >= 4 && bullets.length <= 6 && !sec.prose });
@@ -849,37 +852,37 @@
         }
 
         if (figs.length === 1) {
-          if (bodyChars <= 860 && bullets.length <= 5) {
+          if (bodyChars <= 1040 && bullets.length <= 6) {
             pages.push({ ...sec });
           } else {
             pages.push(...emitTextPages());
-            pushFigureGalleryPages(pages, figs, sec.title || meta.title, textSubtitle, sec.source_ref);
+            pushFigureGalleryPages(pages, figs, sec.title || meta.title, textSubtitle, sec.source_ref, sec.low_priority);
           }
           continue;
         }
 
         if (figs.length === 2) {
-          if (bodyChars < 500 && (bodyChars + capChars <= 900)) {
+          if (bodyChars <= 760 && (bodyChars + capChars <= 1120)) {
             pages.push({ ...sec, fig_pos: "bottom", fig_grid: true, figures: figs });
           } else {
             pages.push(...emitTextPages());
-            pushFigureGalleryPages(pages, figs, sec.title || meta.title, textSubtitle, sec.source_ref);
+            pushFigureGalleryPages(pages, figs, sec.title || meta.title, textSubtitle, sec.source_ref, sec.low_priority);
           }
           continue;
         }
 
         // >= 3 figures
         if (!hasText) {
-          pushFigureGalleryPages(pages, figs, sec.title || meta.title, textSubtitle, sec.source_ref);
-        } else if (bodyChars < 360) {
+          pushFigureGalleryPages(pages, figs, sec.title || meta.title, textSubtitle, sec.source_ref, sec.low_priority);
+        } else if (bodyChars < 420) {
           pages.push({ ...sec, fig_pos: "bottom", fig_grid: true, figures: figs.slice(0, 2) });
-          pushFigureGalleryPages(pages, figs.slice(2), sec.title || meta.title, textSubtitle, sec.source_ref);
-        } else if (bodyChars <= 680 && figs.length % 2 === 1) {
+          pushFigureGalleryPages(pages, figs.slice(2), sec.title || meta.title, textSubtitle, sec.source_ref, sec.low_priority);
+        } else if (bodyChars <= 820 && figs.length % 2 === 1) {
           pages.push({ ...sec, figures: [figs[0]], image: "", caption: "" });
-          pushFigureGalleryPages(pages, figs.slice(1), sec.title || meta.title, textSubtitle, sec.source_ref);
+          pushFigureGalleryPages(pages, figs.slice(1), sec.title || meta.title, textSubtitle, sec.source_ref, sec.low_priority);
         } else {
           pages.push(...emitTextPages());
-          pushFigureGalleryPages(pages, figs, sec.title || meta.title, textSubtitle, sec.source_ref);
+          pushFigureGalleryPages(pages, figs, sec.title || meta.title, textSubtitle, sec.source_ref, sec.low_priority);
         }
         continue;
       }
@@ -887,16 +890,17 @@
       if (layout === "comparison_table") {
         const rows = Array.isArray(sec.rows) ? sec.rows : [];
         const rowChars = textLen(rows);
-        if (rows.length <= 6 && rowChars <= 1050) {
+        if (rows.length <= 7 && rowChars <= 1220) {
           pages.push({ ...sec });
         } else {
-          const chunks = balancedPartition(rows, 880, 6);
+          const chunks = balancedPartition(rows, 1020, 7);
           chunks.forEach((ch, ci) => {
             pages.push({
               layout: "comparison_table",
               title: (sec.title || meta.title) + (chunks.length > 1 ? ` (${ci + 1}/${chunks.length})` : ""),
               subtitle: sec.subtitle || "",
               source_ref: sec.source_ref || "",
+              low_priority: Boolean(sec.low_priority),
               headers: sec.headers || [],
               rows: ch,
               footer: ci === chunks.length - 1 ? sec.footer : null
@@ -909,16 +913,17 @@
       if (layout === "pathway_steps") {
         const steps = Array.isArray(sec.steps) ? sec.steps : [];
         const totChars = textLen(sec.prose) + textLen(steps) + textLen(sec.footer);
-        if (steps.length <= 4 && totChars <= 1050) {
+        if (steps.length <= 5 && totChars <= 1200) {
           pages.push({ ...sec });
         } else {
-          const chunks = balancedPartition(steps, 820, 4);
+          const chunks = balancedPartition(steps, 960, 5);
           chunks.forEach((ch, ci) => {
             pages.push({
               layout: "pathway_steps",
               title: (sec.title || meta.title) + (chunks.length > 1 ? ` (${ci + 1}/${chunks.length})` : ""),
               subtitle: sec.subtitle || "",
               source_ref: sec.source_ref || "",
+              low_priority: Boolean(sec.low_priority),
               prose: ci === 0 ? (sec.prose || "") : "",
               steps: ch,
               footer: ci === chunks.length - 1 ? sec.footer : null
@@ -931,16 +936,17 @@
       if (layout === "criteria_checklist") {
         const bullets = Array.isArray(sec.bullets) ? sec.bullets : [];
         const totChars = textLen(sec.criteria_meta) + textLen(bullets) + textLen(sec.trap);
-        if (bullets.length <= 5 && totChars <= 980) {
+        if (bullets.length <= 6 && totChars <= 1140) {
           pages.push({ ...sec });
         } else {
-          const chunks = balancedPartition(bullets, 780, 5);
+          const chunks = balancedPartition(bullets, 920, 6);
           chunks.forEach((ch, ci) => {
             pages.push({
               layout: "criteria_checklist",
               title: (sec.title || meta.title) + (chunks.length > 1 ? ` (${ci + 1}/${chunks.length})` : ""),
               subtitle: sec.subtitle || "",
               source_ref: sec.source_ref || "",
+              low_priority: Boolean(sec.low_priority),
               criteria_meta: ci === 0 ? (sec.criteria_meta || "") : (sec.criteria_meta ? `${sec.criteria_meta}（續）` : ""),
               bullets: ch,
               trap: ci === chunks.length - 1 ? sec.trap : null
@@ -953,7 +959,7 @@
       if (layout === "contrast_columns") {
         const cols = Array.isArray(sec.columns) ? sec.columns : [];
         const totChars = textLen(cols) + textLen(sec.footer);
-        if (cols.length <= 1 || totChars <= 1250) {
+        if (cols.length <= 1 || totChars <= 1450) {
           pages.push({ ...sec });
         } else {
           cols.forEach((c, ci) => {
@@ -962,6 +968,7 @@
               title: `${sec.title || meta.title}｜${c.title || `面向 ${ci + 1}`}`,
               subtitle: sec.subtitle || "",
               source_ref: sec.source_ref || "",
+              low_priority: Boolean(sec.low_priority),
               prose: c.prose || "",
               bullets: c.bullets || [],
               use_grid2: (c.bullets || []).length >= 4 && !c.prose,
@@ -1553,17 +1560,21 @@
     let bodyHtml = "";
 
     if (state.mode === "notes") {
-      const sheetsHtml = sections.map((s, i) => `
-        <section class="note-sheet cat-${cat}-sheet" id="sec-${i + 1}" data-jump-label="第 ${i + 1} 頁：${esc(stripMarkup(s.title || ""))}">
+      const sheetsHtml = sections.map((s, i) => {
+        const isLowSheet = Boolean(s.low_priority) || isLowPriorityText(s.title || "");
+        const skipBadge = isLowSheet ? `<span class="card-badge is-skip" style="margin-left:8px;vertical-align:middle;">僅供參考／今年略過或舊師範圍</span>` : "";
+        return `
+        <section class="note-sheet cat-${cat}-sheet${isLowSheet ? " is-low-priority-sheet" : ""}" id="sec-${i + 1}" data-jump-label="第 ${i + 1} 頁：${esc(stripMarkup(s.title || ""))}">
           <div class="note-sheet-head">
             <div>
-              <h2 class="note-sheet-title">${String(i + 1).padStart(2, "0")}. ${formatRichText(s.title || meta.title, lid, null, { inlineOnly: true })}</h2>
+              <h2 class="note-sheet-title">${String(i + 1).padStart(2, "0")}. ${formatRichText(s.title || meta.title, lid, null, { inlineOnly: true })}${skipBadge}</h2>
               ${s.subtitle ? `<div class="note-subtitle">${formatRichText(s.subtitle, lid, null, { inlineOnly: true })}</div>` : ""}
             </div>
             <span class="page-folio">第 ${i + 1} / ${sections.length} 頁${s.source_ref ? ` ｜ ${esc(s.source_ref)}` : ""}</span>
           </div>
           ${renderSectionBody(s, meta)}
-        </section>`).join("");
+        </section>`;
+      }).join("");
 
       bodyHtml = renderInPageSearchBar("頁面內搜尋本份筆記關鍵字、頁數主題、臨床徵象、藥物或機轉⋯⋯") + `
         <div class="notes-workspace">

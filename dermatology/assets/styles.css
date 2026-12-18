@@ -1016,6 +1016,32 @@ body.topbar-is-hidden .inpage-search-bar {
   color: #64748b;
 }
 
+.note-sheet.is-low-priority-sheet {
+  background: #f8fafc;
+  color: #64748b;
+  border-color: #e2e8f0;
+}
+
+.note-sheet.is-low-priority-sheet .note-sheet-head {
+  border-bottom-color: #cbd5e1;
+}
+
+.note-sheet.is-low-priority-sheet .note-sheet-title,
+.note-sheet.is-low-priority-sheet .note-subtitle,
+.note-sheet.is-low-priority-sheet h3,
+.note-sheet.is-low-priority-sheet h4,
+.note-sheet.is-low-priority-sheet .point-card-head,
+.note-sheet.is-low-priority-sheet .exam-key,
+.note-sheet.is-low-priority-sheet .exam-key-hot,
+.note-sheet.is-low-priority-sheet .ink-red,
+.note-sheet.is-low-priority-sheet .ink-navy {
+  color: #64748b;
+}
+
+.note-sheet.is-low-priority-sheet .point-card-head > span:first-child::before {
+  color: #94a3b8;
+}
+
 .point-card.is-low-priority .exam-key,
 .point-card.is-low-priority .exam-key-hot,
 .point-card.is-low-priority .ink-red,

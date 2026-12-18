@@ -9,7 +9,7 @@ window.DERM_CATALOG = [
     "cat_label": "類別一｜最不考古",
     "difficulty": 5,
     "recommended_years": "116–117（李政源醫師自 116 起授課；108–115 舊老師歷屆題一併收錄供參）",
-    "exam_trend": "==116 年起由李政源醫師新接手授課==，PPT 頁數多達 83 頁且節奏極快。==簡報上「黃底／紅字／紅底線」為核心必考點==，老師明確表示「考古題有參考價值但會改寫選項」，並強調==皮膚癌的臨床圖片一定要會認（特別是 BCC 的珍珠光澤與樹枝狀血管）==。"
+    "exam_trend": "==116 年起由李政源醫師接手新課程==（PPT 83 頁且語速極快），==簡報「黃底／紅字／紅底線」為核心必考點==；老師明示「考古有參考價值但會改選項」，且強調==皮膚癌圖片（如 BCC 珍珠光澤／樹枝狀血管、Melanoma）必看會認==。另高頻涵蓋 ==Leser-Trélat sign、Epidermoid vs Pilar cyst、Infantile vs Congenital hemangioma、KA／Muir-Torre、MCC（MCPyV＋RT）與 EMPD==；!!Lipoma、Sturge-Weber／KTW、BLEND AN EGG 與舊師 115 年 SLNB 表格老師未講或僅供參考!!。"
   },
   {
     "id": "02",
@@ -32,7 +32,8 @@ window.DERM_CATALOG = [
     "category": 1,
     "cat_label": "類別一｜最不考古",
     "difficulty": 4,
-    "recommended_years": "115–117（李定達老師自 115 接手；強調看圖辨病與核心特徵，118 不考舊考古）"
+    "recommended_years": "115–117（李定達老師自 115 接手；強調看圖辨病與核心特徵，118 不考舊考古）",
+    "exam_trend": "==李定達老師自 115 級起接手授課==，明確表示不想一再重複舊考古，==極度強調「看圖辨病」與五大疾病核心臨床特徵==；瑣碎病理機制與傳統治療大方向知道即可（==但乾癬生物製劑標靶 cytokine 必考==）。老師期末親點八大考點：==五大疾病典型圖片==、==Auspitz sign（乾癬專一）vs Koebner（非專一）==、乾癬五型與指甲（==Distal onycholysis==）／PsA 不對稱寡關節炎與共病、==生物製劑標靶（TNF-α／IL-12/23／IL-23／IL-17／IL-36R）==、類乾癬大/小斑塊轉 MF 風險、苔蘚樣糠疹 PLEVA vs PLC、玫瑰糠疹病毒與聖誕樹內圈皮屑、扁平苔癬 Wickham striae。!!＞60 個乾癬基因與個別藥名細節不考!!。"
   },
   {
     "id": "04",
@@ -68,7 +69,7 @@ window.DERM_CATALOG = [
     "cat_label": "類別一｜最不考古",
     "difficulty": 3,
     "recommended_years": "117 為主（116 以前為舊老師命題，考點完全不同）",
-    "exam_trend": "2026 年改版 AI 投影片聚焦六大系統視覺線索，橘色標記為最核心考點；著重臨床影像判讀與鑑別（如 Gottron vs ACLE、Livedo 雙型態、Calciphylaxis 急症、副腫瘤配對）。"
+    "exam_trend": "==何翊芯醫師自 117 級接手==，與 116 以前舊老師考點完全不同（!!116 以前舊考古僅供參考!!）。2026 年全面改版 AI 投影片並微調細節，老師明示不會出太難，==考點高度集中於 PPT 橘色字（共筆粗體網底）==，測驗臨床影像辨識與鑑別（==發紺中樞 vs 末梢、PAOD／ABI 與 Blue toe、Livedo reticularis vs racemosa、靜脈內踝 vs 動脈外側潰瘍、Calciphylaxis 急症、糖尿病黑棘皮／祈禱手／突發性黃瘤／NL、十大副腫瘤配對==）。!!原 Topic 05 自體免疫結締組織疾病因馬聖翔老師已於 L09 授課，何老師今年直接跳過未上!!。"
   },
   {
     "id": "07",
@@ -91,7 +92,8 @@ window.DERM_CATALOG = [
     "cat_label": "類別二｜相對考古",
     "difficulty": 4,
     "teacher": "馬聖翔",
-    "recommended_years": "118新增國考 + 116–117考古 + 117隨堂測驗（115舊老師供參）"
+    "recommended_years": "118新增國考 + 116–117考古 + 117隨堂測驗（115舊老師供參）",
+    "exam_trend": "==馬聖翔醫師自 116 級新接手==，講義簡明節奏快（兩節僅上 1 小時）。116、117 級 Part 1 各出 3 題（1 題完全考古、2 題微調選項），==118 老師預告內容與去年相近、考題可能微調選項==，課堂國考題與 117 隨堂測驗務必熟練。PPT p.73 明示六大必考核心：==藥物疹定義、固定性藥物疹（FDE）、SJS/TEN 與 DRESS 臨床及 Lab 特徵、SJS/TEN 致病藥物與 HLA 基因配對、標靶藥物（EGFRi）皮膚毒性、HFS vs HFSR 鑑別==（另補充 118 國考 ==SJS DIF 為陰性==）。!!AGEP、SCORTEN／RegiSCAR 分數細項與藥物色素沉積老師明示不考或看看就好!!。"
   },
   {
     "id": "09",
@@ -128,7 +130,7 @@ window.DERM_CATALOG = [
     "difficulty": 2,
     "teacher": "張綜顯",
     "recommended_years": "116–117（近兩年命題穩定，含 E3 投影片 Summary 核心考點）",
-    "exam_trend": "==E3 投影片末兩頁 Summary 幾乎直出考題==，但 116 曾延伸考到==化膿性汗腺炎本質、Tetracyclines 惡化皮屑芽孢菌毛囊炎、各型痘疤雷射限制、2022 共識療法==；==玫瑰斑絕對禁用外用類固醇==連兩年必考。"
+    "exam_trend": "張綜顯醫師授課，==E3 版 PPT 第 30／48 頁兩張 Summary 幾乎直接出題==（117 考痤瘡四機轉、玫瑰斑「熱辣酒曬」與共病），==玫瑰斑絕對禁用外用類固醇連兩年必考==。但 116 仍考出 Summary 外的內文陷阱（==化膿性汗腺炎非汗腺發炎、四環黴素惡化皮屑芽孢菌毛囊炎、肥厚性痘疤不適用飛梭雷射、2022 共識療法==），不可僅背最後兩頁。!!玫瑰斑細部鑑別（Ofuji）與專科用藥劑量老師說看看就好!!。"
   },
   {
     "id": "12",
@@ -151,7 +153,8 @@ window.DERM_CATALOG = [
     "category": 3,
     "cat_label": "類別三｜完全考古／魔法題目",
     "difficulty": 3,
-    "recommended_years": "107–117 全部歷屆極高度重複"
+    "recommended_years": "107–117 全部歷屆極高度重複",
+    "exam_trend": "==北榮皮膚部主任陳志強醫師授課（PPT 前半段）==，名言「==簡報上花花綠綠的就是重點，考試不會刁難==」。屬類別三完全考古，近 10 年每年 4–5 題高度重複，可直接精讀重點整理＋歷屆考古並熟記英文專有名詞：==毛髮週期（Anagen 年 80–90%／Catagen 週／Telogen 月 10–15%）、休止期落髮（壓力＋體重下降）、雄性禿（DHT）與女性 SAHA 症候群、圓禿（慢性自體免疫／JAKi 恢復免疫特權）、Finasteride（Type II）vs Dutasteride（Type I&II）、皮脂腺掌蹠缺如與唇邊 Fordyce's spots、青春痘（戒糖／420nm 藍光）、小汗腺三種流汗方式與汗疹（S. epidermidis）、大汗腺費洛蒙無臭==。"
   },
   {
     "id": "14",
@@ -163,6 +166,6 @@ window.DERM_CATALOG = [
     "cat_label": "類別三｜完全考古／魔法題目",
     "difficulty": 2,
     "recommended_years": "108–117 歷屆全收錄（高重複率魔法題庫）",
-    "exam_trend": "北榮皮膚部主任陳志強醫師授課。近 10 年考題高度穩定且常幾乎原題重出（每年 4～5 題），重點集中於 PPT 花花綠綠標記與「Melanocyte vs Melanin 增減總表」。"
+    "exam_trend": "==北榮皮膚部主任陳志強醫師授課（PPT 後半段）==，屬類別三完全考古，近 10 年每年 4–5 題極高度重複，可直接熟讀重點整理＋歷屆考古。考點高度集中於 ==PPT 花花綠綠標記與老師再三叮嚀必考的「Melanocyte vs Melanin 增減總表」==：==Melanocyte 五大位置、1:5 basal keratinocytes（缺 basal 即錯）、Eumelanin 不溶水 vs Pheomelanin 溶水、OCA1（TYR）／OCA2（P gene）、白斑（Segmental 兒童常見、Koebner 預後差）、汗斑（軀幹 M. furfur）vs 白糠疹（頭頸、melanocyte 正常）、甲狀腺低下（肝轉 β-carotene→Vit A 降）與缺銅、Hemochromatosis triad（皮膚變黑可逆）==。!!L-DOPA 下游細節、Sphingolipids／BMP-4 與 SLE 老師直接跳過不考!!。"
   }
 ];
