@@ -1524,10 +1524,10 @@
     const isQuiz = state.mode === "quiz";
     const isNotes = state.mode === "notes";
     const navButtons = isQuiz
-      ? `<button type="button" class="tool-btn" onclick="jumpToFirstQuiz()" title="回到第一題">回到第一題</button>
+      ? `<button type="button" class="tool-btn" onclick="scrollToTop()" title="回到頁面最上方">回頂端</button>
          <button type="button" class="tool-btn ${state.quizNavOpen ? "is-active" : ""}" id="btn-toggle-quiz-nav" onclick="toggleQuizNav()" title="展開／收回題號表">題號表</button>`
       : (isNotes
-        ? `<button type="button" class="tool-btn" onclick="jumpToFirstPage()" title="回到第一頁">回到第一頁</button>
+        ? `<button type="button" class="tool-btn" onclick="scrollToTop()" title="回到頁面最上方">回頂端</button>
            <button type="button" class="tool-btn ${state.pageNavOpen ? "is-active" : ""}" id="btn-toggle-page-nav" onclick="togglePageNav()" title="展開／收回本堂頁面表">頁面表</button>`
         : "");
     let quizPanelHtml = "";
@@ -1854,13 +1854,11 @@
     }
   };
 
-  window.jumpToFirstQuiz = function () {
+  window.scrollToTop = function () {
     window.closeQuizNav();
-    const root = document.getElementById("quiz-list-root");
-    const el = document.getElementById("quiz-q-1") || (root && root.querySelector ? root.querySelector(".quiz-card") : null);
-    if (el && typeof el.scrollIntoView === "function") {
-      el.scrollIntoView({ behavior: "smooth", block: "start" });
-    } else if (typeof window.scrollTo === "function") {
+    window.closePageNav();
+    showTopbar();
+    if (typeof window.scrollTo === "function") {
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
   };
@@ -1890,16 +1888,6 @@
     const el = document.getElementById(`sec-${num}`);
     if (el && typeof el.scrollIntoView === "function") {
       el.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-  };
-
-  window.jumpToFirstPage = function () {
-    window.closePageNav();
-    const el = document.getElementById("sec-1");
-    if (el && typeof el.scrollIntoView === "function") {
-      el.scrollIntoView({ behavior: "smooth", block: "start" });
-    } else if (typeof window.scrollTo === "function") {
-      window.scrollTo({ top: 0, behavior: "smooth" });
     }
   };
 
