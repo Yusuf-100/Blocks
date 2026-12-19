@@ -14,6 +14,8 @@
     inPageFilterQuiz: false,
     inPageCurHit: 0,
     inPageMatches: [],
+    quizNavOpen: false,
+    pageNavOpen: false,
     glossarySearch: "",
     dictSearch: "",
     showAllExplain: false,
@@ -1518,13 +1520,47 @@
     `;
   }
 
-  function renderInPageSearchBar(placeholder) {
+  function renderInPageSearchBar(placeholder, ctx) {
     const isQuiz = state.mode === "quiz";
+    const isNotes = state.mode === "notes";
+    const navButtons = isQuiz
+      ? `<button type="button" class="tool-btn" onclick="jumpToFirstQuiz()" title="回到第一題">回到第一題</button>
+         <button type="button" class="tool-btn ${state.quizNavOpen ? "is-active" : ""}" id="btn-toggle-quiz-nav" onclick="toggleQuizNav()" title="展開／收回題號表">題號表</button>`
+      : (isNotes
+        ? `<button type="button" class="tool-btn" onclick="jumpToFirstPage()" title="回到第一頁">回到第一頁</button>
+           <button type="button" class="tool-btn ${state.pageNavOpen ? "is-active" : ""}" id="btn-toggle-page-nav" onclick="togglePageNav()" title="展開／收回本堂頁面表">頁面表</button>`
+        : "");
+    let quizPanelHtml = "";
+    if (isQuiz && ctx && Array.isArray(ctx.quizzes)) {
+      const lid = ctx.lid;
+      const tiles = ctx.quizzes.map((q, qi) => {
+        const picked = state.quizAnswers[`${lid}_${qi}`];
+        let statusCls = "is-unanswered";
+        if (picked !== undefined && q.options && q.options[picked]) {
+          statusCls = q.options[picked].correct ? "is-correct" : "is-wrong";
+        }
+        return `<button type="button" class="quiz-nav-tile ${statusCls}" onclick="jumpToQuiz(${qi + 1})" title="第 ${qi + 1} 題｜${esc(q.year || "歷屆考古")}">${qi + 1}</button>`;
+      }).join("");
+      quizPanelHtml = `
+        <div class="quiz-nav-panel${state.quizNavOpen ? "" : " hidden"}" id="quiz-nav-panel">
+          <div class="quiz-nav-head">
+            <span class="quiz-nav-legend">
+              <span class="qn-dot is-unanswered"></span>未寫
+              <span class="qn-dot is-correct"></span>正確
+              <span class="qn-dot is-wrong"></span>錯誤
+            </span>
+            <button type="button" class="quiz-nav-close" onclick="closeQuizNav()" title="收回題號表">✕</button>
+          </div>
+          <div class="quiz-nav-grid">${tiles}</div>
+        </div>
+      `;
+    }
     return `
       <div class="inpage-search-bar">
         <div class="inpage-search-row">
           <input id="inpage-search-input" type="text" placeholder="${esc(placeholder)}" value="${esc(state.inPageQuery)}" />
           <span class="search-counter" id="inpage-counter"></span>
+          ${navButtons}
           <button type="button" class="tool-btn" onclick="stepSearchHit(-1)" title="上一筆 (Shift+Enter)">↑ 上一筆</button>
           <button type="button" class="tool-btn" onclick="stepSearchHit(1)" title="下一筆 (Enter)">↓ 下一筆</button>
           ${isQuiz ? `
@@ -1534,6 +1570,7 @@
             </label>` : ""}
           <button type="button" class="tool-btn" id="btn-clear-inpage" style="${state.inPageQuery ? "" : "display:none;"}" onclick="clearInPageSearch()">清除</button>
         </div>
+        ${quizPanelHtml}
         <div class="search-jump-strip" id="inpage-jumps"></div>
       </div>
     `;
@@ -1574,7 +1611,21 @@
           ${renderSectionBody(s, meta)}
         </section>`).join("");
 
-      bodyHtml = renderInPageSearchBar("頁面內搜尋本份筆記關鍵字、頁碼主題、藥物或診斷條件⋯⋯") + `
+      const pageNavItems = sections.map((s, i) => `
+        <button type="button" class="page-nav-tile" onclick="jumpToPage(${i + 1})">
+          <span class="page-nav-num">${String(i + 1).padStart(2, "0")}</span>
+          <span class="page-nav-title">${esc(stripMarkup(s.title || meta.title))}</span>
+        </button>`).join("");
+
+      bodyHtml = renderInPageSearchBar("頁面內搜尋本份筆記關鍵字、頁碼主題、藥物或診斷條件⋯⋯", { lid, sections }) + `
+        <div class="page-nav-backdrop${state.pageNavOpen ? "" : " hidden"}" id="page-nav-backdrop" onclick="closePageNav()"></div>
+        <aside class="page-nav-drawer${state.pageNavOpen ? " is-open" : ""}" id="page-nav-drawer" aria-label="本堂講義頁面表">
+          <div class="page-nav-head">
+            <strong>本堂講義頁面表（共 ${sections.length} 頁）</strong>
+            <button type="button" class="page-nav-close" onclick="closePageNav()" title="收回頁面表">✕</button>
+          </div>
+          <div class="page-nav-list">${pageNavItems}</div>
+        </aside>
         <div class="notes-workspace">
           <div id="notes-content">${sheetsHtml}</div>
         </div>
@@ -1585,11 +1636,10 @@
         .map((q, idx) => ({ q, idx }))
         .filter(({ q }) => !state.inPageFilterQuiz || quizMatchesQuery(q, qLower));
 
-      bodyHtml = renderInPageSearchBar("在考古題庫內搜尋年份、題幹關鍵字、選項或詳解內容⋯⋯") + `
+      bodyHtml = renderInPageSearchBar("在考古題庫內搜尋年份、題幹關鍵字、選項或詳解內容⋯⋯", { lid, quizzes }) + `
         <div class="quiz-toolbar">
           <div>
-            <strong>歷屆考古題＆魔法題完整練習（依年份由近到遠排序）</strong>
-            <span class="muted-note" style="margin-left:8px;">共收錄 ${quizzes.length} 題｜作答後於該題選項下方展開逐項詳解</span>
+            <strong>歷屆考古題＆魔法題完整練習</strong>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
             <button type="button" class="tool-btn ${state.showAllExplain ? "is-active" : ""}" onclick="toggleShowAllExplain()">
@@ -1756,6 +1806,8 @@
     state.inPageQuery = "";
     state.inPageFilterQuiz = false;
     state.inPageCurHit = 0;
+    state.quizNavOpen = false;
+    state.pageNavOpen = false;
     state.glossarySearch = "";
     const cat = Number(((window.PSY_LECTURES || {})[id] || { meta: {} }).meta.category);
     state.showAllExplain = (cat === 3);
@@ -1767,8 +1819,88 @@
   window.setMode = function (m) {
     state.mode = m;
     state.inPageCurHit = 0;
+    state.quizNavOpen = false;
+    state.pageNavOpen = false;
     showTopbar();
     renderLecture();
+  };
+
+  window.toggleQuizNav = function () {
+    state.quizNavOpen = !state.quizNavOpen;
+    const panel = document.getElementById("quiz-nav-panel");
+    const btn = document.getElementById("btn-toggle-quiz-nav");
+    if (panel) panel.classList.toggle("hidden", !state.quizNavOpen);
+    if (btn) btn.classList.toggle("is-active", state.quizNavOpen);
+  };
+
+  window.closeQuizNav = function () {
+    state.quizNavOpen = false;
+    const panel = document.getElementById("quiz-nav-panel");
+    const btn = document.getElementById("btn-toggle-quiz-nav");
+    if (panel) panel.classList.add("hidden");
+    if (btn) btn.classList.remove("is-active");
+  };
+
+  window.jumpToQuiz = function (num) {
+    window.closeQuizNav();
+    let el = document.getElementById(`quiz-q-${num}`);
+    if (!el && state.inPageFilterQuiz) {
+      state.inPageFilterQuiz = false;
+      renderLecture();
+      el = document.getElementById(`quiz-q-${num}`);
+    }
+    if (el && typeof el.scrollIntoView === "function") {
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  };
+
+  window.jumpToFirstQuiz = function () {
+    window.closeQuizNav();
+    const root = document.getElementById("quiz-list-root");
+    const el = document.getElementById("quiz-q-1") || (root && root.querySelector ? root.querySelector(".quiz-card") : null);
+    if (el && typeof el.scrollIntoView === "function") {
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+    } else if (typeof window.scrollTo === "function") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  };
+
+  window.togglePageNav = function () {
+    state.pageNavOpen = !state.pageNavOpen;
+    const drawer = document.getElementById("page-nav-drawer");
+    const backdrop = document.getElementById("page-nav-backdrop");
+    const btn = document.getElementById("btn-toggle-page-nav");
+    if (drawer) drawer.classList.toggle("is-open", state.pageNavOpen);
+    if (backdrop) backdrop.classList.toggle("hidden", !state.pageNavOpen);
+    if (btn) btn.classList.toggle("is-active", state.pageNavOpen);
+  };
+
+  window.closePageNav = function () {
+    state.pageNavOpen = false;
+    const drawer = document.getElementById("page-nav-drawer");
+    const backdrop = document.getElementById("page-nav-backdrop");
+    const btn = document.getElementById("btn-toggle-page-nav");
+    if (drawer) drawer.classList.remove("is-open");
+    if (backdrop) backdrop.classList.add("hidden");
+    if (btn) btn.classList.remove("is-active");
+  };
+
+  window.jumpToPage = function (num) {
+    window.closePageNav();
+    const el = document.getElementById(`sec-${num}`);
+    if (el && typeof el.scrollIntoView === "function") {
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  };
+
+  window.jumpToFirstPage = function () {
+    window.closePageNav();
+    const el = document.getElementById("sec-1");
+    if (el && typeof el.scrollIntoView === "function") {
+      el.scrollIntoView({ behavior: "smooth", block: "start" });
+    } else if (typeof window.scrollTo === "function") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
   };
 
   window.toggleMastered = function (id) {
@@ -1803,11 +1935,15 @@
 
   document.getElementById("btn-home").addEventListener("click", () => {
     state.view = "home";
+    state.quizNavOpen = false;
+    state.pageNavOpen = false;
     showTopbar();
     renderHome();
   });
   document.getElementById("btn-back-home").addEventListener("click", () => {
     state.view = "home";
+    state.quizNavOpen = false;
+    state.pageNavOpen = false;
     showTopbar();
     renderHome();
   });
@@ -1828,6 +1964,8 @@
     if (e.key === "Escape") {
       window.closeLightbox();
       window.closeDictModal();
+      window.closeQuizNav();
+      window.closePageNav();
       hidePopover();
     } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "f" && state.view === "lecture" && (state.mode === "notes" || state.mode === "quiz")) {
       const inp = document.getElementById("inpage-search-input");

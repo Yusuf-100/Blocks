@@ -40,7 +40,7 @@ window.DERM_LECTURES["13"] = {
       ],
       "exam_focus": "本堂課是皮膚科學區段投資報酬率最高的章節之一。==考點集中度極高==：時間單位（年／週／月）互換、DHT 與 Testosterone 因果陷阱、Finasteride (Type II) vs Dutasteride (Type I & II)、SAHA 症候群五個字母、IgA vs IgG、Staphylococcus epidermidis vs S. aureus、Thermal vs Emotional vs Gustatory 睡眠表現，幾乎每屆都會重考 3～4 題原味選項！",
       "skip_scope": "!!老師明示與歷屆不考／超範圍提醒!!：1. 皮脂腺調控中的 ==PPAR 與 FGFR== 老師口頭表示「不太考」；2. 歷屆考古第 16、22 題出現的指甲異常（Koilonychia、Half-and-half nails、Muehrcke's lines、Paronychia）屬於「指甲章節」，並非本堂範圍；3. 梅毒性落髮外，Scar-forming alopecia（如 Discoid lupus erythematosus）與基因缺陷型落髮僅列標題，未深入展開。",
-      "study_route": "建議先順讀第 02–17 頁把零基礎機轉與圖表一次看懂 → 再刷第 18–20 頁「魔法考古直擊」建立條件反射 → 最後用「考古題練習（51 題）」全數檢核！"
+      "study_route": "建議先順讀第 3–25 頁把毛髮落髮、皮脂腺／青春痘與大小汗腺機轉與圖表一次看懂 → 再刷第 26–27 頁「魔法考古直擊 #1–2」建立條件反射 → 最後用第 28 頁考前 3 分鐘終極檢核＋「考古題練習（51 題）」全數檢核！"
     },
     {
       "layout": "narrative_figure",

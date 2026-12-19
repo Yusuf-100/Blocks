@@ -40,7 +40,7 @@ window.DERM_LECTURES["01"] = {
       ],
       "exam_focus": "==PPT 黃底紅字與老師口頭點名處為最優先考點==：SK 皮膚鏡三大徵象、Leser-Trélat sign、Epidermoid vs Pilar cyst 顆粒層、Infantile hemangioma vs Capillary malformation、BCC 臨床圖與 Hedgehog 抑制劑、KA 與 Muir-Torre syndrome、Melanoma 的 Parallel ridge vs furrow 及四大亞型、MCC 的 MCPyV 預後差異與術後輔助 RT、EMPD 合併 GI/GU 二次癌症風險。",
       "skip_scope": "!!老師明示不考或僅供參考!!：① 皮膚腫瘤全來源總表（PPT p.5）、② 會疼痛的皮膚腫瘤口訣 BLEND AN EGG（PPT p.20）、③ Lipoma 細節、④ Sturge-Weber 與 Klippel-Trénaunay-Weber syndrome 細部併發症、⑤ Melanoma 的免疫治療細節（anti-PD-1/CTLA-4）與 SLNB 各深度陽性率表格（115 舊表僅供參考）。",
-      "study_route": "先讀第 2–7 頁建立「良性腫瘤與血管病變」的圖像直覺 → 再用第 8–10 頁串起「痣、癌前病變到三大皮膚癌」的演進光譜 → 精讀第 11–16 頁把 BCC、SCC/KA、Melanoma、MCC、EMPD、Mohs 與 SLNB 逐一鎖定 → 最後用第 17 頁考前檢核表＋40 題歷屆考古驗證。"
+      "study_route": "先讀第 3–15 頁建立「良性腫瘤與血管病變」的圖像直覺 → 再用第 16–20 頁串起「痣、癌前病變到三大皮膚癌總表」的演進光譜 → 精讀第 21–36 頁把 BCC、SCC/KA、Melanoma、MCC、EMPD、Mohs 與 SLNB 逐一鎖定 → 最後用第 37 頁考前檢核表＋歷屆考古驗證。"
     },
     {
       "layout": "narrative_figure",

@@ -29,7 +29,7 @@ window.DERM_LECTURES["14"] = {
       ],
       "exam_focus": "==類別三｜完全考古／魔法題目（CP 值極高）==：\n1. PPT 中標註「花花綠綠」與老師口頭提醒「重要」處幾乎年年考（==每年 4～5 題，108～117 題幹與選項高度重複==）。\n2. 必背四大陷阱字眼：==1 : 5 必須加「basal」keratinocytes==、==Tyrosinase 依賴「銅（Copper）」==、==甲狀腺低下是「肝臟（liver）」把 β-carotene 轉成「Vitamin A」能力下降==、==Hemochromatosis 皮膚變黑是「可逆（reversible）」且 triad 為 DM（非 DI）+ 肝硬化 + 黑皮膚==。",
       "skip_scope": "!!老師課堂明示可略過／不必死背項目!!：\n1. !!Melanin 生合成在 L-DOPA 之後的細部化學中間產物（DHI、DHICA、TRP-2、CysteinylDOPA 等）!!：老師明確表示只需知道「Tyrosine → L-DOPA 需要 Tyrosinase（速率決定步驟）」即可。\n2. !!Melanogenic Inhibitors（Sphingolipids、BMP-4）!!：老師說「字太多、背這些沒意思，不想考」。\n3. !!OCA 詳細基因列表!!：只需記牢 ==OCA1 = TYR gene、OCA2 = P gene==，知道 OCA3/4 與前兩者無關即可。\n4. !!Lupus erythematosus 引起的低色素!!：老師上課直接跳過未講。",
-      "study_route": "1. 先看第 2～3 頁建立表皮 5 層與 1:5 basal keratinocytes 觀念。\n2. 依序掃描第 4～9 頁臨床照片建立「白斑、白化症、藍斑、鞭狀色素沉著」圖像反射。\n3. 考前死守第 10 頁《Melanocyte vs Melanin 增減總表》與第 11～15 頁《高頻魔法演練》。"
+      "study_route": "1. 先看第 3–8 頁建立表皮 5 層、1:5 basal keratinocytes、生合成與真／褐黑色素觀念。\n2. 依序掃描第 9–30 頁臨床照片建立「白化症、白斑、汗斑／白糠疹、藍斑、肝斑、血鐵沉積與藥物色素」圖像反射。\n3. 考前死守第 31–32 頁《Melanocyte vs Melanin 增減總表》、第 33–34 頁《高頻魔法演練》與第 35 頁考前極速檢核。"
     },
     {
       "layout": "narrative_figure",

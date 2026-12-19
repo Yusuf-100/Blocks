@@ -707,7 +707,7 @@ body.topbar-is-hidden .inpage-search-bar {
   box-shadow: 0 8px 26px rgba(15, 23, 42, 0.07);
   padding: 22px 28px;
   margin-bottom: 18px;
-  scroll-margin-top: 84px;
+  scroll-margin-top: 132px;
 }
 
 .note-sheet-head {
@@ -1322,7 +1322,7 @@ body.topbar-is-hidden .inpage-search-bar {
   padding: 20px 24px;
   margin-bottom: 18px;
   box-shadow: var(--shadow);
-  scroll-margin-top: 84px;
+  scroll-margin-top: 132px;
 }
 
 .quiz-card-head {
@@ -1627,6 +1627,208 @@ body.topbar-is-hidden .inpage-search-bar {
   border-radius: 6px;
   margin-left: 4px;
   font-weight: 700;
+}
+
+/* Quiz question number grid panel & Notes left-side page drawer */
+.quiz-nav-panel {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--rule-strong);
+}
+
+.quiz-nav-panel.hidden {
+  display: none;
+}
+
+.quiz-nav-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-size: 13px;
+  color: var(--ink-muted);
+}
+
+.quiz-nav-legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.qn-dot {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+  margin-right: -4px;
+  border: 1.5px solid #cbd5e1;
+  background: #f1f5f9;
+}
+
+.qn-dot.is-correct { background: #dcfce7; border-color: #22c55e; }
+.qn-dot.is-wrong { background: #fee2e2; border-color: #ef4444; }
+
+.quiz-nav-close,
+.page-nav-close {
+  border: 1px solid var(--rule-strong);
+  background: #fff;
+  color: var(--ink-muted);
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.quiz-nav-close:hover,
+.page-nav-close:hover {
+  background: #f1f5f9;
+  color: var(--ink);
+}
+
+.quiz-nav-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-height: 220px;
+  overflow-y: auto;
+  padding: 2px 0;
+}
+
+.quiz-nav-tile {
+  min-width: 40px;
+  height: 34px;
+  padding: 0 8px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 13.5px;
+  cursor: pointer;
+  transition: transform 0.12s, box-shadow 0.12s;
+}
+
+.quiz-nav-tile:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.12);
+}
+
+.quiz-nav-tile.is-unanswered {
+  background: #f1f5f9;
+  border: 1.5px solid #cbd5e1;
+  color: #334155;
+}
+
+.quiz-nav-tile.is-correct {
+  background: #dcfce7;
+  border: 1.5px solid #22c55e;
+  color: #166534;
+}
+
+.quiz-nav-tile.is-wrong {
+  background: #fee2e2;
+  border: 1.5px solid #ef4444;
+  color: #991b1b;
+}
+
+.page-nav-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.28);
+  z-index: 85;
+}
+
+.page-nav-backdrop.hidden {
+  display: none;
+}
+
+.page-nav-drawer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: min(360px, 86vw);
+  background: #fff;
+  border-right: 1.5px solid var(--rule-strong);
+  box-shadow: 8px 0 28px rgba(15, 23, 42, 0.16);
+  z-index: 90;
+  display: flex;
+  flex-direction: column;
+  transform: translateX(-105%);
+  transition: transform 0.22s ease;
+  pointer-events: none;
+}
+
+.page-nav-drawer.is-open {
+  transform: translateX(0);
+  pointer-events: auto;
+}
+
+.page-nav-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px;
+  border-bottom: 1.5px solid var(--rule);
+  font-size: 15px;
+  color: var(--ink);
+  flex-shrink: 0;
+}
+
+.page-nav-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px 12px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.page-nav-tile {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  width: 100%;
+  text-align: left;
+  padding: 8px 10px;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  cursor: pointer;
+  font-family: inherit;
+  color: var(--ink);
+  transition: background 0.12s, border-color 0.12s;
+}
+
+.page-nav-tile:hover {
+  background: #eff6ff;
+  border-color: #60a5fa;
+}
+
+.page-nav-tile.is-low {
+  color: #64748b;
+}
+
+.page-nav-num {
+  flex-shrink: 0;
+  min-width: 28px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.page-nav-title {
+  font-size: 13.5px;
+  line-height: 1.4;
+  font-weight: 600;
 }
 
 @media (max-width: 680px) {
