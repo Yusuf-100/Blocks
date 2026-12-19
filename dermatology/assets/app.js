@@ -16,6 +16,9 @@
     inPageMatches: [],
     quizNavOpen: false,
     pageNavOpen: false,
+    courseIndexOpen: false,
+    homeScrollY: 0,
+    lastHomeLectureId: null,
     glossarySearch: "",
     dictSearch: "",
     showAllExplain: false,
@@ -1223,13 +1226,45 @@
       { id: 3, title: "類別三｜完全考古／魔法題目（考前精準背誦穩拿全分）", desc: "授課老師明確依循歷屆題庫或花花綠綠重點重複命題，投資報酬率最高。依難度由難到易排序：12 → 14" }
     ];
 
+    const courseIndexGroups = categories.map(c => {
+      const groupItems = cat.filter(x => Number(x.category) === c.id);
+      if (!groupItems.length) return "";
+      const shortCat = c.title.split("（")[0];
+      const tilesHtml = groupItems.map(item => {
+        const isDone = !!state.mastered[item.id];
+        return `
+          <button type="button" class="course-index-tile cat-${c.id}${isDone ? " is-done" : ""}" onclick="openLectureFromIndex('${esc(item.id)}')">
+            <span class="course-index-line1">${esc(item.id)} ${esc(item.title)}</span>
+            <span class="course-index-line2">${esc(item.code)} ${esc(item.teacher)}</span>
+          </button>`;
+      }).join("");
+      return `
+        <div class="course-index-group cat-${c.id}">
+          <div class="course-index-cat-head cat-${c.id}">
+            <span>${esc(shortCat)}</span>
+            <span class="course-index-cat-count">${groupItems.length} 堂</span>
+          </div>
+          <div class="course-index-tiles">${tilesHtml}</div>
+        </div>`;
+    }).join("");
+
     let html = `
+      <div class="page-nav-backdrop${state.courseIndexOpen ? "" : " hidden"}" id="course-index-backdrop" onclick="closeCourseIndex()"></div>
+      <aside class="page-nav-drawer course-index-drawer${state.courseIndexOpen ? " is-open" : ""}" id="course-index-drawer" aria-label="本區段課程索引">
+        <div class="page-nav-head">
+          <strong>本區段課程索引（共 ${cat.length} 堂）</strong>
+          <button type="button" class="page-nav-close" onclick="closeCourseIndex()" title="收回課程索引">✕</button>
+        </div>
+        <div class="page-nav-list">${courseIndexGroups}</div>
+      </aside>
       <div class="home-toolbar">
         <div class="home-search-wrap">
           <input id="home-search-input" type="text" class="editorial-input" placeholder="全站搜尋課名、老師、疾病、藥物或波長（如 Melanoma, BP180, Auspitz, SJS, Scabies, 755nm）⋯⋯" value="${esc(state.homeSearch)}" />
           ${state.homeSearch ? `<button class="tool-btn" type="button" onclick="clearHomeSearch()">清除</button>` : ""}
         </div>
         <div class="home-legend">
+          <button type="button" class="tool-btn" onclick="scrollHomeToTop()" title="回到頁面最上方">回頂端</button>
+          <button type="button" class="tool-btn ${state.courseIndexOpen ? "is-active" : ""}" id="btn-toggle-course-index" onclick="toggleCourseIndex()" title="展開／收回本區段課程索引">課程索引</button>
           <span class="legend-item" onclick="scrollToCat(1)"><span class="legend-swatch" style="background:var(--cat1)"></span>類別一：最不考古 (6)</span>
           <span class="legend-item" onclick="scrollToCat(2)"><span class="legend-swatch" style="background:var(--cat2)"></span>類別二：相對考古 (5)</span>
           <span class="legend-item" onclick="scrollToCat(3)"><span class="legend-swatch" style="background:var(--cat3)"></span>類別三：完全考古/魔法 (3)</span>
@@ -1258,7 +1293,7 @@
           const lec = (window.DERM_LECTURES || {})[item.id];
           const qCount = lec && lec.quizzes ? lec.quizzes.length : 0;
           html += `
-            <article class="lec-card cat-${c.id} ${isDone ? "mastered" : ""}" onclick="openLecture('${esc(item.id)}')">
+            <article class="lec-card cat-${c.id} ${isDone ? "mastered" : ""}" id="lec-card-${esc(item.id)}" onclick="openLecture('${esc(item.id)}')">
               <div>
                 <div class="lec-card-top">
                   <span class="order-tag">閱讀順序 #${esc(item.id)} ｜ ${esc(item.code)}</span>
@@ -1295,8 +1330,42 @@
   }
 
   window.scrollToCat = function (cid) {
+    window.closeCourseIndex();
     const el = document.getElementById(`cat-sec-${cid}`);
     if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  };
+
+  window.scrollHomeToTop = function () {
+    window.closeCourseIndex();
+    showTopbar();
+    if (typeof window.scrollTo === "function") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  };
+
+  window.toggleCourseIndex = function () {
+    state.courseIndexOpen = !state.courseIndexOpen;
+    const drawer = document.getElementById("course-index-drawer");
+    const backdrop = document.getElementById("course-index-backdrop");
+    const btn = document.getElementById("btn-toggle-course-index");
+    if (drawer) drawer.classList.toggle("is-open", state.courseIndexOpen);
+    if (backdrop) backdrop.classList.toggle("hidden", !state.courseIndexOpen);
+    if (btn) btn.classList.toggle("is-active", state.courseIndexOpen);
+  };
+
+  window.closeCourseIndex = function () {
+    state.courseIndexOpen = false;
+    const drawer = document.getElementById("course-index-drawer");
+    const backdrop = document.getElementById("course-index-backdrop");
+    const btn = document.getElementById("btn-toggle-course-index");
+    if (drawer) drawer.classList.remove("is-open");
+    if (backdrop) backdrop.classList.add("hidden");
+    if (btn) btn.classList.remove("is-active");
+  };
+
+  window.openLectureFromIndex = function (id) {
+    window.closeCourseIndex();
+    window.openLecture(id);
   };
 
   window.clearHomeSearch = function () {
@@ -1807,6 +1876,10 @@
   }
 
   window.openLecture = function (id) {
+    if (state.view === "home") {
+      state.homeScrollY = Math.max(0, window.scrollY || window.pageYOffset || 0);
+      state.lastHomeLectureId = id;
+    }
     state.view = "lecture";
     state.lectureId = id;
     state.mode = "notes";
@@ -1815,6 +1888,7 @@
     state.inPageCurHit = 0;
     state.quizNavOpen = false;
     state.pageNavOpen = false;
+    state.courseIndexOpen = false;
     state.glossarySearch = "";
     const cat = Number(((window.DERM_LECTURES || {})[id] || { meta: {} }).meta.category);
     state.showAllExplain = (cat === 3);
@@ -1828,6 +1902,7 @@
     state.inPageCurHit = 0;
     state.quizNavOpen = false;
     state.pageNavOpen = false;
+    state.courseIndexOpen = false;
     showTopbar();
     renderLecture();
   };
@@ -1932,15 +2007,40 @@
     state.view = "home";
     state.quizNavOpen = false;
     state.pageNavOpen = false;
+    state.courseIndexOpen = false;
     showTopbar();
     renderHome();
+    if (typeof window.scrollTo === "function") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
   });
   document.getElementById("btn-back-home").addEventListener("click", () => {
+    const returningId = state.lectureId;
+    const savedY = state.homeScrollY;
+    const sameLec = returningId && returningId === state.lastHomeLectureId;
     state.view = "home";
     state.quizNavOpen = false;
     state.pageNavOpen = false;
-    showTopbar();
+    state.courseIndexOpen = false;
     renderHome();
+    const restoreScroll = () => {
+      if (sameLec && savedY > 0) {
+        if (typeof window.scrollTo === "function") window.scrollTo(0, savedY);
+      } else if (returningId) {
+        const card = document.getElementById(`lec-card-${returningId}`);
+        if (card && typeof card.scrollIntoView === "function") {
+          card.scrollIntoView({ behavior: "auto", block: "center" });
+        } else if (savedY > 0 && typeof window.scrollTo === "function") {
+          window.scrollTo(0, savedY);
+        }
+      }
+      updateTopbarVisibility();
+    };
+    if (typeof window.requestAnimationFrame === "function") {
+      window.requestAnimationFrame(restoreScroll);
+    } else {
+      restoreScroll();
+    }
   });
   document.getElementById("btn-toggle-abbr").addEventListener("click", () => {
     state.inlineAbbr = !state.inlineAbbr;
@@ -1961,6 +2061,7 @@
       window.closeDictModal();
       window.closeQuizNav();
       window.closePageNav();
+      window.closeCourseIndex();
       hidePopover();
     } else if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "f" && state.view === "lecture" && (state.mode === "notes" || state.mode === "quiz")) {
       const inp = document.getElementById("inpage-search-input");
