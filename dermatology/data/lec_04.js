@@ -1,2011 +1,1967 @@
 window.DERM_LECTURES["04"] = {
   "meta": {
     "id": "04",
-    "code": "20261117-1",
-    "title": "Overview: Examination & Description of Skin Lesions",
-    "short_title": "皮膚科概論：結構功能、理學檢查、原/次發病灶與實驗室檢查",
-    "teacher": "李定達",
+    "code": "20261204-2",
     "category": 1,
     "cat_label": "類別一｜最不考古",
+    "title": "Eczema & Atopic Dermatitis",
+    "short_title": "常見濕疹與異位性皮膚炎",
+    "teacher": "何翊芯",
     "difficulty": 4,
-    "recommended_years": "116–118（近年核心必讀；111–115 為前一位老師出題，供觀念與圖片判讀練習）",
-    "exam_trend": "李定達老師自 116 級接手本堂課，強調「@@只唸考古會完@@」，近年考點高度集中於==表皮五層構造與障壁功能（Tight junction、角質層脂質）==、==原發性/次發性病灶之 1 cm 門檻與深層成分（Nodule vs Plaque）==，以及==實驗室檢查配對（KOH 刮屑、Tzanck smear、Wood's light、Dermoscopy）==；皮膚病灶專有名詞請務必==中英文雙語熟記==。"
+    "recommended_years": "116–117（何翊芯老師出題，以 2026 PPT 橘字為主；115 以前為李政源老師舊範圍供參）",
+    "exam_trend": "何翊芯老師自 116 級起接手授課，明確指示出題以 ==2026 PPT 橘色重點（共筆粗體網底）==為主，且 118 級簡報重點與 117 級已有調整。近年必考：==濕疹三期與劑型選擇==、==ACD/ICD 與貼布試驗==、==各型濕疹典型表現（汗皰疹、錢幣狀、脂漏性、神經性、鬱滯性）==、==AD 屏障與 Th2 病生理==、==EASI 評分==與==生物製劑／JAK 抑制劑==。"
   },
   "sections": [
     {
       "layout": "editorial_lead",
-      "title": "課程導讀與零基礎學習地圖：用顯微鏡與幾何邏輯讀懂皮膚",
-      "subtitle": "從皮膚解剖障壁到床邊診斷工具的完整臨床推論鏈",
-      "source_ref": "PPT p.1–2；共筆 p.1–2",
+      "title": "課程總覽與 2026 考情攻略：濕疹總論到 AD 精準標靶治療",
+      "subtitle": "零基礎先建立「病期決定劑型、部位型態決定分類」的臨床直覺，再打通異位性皮膚炎免疫機轉與最新用藥",
+      "source_ref": "PPT p.1–3｜共筆 p.1–2",
       "paragraphs": [
-        "皮膚是人體==面積最大、且包含皮下脂肪層在內最重的器官==。對零基礎的學習者而言，皮膚科學的迷人之處在於「@@肉眼所見即為顯微病理的立體投影@@」：當病灶僅影響色素，外觀是平的（Macule / Patch）；當細胞在表皮或真皮增生浸潤，病灶就會隆起或觸及實質厚度（Papule / Plaque / Nodule）；當細胞間連結斷裂或微血管滲液，就會出現水疱或膨疹（Vesicle / Bulla / Wheal）。",
-        "本堂課為整個皮膚科學的總論地基，包含四大主軸：==（1）皮膚三層結構、障壁分子與毛髮功能==、==（2）皮膚科病史與理學檢查==、==（3）原發性／次發性病灶與 10 項病灶描述文法==，以及==（4）七大床邊與實驗室檢查==。"
+        "在皮膚科學中，@@濕疹（Eczema）與皮膚炎（Dermatitis）在臨床上常作為同義詞使用@@，代表表皮（epidermis）因外在物理／化學刺激或內在免疫失調所產生的發炎反應。對零基礎的初學者而言，最常卡關的是「濕疹看起來千變萬化，為何有時流湯流水、有時卻乾厚像大象皮？」關鍵就在於@@同一種濕疹會隨時間在急性、亞急性、慢性三期之間動態轉換@@。",
+        "本堂課前半段（Topic 1–2）教你用「病灶位置、原發型態與誘發因子」快速鑑別七大常見濕疹；後半段（Topic 3–6）深入皮膚科核心大病——@@異位性皮膚炎（Atopic Dermatitis, AD）@@，從角質層屏障蛋白 FLG 缺陷、Th2 免疫風暴（IL-4 / IL-13 / IL-31），一路串聯到 EASI 嚴重度評分與生物製劑、口服 JAK 抑制劑的實戰用藥決策。"
       ],
       "bullets": [
         {
-          "head": "結構決定表現（Structure → Morphology）",
-          "body": "先記住表皮由內到外五層與各種細胞（Keratinocyte、Melanocyte、Langerhans cell、Merkel cell）及交界連結（Hemidesmosome、Desmosome、Tight junction），就能立刻理解水疱深度為何決定破不破、色素深度為何決定呈黑色或藍色。"
+          "head": "第一主線（濕疹總論）",
+          "body": "掌握 ==Spongiosis（海綿水腫）==組織學定義，以及「==濕敷治濕（Wet dressings）、藥膏治乾厚（Ointments）==」的劑型鐵律。"
         },
         {
-          "head": "1 公分與深淺門檻（1 cm & Depth Rule）",
-          "body": "原發性病灶以 ==1 cm== 為大小分界，並依「平的 vs 摸得到（實質/深層）vs 含液體 vs 凹陷破皮」分類；次發性病灶則是原發病灶經抓搔、退化、乾燥或感染後的後續變化。"
+          "head": "第二主線（濕疹個論）",
+          "body": "區分 ==ACD vs ICD==、背熟 ==Patch test 48h 撕除、Day 4 & Day 7 判讀==；認出汗皰疹（西米露深水泡）、錢幣狀濕疹（冬天、下肢伸側）、脂漏性皮膚炎（嬰兒／成人、HIV）、神經性皮膚炎（LSC/PN）與鬱滯性皮膚炎（內踝、彈性襪）。"
         },
         {
-          "head": "中英文專有名詞雙語必背",
-          "body": "李老師出題常以英文醫學名詞或雙語夾雜出題（如 plaque、tight junction、skin scraping、Tzanck smear），看懂中文定義的同時務必對照英文名詞。"
+          "head": "第三主線（AD 核心與新藥）",
+          "body": "記住 ==FLG 突變＋Th2（IL-4/5/13/31）==、PTCA 診斷（==嬰兒不侵犯尿布區==）、==Eczema herpeticum（HSV 急症）==、==EASI 四指標==，以及 ==Dupilumab（結膜炎）==與 ==JAKi 五大黑框警告==。"
         }
       ],
-      "exam_focus": "116–118 級近年考題聚焦四大高熱區：\n1. ==角質層細胞間脂質（神經醯胺、膽固醇、脂肪酸）與顆粒層 Tight junction== 的防水與防病原體障壁功能。\n2. ==表皮五層由內到外順序、基底層高分裂活性與黑色素帽（Melanin cap）、透明層僅見於手掌與腳掌==。\n3. ==Primary vs Secondary skin lesions== 的判別（特別是 ==1 cm 界線==、==Nodule 與 Plaque 的深層成分差異==、以及==凹陷性病灶若表皮完整仍屬 Papule/Plaque==）。\n4. ==實驗室檢查適應症配對==：Scraping + KOH（黴菌、念珠菌、疥蟎、蠕形蟎）、Tzanck smear（HSV/VZV 多核巨細胞）、Wood's light（365 nm，看表皮色素、頭癬、紅癬、汗斑、紫質症）、Patch test（過敏性接觸性皮膚炎）、Dermoscopy（皮膚癌與肢端黑色素瘤）。",
-      "skip_scope": "1. 病史詢問的龐大表格老師在課堂上僅快速帶過，強調台灣門診時間有限，實戰重點在「新用藥／保健食品、惡化時序與系統性關聯」。\n2. ==皮膚顏色與疾病對照表（Table 1-5）==李老師僅口頭提及「棕色可能是 melanin」，其餘表示「參考就好」；!!但前一位老師（111–115 考古）極愛考顏色與疾病配對及 10 項描述順序!!，若欲練習歷屆題仍須掌握高頻條目（Blue = 深層真皮黑色素、Apple jelly = 肉芽腫、Green = 綠膿桿菌或深層血鐵素）。",
-      "study_route": "第 3–7 頁建立皮膚與毛髮解剖地基 → 第 8 頁速覽問診與理學檢查（老師快速帶過） → 第 9–18 頁以流程圖與臨床照攻克原發性／次發性病灶 → 第 19–23 頁精熟 10 項病灶描述與顏色對照表 → 第 24–31 頁熟背七大實驗室檢查原理與影像判讀 → 第 32 頁考前最後檢核。"
+      "exam_focus": "• ==PPT 橘字（共筆粗體網底）為 118 級最核心命題方向==，且 118 級重點與 117 級共筆標記有所不同。\n• 116–117 連年考出：慢性濕疹影像判讀（116-1）、AD 免疫與生物製劑（116-2/3、117-21）、脂漏性皮膚炎流行病學與用藥（116-4、117-23）、汗皰疹深層水泡（117-22）、EASI 四大客觀指標（117-24）。",
+      "skip_scope": "• 115 級以前為李政源老師舊範圍，曾考過!!自體敏感性皮膚炎（Id reaction）、隱翅蟲皮膚炎、檳榔荖葉白斑、植物光敏性皮膚炎（Phytophotodermatitis）、紅皮症與 MF 鑑別!!，2026 何老師 PPT 均未收錄，舊題僅作知識補充供參。\n• 117 共筆有標記但 2026 PPT 未列橘字之細節（如部分口頭補充）以理解為主。",
+      "study_route": "1. 先讀第 3–7 頁搞懂「病期 × 劑型」與七大濕疹全景對照表\n2. 精讀第 8–17 頁各論臨床照片與鑑別陷阱（記得作 KOH 排除黴菌！）\n3. 進攻第 18–25 頁 AD 屏障、Th2 轉 Th1/22/17、PTCA 與急症併發症／EASI\n4. 熟記第 26–30 頁階梯用藥、Dupilumab vs Tralokinumab/Lebrikizumab/Nemolizumab 與 JAKi 篩檢\n5. 第 31 頁總結後刷完 34 題考古（務必精讀前 8 題 116–117 新老師題目！）"
     },
     {
       "layout": "narrative_figure",
-      "title": "==表皮五層構造、28 天更新週期與四大細胞（含 DEJ 交界）==",
-      "subtitle": "由內到外「基、棘、顆、透、角」：防水障壁、免疫哨兵與紫外線防護網",
-      "source_ref": "PPT p.3–11；共筆 p.3–6",
-      "fig_pos": "right",
+      "title": "==濕疹定義（Spongiosis）==、==三大病期==與==劑型選擇原則==",
+      "subtitle": "治療劑型（Vehicle）取決於「病灶目前處於哪一期」，而非「它是哪一種濕疹」",
+      "source_ref": "PPT p.5–8｜共筆 p.3–4",
+      "fig_pos": "bottom",
       "fig_grid": true,
       "figures": [
         {
-          "image": "lec_04_fig_1.jpg",
-          "caption": "皮膚三層全貌（Epidermis、Dermis 乳突層/網狀層、Hypodermis）與表皮五層、毛囊皮脂腺、豎毛肌、汗腺及感覺神經分布。"
+          "image": "lec_05_fig_1.jpg",
+          "caption": "【急性期 Acute】足部可見劇烈紅斑（erythema）、腫脹，合併明顯水泡／大疱（vesicles / bullae）與滲液（oozing）。"
         },
         {
-          "image": "lec_04_fig_2.jpg",
-          "caption": "表皮障壁機轉：基底層細胞核上方的 Melanin cap 擋 UV；顆粒層 SG2 的 Tight junction 與角質層脂質共同防止水分、溶質與營養流失。"
+          "image": "lec_05_fig_2.jpg",
+          "caption": "【亞急性期 Subacute】小腿病灶呈現紅斑為底，但滲液減少，轉為明顯的脫屑（scaling）與結痂（crusting）。"
         },
         {
-          "image": "lec_04_fig_3.jpg",
-          "caption": "Langerhans cell（LC）與 TJ barrier 的空間關係：當角質層與緊密連接受損時，外來抗原（Ag）入侵使 Steady-state LC 轉為 Activated LC 啟動免疫發炎。"
-        },
-        {
-          "image": "lec_04_fig_4.jpg",
-          "caption": "角質層細胞間脂質雙層（Lipid bilayer）比例：神經醯胺（Ceramides）50%、膽固醇（Cholesterol）25%、游離脂肪酸（Free fatty acids）10–20%。"
+          "image": "lec_05_fig_3.jpg",
+          "caption": "【慢性期 Chronic】手背呈現厚實皮革樣皮膚（lichenification）、皮膚紋路加深（accentuated skin lines）與色素沉積。"
         }
       ],
-      "prose": "表皮層（Epidermis）是身體直接接觸外界的第一道防線，完全由角質細胞（Keratinocyte）自基底層向上分化、角化並於最外層脫落。",
+      "prose": "濕疹（Eczema / Dermatitis）是因為外在環境物理／化學刺激，或內在免疫反應誘發，導致==表皮（epidermis）發炎受損==的疾病群。",
       "bullets": [
         {
-          "head": "1. 基底層（Stratum basale / Basal layer）與 DEJ 交界",
-          "body": "表皮最深層、==細胞分裂最旺盛的一層==（高分裂活性使其在 UV 刺激下較易累積 DNA 突變）。基底角質細胞（含 ==K5/K14== 角蛋白絲）透過 ==Hemidesmosome（半胞橋小體）== 錨定於下方的 ==DEJ（Dermal-Epidermal Junction 表皮真皮交界）／Basement membrane（基底膜）==。此層亦住著三種重要角色：\n• ==Melanocyte（黑色素細胞）==：分泌 ==Melanin（黑色素）==（為==膚色差異的主因==），透過樹突傳送給周圍角質細胞；在基底層角質細胞核靠表皮外側形成 ==Melanin cap（黑色素帽）==，遮擋 UV 保護核內 DNA。\n• @@Keratinocyte (Basal/Stem cell)@@：自身不分泌黑色素，僅儲存並向上分化。\n• ==Merkel cell（默克細胞）==：與神經纖維相連的觸覺受器（Mechanoreceptor）。"
+          "head": "治療劑型鐵律（Stage decides Vehicle）",
+          "body": "任何濕疹都可能在急／亞急／慢三期間互相移行。++傷口濕潤滲液（wet）→ 用濕敷（Wet dressings）收斂乾燥++；++傷口乾燥增厚（dry / thick）→ 用藥膏（Ointments）鎖水滲透++。",
+          "exam": true
         },
         {
-          "head": "2. 棘狀層（Stratum spinosum）",
-          "body": "表皮中==最厚的一層==，細胞形狀較不規則（含 ==K1/K10== 角蛋白絲），細胞之間藉由 ==Desmosome（胞橋小體）== 緊密相連。若 desmosome 或角蛋白受損，細胞間分離（棘層鬆解 acantholysis）就會形成水疱（例如表皮溶解水皰症／泡泡龍、天疱瘡）。此層最常見的免疫細胞為 ==Langerhans cell（蘭格罕細胞，LC）==——皮膚最主要的==抗原呈現細胞（APC）==；平時呈 Steady-state，一旦角質層或 Tight junction 遭破壞使病原/抗原侵入，即轉為 ==Activated LC== 誘發後續免疫與發炎反應。"
+          "head": "急性期（Acute eczema）",
+          "body": "表現為劇癢（intense itching）、==紅斑（erythema）==、腫脹熱痛（臨床常與蜂窩組織炎相似）、邊界不規則（ill-defined），以及==水泡／大疱（vesicles / bullae）與滲液（oozing / weeping）==。",
+          "exam": true
         },
         {
-          "head": "3. 顆粒層（Stratum granulosum）",
-          "body": "角質細胞在此層開始產生兩種嗜鹼性（Basophilic）顆粒，扮演角質層「磚瓦與水泥」的前驅物：\n• ==Keratohyalin granules==：內含絲聚蛋白（Filaggrin）等蛋白質，可水解為角質層所需的胺基酸與 ==天然保濕因子（NMF）==（「磚瓦蛋白基質」）。\n• ==Lamellar granules / bodies（板層小體）==：分泌==雙極性磷脂質==封住角質層細胞間隙（「水泥」）。\n• ==Tight junction（緊密連接，位於 SG2 層）==：與角質層脂質共同組成疏水障壁，是==防止皮膚內部水分、溶質與營養物質滲出（TEWL）==，並阻擋外來病菌與過敏原入侵的關鍵結構。"
+          "head": "亞急性期（Subacute eczema）",
+          "body": "急性發炎稍緩但仍持續發癢，滲液減少，以紅斑合併==脫屑（scaling）與結痂（crusting）==為主，適合選用乳霜（cream）或較溫和的劑型。"
         },
         {
-          "head": "4. 透明層（Stratum lucidum）",
-          "body": "==僅存在於手掌與腳掌（palms & soles）==等較厚的無毛皮膚，於一般薄皮膚中看不到。"
+          "head": "慢性期（Chronic eczema）",
+          "body": "長期反覆搔抓摩擦造成角質層與表皮增厚，出現典型==苔蘚化（Lichenification：皮膚增厚呈皮革樣 thickened, leathery skin）==、==明顯皮膚紋路（accentuated skin lines）==、裂縫（fissures / cracks）、色素沉積或色素不均（dyspigmentation）與抓痕（excoriations）。",
+          "exam": true
         },
         {
-          "head": "5. 角質層（Stratum corneum）",
-          "body": "表皮最外層，平均厚度僅 ==0.02 mm==（手掌與腳掌最厚）。由已死亡、==無細胞核與胞器（anuclear keratinocyte）== 的扁平角化細胞緊密疊合而成，細胞質充滿軟角蛋白（soft keratin），可分泌抗微生物肽（AMPs）。細胞間充滿 ==Lipid bilayer（脂質雙層）==——由 ==神經醯胺（Ceramides）50%、膽固醇（Cholesterol）25%、游離脂肪酸（Free fatty acids）10–20%== 組成，負責鎖水保濕、維持光澤並抵禦物理（乾燥、UV、冷熱）、化學（刺激物、過敏原）及微生物攻擊。"
+          "head": "【零基礎補充】外用藥膏基劑（Vehicle）強弱與特性",
+          "body": "相同濃度成分下，效價與封閉保濕度排序為：@@Ointment（油膏）＞ Cream（乳霜）＞ Gel（凝膠）＞ Lotion（洗劑）@@。Ointment 最油、穿透力最強且不含防腐劑較不刺激，最適合慢性乾燥厚皮；但!!皮膚皺摺處（intertriginous areas）與急性滲液病灶應避免厚重油膏，以免悶熱浸潤或引起毛囊炎!!。"
         }
       ],
       "callout": {
-        "kind": "trap",
-        "title": "高頻陷阱比較：三大細胞連結與圖層方向（A→E）",
-        "body": "考古題常考橫切圖標示 ==A（角質層）→ B（透明層）→ C（顆粒層）→ D（棘狀層）→ E（基底層）==：\n1. !!E 層基底細胞是以 Hemidesmosome 連基底膜（DEJ），並非 Desmosome!!；D 層棘狀層才是細胞間以 ==Desmosome== 相連。\n2. !!顆粒層位置在棘狀層「上方」（更靠近體表）!!，116 年考過「棘狀層位於顆粒層上方」為錯誤敘述。\n3. !!Keratohyalin granules 含蛋白質（filaggrin → NMF），並非雙極性脂質；雙極性脂質是 Lamellar bodies 分泌至角質層細胞間隙!!。"
+        "kind": "exam",
+        "title": "國考與近年核心考點雙重鎖定",
+        "body": "① 組織學看到 ==Spongiosis（表皮細胞間海綿水腫）== → 直接聯想 Eczema（116 課堂強調國考考點）。\n② 臨床題給你「足背兩年、癢、皮革樣增厚、紋路加深（==Lichenification==）」→ 診斷為 ==Chronic eczema（116-1 真題）==！"
+      }
+    },
+    {
+      "layout": "comparison_table",
+      "title": "濕疹七大常見分類總覽（含國考常考缺脂性濕疹）",
+      "subtitle": "區分濕疹「種類（Type）」的三大線索：病灶在哪裡（Site）、原發病灶長怎樣（Morphology）、什麼誘發它（Trigger）",
+      "source_ref": "PPT p.9｜共筆 p.4",
+      "headers": [
+        "濕疹類型",
+        "典型好發位置",
+        "核心臨床表現",
+        "重要誘因／鑑別提示",
+        "治療關鍵"
+      ],
+      "rows": [
+        [
+          "1. Contact dermatitis\n接觸性皮膚炎",
+          "與物質接觸處：\n手、腳、臉、眼瞼",
+          "境界可依接觸形狀（ICD）或擴散（ACD）；紅斑、水泡或慢性乾裂",
+          "==ACD (20%)==：Type IV 延遲過敏；\n==ICD (80%)==：非免疫直接刺激",
+          "++首重避免接觸（Avoidance）++\n+ 外用類固醇（TCS）"
+        ],
+        [
+          "2. Dyshidrotic eczema\n汗皰疹（Pompholyx）",
+          "對稱性分布於：\n手掌、手指側緣、腳掌",
+          "==1–2 mm 深層小水泡==（似西米露 sago grain），數週後乾掉脫屑",
+          "特應性體質、接觸過敏、==香港腳（Id reaction 須驗 KOH）==、多汗、UVA",
+          "++強效～超強效 TCS++、TCI、局部 PUVA、重度可考慮 ==Dupilumab=="
+        ],
+        [
+          "3. Nummular eczema\n錢幣狀濕疹（Discoid）",
+          "==下肢伸側（extensor legs）==為主",
+          "邊界清楚的==錢幣狀（coin-shaped）==斑塊，合併丘疹、水泡、結痂滲液",
+          "==冬天最常惡化==；外觀極似體癬（tinea corporis），==務必做 KOH 鏡檢排除黴菌==",
+          "++保濕劑搭配中強效 TCS（主力）++、TCI、口服抗組織胺"
+        ],
+        [
+          "4. Seborrheic dermatitis\n脂漏性皮膚炎（SD）",
+          "皮脂腺旺盛處：\n頭皮、眉毛、法令紋、耳後、上胸背",
+          "紅斑伴隨==油膩性皮屑（greasy, scaly patches）==；嬰兒稱乳痂（cradle cap）",
+          "好發==嬰兒（2wk–3mo）==、青少年、>50歲（男>女）；Malassezia；==年輕突發嚴重須篩檢 HIV==",
+          "++抗黴菌藥（Ketoconazole）++、弱效 TCS、TCI；!!忌用高劑量口服類固醇!!"
+        ],
+        [
+          "5. Neurodermatitis\n神經性皮膚炎（LSC / PN）",
+          "LSC：後頸、腳踝、肛門會陰；\nPN：四肢伸側",
+          "LSC：苔蘚化脫屑斑塊；\nPN：==0.5–3 cm 堅硬抓痕結節==",
+          "==反覆癢抓循環==；系統病因（==CKD、甲狀腺、肝衰竭、癌症==）；介質 ==CGRP、Substance P、IL-31==",
+          "++強效 TCS 搭配封閉（occlusion）++、止癢劑；PN 可用 ==Dupilumab / Nemolizumab=="
+        ],
+        [
+          "6. Stasis dermatitis\n鬱滯性皮膚炎",
+          "==內側腳踝（medial ankle）==最常見且最嚴重",
+          "慢性下肢水腫、==靜脈曲張==、色素沉積、濕疹斑塊、脂肪皮膚硬化、潰瘍",
+          "基礎病因為==慢性靜脈功能不全（CVI）==；好發高齡、久站、肥胖、DVT 病史",
+          "抬腳減重、保濕、++壓力治療（彈性襪 Compression therapy）++ + TCS"
+        ],
+        [
+          "7. Atopic dermatitis\n異位性皮膚炎（AD）",
+          "嬰兒：臉頰與伸側（==spares diaper==）；\n兒童／成人：==屈側（flexural）==",
+          "劇癢（hallmark）、慢性反覆、乾燥、苔蘚化；伴氣喘／過敏性鼻炎",
+          "==FLG 突變==＋==Th2（IL-4/13/31）==；嚴防 ==Eczema herpeticum（HSV）==與 S. aureus",
+          "++保濕搭配 TCS / TCI / PDE4i++ → 光照 → ==Dupilumab / anti-IL-13 / JAKi=="
+        ],
+        [
+          "【補充】Asteatotic eczema\n缺脂性濕疹（111-79 考題）",
+          "==小腿前側（anterior shins）==最典型",
+          "乾裂如「碎瓷器／乾涸河床（eczema craquelé）」伴紅斑細紋與脫屑",
+          "冬天低濕度、高齡皮脂減少、==慣用過熱水洗澡或泡溫泉==（!!trap：非手臂前側!!）",
+          "改用溫水洗浴、立即大量塗抹油膏類保濕劑 + 弱中效 TCS"
+        ]
+      ],
+      "footer": {
+        "kind": "mnemonic",
+        "title": "門診考題秒殺口訣：「手腳西米露找汗皰、下肢圓幣冬日癢、油屑鼻溝想脂漏、內踝靜脈找鬱滯」",
+        "body": "遇到「錢幣狀濕疹」或「汗皰疹」時，切記!!先做 KOH 鏡檢（KOH exam）排除表淺黴菌感染（tinea corporis / tinea pedis）!!，以免誤擦類固醇導致黴菌擴散（Tinea incognito）。"
       }
     },
     {
       "layout": "contrast_columns",
-      "title": "真皮層（Dermis）、皮下組織（Hypodermis）與毛髮的 11 大功能",
-      "subtitle": "支撐皮膚彈性、感覺、體溫調節與附屬器官的生理分工",
-      "source_ref": "PPT p.12–22；共筆 p.7–9",
+      "title": "接觸性皮膚炎核心鑑別：==過敏性（ACD）== vs ==刺激性（ICD）==",
+      "subtitle": "臨床 80% 屬於直接化學刺激的 ICD，僅 20% 屬於需要免疫致敏記憶的 ACD",
+      "source_ref": "PPT p.11–14｜共筆 p.5–6",
       "columns": [
         {
-          "title": "真皮層、皮下組織與皮膚附屬器官",
-          "prose": "真皮層位於表皮下方，提供機械強度、感覺接收、血液灌流與體溫調節；皮下組織則以脂肪細胞構成緩衝與能量庫。",
+          "title": "過敏性接觸性皮膚炎（ACD，約 20%）",
+          "prose": "屬於特異體質者對特定半抗原（hapten）產生的免疫反應，需要完整抗原呈現與 T 細胞記憶。",
           "bullets": [
             {
-              "head": "真皮兩大亞層",
-              "body": "• ==Papillary dermis（乳突層）==：較薄、位於真皮表層，含真皮乳突，膠原纖維細緻鬆散，負責支持表皮、參與傷口癒合、調控分化與血管新生。\n• ==Reticular dermis（網狀層）==：位於深層、較厚，膠原纖維粗大緊密，提供主要機械強度、彈性與支撐。"
+              "head": "免疫機轉",
+              "body": "==第四型（Type IV）細胞媒介延遲性過敏反應（cell-mediated, delayed-type hypersensitivity）==。",
+              "exam": true
             },
             {
-              "head": "真皮結締組織三大成分",
-              "body": "==膠原蛋白纖維（Collagen fiber）==、==彈性纖維（Elastic fiber）==、==黏多醣類（如玻尿酸 Hyaluronic acid）==，共同維持皮膚緊實與彈性；隨年齡增長真皮變薄、彈性下降，出現皺紋與色素斑駁。"
+              "head": "致敏條件與劑量",
+              "body": "必須先經過 ==Prior sensitization（先前致敏）==；一旦致敏，日後僅需==極微量（minute quantity）==即可誘發，與劑量無關（not dose-dependent）。",
+              "exam": true
             },
             {
-              "head": "支持組織與神經末梢",
-              "body": "血管（遇冷收縮、遇熱擴張以==調節體溫==）、豐富淋巴管與水分；感覺神經纖維自真皮延伸至表皮，負責熱、痛、癢反射；==Lanceolate endings（披針形神經末梢）== 纏繞毛囊根部，偵測微風吹拂髮梢造成的毛髮方向改變。"
+              "head": "好發對象與分布",
+              "body": "僅限已致敏者發生。常見於手背（dorsal hands ＞ palms）、腳、臉、眼瞼；==發炎範圍可能超出原本接觸部位（may spread beyond contact site）==，甚至引發全身性過敏。",
+              "exam": true
             },
             {
-              "head": "皮膚附屬器官（Skin appendages）",
-              "body": "• **毛囊與毛囊幹細胞**：長出毛髮並參與表皮再生與傷口癒合。\n• **皮脂腺（Sebaceous gland）**：附屬於毛囊，分泌皮脂潤滑皮膚毛髮、鎖水。\n• ==大汗腺（Apocrine sweat gland）==：分布於==腋下與陰部==，開口==與毛囊相通==，分泌費洛蒙與個人體味（細菌分解產生狐臭）。\n• ==小汗腺（Eccrine sweat gland）==：全身幾乎皆有分布，==有獨立開口不與毛囊相通==，負責排汗散熱與排泄部分廢物。"
+              "head": "常見過敏原",
+              "body": "金屬（==Nickel 鎳==——工業國家最常見，項鍊耳環皮帶扣；Cobalt 鈷；==Chromate 鉻酸鹽——水泥／建築工人==）、染髮劑與黑色暫時性刺青（==PPD, paraphenylenediamine==）、香料、防腐劑、外用抗生素（==Neomycin==）、橡膠、羊毛脂（lanolin）、植物。"
             },
             {
-              "head": "皮下組織（Hypodermis / Subcutis）",
-              "body": "主要由脂肪細胞構成，負責==儲存能量==與==緩衝外界碰撞外傷==。"
+              "head": "診斷與治療",
+              "body": "黃金標準為==貼布試驗（Patch testing）==；治療首重++避免接觸過敏原（Avoidance）++，搭配外用類固醇抗發炎。"
             }
           ]
         },
         {
-          "title": "毛髮與豎毛肌功能（了解即可，掌蹠無毛）",
-          "prose": "全身皮膚幾乎都有毛囊與毛髮，唯獨==手掌與腳掌（palms & soles）沒有毛髮==。當遇冷、驚嚇或遭遇威脅時，附於毛囊的==豎毛肌（Arrector pili muscle）==收縮，將毛囊與周圍組織拉向表面造成微突起（起雞皮疙瘩）。",
+          "title": "刺激性接觸性皮膚炎（ICD，約 80%）",
+          "prose": "物理或化學物質直接破壞角質層脂質與表皮細胞膜，不需要免疫致敏過程。",
           "bullets": [
             {
-              "head": "1. 保溫",
-              "body": "豎毛肌收縮使毛髮豎立，隔絕冷空氣增加保暖性。"
+              "head": "致病機轉",
+              "body": "==非免疫機制（non-immunologic）==，由強酸、強鹼、清潔劑、有機溶劑或反覆接觸清水（water）造成表皮直接化學損傷。",
+              "exam": true
             },
             {
-              "head": "2. 保濕",
-              "body": "皮脂腺油脂經毛孔排出，潤滑毛髮與表皮、減少水分蒸發。"
+              "head": "劑量與時間關係",
+              "body": "不需致敏，但須達到足夠濃度、接觸時間（duration）或重複累積刺激，嚴重度與接觸濃度及時間成正比（dose-dependent）。"
             },
             {
-              "head": "3. 觸覺偵測",
-              "body": "毛囊根部之 Lanceolate endings 偵測氣流與輕觸，快速反應環境變化。"
+              "head": "好發對象與分布",
+              "body": "每個人都可能發生（anyone），但@@異位性體質（atopic patients）因皮膚屏障本來就破洞而更容易產生（↑ susceptibility）@@。發炎嚴格==侷限於有接觸的部位==，手部最常見。"
             },
             {
-              "head": "4. 癒合傷口",
-              "body": "毛囊隆凸部（stem cell bulge）提供幹細胞協助表皮再生修復。"
+              "head": "職業與生活案例",
+              "body": "為@@最常見的職業皮膚病（most common occupational skin disease）@@：如做家事反覆洗手（富貴手）、醫護人員長期戴橡膠手套與頻繁消毒。!!隱翅蟲皮膚炎（Paederus dermatitis）!!亦屬毒液直接引起的 ICD！"
             },
             {
-              "head": "其餘毛髮次要功能（僅供參考）",
-              "body": "另包含體溫調節、紫外線防護（頭髮）、觸覺放大、減低皮膚摩擦、社交訊號及排泄微量化學物質。"
+              "head": "診斷與處置",
+              "body": "靠病史詢問與排除 ACD（patch test 陰性）。處置為減少刺激物接觸、配戴橡膠手套時內層加戴棉質手套吸汗、++勤抹保濕劑（emollients）++與外用類固醇。"
             }
           ]
         }
       ],
       "footer": {
-        "kind": "basic",
-        "title": "臨床照護與全身系統鏡子",
-        "body": "皮膚也是內科疾病的窗口：==黃疸（Jaundice）== 反映肝膽系統異常；頑固性==搔癢症（Pruritus）== 常反映腎功能不良（尿毒症）；真皮變薄與彈性下降則忠實反映年齡與光老化（Photoaging）。"
-      }
-    },
-    {
-      "layout": "pathway_steps",
-      "title": "皮膚科病史詢問與理學檢查（老師快速帶過／僅供參考）",
-      "subtitle": "從主訴、用藥／保健食品到系統性線索的標準臨床推論動線",
-      "source_ref": "PPT p.24–25；共筆 p.10–12",
-      "prose": "老師課堂坦言門診極少逐條問完，本頁僅供架構了解；但仍須留意「全身黏膜、指甲與頭髮」全面檢視觀念。",
-      "steps": [
-        {
-          "step_label": "步驟 1",
-          "title": "主訴與現病史（CC & HPI）",
-          "detail": "詢問==持續時間（Duration）==、==時間特性（Timing）==（如冬天加重、夏天好轉可能是皮膚乾燥的冬季搔癢症）、==演變（Evolution）==、==初始位置與擴散（Location）==、症狀（癢、痛、流血、不癒合、全身發燒）與 **10 分嚴重度量表**、改善／惡化因子（日曬、冷熱、化學物、化妝品、植物金屬、月經或懷孕）、前驅暴露（新疾病／新藥／新外用藥）及曾試過的偏方或療效。。"
-        },
-        {
-          "step_label": "步驟 2",
-          "title": "過去病史（Medical History）與過敏史（Allergies）",
-          "detail": "重點詢問會顯現於皮膚的系統疾病：==糖尿病、腎臟病、肝病、HIV／病毒感染、多囊性卵巢（PCOS）、紅斑性狼瘡（SLE）、甲狀腺疾病、氣喘／過敏體質==。"
-        },
-        {
-          "step_label": "步驟 3",
-          "title": "用藥史（Medication）、社會史（Social）與家族史（Family）",
-          "detail": "用藥史不可漏掉處方藥、OTC、草藥與==容易被忽略的維他命與保健食品==，特別追蹤近期新啟用的藥物。社會史含==職業==（如廚師易有手部濕疹／富貴手）、興趣、菸酒毒品、性生活與 STI 風險、飲食沐浴習慣、寵物、居住與流行區旅遊史。"
-        },
-        {
-          "step_label": "步驟 4",
-          "title": "系統性回顧（ROS）與全身理學檢查（General PE）",
-          "detail": "依皮膚表現追問關節痛（如乾癬性關節炎）、紫斑需做完整 ROS。PE 先看整體印象：健康或惡病質（cachectic）、==肥胖者皺褶密不透氣易患股癬（Tinea cruris）==、膚色（蒼白／黃疸）、溫度、乾燥（xerosis）／出油（seborrhea）／彈性（turgor）／出汗異常與==光老化程度（雀斑樣斑、日光性紫癜、皺紋）==。"
-        }
-      ],
-      "footer": {
-        "kind": "clinical",
-        "title": "理學檢查形態學核心五問",
-        "body": "看診一個皮膚病灶時，腦中依序確認：（1）定義 Primary lesion、（2）顏色與質地、（3）是否有 Secondary changes、（4）形狀與排列（Configuration）、（5）全身分布（Distribution）。"
-      },
-      "low_priority": true
-    },
-    {
-      "layout": "comparison_table",
-      "title": "==原發性皮膚病灶（Primary Skin Lesions）總覽：1 公分門檻與分類==",
-      "subtitle": "疾病最初呈現、尚未遭外力抓搔或感染破壞的原始型態",
-      "source_ref": "PPT p.26–33；共筆 p.13–17",
-      "headers": [
-        "原發性病灶（中英文）",
-        "大小標準",
-        "觸感與輪廓（Topography）",
-        "內部組成／病理機轉",
-        "代表性臨床舉例"
-      ],
-      "rows": [
-        [
-          "==Macule（小斑）==",
-          "==< 1 cm==",
-          "Flat（平坦、Non-palpable 摸不到）",
-          "僅表皮或真皮顏色改變，無隆起或浸潤",
-          "雀斑（Freckle）、唇周色素小斑症（Lentiginosis）"
-        ],
-        [
-          "==Patch（大片斑）==",
-          "==≥ 1 cm==",
-          "Flat（平坦、Non-palpable 摸不到）",
-          "僅顏色改變，表皮未顯著增厚隆起",
-          "==咖啡牛奶斑（Café-au-lait spot）==、白斑（Vitiligo）、汗斑"
-        ],
-        [
-          "==Papule（丘疹）==",
-          "==< 1 cm==",
-          "Palpable 摸得到（==凸起或凹陷皆可==）",
-          "實質性（Solid），==無深層成分（No deep component）==",
-          "毛囊炎初期、扁平苔蘚（Lichen planus）小丘疹、病毒疣"
-        ],
-        [
-          "==Plaque（斑塊）==",
-          "==≥ 1 cm==",
-          "Palpable 摸得到（==凸起或凹陷皆可==）",
-          "實質性（Solid），表皮增厚或真皮淺層浸潤，==無深層成分==",
-          "==乾癬（Psoriasis）==、慢性濕疹、==凹陷性萎縮斑（如 Atrophoderma）=="
-        ],
-        [
-          "==Nodule（結節）==",
-          "==≥ 1 cm（約 1–3 cm）==",
-          "Palpable 圓頂或球形凸起（外凸 Exophytic 或皮下觸及 Endophytic）",
-          "實質或含液，==具有深層成分（Deep component：真皮深層或皮下）==",
-          "==神經纖維瘤（Neurofibroma，外凸）==、==脂肪瘤（Lipoma，內生皮下觸及）=="
-        ],
-        [
-          "==Tumor（腫瘤）==",
-          "==> 3 cm==",
-          "Raised 明顯隆起（!!不會是凹陷的!!）",
-          "較大型實質性腫塊，具深層成分",
-          "大型基底細胞癌、鱗狀細胞癌、大型脂肪瘤"
-        ],
-        [
-          "==Vesicle（小水疱）==",
-          "==< 1 cm==",
-          "Raised 隆起",
-          "澄清、非膿性液體（漿液、血液或淋巴液）",
-          "==單純性皰疹（HSV）==、口角炎水疱、汗皰疹"
-        ],
-        [
-          "==Bulla（大水疱，複數 bullae）==",
-          "==≥ 1 cm==",
-          "Raised 隆起",
-          "澄清、非膿性液體（漿液、血液或淋巴液）",
-          "==帶狀皰疹（VZV）大水疱==、類天疱瘡（Bullous pemphigoid）、二度燙傷"
-        ],
-        [
-          "==Pustule（膿疱）==",
-          "< 1 cm（一般為小型隆起）",
-          "Raised 隆起",
-          "混濁黃綠色膿液（白血球聚集）；!!可以是無菌性（Sterile）!!",
-          "毛囊炎、膿疱型乾癬（GPP）、急性泛發性發疹性膿疱病（AGEP）"
-        ],
-        [
-          "@@Cyst（囊腫）@@",
-          "大小不一（常 ≥ 1 cm）",
-          "Raised / Palpable 圓形囊袋狀",
-          "==具有上皮囊壁包覆==，內含液體或半固體物質（如角質、皮脂）",
-          "表皮樣囊腫（Epidermoid cyst / 粉瘤）"
-        ],
-        [
-          "==Wheal / Hives（膨疹）==",
-          "大小不一（可融合成大片）",
-          "Firm / Edematous 局部浮腫性斑塊",
-          "組織胺釋放→血管擴張→真皮短暫水腫，==24 小時內消退（來去如風）==",
-          "==蕁麻疹（Urticaria）==、蚊蟲叮咬、==皮膚劃紋症（Dermatographism）=="
-        ],
-        [
-          "==Erythema vs Purpura（紅斑 vs 紫斑）==",
-          "Petechiae ==< 2 mm==；Purpura ==2 mm–1 cm==；Ecchymosis ==> 1 cm==",
-          "通常平坦（或微隆起如觸診性紫斑）",
-          "Erythema＝微血管擴張（==壓視法會褪色==）；Purpura＝RBC 滲出血管外（==壓視法不褪色==）",
-          "發炎性紅斑 vs 血管炎紫斑、瘀血（Ecchymosis）"
-        ],
-        [
-          "@@Comedo（粉刺） & Burrow（隧道）@@",
-          "細小毫米級",
-          "Comedo＝毛囊口角質栓塞；Burrow＝細小線狀/蛇行微隆通道",
-          "Open comedo（黑頭：==氧化角質==）；Closed（白頭）；Burrow（寄生蟲鑽行角質層）",
-          "尋常性痤瘡（Acne vulgaris）；==疥瘡（Scabies）經典皮疹隧道=="
-        ]
-      ],
-      "footer": {
-        "kind": "exam",
-        "title": "近年最愛考三大觀念界線（請死守！）",
-        "body": "1. ==Plaque vs Nodule==：最大差異在於 ==Nodule 有 Deep component（真皮深層或皮下）==，Plaque 僅表皮增厚或淺層浸潤。\n2. !!Papule / Plaque 可以是凹陷（Depressed）的！!! 只要表皮完整未破（非 Erosion/Ulcer），>1 cm 的凹陷斑塊仍稱 Plaque；反之 ==Tumor（> 3 cm）一定隆起，沒有凹陷的 Tumor==。\n3. ==Pustule 不一定代表細菌感染==，也可能是無菌性發炎（如 AGEP、GPP）。"
+        "kind": "trap",
+        "title": "歷屆考古最愛考的「ACD vs ICD 配對陷阱」",
+        "body": "• 夜市耳環／項鍊（Nickel）、染髮劑與黑刺青（PPD）、水泥工人（Chromate）→ ==ACD（Type IV 過敏）==。\n• 反覆洗手做家事／富貴手（Water/Detergent）、隱翅蟲（Pederin）→ !!ICD（非免疫刺激，不需 sensitization）!!。\n• 紅色指甲花（Red henna）少 PPD；!!黑色暫時性刺青（Black henna）!!才含高濃度 PPD 易致 ACD！"
       }
     },
     {
       "layout": "figure_study",
-      "title": "原發性病灶圖譜判讀：分類流程、水疱深度與結節／紫斑鑑別",
-      "subtitle": "透過 PPT 核心圖表與臨床照掌握第一眼判讀準則",
-      "source_ref": "PPT p.28–33、37；共筆 p.14–17",
+      "title": "接觸性皮膚炎圖譜與==貼布試驗（Patch Test）==判讀陷阱",
+      "subtitle": "Patch test 貼上背、48 小時撕除，必須於第 4 天與第 7 天判讀；太急或皮膚發炎未穩皆會誤判",
+      "source_ref": "PPT p.12–14｜共筆 p.5–6",
       "fig_grid": true,
       "figures": [
         {
-          "image": "lec_04_fig_5.jpg",
-          "caption": "The Calgary Blackbook 原發性皮膚病灶分類樹狀圖：先分 Flat / Elevated，再依 Solid（有無 Deep component）、Fluid-filled（膿性/非膿性）與短暫水腫性（Wheal）歸類。"
+          "image": "lec_05_fig_4.jpg",
+          "caption": "【ACD】手背與指縫（dorsal hands & finger webs）皮膚比手掌角質薄，接觸過敏原後呈現雙手對稱紅腫滲液，典型手背重於手掌。"
         },
         {
-          "image": "lec_04_fig_6.jpg",
-          "caption": "原發性病灶圖集：Macule / Patch（平坦色素變化）、Papule / Plaque（表淺隆起）、Blister（Subcorneal、Intra-epidermal、Subepidermal 三層水疱示意與照片）、Wheal 及皮膚劃紋症（Dermatographism）。"
+          "image": "lec_05_fig_7.jpg",
+          "caption": "【ICD】接觸清潔劑或刺激物引起的刺激性接觸性皮膚炎，手背呈現乾燥、粗糙紅斑與細微裂紋，範圍侷限於接觸區。"
         },
         {
-          "image": "lec_04_fig_7.jpg",
-          "caption": "Nodule（結節）深部構造比較：Exophytic nodule（如神經纖維瘤 Neurofibromatosis，明顯向外凸出）vs Endophytic nodule（如脂肪瘤 Lipomas，深埋真皮或皮下、須觸診才摸到）。"
+          "image": "lec_05_fig_5.jpg",
+          "caption": "【Patch Test 貼敷】將標準系列疑似過敏原鋁盤貼於無病灶之上背部（upper back），並畫線標記編號，維持 48 小時不碰水。"
         },
         {
-          "image": "lec_04_fig_8.jpg",
-          "caption": "Subepidermal bulla（表皮下大水疱）：因上方有一整層完整表皮保護，水疱飽滿緊繃（tense）、最不易破裂。"
-        },
-        {
-          "image": "lec_04_fig_9.jpg",
-          "caption": "Ecchymoses（瘀斑，> 1 cm）：血管外滲出的紅血球形成大片紫青色至綠色（深層血鐵素降解）斑塊。"
-        },
-        {
-          "image": "lec_04_fig_10.jpg",
-          "caption": "Diascopy（壓視法）操作：以透明玻片壓迫紅點時，紅血球已滲出血管外的 Petechiae / Purpura 不會褪色。"
+          "image": "lec_05_fig_6.jpg",
+          "caption": "【Patch Test 陽性】96 小時（Day 4）判讀可見局部明確的紅斑（erythema）與丘疹水泡（papulo-vesicles），證實對 Quaternium-15 過敏。"
         }
       ],
-      "panel_title": "從圖片一眼看穿水疱深度與紫斑大小",
-      "prose": "面對沒有文字提示的臨床照片題，請優先觀察「水疱張力」、「病灶深度」與「壓迫反應」三個特徵：",
+      "panel_title": "Patch Test 四步驟與偽陽／偽陰性總整理",
+      "prose": "貼布試驗（Patch test）專門用來診斷 ACD（第 IV 型延遲性過敏），而非抽血驗 IgE（IgE 是第 I 型立即過敏，如蕁麻疹或食物過敏）。",
       "bullets": [
         {
-          "head": "水疱的解剖深度決定外觀（由淺到深）",
-          "body": "• ==Subcorneal（角質層下）==：上方僅一層薄角質，==最容易破==（常看到破掉塌扁或結痂的糜爛面）。\n• ==Intra-epidermal（表皮內）==：液體位於表皮層內，中等易破。\n• ==Subepidermal（表皮下）==：上方有一整層完整表皮保護，==最不容易破==，臨床呈飽滿緊繃的大水疱（Tense bullae，如圖 8）。"
+          "head": "步驟 1（Apply）",
+          "body": "貼於==上背部（Upper back）==平整正常皮膚（國考考點！）。"
         },
         {
-          "head": "Nodule 的兩副面孔：看得出 vs 摸得到",
-          "body": "Exophytic nodule 向皮膚外凸出（如 Neurofibromatosis）；Endophytic nodule 體積主要在真皮深層或皮下脂肪（如 Lipoma），外觀僅微隆或幾乎看不出來，==用手觸診才能摸到實質硬塊==。"
+          "head": "步驟 2（Remove）",
+          "body": "貼敷滿 ==48 小時（48 h）==後撕除並做第一次初步觀察。"
         },
         {
-          "head": "Erythema vs Purpura（Diascopy 壓視法）",
-          "body": "發炎引起的紅斑（Erythema）因微血管擴張，玻片壓迫阻斷血流後紅色會暫時消退（Blanchable）；微血管破裂或靜脈高壓導致紅血球外滲的紫斑（Purpura），==壓了不會消退（Non-blanchable）==，依直徑再分 Petechiae（< 2 mm）、Purpura（2 mm–1 cm）、Ecchymosis（> 1 cm）。"
+          "head": "步驟 3（Read）",
+          "body": "務必於 ==Day 4（96 小時）與 Day 7== 再次讀取結果（抓出遲發性過敏原）。",
+          "exam": true
+        },
+        {
+          "head": "步驟 4（Positive）",
+          "body": "出現界線清楚的==紅斑（Erythema）或丘疹水泡（Papulo-vesicles）==為陽性；若僅有邊緣刺激或肥皂效應則非真過敏。"
+        },
+        {
+          "head": "偽陽性兩大原因（False Positive）",
+          "body": "① ==待測物濃度調太高，達到刺激濃度（irritant concentration）==；② ==Excited Skin Syndrome（Angry back，激惹背症候群）==——若在病人皮膚炎急性發作尚未穩定時就做測試，整片背處於高度發炎狀態，極易假性出現一堆陽性反應，因此!!必須等皮膚炎穩定消退後再檢測!!。",
+          "exam": true
+        },
+        {
+          "head": "偽陰性三大原因（False Negative）",
+          "body": "① ==過早判讀，遺漏 Day 4–7 的遲發反應==；② 老年人免疫反應較慢；③ 測試前近期曾使用口服或外用類固醇壓抑了第 IV 型免疫反應。",
+          "exam": true
         }
       ],
       "callout": {
-        "kind": "mnemonic",
-        "title": "Wheal（膨疹）兩大臨床錨點",
-        "body": "（1）==24 小時內消退==：組織胺造成暫時性真皮水腫，數小時後水分回到血管即消失（若單顆持續超過 24 小時需懷疑蕁麻疹性血管炎）；（2）==Dermatographism（皮膚劃紋症）==：皮膚對機械壓力敏感，拿筆劃過幾分鐘內即沿劃痕浮出線狀膨疹。"
+        "kind": "basic",
+        "title": "為何 ACD 常常是「手背比手掌嚴重」？",
+        "body": "手掌角質層極厚、阻擋力強；而手背與指蹼角質較薄，接觸外物（如手套、乳液、植物汁液）後更容易滲透致敏並產生明顯紅腫。"
       }
     },
     {
       "layout": "figure_study",
-      "title": "==次發性皮膚病灶（Secondary Lesions）：破損深度、結痂脫屑與抓痕苔癬化==",
-      "subtitle": "原發病灶經外力抓搔、乾燥退化、感染或修復後所留下的痕跡",
-      "source_ref": "PPT p.34–38；共筆 p.18–21",
+      "title": "濕疹個論 I：==汗皰疹（Dyshidrotic Eczema）==與==錢幣狀濕疹（Nummular Eczema）==",
+      "subtitle": "臨床門診最容易與「香港腳／體癬」混淆的兩大濕疹，看診前務必先做 KOH 鏡檢！",
+      "source_ref": "PPT p.16–20｜共筆 p.6–7",
       "fig_grid": true,
       "figures": [
         {
-          "image": "lec_04_fig_11.jpg",
-          "caption": "次發性病灶四大典型：Scar（疤痕，真皮纖維組織修復）、Crust（結痂，乾掉的滲液覆於糜爛/潰瘍表面）、Fissure（裂隙，線狀乾裂）、Atrophy（萎縮，皮膚變薄易見皮下靜脈）。"
+          "image": "lec_05_fig_8.jpg",
+          "caption": "【汗皰疹 Dyshidrotic eczema】手指側緣可見數顆 1–2 mm 晶瑩剔透的深層小水泡，外觀極像煮熟的西米露（\"sago grain\" vesicles），劇癢難耐。"
         },
         {
-          "image": "lec_04_fig_12.jpg",
-          "caption": "Scale（脫屑）：左為魚鱗癬（Ichthyosis，角質代謝異常黏附），右為乾癬（Psoriasis，境界明顯的紅斑塊上覆銀白色厚屑）。"
-        },
-        {
-          "image": "lec_04_fig_13.jpg",
-          "caption": "Lichenification（苔癬化）：因長期慢性搔抓或濕疹浸潤，皮膚增厚且皮膚紋理變得明顯、呈格子狀或網狀。"
-        },
-        {
-          "image": "lec_04_fig_14.jpg",
-          "caption": "Ulcer（潰瘍）：組織缺損吃穿基底膜，深達真皮或皮下組織，癒合後多將留下疤痕。"
-        },
-        {
-          "image": "lec_04_fig_15.jpg",
-          "caption": "Erosion（糜爛）：破損深度僅達表皮基底層（未穿破基底膜），癒合後通常不會留疤。"
-        },
-        {
-          "image": "lec_04_fig_16.jpg",
-          "caption": "【高頻考題陷阱照】大片凹陷性病灶（如 Atrophoderma of Pierini and Pasini）：> 1 cm 且凹陷，但表面表皮完整，故 Primary lesion 為 Plaque、Secondary lesion 為 Atrophy！"
+          "image": "lec_05_fig_9.jpg",
+          "caption": "【錢幣狀濕疹 Nummular eczema】下肢伸側出現界線分明、圓形如錢幣般的紅斑塊（coin-shaped plaques），表面合併結痂與脫屑。"
         }
       ],
-      "panel_title": "八大次發性病灶鑑別與「留疤與否」關鍵線",
-      "prose": "考題常將 Primary 與 Secondary 名詞混在選項中干擾（例如問圖中乾癬的 Primary lesion，答案是 Plaque 而非 Scale！），務必分清兩大陣營：",
+      "panel_title": "汗皰疹 vs 錢幣狀濕疹核心比較",
+      "prose": "這兩種濕疹都常發生在四肢或手足，且與真菌感染（tinea）外觀重疊，老師特別在 Take-home Message 強調「兩者皆須先用 KOH 排除黴菌」。",
       "bullets": [
         {
-          "head": "破損深度三人組：Erosion vs Ulcer vs Fissure",
-          "body": "• ==Erosion（糜爛）==：僅表皮層缺損，==沒吃穿基底膜== → 癒合後==不太會留疤==。\n• ==Ulcer（潰瘍）==：==有吃穿基底膜==，深達真皮或皮下 → 需靠纖維母細胞（fibroblast）增生修補，==癒合後多將留疤==。（註：Erosion 與 Ulcer 若為疾病最初表現亦可算 Primary；若由水疱破掉形成則算 Secondary）。\n• ==Fissure（裂隙）==：皮膚乾燥或過度清潔（如狂洗手）造成的線狀裂縫，常深及真皮造成疼痛出血。"
+          "head": "汗皰疹（Dyshidrotic eczema / Pompholyx）特徵",
+          "body": "雖名為「汗」皰疹，其實@@並非汗腺阻塞所致@@！表現為慢性、反覆、對稱性劇癢，出現 ==1–2 mm 深層小水泡（small, deep-seated vesicles，「西米露 / sago grain」外觀）==，好發於手掌、手腳指側緣、腳掌，數週後乾涸脫屑緩解。",
+          "exam": true
         },
         {
-          "head": "Scar（疤痕）vs Keloid（蟹足腫）",
-          "body": "潰瘍或深及真皮的外傷痊癒後，由結締組織與新生表皮覆蓋形成 ==Scar==。若纖維母細胞過度增生但仍侷限在原傷口範圍內稱肥厚性疤痕（Hypertrophic scar）；若膠原纖維異常增生並==超越原傷口邊界==向外擴張隆起，則稱為 ==Keloid（蟹足腫）==。"
+          "head": "汗皰疹誘因與併發症",
+          "body": "多因性：異位性體質、接觸性過敏（鎳等）、@@足癬（tinea pedis 誘發遠端 id reaction，111/112 考古）@@、多汗（hyperhidrosis）、季節轉換、UVA 照射、IVIG 治療、抽菸、口服避孕藥、Aspirin。可併發次發性細菌感染、甲溝炎（paronychia）、指甲變形（nail dystrophy）甚至影響工作。"
         },
         {
-          "head": "表面覆蓋物：Crust（結痂）vs Scale（脫屑）",
-          "body": "• ==Crust（結痂）==：乾掉的組織液、血液或膿液覆蓋於糜爛或潰瘍面上（滲液富含養分，容易引發細菌過度生長）。\n• ==Scale（脫屑）==：增厚且角化異常的角質層以乾雪片狀（flake-like）脫落，常見於魚鱗癬（Ichthyosis）與乾癬（Psoriasis）。"
+          "head": "汗皰疹治療",
+          "body": "避免誘因 + 保濕；局部用++強效至超強效外用類固醇++（因手腳掌角質厚！）或 TCI、局部 PUVA；嚴重頑固者可用短期口服類固醇、MTX、Cyclosporine、Azathioprine 或生物製劑 ==Dupilumab==。",
+          "exam": true
         },
         {
-          "head": "搔抓與長期變化：Excoriation vs Lichenification vs Atrophy",
-          "body": "• ==Excoriation（抓痕）==：急性搔抓造成的==線狀（linear）或點狀（punctate）==表皮挖掘傷口，表面常帶血痂，代表強烈搔癢。\n• ==Lichenification（苔癬化）==：長期反覆搔抓或慢性濕疹導致皮膚增厚、==皮紋加深成縱橫交錯的格子／網狀==，代表「病灶已久」。\n• ==Atrophy（萎縮）==：皮膚變薄（老化或長期塗抹強效類固醇），表面起細皺紋且==易透見下方靜脈==；常伴隨微血管擴張（Telangiectasia）。"
+          "head": "錢幣狀濕疹（Nummular / Discoid eczema）",
+          "body": "成因未知，特徵為丘疹與丘皰疹融合成==界線清楚的錢幣狀斑塊（well-demarcated, coin-shaped plaques）==，上面有結痂、滲液、脫屑，癢感不一。典型分布於==下肢伸側（extensor lower legs）==，==冬天最嚴重（worse in winter）==、夏天較少。主力治療為保濕與++局部類固醇++。",
+          "exam": true
+        },
+        {
+          "head": "【考點連結】缺脂性濕疹（Asteatotic eczema）",
+          "body": "111-79 曾考過：因皮膚極度乾燥缺乏皮脂，與冬天、慣用熱水洗澡或泡溫泉有關，好發於@@小腿前側（anterior shins）@@，呈現像碎裂瓷器般的紋路（!!題目陷阱常改寫為「好發手臂前側」→ 錯!!）。"
         }
       ],
       "callout": {
         "kind": "trap",
-        "title": "一眼辨識考題陷阱：Dry/Intact Depressed Plaque",
-        "body": "看到「凹下去」的病灶先別急著選 Erosion 或 Ulcer！一定要檢查表面皮膚是否破損：若==表皮完整沒有破皮==，只是真皮萎縮或往下凹（如圖 16），且直徑 ≥ 1 cm，它的 Primary lesion 是 ==Plaque==，Secondary lesion 是 ==Atrophy==！"
+        "title": "KOH 鏡檢防呆提醒",
+        "body": "汗皰疹（手腳掌）極似水泡型香港腳（tinea pedis）；錢幣狀濕疹（圓形脫屑斑塊）極似體癬（tinea corporis）。刮取皮屑做 KOH 顯微鏡檢查看到菌絲即可確診黴菌，切勿直接開類固醇！"
       }
     },
     {
       "layout": "narrative_figure",
-      "title": "皮膚病灶十大描述文法與排列／分布型態（Configuration & Distribution）",
-      "subtitle": "舊考古常問排列與形狀名詞；117 老師以原發／次發與檢查為主",
-      "source_ref": "PPT p.39–45；共筆 p.22–23",
-      "fig_pos": "right",
+      "title": "濕疹個論 II：==脂漏性皮膚炎==、==神經性皮膚炎（LSC/PN）==與==鬱滯性皮膚炎==",
+      "subtitle": "掌握「年齡與特殊共病（HIV/巴金森）」、「癢抓神經介質（CGRP/IL-31）」與「下肢靜脈高壓（內踝/彈性襪）」",
+      "source_ref": "PPT p.22–31｜共筆 p.7–10",
+      "fig_pos": "bottom",
       "fig_grid": true,
       "figures": [
         {
-          "image": "lec_04_fig_17.jpg",
-          "caption": "八大分布型態（Distribution）：Localized（局部）、Generalized（全身）、Symmetric（對稱）、Asymmetric（不對稱）、Discrete（離散）、Grouped（群聚）、Coalescing（融合成簇）、Cleavage plane（沿肋骨／皮紋分布）。"
+          "image": "lec_05_fig_10.jpg",
+          "caption": "【嬰兒脂漏性皮膚炎】2 週至 3 個月大嬰兒頭皮與耳廓可見厚實黃褐色油膩皮屑（cradle cap，乳痂），通常具自限性。"
         },
         {
-          "image": "lec_04_fig_18.jpg",
-          "caption": "神經皮節（Dermatome）分布圖：帶狀皰疹（Herpes Zoster）水疱會嚴格沿單側感覺神經皮節排列（Zosteriform），通常不跨越身體中線。"
+          "image": "lec_05_fig_11.jpg",
+          "caption": "【重度成人脂漏性皮膚炎】鼻唇溝、眉心、耳前與鬍鬚區呈現大片紅斑與油膩性脫屑；若見於年輕成人且突發嚴重頑固，務必篩檢 HIV。"
         },
         {
-          "image": "lec_04_fig_19.jpg",
-          "caption": "六大幾何排列（Configuration）：Linear（線狀）、Annular / Arciform / Polycyclic（環狀／弧形／多環狀，注意黴菌癬）、Iris（虹膜靶心狀）、Grouped（群聚）、Herpetiform（皰疹爬行樣）、Zosteriform（帶狀皮節）。"
+          "image": "lec_05_fig_12.jpg",
+          "caption": "【慢性單純苔蘚 LSC】腳踝處因長期反覆搔抓摩擦，形成邊界較清、明顯苔蘚化增厚與皮屑的斑塊。"
+        },
+        {
+          "image": "lec_05_fig_13.jpg",
+          "caption": "【結節性癢疹 PN】四肢伸側出現多發性 0.5–3.0 cm 堅硬圓頂狀結節，頂端常見抓破結痂（excoriation）。"
+        },
+        {
+          "image": "lec_05_fig_14.jpg",
+          "caption": "【早期鬱滯性皮膚炎】內側腳踝上方（medial supramalleolar region）出現紅斑、脫屑與輕度褐色色素沉積。"
+        },
+        {
+          "image": "lec_05_fig_15.jpg",
+          "caption": "【晚期鬱滯性皮膚炎】合併嚴重色素沉著、苔蘚化、脂肪皮膚硬化症（lipodermatosclerosis）與靜脈性潰瘍（ulceration）。"
         }
       ],
-      "prose": "描述皮膚病灶有固定的十項標準語序（前一位老師極愛考「某段敘述少了幾項」；其中 Consistency 不一定每次出現）。",
+      "prose": "後半段三種常見濕疹各自對應鮮明的解剖位置與全身性疾病線索，是臨床鑑別診斷與選擇題的常勝考點。",
       "bullets": [
         {
-          "head": "1. Number（數量）（了解即可）",
-          "body": "Solitary（單一 1 顆）、Several（數顆，2–5 顆）、Multiple（多發，> 5 顆）。"
+          "head": "脂漏性皮膚炎（Seborrheic dermatitis, SD）",
+          "body": "呈三峰分布：==小嬰兒（2 wk–3 mo）==、青少年、>50 歲成人，男 > 女。發於皮脂腺旺盛區（頭皮、眉毛、鼻唇溝/法令紋、眼瞼、耳後、上胸背、皺摺），表現為發紅伴==油膩性脫屑（greasy, scaly patches）==，與 Malassezia（皮屑芽孢菌）及免疫反應有關。==HIV/AIDS 與帕金森氏症（Parkinson disease）患者表現特別嚴重==（年輕人突發嚴重 SD 記得驗 HIV！）。治療首選++局部抗黴菌藥（如 Ketoconazole）++、保濕、弱效 TCS 或 TCI；頑固者可口服抗黴菌藥或低劑量口服 A 酸（Isotretinoin）；!!絕對不是用高劑量口服類固醇（117-23 考點）!!。",
+          "exam": true
         },
         {
-          "head": "2. Symptom（症狀）（了解即可）",
-          "body": "Asymptomatic（無症狀）、Pruritic / Itchy（會癢）、==Tender（壓才痛）== vs ==Painful（不碰就痛）==。"
+          "head": "神經性皮膚炎（Neurodermatitis：LSC 與 PN）",
+          "body": "核心機轉為「==重複的癢、抓、摩擦（itch-scratch cycle）==」，造成表皮受損與真皮神經纖維增生（neural hyperplasia），釋放神經胜肽 ==CGRP、Substance P==、活化角質細胞 TRPV1 通道，並由 T 細胞分泌 ==IL-31== 加劇劇癢。亦須排查潛在系統性疾病（如 ==CKD、甲狀腺疾病、肝衰竭、感染、惡性腫瘤 Cancers==）與雙向情緒心理因素。\n• LSC（Lichen simplex chronicus）：苔蘚化脫屑斑塊，好發後頸、腳踝、肛門會陰。\n• PN（Prurigo nodularis）：==0.5–3.0 cm 堅硬結節==伴抓痕，好發四肢伸側。\n• 治療階梯：全體均需++Emollients++、鎮靜抗組織胺、剪短指甲並處理潛在病因 → 一線：強效 TCS ＋ 封閉療法（occlusion）、外用止癢劑（Menthol/Phenol/Pramoxine）→ 二線：病灶內類固醇注射、辣椒素（Capsaicin）、Calcipotriene、冷凍治療、SSRIs → 頑固型：NB-UVB/PUVA/Excimer 雷射、Naltrexone、MTX、Cyclosporine；PN 另有標靶生物製劑 ==Dupilumab（抗 IL-4Rα）與 Nemolizumab（抗 IL-31Rα）==。",
+          "exam": true
         },
         {
-          "head": "3. Shape & Configuration（形狀與排列）",
-          "body": "Round（圓形）、Oval（橢圓）、Irregular-shaped（不規則）、Polygonal（多角形，如扁平苔蘚）、==Annular（環狀，強烈提示表淺黴菌癬 Tinea 的鑑別診斷）==、Arciform（弧形）、Polycyclic（多環狀）、==Linear（線狀，如扁平苔蘚、乾癬 Koebner 現象、表皮母斑）==、==Iris / Target lesion（多層同心圓虹膜樣，如多形性紅斑）==、Herpetiform（爬行／叢聚樣）、==Zosteriform（沿皮節帶狀分布，如帶狀皰疹）==。"
-        },
-        {
-          "head": "4. Size（大小）與 Distribution（分布）（了解即可）",
-          "body": "可用實測尺寸（如 `2 × 2 cm`）或擬物法（Pinpoint 針尖 → Pinhead 大頭針頭 → Matchhead 火柴頭 → Pea 豌豆 → Bean 蠶豆 → Pigeon-egg → Hen's egg → Palm-sized 巴掌大），大小不一稱 `various-sized`。分布則分 Localized、Generalized（全身但仍有正常皮膚）vs Universal（體無完膚）、Symmetric vs Asymmetric、Discrete vs Coalescing、Cleavage plane（沿肋骨如玫瑰糠疹）、Flexural（屈側如異位性皮膚炎）vs Extensor（伸側如乾癬）、Sun-exposed、Acral、Intertriginous。"
-        },
-        {
-          "head": "5. Color（顏色）、Consistency（質地）與 P → S → Site → Duration",
-          "body": "顏色如 Erythematous / Reddish、Whitish、Yellowish、Brownish、Blackish、Skin-colored；質地由軟到硬為 ==Soft → Rubbery → Firm → Hard==（主要用於描述 Nodule 或 Tumor）。最後寫出 Primary lesion（如 plaques）with Secondary lesion（如 scales）、部位（over trunk）及病程時間（for 1 year）。"
-        }
-      ],
-      "callout": {
-        "kind": "clinical",
-        "title": "實戰例句拆解（PPT p.43 範例）",
-        "body": "「==Multiple== (Number), ==pruritic== (Symptom), ==oval== (Shape), ==pea-sized== (Size), ==erythematous== (Color) ==papules== (Primary) ==with scales== (Secondary) ==over upper back== (Site) ==for one year== (Duration).」——若題目少給 Color、Consistency 與 Duration，即少了 **3 項**！"
-      }
-    },
-    {
-      "layout": "comparison_table",
-      "title": "皮膚病灶顏色對照表（老師明示參考就好，只提棕色＝Melanin）",
-      "subtitle": "其餘顏色主要供練習 111–115 舊老師考古題參考",
-      "source_ref": "PPT p.44；共筆 p.24–25",
-      "headers": [
-        "病灶顏色（Color）",
-        "核心病理機轉／沉積物質",
-        "高頻考點與代表疾病",
-        "零基礎判讀記憶點"
-      ],
-      "rows": [
-        [
-          "White（白）（舊師參考）",
-          "Melanin 減少或缺乏；角質堆積；鈣質沉積；疤痕",
-          "汗斑（Tinea versicolor）、白斑（Vitiligo）、粟丘疹（Milium，角質）、Calcinosis cutis、Atrophie blanche",
-          "表皮缺黑色素或表面角質球囊均呈白色"
-        ],
-        [
-          "Black（黑）（舊師參考）",
-          "濃密黑色素；==氧化角質（Oxidized keratin）==；壞死；表皮內出血",
-          "黑色素瘤（Melanoma）、==黑頭粉刺（Open comedone）==、皮膚炭疽（Necrosis）、跟骨瘀點（Talon noir）",
-          "開放性粉刺接觸空氣氧化變黑"
-        ],
-        [
-          "==Brown（棕褐）==",
-          "==淺層（表皮）黑色素沉積（Melanin）==",
-          "黑色素細胞痣（Melanocytic nevus，含 junctional nevus）、肝斑（Melasma）",
-          "李定達老師課堂唯一特別提到的顏色配對"
-        ],
-        [
-          "Blue / Gray（藍灰）（舊師參考）",
-          "==深層真皮黑色素（Deep dermal melanin）== 或其他深層外來色素",
-          "==藍痣（Blue nevus）==、==太田母斑（Nevus of Ota）==、銀沉積（Argyria）、刺青（Tattoo）",
-          "!!因 Tyndall effect（短波長藍光散射較強），深層黑色素看起來呈藍色而非黑色，切勿與表皮黑色素或真皮血鐵素混淆！!!"
-        ],
-        [
-          "Yellow（黃）（舊師參考）",
-          "==脂質（Lipid）==、彈性纖維分解（Elastolysis）、皮脂腺、膿液、膽紅素",
-          "==眼瞼黃斑瘤（Xanthelasma）==、==皮脂腺增生（Sebaceous hyperplasia）==、彈性纖維偽黃瘤（PXE）、毛囊炎、黃疸",
-          "黃色最直接聯想 Lipid、Sebaceous gland 與 Pus"
-        ]
-      ],
-      "footer": {
-        "kind": "trap",
-        "title": "舊老師（111–115）顏色考古四大必抓陷阱",
-        "body": "1. !!Blue = Deep dermal melanin（Tyndall 效應），不是 epidermal melanin，也不是 junctional nevus！!!\n2. !!Green = Deep dermal hemosiderin（或 Pyocyanin），不是 Blue！!!\n3. ==Apple jelly = 肉芽腫發炎（Sarcoidosis / Lupus vulgaris）==。\n4. ==Copper / ham-colored = 二期梅毒（漿細胞浸潤）==。"
-      },
-      "low_priority": true
-    },
-    {
-      "layout": "figure_study",
-      "title": "==顯微鏡刮屑與病理檢查：KOH 製備、疥蟎／蠕形蟎、Tzanck Smear 與切片==",
-      "subtitle": "取樣部位、製備手法與鏡下特徵判讀（近年考古高頻實戰）",
-      "source_ref": "PPT p.46–50；共筆 p.26–27",
-      "fig_grid": true,
-      "figures": [
-        {
-          "image": "lec_04_fig_20.jpg",
-          "caption": "Fungal Scraping 操作：以手術刀片斜向（sideways）輕刮病灶邊緣皮屑至載玻片上，再滴入 KOH 軟化角質。"
-        },
-        {
-          "image": "lec_04_fig_21.jpg",
-          "caption": "KOH preparation 顯微鏡所見：溶解角質背景後，可見清晰分支菌絲（hyphae）與孢子（如皮癬菌 Dermatophytes 或念珠菌／汗斑）。"
-        },
-        {
-          "image": "lec_04_fig_22.jpg",
-          "caption": "深層刮屑所見之疥蟎（Sarcoptes scabiei）成蟲與橢圓形蟲卵；因疥蟎會鑽入表皮角質下，刮取時必須用力深刮。"
-        },
-        {
-          "image": "lec_04_fig_23.jpg",
-          "caption": "蠕形蟎（Demodex mites，細長如雪茄狀）：常寄生於臉部毛囊皮脂腺（與酒糟／玫瑰斑 Rosacea 相關），可採深刮或拇指指甲擠壓法（Thumbnail squeezing）取得。"
-        },
-        {
-          "image": "lec_04_fig_24.jpg",
-          "caption": "Tzanck smear（Giemsa 染色）：刮取水疱「底部」可見典型的多核巨表皮細胞（Multinucleated giant keratinocytes），診斷 HSV 或 VZV 感染。"
-        },
-        {
-          "image": "lec_04_fig_30.jpg",
-          "caption": "皮膚病理切片（Excisional skin biopsy）：針對疑似皮膚腫瘤（如黑色素瘤）保留安全邊界（safety margin）切除並送 H&E 組織病理分析。"
-        }
-      ],
-      "panel_title": "四大微觀檢查操作與適應症配對",
-      "prose": "皮膚科能直接在門診顯微鏡下於幾分鐘內完成初步微生物與細胞學確認，考題極常考「某病原／疾病應配對哪項檢查」：",
-      "bullets": [
-        {
-          "head": "1. Skin Scraping + KOH preparation（皮屑刮取＋氫氧化鉀製備）",
-          "body": "以刀片斜刮病灶活躍邊緣皮屑，滴加 ==KOH 溶解／軟化角質細胞==（教科書可微加熱加速溶解，門診常直接滴 KOH 壓薄鏡檢）。適用：==皮癬菌（Dermatophytes / Tinea）== 與 ==酵母菌（Yeast，如 Candida 念珠菌、Malassezia 汗斑）==。"
-        },
-        {
-          "head": "2. Deep Skin Scraping（深層刮屑抓蟎蟲）",
-          "body": "因 ==疥蟎（Scabies mite）== 會鑽入表皮深處挖掘隧道（Burrow），只刮表層會抓不到，==刮的時候必須用力（vigorous/deep scraping）==；==蠕形蟎（Demodex mite）== 則可用深刮或拇指擠壓法採樣。註：117-17 考題已驗證 Candida、Dermatophytes、Scabies mite、Demodex mite ==四者皆可用 skin scraping 找尋==！"
-        },
-        {
-          "head": "3. Tzanck Smear（水疱細胞學塗片）",
-          "body": "將新鮮水疱挑開後，==刮取水疱底部（base of blister）== 做塗片並以 ==Giemsa stain== 染色。用於診斷 ==單純皰疹（HSV）或帶狀皰疹（VZV）==，特徵為表皮角質細胞融合成 ==多核巨細胞（Multinucleated giant cell）==（病理 3M 特徵：Multinucleation、nuclear Molding、nuclear Margination）。!!不適用於自體免疫表皮下水疱病（如類天疱瘡 Bullous pemphigoid，該病需靠切片 + DIF）!!。"
-        },
-        {
-          "head": "4. Skin Biopsy（皮膚切片組織病理分析）",
-          "body": "懷疑==皮膚腫瘤（如 Melanoma）==、或發炎／水疱疾病需組織結構與免疫螢光證據時施行；切除疑似惡性色素瘤時須包含安全邊界（safety margin）送病理確認。"
+          "head": "鬱滯性皮膚炎（Stasis dermatitis）",
+          "body": "發生於下肢==慢性靜脈功能不全（chronic venous insufficiency, CVI）==患者，常合併==靜脈曲張==、慢性水腫、含鐵血黃素色素沉積、脂肪皮膚硬化症（lipodermatosclerosis，倒香檳瓶狀硬縮）與潰瘍。水腫下肢出現發紅脫屑濕疹斑塊，==最常見且最嚴重部位為「內側腳踝（medial ankle）」==（!!112-79 陷阱考外側腳踝!!）。危險因子含高齡、女性、家族史、久站職業、肥胖、DVT 病史；心衰竭與高血壓會加重。治療包含抬高下肢、運動減重、Emollients、++壓力治療（彈性襪 Compression therapy，改善靜脈回流）++與局部類固醇。",
+          "exam": true
         }
       ],
       "callout": {
         "kind": "exam",
-        "title": "117-17 近年真題核心提醒",
-        "body": "==Skin scraping（皮膚刮屑）== 在臨床上通吃真菌與外寄生蟲：包含 ==Candida（念珠菌）、Dermatophytes（皮癬菌）、Scabies mite（疥蟎）、Demodex mite（蠕形蟎）== 通通都能用刮屑檢查找到！"
+        "title": "117-23 與 116-4 連兩年必考脂漏性皮膚炎！",
+        "body": "記住兩個核心原則：① SD 與 Malassezia 酵母菌及免疫相關，++外用抗黴菌藥（如 Ketoconazole）為有效一線治療++（116-4 反轉選項）；② !!口服高劑量類固醇（Systemic corticosteroids）不是 SD 的首選治療!!（117-23 錯誤選項），反會助長黴菌與免疫抑制惡化。"
+      }
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "異位性皮膚炎（AD）流行病學、==屏障缺損（FLG）==與==免疫演變機轉==",
+      "subtitle": "「先天表皮破洞（FLG／Ceramides 下降）＋後天 Th2 免疫暴走（IL-4/5/13/31）」形成無止盡的癢抓惡性循環",
+      "source_ref": "PPT p.33–35｜共筆 p.11–13",
+      "fig_pos": "right",
+      "fig_grid": false,
+      "figures": [
+        {
+          "image": "lec_05_fig_16.jpg",
+          "caption": "AD 免疫病理演變圖（Dermatol Sin 2019）：左為非病灶受損表皮釋放 TSLP/IL-25/IL-33/TARC 活化 LC/IDEC 與 ILC2；中為急性期 Th2 主導（IL-4/5/13/31）引起搔癢、抑制 FLG/分化、刺激 B 細胞產生 IgE 並招募 EoS；右為慢性期免疫軸線擴大，Th1（IFN-γ）、Th22（IL-22）與 Th17（IL-17）共同驅動角質增生與苔蘚化。"
+        }
+      ],
+      "prose": "異位性皮膚炎（AD）是慢性、反覆發作的發炎性皮膚病，多數從嬰兒期或兒童期起病，核心症狀是「劇癢（itch = hallmark）」，導致睡眠剝奪、抓痕與次發感染，常伴隨過敏進行曲（Atopic march：AD → 氣喘 Asthma → 過敏性鼻炎 Allergic rhinitis）。",
+      "bullets": [
+        {
+          "head": "兩大核心病理途徑",
+          "body": "遺傳、免疫與環境因子最終匯聚於：① ==表皮屏障功能障礙（Epidermal dysfunction）==；② ==先天與後天免疫失調（Altered innate / adaptive immunity）==。",
+          "exam": true
+        },
+        {
+          "head": "表皮屏障崩壞三部曲",
+          "body": "• 結構與脂質減少：角質包膜蛋白（keratin、==filaggrin [FLG，聚絲蛋白]==、loricrin）與細胞間脂質（==ceramides 神經醯胺==）下降。@@注意：天然保濕因子（NMF）是 Filaggrin 分解產物，而非 Ceramide 分解而來（111-75 考點）@@！\n• 蛋白酶失衡：內源性蛋白酶上升＋外源性蛋白酶（塵蟎、S. aureus 分泌）加速破壞角質連結。\n• 惡性循環：經皮水分散失上升（↑ TEWL）→ 乾燥（xerosis）→ 抓傷破壞角質 → 經皮過敏原吸收增加（epicutaneous sensitization）＋抗菌胜肽（AMPs）減少 → S. aureus 大量定殖。",
+          "exam": true
+        },
+        {
+          "head": "Non-lesional → 急性期（Th2 驅動）（看懂圖即可／詳細細胞激素老師僅帶過）",
+          "body": "受損角質細胞與表皮樹突細胞（Langerhans cells [LC] 及 IDEC）釋放警報素（Alarmins：==TSLP、IL-25、IL-33==）與趨化因子 ==TARC==，活化先天免疫細胞 ILC2 並將 T 細胞極化為 ==Th2 細胞==，大量分泌 ==IL-4、IL-5、IL-13、IL-31==：\n• IL-4 與 IL-31 → 誘發劇烈搔癢（Itch），啟動癢抓循環。\n• IL-4 與 IL-13 → 進一步抑制表皮分化與 FLG／脂質合成，並促使 B 細胞進行抗體轉換（class switching）==於急性期大量製造 IgE（111-76 考點）==。\n• IL-5 → 招募==嗜酸性白血球（Eosinophils, EoS，非嗜中性球！116-2 考點）==。",
+          "exam": true
+        },
+        {
+          "head": "慢性期（免疫路徑擴大，Broader）（看懂圖即可／詳細細胞激素老師僅帶過）",
+          "body": "隨病程慢性化與反覆搔抓，除了持續強化的 Th2（IL-4/13/31），還多出三條發炎軸線（!!116-3 考點：慢性期絕非僅靠 Th2!!）：\n• Th1 活化（IL-12 驅動）→ 分泌 ==IFN-γ==。\n• Th22 活化 → 分泌 ==IL-22==，直接刺激角質細胞過度增殖（hyperplasia），造成臨床上典型的==苔蘚化（lichenification）==。\n• Th17 活化（IL-23 驅動）→ 分泌 ==IL-17==，協同 IL-22 促進表皮增生（@@亞洲型 AD 患者常有較顯著的 Th17 活化，與乾癬較難鑑別@@）。",
+          "exam": true
+        }
+      ],
+      "callout": {
+        "kind": "exam",
+        "title": "116-2 & 116-3 免疫雙題防呆檢核",
+        "body": "• 抽血看什麼？AD 急性期血中升高的是 ==IgE 與 Eosinophils（嗜酸性白血球）==，不是嗜中性白血球（116-2）！\n• 慢性期誰活化？是 ==Th1（IFN-γ）、Th22（IL-22）、Th17（IL-17）與強化的 Th2 共同參與==，說「慢性期 Th1 角色較少」是錯的（116-3）！"
+      }
+    },
+    {
+      "layout": "criteria_checklist",
+      "title": "AD 臨床診斷標準：==PTCA 主要特徵==與 Hanifin & Rajka 對照",
+      "subtitle": "異位性皮膚炎沒有單一確診實驗室檢驗，臨床診斷完全仰賴病史、典型皮疹分布與時間軸",
+      "source_ref": "PPT p.36｜共筆 p.14",
+      "criteria_meta": "2026 何翊芯老師核心口訣「PTCA」× 113–115 舊題常考之「Hanifin & Rajka 四大主要特徵」一次釐清",
+      "bullets": [
+        {
+          "head": "P — Pruritus（搔癢）",
+          "body": "診斷必備的核心症狀（若病灶完全不癢，須高度懷疑其他疾病）。常伴隨皮膚乾燥（xerosis）與皮膚屏障功能障礙。",
+          "exam": true
+        },
+        {
+          "head": "T — Typical rash（典型皮疹與年齡分布）",
+          "body": "與其他濕疹鑑別的最大依據：\n• 嬰兒期（Infant）：好發於臉部（雙頰、額頭）、頭皮與四肢伸側（extensors），關鍵特徵是==包尿布區域不受侵犯（spares diaper area）==（因尿布包覆維持高濕度保護角質）。\n• 較大兒童與成人（Older children & adults）：隨年齡轉移至==屈側（flexural areas：肘窩 antecubital、膕窩 popliteal、頸部、手腕腳踝）==，表現為慢性的苔蘚化增厚斑塊。",
+          "exam": true
+        },
+        {
+          "head": "C — Chronic or relapsing（慢性或反覆發作病程）",
+          "body": "病程持續數月至數年（months to years），呈現緩解與急性惡化交替的波動病程（若症狀只有幾天到幾週，應先懷疑急性接觸性皮膚炎或其他急症）。",
+          "exam": true
+        },
+        {
+          "head": "A — Atopy history（異位性體質病史）",
+          "body": "患者個人或家族（personal / family atopy）具有異位性體質相關疾病史（異位性皮膚炎、氣喘、過敏性鼻炎），免疫學上具備 IgE 反應性。",
+          "exam": true
+        },
+        {
+          "head": "Hanifin & Rajka 四大 Major Features（115 以前舊師參考）",
+          "body": "舊老師常考 Hanifin & Rajka 4 大 Major Criteria：① Pruritus、② Typical morphology & distribution（嬰兒臉與伸側；成人屈側苔蘚化）、③ Chronic or chronically relapsing dermatitis、④ Personal or family history of atopy（AD、allergic rhinitis、asthma）。@@注意：Xerosis（皮膚乾燥）在 H&R 分類中屬於 Minor feature，並非 Major feature（113-50, 115-53 考點）！@@"
+        }
+      ],
+      "trap": {
+        "kind": "trap",
+        "title": "嬰兒「伸側」vs 兒童成人「屈側」—— 最愛對調的經典考題！",
+        "body": "!!嬰兒期（Infant）好發「臉部＋四肢伸側（extensors）」且不侵犯尿布區；較大兒童與成人則轉為「四肢屈側（flexural）苔蘚化」!!。112-76、114-12 皆把「嬰兒寫成 flexural、大孩子寫成 extensor」來考錯誤選項！"
       }
     },
     {
       "layout": "figure_study",
-      "title": "==光學與免疫檢查：Wood's Light 伍氏燈、Patch Test 貼布試驗與 Dermoscopy 皮膚鏡==",
-      "subtitle": "波長限制、特徵性螢光顏色與非侵入性偏光顯微判讀",
-      "source_ref": "PPT p.51–54；共筆 p.28–29",
+      "title": "AD 次要特徵（Minor Features）與隨年齡分布圖譜",
+      "subtitle": "除了 PTCA 主診斷外，眼周、臉頰、四肢與手掌的特殊徵象都是指向異位性體質與 FLG 突變的重要線索",
+      "source_ref": "PPT p.37–38｜共筆 p.14–16",
       "fig_grid": true,
       "figures": [
         {
-          "image": "lec_04_fig_25.jpg",
-          "caption": "Wood's light 觀察表皮色素病灶：365 nm 紫外光被表皮黑色素強烈吸收，使表皮色素增生或減少（如白斑）的對比度比肉眼更清晰。"
+          "image": "lec_05_fig_17.jpg",
+          "caption": "【Sites of predilection by age】隨年齡演變的好發分布：嬰兒（左）在雙頰、頭皮與伸側（手肘外側、膝蓋，避開尿布區）；兒童與成人（中右）集中於頸部、肘窩、膕窩與腳踝等屈側。"
         },
         {
-          "image": "lec_04_fig_26.jpg",
-          "caption": "Wood's light 照腹股溝紅癬（Erythrasma，Corynebacterium minutissimum 感染）：呈現特徵性的珊瑚紅／粉紅（Coral-red / Coral-pink）螢光。"
+          "image": "lec_05_fig_18.jpg",
+          "caption": "【Dennie-Morgan folds & 眼瞼苔蘚化】下眼瞼出現對稱性雙重或多重細褶，合併眼眶周圍色素沉積（allergic shiners）與增厚。"
         },
         {
-          "image": "lec_04_fig_27.jpg",
-          "caption": "Wood's light 照射紫質症（Porphyria）尿液：左側正常尿液呈藍白色反光，右側紫質症異常尿液呈現鮮明的粉紅色螢光。"
+          "image": "lec_05_fig_19.jpg",
+          "caption": "【白色糠疹 Pityriasis alba】兒童臉頰常見邊界模糊的淡白至粉紅色微脫屑斑塊，非白斑（vitiligo），保濕與弱效類固醇即可改善。"
         },
         {
-          "image": "lec_04_fig_28.jpg",
-          "caption": "Patch test（貼布試驗）：將常見接觸性過敏原貼於背部，48 小時後撕開判讀陽性紅腫水疱反應（如對橡膠加速劑過敏）。"
-        },
-        {
-          "image": "lec_04_fig_29.jpg",
-          "caption": "Dermoscopy（皮膚鏡）：利用偏光（polarized light）光源消除角質表面反光，非侵入性觀察更深層的色素網與血管型態（用於皮膚癌與肢端黑色素瘤）。"
+          "image": "lec_05_fig_20.jpg",
+          "caption": "【尋常性魚鱗癬 Ichthyosis vulgaris】小腿前側或伸側出現多角形魚鱗狀乾燥脫屑，與 FLG 基因功能喪失突變高度相關。"
         }
       ],
-      "panel_title": "三大光學與過敏檢查的「適應症 vs 絕對禁忌陷阱」",
-      "prose": "Wood's light、Patch test 與 Dermoscopy 是本單元考題出現率最高的檢查工具，考題常故意置換「深淺層」或「過敏 vs 刺激」來設陷阱：",
+      "panel_title": "AD 次要特徵清單（含國考常考徵象）",
+      "prose": "投影片第 38 頁列出四大圖片特徵與七項常見次要特徵，搭配歷屆考過的臨床徵象一起記憶最完整：",
       "bullets": [
         {
-          "head": "1. Wood's Light（伍氏燈，長波紫外光）",
-          "body": "• **波段**：==320–400 nm（Peak 365 nm）==。\n• **表皮色素病灶（Epidermal only!）**：因黑色素吸收 365 nm 紫外光，可凸顯==表皮層色素增加（如肝斑表皮型）或減少（如白斑 Vitiligo 呈粉筆白）==。!!穿透深度有限，無法看清真皮層色素（Dermal melanosis 如太田母斑 Nevus of Ota、藍痣）!!。\n• **三大感染螢光**：==頭癬（Tinea capitis，部分皮癬菌呈黃綠色螢光）==、==紅癬（Erythrasma，腋下/胯下呈珊瑚紅 coral-red 螢光）==、==汗斑（Tinea versicolor，皮屑芽孢菌呈黃色/金黃螢光）==；亦可偵測綠膿桿菌（黃綠）與化妝品光毒性。\n• **紫質症（Porphyria）**：照尿液呈==粉紅色螢光==（正常為藍色）。!!不可用於診斷單純皰疹（HSV）！!!"
+          "head": "1. Dennie-Morgan folds & 眼瞼苔蘚化",
+          "body": "下眼瞼對稱雙重或多重皮褶＋眼周皮膚增厚變黑，因眼周慢性發炎及反覆揉眼睛所致（常伴 Allergic shiners 過敏性黑眼圈）。@@注意：115-52 考過，Dennie-Morgan folds 主因慢性發炎揉眼，並非 FLG 突變專一指標（FLG 突變指標為掌紋加深與魚鱗癬）@@。"
         },
         {
-          "head": "2. Patch Test（貼布試驗）",
-          "body": "將含標準過敏原的貼片貼於患者背部，於 ==48 小時後撕掉判讀==（部分反應於 72–96 小時更明顯）。專門用來診斷 ==Allergic contact dermatitis（過敏性接觸性皮膚炎，Type IV 延遲型過敏）==；!!絕對不是用來測 Irritant contact dermatitis（刺激性接觸性皮膚炎）!!（112、114 連考兩次陷阱！）。"
+          "head": "2. 白色糠疹（Pityriasis alba）",
+          "body": "好發於兒童及青少年臉頰，呈現界線不清的淺色微脫屑斑（帶點粉紅，不像白斑 vitiligo 那麼死白），擦乳液保濕或短期弱效類固醇即會好轉。"
         },
         {
-          "head": "3. Dermoscopy（皮膚鏡）",
-          "body": "具備==偏光光源（polarized light）==的非侵入性放大儀器，可看清表皮至真皮淺層的色素分布與血管結構。極適合評估==皮膚癌==、皮膚類澱粉沉著症（Cutaneous macular amyloidosis），以及==亞洲人好發的肢端黑色素瘤（Acral melanoma）==——表現為 ==Parallel ridge pattern（平行脊狀型態）==（!!良性肢端痣才是 parallel furrow pattern 平行溝狀!!）。"
+          "head": "3. 尋常性魚鱗癬（Ichthyosis vulgaris）& 手掌紋路加深（Palmar hyperlinearity）",
+          "body": "兩者皆與 ==FLG 基因功能喪失突變（天然保濕因子缺乏）高度相關==。魚鱗癬好發小腿前側呈多角形魚鱗狀脫屑；掌紋加深則見手掌紋路明顯且雜亂。"
+        },
+        {
+          "head": "4. 毛孔角化症（Keratosis pilaris）",
+          "body": "上臂外側與大腿前外側沿著毛囊出現乾燥角化小丘疹（「雞皮疙瘩」觸感），亦常與 FLG 缺陷共存。"
+        },
+        {
+          "head": "5. 【考古必記】Hertoghe sign（赫托格徵象）",
+          "body": "因長期搓揉眼周造成的@@雙側「外側 1/3」眉毛稀疏脫落（rarefaction of the lateral eyebrows）@@。（!!114-11 陷阱曾改寫為「雙內側 medial 眉毛稀疏」→ 錯!!）"
+        },
+        {
+          "head": "6. 白色皮膚劃紋症（White dermographism）（PPT 略過未細講，僅供參考）",
+          "body": "以鈍器輕劃 AD 病灶皮膚，不會出現一般人的血管擴張紅線，反而因局部血管異常收縮呈現白色條紋。"
+        },
+        {
+          "head": "7. 眼部併發與血清學（PPT 略過未細講，僅供參考）",
+          "body": "白內障（Cataract，年輕重度患者常見前囊下白內障）、圓錐角膜（Keratoconus，長期用力揉眼使角膜中央變薄錐狀突出）、血清 ↑ IgE。"
+        }
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "快速區分 FLG 突變三連星 vs 揉眼機械徵象",
+        "body": "• FLG 突變（先天缺水乾燥）：尋常性魚鱗癬 ＋ 手掌紋路加深（Palmar hyperlinearity） ＋ 毛孔角化症。\n• 反覆揉眼／摩擦所致：Dennie-Morgan folds ＋ Allergic shiners ＋ Hertoghe sign（外 1/3 眉缺） ＋ 圓錐角膜。"
+      }
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "AD 併發症（==Eczema Herpeticum 急症==）、預後與 ==EASI 嚴重度評估==",
+      "subtitle": "AD 患者抗菌胜肽（AMPs）大幅下降易感染金黃葡萄球菌與病毒；EASI 評分是台灣健保申請生物製劑的重要門檻",
+      "source_ref": "PPT p.39–44｜共筆 p.17–19",
+      "fig_pos": "right",
+      "fig_grid": false,
+      "figures": [
+        {
+          "image": "lec_05_fig_21.jpg",
+          "caption": "【疱疹性濕疹 Eczema herpeticum（HSV）】面部濕疹區域出現密集叢集性、鑿孔狀、疼痛的出血性糜爛與結痂（punched-out, clustered, painful hemorrhagic erosions），為必須立刻給予抗病毒藥的皮膚科急症！"
+        },
+        {
+          "image": "lec_05_fig_22.jpg",
+          "caption": "【克沙奇濕疹 Eczema coxsackium】好發於口周、手足等原本濕疹發炎部位，外觀似手足口病但更嚴重且具出血性，須與 HSV 造成的疱疹性濕疹鑑別。"
+        }
+      ],
+      "prose": "AD 不只是皮膚癢，屏障破損與免疫缺陷會帶來嚴重的感染、眼部、皮膚（如==紅皮症 Erythroderma==）與心理神經共病（睡眠剝奪引起兒童 ADHD、焦慮、憂鬱、自閉症類群障礙）。",
+      "bullets": [
+        {
+          "head": "感染性併發症（↓↓ AMPs 所致）",
+          "body": "• 細菌：最常見病原菌為==金黃色葡萄球菌（Staphylococcus aureus）==（!!非鏈球菌，117-21 考點!!）。\n• 病毒急症——疱疹性濕疹（Eczema herpeticum）：由 ==HSV（單純疱疹病毒，非 VZV！）==引起，是最嚴重的急症！潛伏期 5–12 天，初為瀰漫性水泡膿疱，破裂後呈特徵性==鑿孔狀、叢集性、疼痛的出血性糜爛（punched-out, clustered, painful hemorrhagic erosions）==，發現必須++立刻給予全身性抗病毒藥（Acyclovir 等）++。\n• 克沙奇濕疹（Eczema coxsackium）：腸病毒 Coxsackievirus（常見 A6）引起，似手足口病但更嚴重且具出血性，好發原本濕疹部位（口周、手足、屈側）。另有病毒疣（HPV）與傳染性軟疣（molluscum）。",
+          "exam": true
+        },
+        {
+          "head": "==EASI 評分系統（0–72 分，≥10 中重度，送審門檻常 ≥16）==",
+          "body": "計算公式：Total EASI = Σ [ (Erythema + Edema/papulation + Excoriation + Lichenification) × Area score × Body weight ]。\n• 四大客觀臨床指標（每項 0–3 分：none/mild/mod/severe）：==Erythema（紅斑）==、==Edema / papulation（水腫／丘疹，代表急性浸潤）==、==Excoriation（抓痕）==、==Lichenification（苔蘚化，代表慢性增生）==。（!!117-24 考題：不包含主觀的 Pain/Tenderness！!!）\n• 面積分數（0–6 分）：0=0%、1=1–9%、2=10–29%、3=30–49%、4=50–69%、5=70–89%、6=90–100%。\n• 身體部位權重：≥8 歲為頭頸 0.1、上肢 0.2、軀幹 0.3、下肢 0.4（0–7 歲幼童頭部比例較大，改為 0.2 / 0.2 / 0.3 / 0.3）。",
+          "exam": true
+        },
+        {
+          "head": "其他嚴重度指標：SCORAD / IGA / BSA（了解大意即可）",
+          "body": "• SCORAD（0–103 分）：與 EASI 最大不同在於同時納入「客觀皮膚面積與 6 項徵象」＋「主觀症狀（病人自評搔癢與睡眠障礙 VAS 0–10 分）」。\n• IGA（Investigator's Global Assessment，0–4 分）：醫師依整體紅斑與丘疹浸潤程度快速給予 0（清零）至 4（重度）的整體評分，常作為臨床試驗主要終點。\n• BSA（Body Surface Area，0–100%）：評估受侵犯皮膚佔總體表面積的百分比（1 個患者手掌含手指約佔 1% BSA）。"
         }
       ],
       "callout": {
         "kind": "trap",
-        "title": "檢查配對四大必殺陷阱一覽",
-        "body": "1. !!Wood's light 不看真皮（Dermal melanosis / Nevus of Ota 錯），也不看 HSV！!!\n2. !!Patch test 測 Allergic contact dermatitis，不測 Irritant contact dermatitis！!!\n3. !!Tzanck smear 測 HSV / VZV 水疱底部找多核巨細胞，不測 Bullous pemphigoid！!!\n4. !!Acral melanoma 在皮膚鏡看 Parallel RIDGE pattern，不是 Parallel furrow pattern！!!"
+        "title": "EASI 考前最後確認（117-24 剛考過！）",
+        "body": "EASI 只看醫師眼睛看得到的四大客觀徵象（紅斑 Erythema、水腫丘疹 Edema/papulation、抓痕 Excoriation、苔蘚化 Lichenification），!!完全不包含主觀的「癢（Pruritus）」或「痛（Pain/Tenderness）」!!；含有主觀癢與睡眠評分的是 SCORAD！"
+      }
+    },
+    {
+      "layout": "pathway_steps",
+      "title": "AD 階梯式治療（Stepwise Approach）與傳統外用／光照療法",
+      "subtitle": "所有嚴重度皆須以保濕為基石；臉部與皺摺處善用不致皮膚萎縮的 TCI；全身性類固醇僅限急性短期壓制",
+      "source_ref": "PPT p.45–47｜共筆 p.20–21",
+      "prose": "異位性皮膚炎目前雖無法根治（如同糖尿病、高血壓），但透過分級階梯治療可長期控制良好。台灣健保申請生物製劑或口服 JAK 抑制劑前，通常須先經過完整的局部治療、滿 3 個月的光照治療及傳統全身性免疫調節劑評估。",
+      "steps": [
+        {
+          "step_label": "第 1 層｜基礎（All）",
+          "title": "疾病衛教、避免誘發因子、++每日規律保濕劑（Emollients）++",
+          "detail": "所有嚴重度的治療基石（cornerstone），做好這層病情可改善大半。沐浴後趁角質層含水時大量塗抹，可減少 TEWL 並具類固醇減量效應（steroid-sparing）。"
+        },
+        {
+          "step_label": "第 2 層｜輕度（Mild）",
+          "title": "++中弱效外用類固醇（TCS）++、++外用鈣調磷酸酶抑制劑（TCI）++、++Crisaborole++",
+          "detail": "• TCS：第一線抗發炎主力，但!!長期於臉部與皺摺處使用強效 TCS 會造成皮膚萎縮（skin atrophy）!!。\n• TCI（Tacrolimus ointment / Pimecrolimus cream）：非類固醇免疫調節劑，最大優勢為 ==不會造成皮膚萎縮（no skin atrophy）==，最適合臉部與間擦皺摺區！初期可能出現短暫灼熱感（可冰冰箱或先擦乳液緩解，或先用 TCS 壓紅再接 TCI）；長期淋巴瘤風險尚未確立（極低）。"
+        },
+        {
+          "step_label": "第 3 層｜中度（Moderate）",
+          "title": "++強效 TCS++／++主動維持療法（Proactive therapy）++、濕敷療法（Wet wraps）",
+          "detail": "Proactive therapy：針對已經消退但過去反覆發作的皮膚區域，每週定期塗抹兩次（twice weekly）弱中效 TCS（如 Fluticasone）或 TCI，可顯著減少復發。另有 1–7 級 TCS 分級與指尖單位（FTU：食指末節長度藥膏約 0.5 g，可供成人塗抹兩隻手掌約 2% BSA 面積）。"
+        },
+        {
+          "step_label": "第 4 層｜中重度（Mod–Severe）",
+          "title": "++光照治療（Phototherapy）++與傳統全身性免疫抑制劑",
+          "detail": "• 光療波段：首選 ==窄波 UVB（NB-UVB, 311 nm）==，另有 UVA-1、BB-UVB。機轉上 UVA 穿透深作用於真表皮 LCs 與嗜酸性白血球；UVB 主要於表皮阻斷 APCs 並調節細胞激素。副作用含急性紅斑痛癢、長期色素沉澱、光老化與皮膚癌風險。\n• 傳統全身藥物：++Cyclosporine（快速壓制，116-2 考點）++、Methotrexate (MTX)、Azathioprine。!!全身性類固醇（Systemic steroids）僅限「急性嚴重惡化短期使用（short course for acute flares only）」，嚴禁長期維持!!；第一代鎮靜型口服抗組織胺主要用於助眠，對非組織胺主導的 AD 搔癢效果有限。"
+        },
+        {
+          "step_label": "第 5 層｜重度頑固（Severe）",
+          "title": "++精準標靶生物製劑（Biologics）++與++口服 JAK 抑制劑（Oral JAKi）++",
+          "detail": "直接阻斷第 2 型發炎核心細胞激素受體或細胞內 JAK-STAT 訊息傳遞（見下頁圖解與黑框警告）。"
+        }
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "【藥理與臨床橋接】為何 TCI 不會造成皮膚萎縮，卻能抑制發炎？",
+        "body": "TCS 會抑制真皮纖維母細胞生成膠原蛋白與表皮分裂，導致皮膚變薄萎縮、血管擴張；而 Tacrolimus 與 Pimecrolimus 專一性抑制 T 細胞內的 Calcineurin，阻斷 NFAT 去磷酸化與 IL-2 轉錄，完全不影響膠原蛋白合成，因此成為眼周、臉部與腋下腹股溝的首選維持用藥。"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "AD 新型標靶治療：==非類固醇外用藥、生物製劑與口服 JAK 抑制劑==",
+      "subtitle": "精準阻斷 PDE4、IL-4Rα／IL-13／IL-31Rα 或細胞內 JAK-STAT 路徑；開立口服 JAKi 前必做四項篩檢並評估高風險族群",
+      "source_ref": "PPT p.48–49｜共筆 p.22–23",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_05_fig_23.jpg",
+          "caption": "【Dupilumab 機轉】全人源單株抗體專一性結合 IL-4 受體 α 次單元（IL-4Rα，第 I 型與第 II 型受體共用），因此一藥即可同時雙重阻斷 IL-4 與 IL-13 訊號。"
+        },
+        {
+          "image": "lec_05_fig_24.jpg",
+          "caption": "【口服 JAK 抑制劑機轉】細胞激素（IL-4, IL-5, IL-13, IL-31）結合膜受體後須經由細胞內 JAK → STAT 磷酸化二聚化入核轉錄。口服 JAKi 直接在細胞內攔截多條路徑，帶來極快速的止癢效果（rapid itch relief）。"
+        }
+      ],
+      "panel_title": "2026 新型藥物機轉、副作用與用藥前篩檢總表",
+      "prose": "這頁集結了 117-21、114-13、112-80 的核心考點，也是 2026 PPT 橘字密度最高的一區，務必分清每個藥物的受體／配體標的與安全性規範：",
+      "bullets": [
+        {
+          "head": "新型非類固醇外用藥（輕至中度 AD）",
+          "body": "• Crisaborole 2% ointment：==外用 PDE4 抑制劑（topical PDE4 inhibitor）==（!!非類固醇！117-21 考點!!），抑制 PDE4 分解 cAMP，使細胞內 ++cAMP 濃度上升++（!!114-13 陷阱考降低 cAMP!!）進而減少發炎介質。\n• Ruxolitinib 1.5% cream：==外用 JAK1/2 抑制劑==（亦可用於慢性手部濕疹）。",
+          "exam": true
+        },
+        {
+          "head": "生物製劑 I：++Dupilumab（杜避炎）++",
+          "body": "全人源單株抗體，結合 ==IL-4Rα== 同時阻斷 IL-4 與 IL-13，皮下注射每兩週一次（SC Q2W）。常見副作用為注射部位反應與==結膜炎（conjunctivitis）==。",
+          "exam": true
+        },
+        {
+          "head": "生物製劑 II：其他精準單株抗體",
+          "body": "• Tralokinumab、Lebrikizumab：直接結合細胞激素本身，為 ==anti-IL-13== 單株抗體（較少結膜炎）。\n• Nemolizumab：專一性拮抗 ==IL-31Rα==，主打精準止癢（同樣核准用於結節性癢疹 PN）。",
+          "exam": true
+        },
+        {
+          "head": "口服 JAK 抑制劑選擇性與優勢",
+          "body": "最大臨床優勢是++極快速止癢（rapid itch relief，病患常於服藥後數小時至 2 天內明顯退癢）++：\n• Abrocitinib：高選擇性 ==JAK1== 抑制劑。\n• Upadacitinib：高選擇性 ==JAK1== 抑制劑。\n• Baricitinib：==JAK1 / JAK2== 抑制劑。\n• !!Tofacitinib（JAK1 / JAK3）目前未核准用於異位性皮膚炎!!。",
+          "exam": true
+        },
+        {
+          "head": "FDA 五大黑框警告（Boxed Warnings）",
+          "body": "!!① 嚴重感染（Serious infections，含帶狀皰疹、TB 再活化）；② 主要心血管不良事件（MACE：心肌梗塞 MI、中風 stroke）；③ 惡性腫瘤（Malignancy：如淋巴瘤、肺癌）；④ 血栓形成（Thrombosis：DVT/PE）；⑤ 死亡率增加（Mortality）!!。",
+          "exam": true
+        },
+        {
+          "head": "口服 JAKi 用藥前必做篩檢與族群選擇",
+          "body": "常規用藥前必須檢查：==肺結核（TB）、病毒性肝炎（B/C 型肝炎）、血脂（Lipids）與全血球計數（CBC）==。對於!! ≥65 歲長者、吸菸者（smokers）及具心血管疾病危險因子（CV risk）者須審慎評估風險!!（實務上高齡或共病多者優先選用生物製劑；年輕患者急需快速壓下劇癢時可考慮 JAKi）。",
+          "exam": true
+        }
+      ],
+      "callout": {
+        "kind": "exam",
+        "title": "藥名與受體千萬別張冠李戴！",
+        "body": "• Dupilumab = 抗 IL-4Rα（雙殺 IL-4 + IL-13）→ 副作用記 Conjunctivitis\n• Tralokinumab / Lebrikizumab = 抗 IL-13 本身\n• Nemolizumab = 抗 IL-31Rα（主攻止癢；!!勿與癌症免疫療法 Nivolumab anti-PD-1 搞混，112-80!!）\n• Crisaborole = 外用 PDE4i（↑ cAMP，非類固醇）\n• Abrocitinib / Upadacitinib = 口服 JAK1；Baricitinib = JAK1/2"
       }
     },
     {
       "layout": "clinical_takeaways",
-      "title": "考前最後 3 分鐘檢核重點與高頻記憶錨點",
-      "subtitle": "彙整李定達老師近年考點與歷屆圖像判讀核心",
-      "source_ref": "全單元總複習；共筆 p.30–38",
+      "title": "考前 1 分鐘衝刺總結：濕疹與異位性皮膚炎必殺記憶錨點",
+      "subtitle": "整合何翊芯老師 2026 Take-home Messages 與 116–117 最新命題趨勢",
+      "source_ref": "PPT p.50｜共筆 p.23",
       "take_homes": [
-        "==表皮五層（內→外）==：Basale（分裂最旺、Melanocyte、Melanin cap、Merkel、K5/K14、==Hemidesmosome 連基底膜 DEJ==）→ Spinosum（最厚、K1/K10、==Desmosome 細胞相連==、Langerhans cell）→ Granulosum（==Tight junction 防水／溶質／營養流失==、Keratohyalin granules 蛋白→NMF、Lamellar bodies 脂質）→ Lucidum（==僅手掌與腳掌==）→ Corneum（0.02 mm 無核死細胞＋==Ceramides 50%、Cholesterol 25%、FFA 10–20%==）；更新週期 ==28 天==。",
-        "==真皮與附屬器官==：Papillary（細鬆）vs Reticular（粗密）；彈性靠 Collagen、Elastic fiber、Hyaluronic acid；Apocrine（腋下/陰部、通毛囊、體味狐臭）vs Eccrine（全身、獨立開口、散熱排汗）；Lanceolate endings 繞毛囊偵測氣流；掌蹠無毛。",
-        "==Primary lesions 1 cm 門檻==：平的 Macule（<1 cm）/ Patch（≥1 cm）；實質無深層 Papule（<1 cm）/ Plaque（≥1 cm）——==皆可凸或凹==；實質有深層 Nodule（≥1 cm，分 exophytic/endophytic）/ Tumor（>3 cm 必凸）；清液 Vesicle（<1 cm）/ Bulla（≥1 cm，==表皮下最不易破==）；膿液 Pustule（可無菌）；短暫水腫 <24h Wheal（皮膚劃紋症）；紫斑壓視不褪色（Petechiae <2 mm、Purpura 2 mm–1 cm、Ecchymosis >1 cm）。",
-        "==Secondary lesions 判別==：Erosion（僅表皮、不留疤）vs Ulcer（穿基底膜至真皮、留疤）vs Fissure（線裂）；Scale（角質脫屑，乾癬為 plaque with scale）；Crust（乾涸滲液）；Excoriation（抓痕）；Lichenification（慢性網格粗紋）；Atrophy（變薄見靜脈）；Keloid 越界增生。",
-        "==10 項病灶描述與顏色==：Number → 3S（Symptom, Shape, Size）→ 2C（Color, Consistency）→ Primary → Secondary → Site → Duration。顏色考點：Brown＝表皮黑色素、==Blue＝深層真皮黑色素（Tyndall 效應）==、Green＝深層血鐵素或綠膿桿菌、Apple jelly＝肉芽腫。",
-        "==實驗室檢查精準配對==：Scraping+KOH（皮癬菌、念珠菌、汗斑、深刮疥蟎/蠕形蟎）；Tzanck smear（HSV/VZV 多核巨細胞）；Wood's light（365 nm，表皮色素、頭癬黃綠、紅癬珊瑚紅、紫質尿粉紅）；Patch test（48h 測 Allergic contact dermatitis）；Dermoscopy（偏光看皮膚癌與肢端黑色素瘤 Parallel ridge）。"
+        {
+          "head": "1. 病期決定劑型，位置型態決定分類",
+          "body": "濕疹組織學特徵為 ==Spongiosis==。急性滲液（wet）用 ==Wet dressings==；慢性乾燥厚皮苔蘚化（dry/thick）用 ==Ointments==。",
+          "exam": true
+        },
+        {
+          "head": "2. ACD 須致敏＋貼布試驗；ICD 人人可得",
+          "body": "ACD 屬 Type IV 延遲過敏，Patch test 貼上背 48h、==Day 4 & Day 7 判讀==；ICD 非免疫機轉，手部最常見且 AD 患者更易發生。",
+          "exam": true
+        },
+        {
+          "head": "3. 兩大濕疹必做 KOH 排除黴菌",
+          "body": "遇到 ==汗皰疹（1–2 mm 深層小水泡，手腳掌）==與 ==錢幣狀濕疹（下肢伸側、冬天惡化）==，務必先做 KOH 鏡檢排除足癬或體癬。",
+          "exam": true
+        },
+        {
+          "head": "4. 脂漏、神經與鬱滯皮膚炎關鍵線索",
+          "body": "SD（油膩脫屑、Malassezia、++外用抗黴菌++、年輕突發嚴重查 HIV）；LSC/PN（CGRP/Substance P/IL-31、CKD/癌症）；Stasis（靜脈不全、==內側腳踝==、++彈性襪++）。",
+          "exam": true
+        },
+        {
+          "head": "5. AD 病生理、急症與 EASI 四指標",
+          "body": "AD = 屏障破損（==FLG 突變、↑ TEWL、↓ AMPs→S. aureus==）+ 免疫失調（急性 ==Th2: IL-4/5/13/31==；慢性 Th1/22/17 擴大）。合併 ==Eczema herpeticum（HSV）==為皮膚科急症！EASI 只算 ==紅斑、水腫丘疹、抓痕、苔蘚化==（無痛無癢）。",
+          "exam": true
+        },
+        {
+          "head": "6. AD 階梯治療與標靶用藥安全",
+          "body": "++保濕（All）++ → ++TCS / TCI（不萎縮）/ Crisaborole（PDE4i）/ Ruxolitinib（外用 JAK1/2）++ → ++NB-UVB 311 nm++ → ++Dupilumab（IL-4Rα, 結膜炎）/ anti-IL-13 / Nemolizumab（IL-31Rα）++ 與 ++口服 JAKi（Abrocitinib/Upadacitinib/Baricitinib，速效止癢但有 5 大黑框警告，先篩 TB/Hep/Lipid/CBC）++。",
+          "exam": true
+        }
       ],
-      "mnemonic_title": "考場 5 秒速記口訣",
-      "mnemonics": "• **表皮五層（內→外）**：「**基、棘、顆、透、角**」（掌蹠才透亮，更新 28 天）。\n• **三大交界不搞混**：「**半**底膜（Hemidesmosome 在基底層連 DEJ）、**胞**棘層（Desmosome 在棘狀層連細胞）、**緊**顆粒（Tight junction 在顆粒層鎖水）」。\n• **病灶描述 10 項**：「**N - 3S - 2C - P - S - Site - Duration**」（數症形大、色質原次、位時）。\n• **Wood's 365 nm**：「**只照表皮不照真皮**；**紅癬珊瑚紅、紫質尿粉紅、HSV 別來湊熱鬧**」。\n• **水疱破不破**：「越深越難破（Subcorneal 最易破 → Intraepidermal → Subepidermal 最緊繃不破）」。"
+      "mnemonic_title": "高頻數字與縮寫考前速背卡",
+      "mnemonics": "• EASI 權重：成人頭頸 0.1 / 上肢 0.2 / 軀幹 0.3 / 下肢 0.4（0–7 歲：0.2 / 0.2 / 0.3 / 0.3）；總分 0–72（≥10 中重度，申請生物製劑門檻常 ≥16）。\n• Patch test 時序：Upper back 貼 48 hr → Day 4 & Day 7 判讀（避開 Angry back 偽陽性）。\n• AD 盛行率：兒童 15–20%、成人 3–7%、女：男 = 1.3 : 1；80% 兒童期起病多於 10 歲後緩解。\n• SD 好發年齡：嬰兒 2 wk–3 mo、青少年、>50 歲（男 > 女）。\n• PN 結節大小：0.5–3.0 cm 堅硬抓痕結節。\n• NB-UVB 波長：311 nm。\n• Eczema herpeticum 潛伏期：5–12 天（HSV，鑿孔狀出血性糜爛）。"
     }
   ],
   "quizzes": [
     {
-      "year": "117-15",
-      "stem": "Which of the following is the most important structure for prevention of loss of water, solutes and nutrients?",
+      "year": "117-21",
+      "stem": "關於異位性皮膚炎（Atopic dermatitis）的病生理機轉與治療，下列敘述何者正確？",
       "options": [
         {
           "label": "(A)",
-          "text": "Melanin cap",
+          "text": "Acute stage 主要由 Th1 細胞主導，分泌大量 INF-gamma",
           "correct": false,
-          "explain": "Melanin cap 位於基底層角質細胞核靠表皮外側，功能是吸收紫外線、保護細胞核 DNA 免於 UV 突變，而非防止水分與溶質流失。"
+          "explain": "錯誤。異位性皮膚炎急性期（Acute stage）主要由 Th2 細胞驅動，分泌 IL-4、IL-5、IL-13 與 IL-31；Th1 活化與 IFN-γ 分泌是進入慢性期（Chronic stage）免疫軸線擴大後才顯著出現。"
         },
         {
           "label": "(B)",
-          "text": "Activated Langerhans cell",
+          "text": "皮膚屏障功能下降（Decreased skin barrier function）與 Filaggrin 基因突變無關",
           "correct": false,
-          "explain": "Langerhans cell（主要位於棘狀層）是皮膚的抗原呈現細胞（APC），受外來抗原刺激活化後啟動免疫反應，並非鎖水結構。"
+          "explain": "錯誤。聚絲蛋白（Filaggrin, FLG）基因功能喪失突變是 AD 表皮屏障破損最關鍵的遺傳因素，會導致角質層結構蛋白與天然保濕因子（NMF）減少、經皮水分散失（TEWL）上升。"
         },
         {
           "label": "(C)",
-          "text": "Tight junction",
+          "text": "Dupilumab 是一種生物製劑（Biologic agent），其作用機轉為對抗 IL-4 receptor alpha（IL-4Rα）",
           "correct": true,
-          "explain": "顆粒層（Stratum granulosum，特別是 SG2 層）角質細胞之間的 Tight junction（緊密連接）配合角質層脂雙層，是阻止皮膚內部水分、溶質與營養物質滲出（prevent loss of water, solutes, and nutrients）的最重要障壁結構。"
+          "explain": "正確！Dupilumab 為全人源單株抗體，專一性結合並阻斷共用次單元 IL-4Rα，能同時抑制 IL-4 與 IL-13 的第 2 型發炎訊號（常見副作用為注射部位反應與結膜炎）。"
         },
         {
           "label": "(D)",
-          "text": "Stratum spinosum",
+          "text": "Crisaborole 是一種外用類固醇（Topical corticosteroid），適用於兩歲以上的輕中度患者",
           "correct": false,
-          "explain": "Stratum spinosum（棘狀層）是表皮最厚的一層，細胞間以 Desmosome 維持機械性連結，但負責緊密鎖水封阻滲出的是顆粒層的 Tight junction 與角質層脂質。"
-        }
-      ],
-      "takeaway": "對應 PPT p.7 原圖黃框字：「Tight junction → Prevention of loss of water, solutes, and nutrients」，近年李定達老師必考題！"
-    },
-    {
-      "year": "117-16",
-      "stem": "Which of the following is used to describe a 3cm in size, palpable and raised red lesion?",
-      "options": [
-        {
-          "label": "(A)",
-          "text": "Patch",
-          "correct": false,
-          "explain": "Patch 是 ≥ 1 cm 但「平坦、摸不到（flat, non-palpable）」的色素改變病灶，不符合題幹的 palpable and raised。"
-        },
-        {
-          "label": "(B)",
-          "text": "Plaque",
-          "correct": true,
-          "explain": "Plaque（斑塊）定義為直徑 ≥ 1 cm（本題為 3 cm）、可觸及（palpable）且隆起（raised，或凹陷）的實質性表淺皮膚病灶，完全符合題幹描述。"
-        },
-        {
-          "label": "(C)",
-          "text": "Macule",
-          "correct": false,
-          "explain": "Macule（小斑）為 < 1 cm 且平坦（flat, non-palpable）的病灶，大小與觸感皆不符合。"
-        },
-        {
-          "label": "(D)",
-          "text": "Papule",
-          "correct": false,
-          "explain": "Papule（丘疹）雖是 palpable 的實質性病灶，但大小定義為 < 1 cm；本題為 3 cm（≥ 1 cm），應使用 Plaque。"
-        }
-      ],
-      "takeaway": "116 與 117 連續兩年考幾乎一模一樣的 1 cm 門檻題：≥ 1 cm 且可摸到／隆起＝Plaque；< 1 cm 且可摸到＝Papule。"
-    },
-    {
-      "year": "117-17",
-      "stem": "Skin scraping can be used to find the following pathogens or parasites on the skin except [原題筆誤：scarping]",
-      "options": [
-        {
-          "label": "(A)",
-          "text": "Candida",
-          "correct": false,
-          "explain": "Candida（念珠菌）屬於酵母菌（yeast），可透過皮屑刮取（skin scraping）加 KOH 製備在顯微鏡下觀察到假菌絲與芽生孢子。"
-        },
-        {
-          "label": "(B)",
-          "text": "Dermatophytes",
-          "correct": false,
-          "explain": "Dermatophytes（皮癬菌）引起各種體癬／足癬／股癬，刮取病灶邊緣皮屑作 KOH prep 是最標準的診斷檢查。"
-        },
-        {
-          "label": "(C)",
-          "text": "Scabies mite",
-          "correct": false,
-          "explain": "Scabies mite（疥蟎）雖會鑽入表皮層，但透過用力深刮（deep skin scraping）可直接在鏡下找到成蟲、蟲卵或糞粒。"
-        },
-        {
-          "label": "(D)",
-          "text": "Demodex mite",
-          "correct": false,
-          "explain": "Demodex mite（蠕形蟎）可透過皮屑深刮（或擠壓法）於顯微鏡下檢出。"
+          "explain": "錯誤。Crisaborole 2% ointment 是一種「非類固醇外用 PDE4 抑制劑（topical PDE4 inhibitor）」，並非外用類固醇，可提升細胞內 cAMP 濃度來抗發炎。"
         },
         {
           "label": "(E)",
-          "text": "None of the above",
-          "correct": true,
-          "explain": "以上（A）念珠菌、（B）皮癬菌、（C）疥蟎、（D）蠕形蟎全部都可以透過皮膚刮屑檢查（Skin scraping）尋獲，因此「以上皆非例外（None of the above）」為正解。"
+          "text": "異位性皮膚炎患者皮膚上的細菌感染，最常見是鏈球菌（Streptococcus）",
+          "correct": false,
+          "explain": "錯誤。因表皮抗菌胜肽（AMPs）大幅下降且屏障受損，AD 患者皮膚定殖與次發細菌感染最常見的病原菌是金黃色葡萄球菌（Staphylococcus aureus）。"
         }
       ],
-      "takeaway": "PPT p.46–48 明確列出 Skin scraping 可檢出 Yeast（Candida 等）、Fungi（Dermatophytes）、Scabies mites 與 Demodex mites。"
+      "takeaway": "急性 Th2（IL-4/13/31）、FLG 突變、金黃色葡萄球菌（S. aureus）、Crisaborole 為 PDE4i、Dupilumab 拮抗 IL-4Rα 雙阻斷 IL-4 與 IL-13。"
     },
     {
-      "year": "116-38",
-      "stem": "皮膚是身體的最外層，必須防止微生物及毒物入侵，也必須防止水分過度自皮膚表面蒸發。下列何者與此功能無關？",
+      "year": "117-22",
+      "stem": "在濕疹（Eczema）的分類中，汗皰疹（Dyshidrotic eczema / Pompholyx）的臨床表現特徵為何？",
       "options": [
         {
           "label": "(A)",
-          "text": "角質層（stratum corneum）細胞間的脂肪酸",
+          "text": "主要侵犯臉部、頭皮及皮脂腺豐富的區域",
           "correct": false,
-          "explain": "角質層細胞間脂質雙層含有游離脂肪酸（約 10–20%），能有效防止水分過度蒸發並阻絕外來刺激。"
+          "explain": "錯誤。好發於頭皮、眉毛、鼻唇溝、耳後及上軀幹等皮脂腺豐富區域，伴油膩脫屑者為「脂漏性皮膚炎（Seborrheic dermatitis）」。"
         },
         {
           "label": "(B)",
-          "text": "角質層細胞間的膽固醇",
-          "correct": false,
-          "explain": "膽固醇（約 25%）是角質層脂質雙層的重要成分，維持皮膚屏障完整與保濕。"
+          "text": "典型表現為手掌、手指側面及腳底出現深層的小水泡（Deep-seated vesicles）",
+          "correct": true,
+          "explain": "正確！汗皰疹特徵為對稱性、劇癢且反覆發作的 1–2 mm 深層小水泡（似西米露 sago-grain），好發於手掌、手指側緣與腳底，數週後乾涸脫屑，須做 KOH 排除水泡型足癬。"
         },
         {
           "label": "(C)",
-          "text": "角質層細胞間的神經醯胺",
+          "text": "好發於下肢，常伴隨靜脈曲張（Varicose veins）與色素沈澱",
           "correct": false,
-          "explain": "神經醯胺（Ceramides，佔比高達約 50%）是角質層細胞間鎖水脂質雙層最核心的成分。"
+          "explain": "錯誤。好發於內側腳踝與下肢、伴隨慢性靜脈功能不全、靜脈曲張、色素沉澱與脂肪皮膚硬化者為「鬱滯性皮膚炎（Stasis dermatitis）」。"
         },
         {
           "label": "(D)",
-          "text": "顆粒層（stratum granulosum）細胞間的 tight junction",
+          "text": "病灶呈現錢幣狀（Coin-shaped）的斑塊，且界線分明",
           "correct": false,
-          "explain": "顆粒層（SG2）的 Tight junction 構成疏水屏障，防止水分、溶質與營養物質散失，並阻擋病菌與過敏原入侵。"
+          "explain": "錯誤。邊界清楚且呈錢幣狀斑塊、好發於冬季下肢伸側者為「錢幣狀濕疹（Nummular / Discoid eczema）」。"
         },
         {
           "label": "(E)",
-          "text": "以上皆有關",
-          "correct": true,
-          "explain": "（A）（B）（C）三者共同組成角質層細胞間脂質雙層，加上（D）顆粒層 Tight junction，全部皆與皮膚防水及防入侵障壁功能密切相關。"
+          "text": "主要由接觸過敏原（Allergen）引起，貼膚試驗（Patch test）必為陽性",
+          "correct": false,
+          "explain": "錯誤。由致敏原引起的第 IV 型延遲性過敏反應、可用貼布試驗確診者為「過敏性接觸性皮膚炎（ACD）」；汗皰疹屬多因性（部分雖與接觸過敏有關，但並非必然）。"
         }
       ],
-      "takeaway": "角質層脂質雙層三大成分（Ceramide 50%＋Cholesterol 25%＋Free fatty acids 10–20%）與顆粒層 Tight junction 是皮膚表皮障壁的兩大支柱。"
+      "takeaway": "何翊芯老師 2026 PPT「七大濕疹分類」最強調「部位 × 原發型態 × 誘因」，看到手足掌深層小水泡＝汗皰疹。"
     },
     {
-      "year": "116-39",
-      "stem": "應使用下列哪個名詞來描述一個大於一公分、凸起的（palpable）紅色病灶？",
+      "year": "117-23",
+      "stem": "下列關於脂漏性皮膚炎（Seborrheic dermatitis）的敘述，何者錯誤？",
       "options": [
         {
           "label": "(A)",
-          "text": "Papule",
+          "text": "好發於嬰兒期（Infants）及 50 歲以上的中老年人，呈現雙峰分佈",
           "correct": false,
-          "explain": "Papule（丘疹）是 < 1 cm 的實質性隆起或凹陷病灶；大於 1 cm 時需改稱 Plaque。"
+          "explain": "敘述正確（PPT 列嬰兒 2wk–3mo、青少年與 >50 歲成人）。本題選錯誤選項，故不選 (A)。"
         },
         {
           "label": "(B)",
-          "text": "Plaque",
-          "correct": true,
-          "explain": "Plaque（斑塊）即指直徑 ≥ 1 cm（大於一公分）、可觸及（palpable）且隆起之實質性皮膚病灶。"
+          "text": "致病機轉可能與皮屑芽孢菌（Malassezia）的增生有關",
+          "correct": false,
+          "explain": "敘述正確。皮屑芽孢菌（Malassezia yeast）、皮脂腺活性與宿主免疫反應皆與脂漏性皮膚炎發病有關，因此抗黴菌藥物有效。"
         },
         {
           "label": "(C)",
-          "text": "Patch",
+          "text": "臨床特徵為紅斑伴隨油膩的皮屑（Greasy, scaly patches）",
           "correct": false,
-          "explain": "Patch（大片斑）雖 ≥ 1 cm，但為平坦、不可觸及（non-palpable）的純顏色改變。"
+          "explain": "敘述正確。油膩且帶黃白色的鱗屑（greasy and scaly）是脂漏性皮膚炎在臨床上最主要的辨識點。"
         },
         {
           "label": "(D)",
-          "text": "Macule",
+          "text": "常見侵犯部位包含頭皮、眉毛、鼻唇溝（Nasolabial folds）及耳後區域",
           "correct": false,
-          "explain": "Macule（小斑）為 < 1 cm 且平坦的純顏色改變。"
+          "explain": "敘述正確。脂漏性皮膚炎分布高度跟隨皮脂腺豐富區域（頭皮、眉心、鼻唇溝、眼瞼、耳後與上胸背）。"
+        },
+        {
+          "label": "(E)",
+          "text": "治療首選為口服高劑量類固醇（Systemic corticosteroids）以快速壓制發炎",
+          "correct": true,
+          "explain": "正確答案（此選項錯誤）！脂漏性皮膚炎主力治療為外用抗黴菌藥（如 Ketoconazole）、弱效外用類固醇（low-potency TCS）、TCI 與保濕劑；頑固者才考慮口服抗黴菌藥或低劑量口服 A 酸。絕非首選高劑量口服類固醇，且在 HIV 免疫力低下患者反會惡化感染。"
+        }
+      ],
+      "takeaway": "脂漏性皮膚炎忌長期或高劑量類固醇，首選「外用抗黴菌藥（Ketoconazole）＋ 弱效 TCS／TCI」；年輕突發嚴重記得驗 HIV！"
+    },
+    {
+      "year": "117-24",
+      "stem": "根據 EASI score（Eczema Area and Severity Index）評估異位性皮膚炎嚴重度時，下列哪一項不屬於評估病灶嚴重度（Severity score）的四大指標？",
+      "options": [
+        {
+          "label": "(A)",
+          "text": "Redness (Erythema)",
+          "correct": false,
+          "explain": "屬於 EASI 四大客觀嚴重度指標之一（評估發紅與血管擴張發炎，0–3 分）。"
+        },
+        {
+          "label": "(B)",
+          "text": "Thickness (Induration/Papulation)",
+          "correct": false,
+          "explain": "屬於 EASI 四大客觀嚴重度指標之一（Edema / papulation，評估急性期水腫、浸潤與增厚，0–3 分）。"
+        },
+        {
+          "label": "(C)",
+          "text": "Scratching (Excoriation)",
+          "correct": false,
+          "explain": "屬於 EASI 四大客觀嚴重度指標之一（Excoriation，評估近期搔抓造成的表皮破損結痂，0–3 分）。"
+        },
+        {
+          "label": "(D)",
+          "text": "Pain (Tenderness)",
+          "correct": true,
+          "explain": "正確答案（不屬於 EASI 指標）！EASI（0–72 分）僅評估四項醫師客觀可見的皮疹徵象：Erythema、Edema/papulation、Excoriation 與 Lichenification，不包含疼痛（Pain）或搔癢等主觀感受。"
         },
         {
           "label": "(E)",
           "text": "Lichenification",
           "correct": false,
-          "explain": "Lichenification（苔癬化）屬於次發性皮膚病灶（secondary lesion），指因長期搔抓造成皮膚增厚且紋理呈格子網狀。"
+          "explain": "屬於 EASI 四大客觀嚴重度指標之一（評估慢性期皮溝加深與苔蘚化增生，0–3 分）。"
         }
       ],
-      "takeaway": "四象限速記：平的小於 1 cm＝Macule、平的大於等於 1 cm＝Patch；凸（或凹）的小於 1 cm＝Papule、大於等於 1 cm＝Plaque。"
+      "takeaway": "EASI 四大指標（E-E-E-L）：Erythema、Edema/papulation、Excoriation、Lichenification；不含主觀痛或癢（SCORAD 才含主觀癢與睡眠）。"
     },
     {
-      "year": "116-40",
-      "stem": "使用 Wood's light 照射之檢查，有助於下列疾病的診斷，何者除外？",
-      "options": [
-        {
-          "label": "(A)",
-          "text": "Tinea capitis",
-          "correct": false,
-          "explain": "Tinea capitis（頭癬，特別是部分皮癬菌如 Microsporum）在伍氏燈照射下可產生黃綠色螢光。"
-        },
-        {
-          "label": "(B)",
-          "text": "Tinea versicolor",
-          "correct": false,
-          "explain": "Tinea versicolor（汗斑／變色糠疹）由皮屑芽孢菌（Malassezia）感染所致，伍氏燈照射可呈現黃色螢光。"
-        },
-        {
-          "label": "(C)",
-          "text": "Erythrasma",
-          "correct": false,
-          "explain": "Erythrasma（紅癬，常於腋下或胯下）由微細棒狀桿菌感染引起，伍氏燈下會發出特徵性的珊瑚紅（coral-red）螢光。"
-        },
-        {
-          "label": "(D)",
-          "text": "Porphyria",
-          "correct": false,
-          "explain": "Porphyria（紫質症）患者尿液經伍氏燈照射會呈現粉紅色螢光（正常尿液為藍色）。"
-        },
-        {
-          "label": "(E)",
-          "text": "Herpes simplex infection",
-          "correct": true,
-          "explain": "Herpes simplex virus（單純皰疹病毒）感染的水疱病灶並不會在伍氏燈下產生特異性螢光，應使用 Tzanck smear（刮取水疱底部找多核巨細胞）協助診斷。"
-        }
-      ],
-      "takeaway": "Wood's light 適應症口訣：表皮色素異常（白斑／肝斑）、三大感染（頭癬、汗斑、紅癬珊瑚紅）、紫質症（尿液粉紅螢光）；HSV 靠 Tzanck smear。"
-    },
-    {
-      "year": "116-41",
-      "stem": "關於表皮的描述何者錯誤？",
-      "options": [
-        {
-          "label": "(A)",
-          "text": "黑色素細胞位於基底層（stratum basale）[原題筆誤：basle]",
-          "correct": false,
-          "explain": "正確，與膚色差異有關的 Melanocyte 位於表皮最深層的 Stratum basale。"
-        },
-        {
-          "label": "(B)",
-          "text": "角質層（stratum corneum）是沒有細胞核且已死亡的細胞",
-          "correct": false,
-          "explain": "正確，角質層由無細胞核（anuclear）、無生命但富含軟角蛋白與細胞間脂質的角化細胞組成，最終會脫落。"
-        },
-        {
-          "label": "(C)",
-          "text": "手掌和腳掌才有透明層（stratum lucidum）",
-          "correct": false,
-          "explain": "正確，Stratum lucidum 僅存在於手掌與腳掌等較厚的皮膚。"
-        },
-        {
-          "label": "(D)",
-          "text": "棘狀層（stratum spinosum）位於顆粒層（stratum granulosum）上方",
-          "correct": true,
-          "explain": "錯誤！表皮由內（深）到外（淺）順序為：基底層 → 棘狀層 → 顆粒層 → 透明層 → 角質層。因此棘狀層位於顆粒層的「下方（較深層）」，而非上方。"
-        },
-        {
-          "label": "(E)",
-          "text": "基底層細胞分裂最旺盛",
-          "correct": false,
-          "explain": "正確，基底層含表皮幹細胞，細胞分裂最旺盛並持續向上分化更新（約 28 天週期）。"
-        }
-      ],
-      "takeaway": "表皮由內到外順序「基、棘、顆、透、角」務必分清上下相對位置：棘狀層在顆粒層「下方」，顆粒層在角質層「下方」。"
-    },
-    {
-      "year": "115-47（舊老師供參）",
-      "stem": "關於皮膚構造的敘述，以下何者為非？",
+      "year": "116-1",
+      "stem": "45 歲男性，兩年來在足背逐步形成搔癢的皮疹，如圖所示，最適合的診斷為何？",
       "images": [
         {
-          "image": "lec_04_q_1.jpg",
-          "caption": "115-47 附圖：表皮分層解剖示意圖（由上而下標示 A、B、C、D、E 五層）。"
+          "image": "lec_05_q_1.jpg",
+          "caption": "45 歲男性足背持續兩年之搔癢性皮疹：可見表皮明顯增厚、呈皮革樣（lichenification）及皮膚紋路加深（accentuated skin lines）。"
         }
       ],
       "options": [
         {
           "label": "(A)",
-          "text": "K5/K14 兩類的 keratin，主要在 E 含量較多",
+          "text": "急性濕疹（acute eczema）",
           "correct": false,
-          "explain": "正確。圖中 E 為基底層（Stratum basale），基底角質細胞主要表現 K5/K14 角蛋白絲（而 D 棘狀層則轉為表現 K1/K10）。"
+          "explain": "錯誤。急性濕疹病程短且呈現劇烈紅斑、水腫、水泡大疱與滲液（oozing/weeping），與圖中乾燥增厚的慢性變化不符。"
         },
         {
           "label": "(B)",
-          "text": "皮膚中的免疫反應，常常透過抗原呈現細胞，如 Langerhans cell，主要位於 D 層",
-          "correct": false,
-          "explain": "正確。Langerhans cell 為皮膚最主要的抗原呈現細胞，主要分布於最厚的 D 層棘狀層（Stratum spinosum）。"
+          "text": "慢性濕疹（chronic eczema）",
+          "correct": true,
+          "explain": "正確！題幹提示病程長達「兩年」且伴隨搔癢，影像上可見明顯的皮革樣表皮增厚（lichenification）與加深的皮紋（accentuated skin lines），完全符合慢性濕疹（chronic eczema）的特徵。"
         },
         {
           "label": "(C)",
-          "text": "黑色素細胞以及 Merkel cells 主要位於皮膚的 E 層",
+          "text": "尋常性乾癬（psoriasis vulgaris）",
           "correct": false,
-          "explain": "正確。Melanocyte 與觸覺受器 Merkel cell 皆主要位於基底層（E 層）。"
+          "explain": "錯誤。尋常性乾癬典型為界線非常分明（well-demarcated）的紅色斑塊上覆厚銀白色雲母狀鱗屑，好發於手肘、膝蓋伸側與頭皮，圖中呈現的是廣泛皮膚紋路加深的苔蘚化斑塊。"
         },
         {
           "label": "(D)",
-          "text": "A 層的角質細胞間質充滿脂質，富含膽固醇、神經醯胺與脂肪酸",
+          "text": "類澱粉症苔癬（lichen amyloidosis）",
           "correct": false,
-          "explain": "正確。A 層為角質層（Stratum corneum），細胞間隙充滿由神經醯胺（50%）、膽固醇（25%）與游離脂肪酸（10–20%）組成的脂質雙層。"
-        },
-        {
-          "label": "(E)",
-          "text": "角質層的天然保濕因子，主要來源是圖片 C 層中的 lamellar granules",
-          "correct": true,
-          "explain": "錯誤！角質層天然保濕因子（NMF）是由 C 層顆粒層中 ==keratohyalin granules== 內的絲聚蛋白（Filaggrin）降解而來；而 lamellar granules 分泌的是封閉細胞間隙的雙極性脂質，並非 NMF。"
+          "explain": "錯誤。類澱粉症苔癬臨床典型為小腿前側密集排列、具光澤的棕褐色角化丘疹（rippled hyperkeratotic papules），圖中主要為慢性搔抓後的苔蘚化斑塊而非密集顆粒狀丘疹。"
         }
       ],
-      "takeaway": "顆粒層雙顆粒分工：Keratohyalin granules 含 Filaggrin（降解成天然保濕因子 NMF）；Lamellar granules 含雙極性脂質（封住角質層間隙）。"
+      "takeaway": "看到病程長（數月至數年）、劇癢＋影像呈現「苔蘚化（Lichenification）」與「皮紋加深」，即為慢性濕疹，劑型選 Ointment！"
     },
     {
-      "year": "115-48（舊老師供參）",
-      "stem": "關於皮膚病灶的敘述，何者錯誤？",
+      "year": "116-2",
+      "stem": "關於異位性皮膚炎（atopic dermatitis）的敘述，下列何者錯誤？",
       "options": [
         {
           "label": "(A)",
-          "text": "Patch: ≥ 1cm, flat",
+          "text": "血清中 IL-31 的濃度增加和異位性皮膚炎的嚴重程度有關",
           "correct": false,
-          "explain": "正確，Patch 為直徑 ≥ 1 cm 且平坦（不可觸及）之色斑。"
+          "explain": "敘述正確。IL-31 是由 Th2 細胞分泌的核心致癢細胞激素（\"itch cytokine\"），濃度與 AD 搔癢與疾病嚴重度相關，亦為生物製劑 Nemolizumab 的標靶。"
         },
         {
           "label": "(B)",
-          "text": "病患罹患 Atrophoderma of Pierini and Pasini（大片凹陷病灶），常見皮膚病灶為 plaque",
+          "text": "病情嚴重難以控制的病人，可考慮使用口服環孢靈素（cyclosporine）治療",
           "correct": false,
-          "explain": "正確，雖然病灶呈現大片凹陷（> 1 cm），但因表皮完整未破損，Primary lesion 仍歸類為凹陷型 Plaque。"
+          "explain": "敘述正確。Cyclosporine 是傳統全身性免疫抑制劑中起效較快的選擇，適用於中重度難以控制的 AD（須監測腎功能與血壓）。"
         },
         {
           "label": "(C)",
-          "text": "病患罹患 neurofibromatosis，常見的小顆神經纖維瘤病灶可用 nodule 描述",
-          "correct": false,
-          "explain": "正確，Neurofibromatosis 的凸出腫塊具真皮或皮下深層成分（exophytic），以 Nodule 描述最精準。"
+          "text": "大部分患者可發現血液中 IgE 及嗜中性白血球增加",
+          "correct": true,
+          "explain": "正確答案（此選項錯誤）！AD 屬於第 2 型發炎反應（IL-4/13 促使 B 細胞產生 IgE，IL-5 招募嗜酸性白血球），因此血中升高的是「IgE 及嗜酸性白血球（Eosinophils）」，而非嗜中性白血球（Neutrophils）。"
         },
         {
           "label": "(D)",
-          "text": "Ulcer 和 erosion 最大的差異點，在於後者侵犯較深，容易有疤痕",
-          "correct": true,
-          "explain": "錯誤！兩者深度恰好相反：是「==前者（Ulcer 潰瘍）==」穿破基底膜、侵犯達真皮或皮下而容易留疤；後者（Erosion 糜爛）僅限表皮破損，通常不會留疤。"
-        },
-        {
-          "label": "(E)",
-          "text": "Pustule: may be sterile, fluid (pus)",
+          "text": "急性發作期，光照治療可有效做為輔助治療",
           "correct": false,
-          "explain": "正確，膿疱內含膿液（白血球），可以是感染性，也可以是無菌性（sterile，如 AGEP 藥物疹或 GPP 膿疱型乾癬）。"
+          "explain": "敘述正確（依本題官方設計）。光照治療（特別是 NB-UVB 311 nm 與 UVA-1）可調節表皮 APCs 與細胞激素，為中重度 AD 重要治療選擇。"
         }
       ],
-      "takeaway": "「Ulcer 穿底會留疤，Erosion 僅表皮不留疤」；看題目時務必看清「前者／後者」指代順序。"
+      "takeaway": "AD 的發炎血球標籤是「IgE + Eosinophils（IL-5 招募）」，不是 Neutrophils！"
     },
     {
-      "year": "115-49（舊老師供參）",
-      "stem": "關於病灶或疾病適合的檢查配對，何者較不適當？",
+      "year": "116-3",
+      "stem": "關於異位性皮膚炎（atopic dermatitis）致病機轉的敘述，下列何者錯誤？",
       "options": [
         {
           "label": "(A)",
-          "text": "Demodicosis - Thumbnail squeezing method",
+          "text": "FLG 基因突變使 filaggrin 的製造減少",
           "correct": false,
-          "explain": "適當，蠕形蟎病（Demodicosis）可透過深刮或拇指指甲擠壓法（thumbnail squeezing）取毛囊皮脂鏡檢。"
+          "explain": "敘述正確。FLG 功能喪失突變導致角質層結構蛋白聚絲蛋白與 NMF 減少，破壞皮膚屏障。"
         },
         {
           "label": "(B)",
-          "text": "Vitiligo - wood's light",
+          "text": "可觀察到皮膚生理功能（包括經皮水分散失及含水量）異常",
           "correct": false,
-          "explain": "適當，白斑（Vitiligo）為表皮黑色素缺乏，在伍氏燈下與周圍正常皮膚對比明顯增加（呈現亮白／粉筆白），有助診斷。"
+          "explain": "敘述正確。AD 患者皮膚屏障受損，表現為經皮水分散失（↑ TEWL）增加、角質層含水量下降而乾燥。"
         },
         {
           "label": "(C)",
-          "text": "Nevus of Ota (dermal melanocytosis) - wood's light",
-          "correct": true,
-          "explain": "不適當！太田母斑（Nevus of Ota）屬於==真皮層黑色素細胞增多症（dermal melanocytosis）==，而 Wood's light 紫外光只能評估表皮色素變化，無法有效穿透至真皮。"
+          "text": "病人的皮膚免疫系統缺陷，因此易合併細菌感染",
+          "correct": false,
+          "explain": "敘述正確。先天與後天免疫失調及抗菌胜肽（AMPs）減少，使患者極易被金黃色葡萄球菌定殖與感染。"
         },
         {
           "label": "(D)",
-          "text": "Acral nevus or acral melanoma - dermoscopy",
-          "correct": false,
-          "explain": "適當，皮膚鏡（Dermoscopy）可用於鑑別肢端痣（常見 parallel furrow pattern）與肢端黑色素瘤（常見 parallel ridge pattern）。"
-        },
-        {
-          "label": "(E)",
-          "text": "Allergic contact dermatitis - Patch test",
-          "correct": false,
-          "explain": "適當，貼布試驗（Patch test）正是診斷過敏性接觸性皮膚炎的標準檢查。"
+          "text": "慢性期的病理機轉主要以 Th2 細胞的活化為主要之角色，Th1 細胞角色較少",
+          "correct": true,
+          "explain": "正確答案（此選項錯誤）！急性期主要由 Th2 主導；但進入慢性期（chronic lesion）後，免疫路徑會明顯擴大，除強化的 Th2 外，Th1（IL-12→IFN-γ）、Th22（IL-22→表皮增生苔蘚化）與 Th17（IL-17）均顯著活化，並非 Th1 角色較少。"
         }
       ],
-      "takeaway": "只要題目看到 Wood's light 配對「真皮色素（Dermal melanosis / Nevus of Ota）」，就是錯的！"
+      "takeaway": "AD 急性期 = Th2 單線驅動；慢性期 = Th2 強化 ＋ Th1（IFN-γ）＋ Th22（IL-22）＋ Th17（IL-17）多線齊發！"
     },
     {
-      "year": "115-50（舊老師供參）",
-      "stem": "關於右圖的皮膚病灶描述，以下何者為非？",
-      "images": [
-        {
-          "image": "lec_04_q_2.jpg",
-          "caption": "115-50 附圖：可見群聚水疱（vesicles）、大水疱（bullae）、破皮糜爛（erosions）與紅斑塊（plaques）。"
-        }
-      ],
+      "year": "116-4",
+      "stem": "有關脂漏性皮膚炎（seborrheic dermatitis）的敘述，下列何者錯誤？",
       "options": [
         {
           "label": "(A)",
-          "text": "Lichenification",
-          "correct": true,
-          "explain": "圖中未見因長期慢性搔抓導致皮膚增厚、紋理呈現明顯格子或網狀的「苔癬化（Lichenification）」，故此描述為非。"
+          "text": "好發在頭皮、眉毛、鼻子兩側、耳朵後面",
+          "correct": false,
+          "explain": "敘述正確。上述皆為皮脂腺分泌旺盛的典型好發部位。"
         },
         {
           "label": "(B)",
-          "text": "Bullae",
+          "text": "常發於嬰兒和成人",
           "correct": false,
-          "explain": "圖中可見融合或較大型（≥ 1 cm）的水疱結構（Bullae）。"
+          "explain": "敘述正確。常見於 2 週至 3 個月嬰兒、青少年及 >50 歲成人。"
         },
         {
           "label": "(C)",
-          "text": "Plaques",
-          "correct": false,
-          "explain": "圖中病灶基底與周邊有 > 1 cm 的浸潤斑塊（Plaques）。"
+          "text": "外用抗黴菌藥物不能有效治療脂漏性皮膚炎",
+          "correct": true,
+          "explain": "正確答案（此選項錯誤）！脂漏性皮膚炎的發病與表皮皮屑芽孢菌（Malassezia yeast）增生密切相關，因此外用抗黴菌藥物（如 Ketoconazole 洗劑／藥膏）是極為有效且標準的一線治療。"
         },
         {
           "label": "(D)",
-          "text": "Vesicles",
+          "text": "若是病程頑固且臨床表現不尋常，需留意 HIV 感染",
           "correct": false,
-          "explain": "圖中可見多顆群聚、小於 1 cm 的小水疱（Vesicles）。"
-        },
-        {
-          "label": "(E)",
-          "text": "Erosions",
-          "correct": false,
-          "explain": "水疱破裂後留下表面濕潤或淺層表皮缺損的糜爛面（Erosions）。"
+          "explain": "敘述正確。年輕成人突發或極為嚴重頑固的脂漏性皮膚炎，務必將 HIV 篩檢納入評估（另帕金森氏症患者亦常見嚴重 SD）。"
         }
       ],
-      "takeaway": "Lichenification 的視覺特徵是「皮膚變厚＋明顯縱橫交錯的網格紋路」，在急性水疱群聚破皮的病灶中並不會看到。"
+      "takeaway": "Malassezia 參與 SD 致病，所以抗黴菌藥物（Ketoconazole）有效；突發嚴重成人 SD 要想到 HIV！"
     },
     {
-      "year": "115-51（舊老師供參）",
-      "stem": "關於皮膚顏色以及可能代表的意義，何者較不適當？",
+      "year": "115-52（舊老師供參）",
+      "stem": "關於異位性皮膚炎的敘述，以下何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "Apple jelly - lupus vulgaris (cutaneous tuberculosis)",
-          "correct": false,
-          "explain": "適當，尋常性狼瘡（皮膚結核）與類肉瘤病同屬肉芽腫發炎，壓視法下呈現特徵性蘋果醬色（Apple jelly）。"
+          "text": "患者常見 Dennie–Morgan infraorbital folds，若有出現此病灶，患者有較高的機會罹患 filaggrin 基因突變（FLG mutations）",
+          "correct": true,
+          "explain": "正確答案（此選項錯誤）！Dennie-Morgan folds（下眼瞼雙重皺摺）主因是眼周慢性發炎與反覆揉眼睛所致；真正與 FLG 基因突變高度相關的臨床指標是「手掌與腳掌紋路加深（Palmar/plantar hyperlinearity）」、「尋常性魚鱗癬（Ichthyosis vulgaris）」及「毛孔角化症（Keratosis pilaris）」。"
         },
         {
           "label": "(B)",
-          "text": "Diascopy 壓了無法消退的紅色 - erythema",
-          "correct": true,
-          "explain": "不適當！Diascopy 壓迫後「無法消退」的紅色代表紅血球已滲出血管外，應為 ==Purpura（紫斑）==；Erythema（紅斑）是單純微血管擴張，壓了會暫時消退（blanching）。"
+          "text": "約有六成的患者在一歲以前發病，但其實在各個年齡層都可能發生，也有 senile onset atopic dermatitis",
+          "correct": false,
+          "explain": "敘述正確。約 60% 患者於 1 歲內發病、80–85% 於 5 歲前發病，但成人甚至高齡（senile onset）亦可能發生。"
         },
         {
           "label": "(C)",
-          "text": "Violaceous / Lilac / Plum - Vasculitis",
+          "text": "角質細胞會分泌 anti-microbial peptides（AMP）抑制細菌增長，在異位性皮膚炎患者，其 AMP 分泌也會受到影響",
           "correct": false,
-          "explain": "適當，血管炎造成血管壁受損、紅血球外滲與深層發炎，可呈紫紅色（violaceous/plum）。"
+          "explain": "敘述正確。AD 患者受 Th2 細胞激素抑制，角質細胞抗菌胜肽（AMPs）分泌大幅減少，易導致 S. aureus 與病毒感染。"
         },
         {
           "label": "(D)",
-          "text": "Yellowish - sebaceous hyperplasia",
+          "text": "Atopic march 中，常見發生的順序為先 atopic dermatitis > asthma > 最後才是 allergic rhinitis 的發生",
           "correct": false,
-          "explain": "適當，皮脂腺增生（Sebaceous hyperplasia）富含皮脂與腺體構造，臨床呈現黃色（yellowish）小丘疹。"
+          "explain": "敘述正確。典型過敏進行曲（Atopic march）時序即為：嬰幼兒期先發異位性皮膚炎 → 兒童期發展氣喘 → 隨後出現過敏性鼻炎。"
         },
         {
           "label": "(E)",
-          "text": "Red brown / Copper - secondary syphilis",
+          "text": "雙外側的眉毛稀疏 rarefaction of the lateral eyebrows 也是常見的臨床表現",
           "correct": false,
-          "explain": "適當，二期梅毒因漿細胞浸潤，於手掌與腳掌常呈現銅紅或火腿色（copper/ham-colored）的紅棕斑疹。"
+          "explain": "敘述正確。此即 Hertoghe sign，因反覆搓揉眼周導致雙側「外側 1/3」眉毛稀疏脫落。"
         }
       ],
-      "takeaway": "Diascopy 壓了會退＝Erythema（微血管擴張）；壓了不退＝Purpura（RBC 外滲）。"
+      "takeaway": "FLG 突變關聯＝掌紋加深、魚鱗癬、毛孔角化；Dennie-Morgan 與 Hertoghe sign（外 1/3 眉）主要與慢性發炎及揉擦有關。"
     },
     {
-      "year": "114-6（舊老師供參）",
-      "stem": "關於皮膚構造的敘述，以下何者為非？",
-      "images": [
-        {
-          "image": "lec_04_q_3.jpg",
-          "caption": "114-6 附圖：表皮分層解剖示意圖（A 角質層、B 透明層、C 顆粒層、D 棘狀層、E 基底層）。"
-        }
-      ],
+      "year": "115-53（舊老師供參）",
+      "stem": "以下關於異位性皮膚炎診斷的四大 major features（Hanifin and Rajka），何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "圖片中 E 層的角質細胞透過 hemidesmosome 和其他角質細胞做連結",
-          "correct": true,
-          "explain": "錯誤！E 層（基底層）的角質細胞是透過 ==Hemidesmosome== 與下方的「==基底膜（Basement membrane / DEJ）==」做連結；角質細胞與「其他角質細胞」之間是透過 ==Desmosome== 相連。"
+          "text": "Chronic or relapsing dermatitis",
+          "correct": false,
+          "explain": "屬於 Hanifin & Rajka 四大主要診斷特徵之一（慢性或反覆發作皮膚炎）。"
         },
         {
           "label": "(B)",
-          "text": "A、B、C 層的角質細胞，主要是透過 tight junction 來維持皮膚表皮屏障",
+          "text": "Facial & flexural involvement in infants and young children; extensor lichenification in older children.",
           "correct": false,
-          "explain": "依當屆考題原意，顆粒層（C 層）角質細胞間之 Tight junction 配合上層角質層維持皮膚表皮屏障（註：嚴謹組織學上 Tight junction 集中於顆粒層 SG2）。"
+          "explain": "【舊題解答註記】依醫學實質內容，嬰幼兒應為 facial & extensor，較大兒童與成人為 flexural lichenification（如同 114-12 考點）；但 115 級原考題將 (C) xerosis 設定為標準錯誤選項，推測命題時將 (B) 誤植照抄而專測 xerosis 非 major feature，作答時須留意並記住正確解剖分布！"
         },
         {
           "label": "(C)",
-          "text": "黑色素細胞主要位於皮膚的 E 層",
-          "correct": false,
-          "explain": "正確，Melanocyte 主要位於基底層（E 層）。"
+          "text": "xerosis",
+          "correct": true,
+          "explain": "官方原答案（此選項非 Major feature）！在 Hanifin & Rajka 診斷標準中，皮膚乾燥症（Xerosis）屬於「次要特徵（Minor feature）」，並非四大 Major features 之一（註：在 2026 何老師的 PTCA 架構中，xerosis 列於 P—Pruritus 項下作為伴隨表現）。"
         },
         {
           "label": "(D)",
-          "text": "A 層的角質細胞間質充滿脂質，富含膽固醇、神經醯胺與脂肪酸",
+          "text": "Personal or family history of atopic disease: asthma, allergic rhinitis, atopic dermatitis",
           "correct": false,
-          "explain": "正確，角質層細胞間脂質即為神經醯胺（50%）、膽固醇（25%）與脂肪酸（10–20%）。"
+          "explain": "屬於 Hanifin & Rajka 四大主要診斷特徵之一（個人或家族異位性體質病史）。"
         },
         {
           "label": "(E)",
-          "text": "角質層的天然保濕因子，主要來源是圖片 C 層中的 keratohyalin granule",
+          "text": "以上都正確（沒有錯誤）",
           "correct": false,
-          "explain": "正確，C 層顆粒層中的 keratohyalin granules 含 filaggrin，降解後即形成天然保濕因子（NMF）。"
+          "explain": "因 (C) xerosis 不屬於 H&R 四大主要特徵，故本選項不成立。"
         }
       ],
-      "takeaway": "「Hemidesmosome 連基底膜、Desmosome 連細胞」——幾乎年年換句話說考出來的核心機制！"
+      "takeaway": "Hanifin & Rajka 4 Major = Pruritus + Typical distribution + Chronic/relapsing + Personal/family atopy；Xerosis 是 Minor feature。"
     },
     {
-      "year": "114-7（舊老師供參）",
-      "stem": "關於皮膚病灶的敘述，何者錯誤？",
+      "year": "115-54（舊老師供參）",
+      "stem": "關於異位性皮膚炎的敘述，以下何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "Papule: < 1cm, raised/depressed",
+          "text": "急性發炎階段與 T helper 2 cell、IL-4、IL-13 有關",
           "correct": false,
-          "explain": "正確，丘疹為 < 1 cm 的實質性病灶，可為隆起或凹陷。"
+          "explain": "敘述正確。急性期由 Th2 細胞主導，分泌 IL-4、IL-5、IL-13、IL-31。"
         },
         {
           "label": "(B)",
-          "text": "病患罹患乾癬（psoriasis），常見的皮膚病灶為 patches",
+          "text": "患者表皮屏障不佳，容易有 eczema herpeticum 的產生，主要是瀰漫性的 VZV 病毒感染，須小心合併腦膜炎的產生，甚至有時需建議急診求診",
           "correct": true,
-          "explain": "錯誤！乾癬（Psoriasis）的典型表現是境界明顯、可觸及的隆起紅斑塊上覆銀白色厚皮屑（==plaque with silvery-white scale==），並非平坦的 patches。"
+          "explain": "正確答案（此選項錯誤）！Eczema herpeticum（疱疹性濕疹）是由「單純疱疹病毒（Herpes simplex virus, HSV）」感染濕疹受損皮膚引起，並非帶狀皰疹病毒（VZV）。但確實可能併發病毒血症或腦炎／角膜炎，屬於須立即給予抗病毒藥的急症。"
         },
         {
           "label": "(C)",
-          "text": "Nodule 和 plaque 最大的差異點在於 deep component 的有無",
+          "text": "敏感的區域如皺摺處病灶，須避免使用 ointment-based 藥膏",
           "correct": false,
-          "explain": "正確，Nodule 具有真皮深層或皮下的 deep component，Plaque 則無。"
+          "explain": "敘述正確。油膏（ointment）過於油膩封閉，用在皮膚皺摺處（intertriginous areas）易造成過度悶熱浸潤或毛囊炎，敏感部位應選較清爽劑型或改用 TCI 避免皮膚萎縮。"
         },
         {
           "label": "(D)",
-          "text": "Pustule: may be sterile or fluid (pus)",
+          "text": "濕敷療法與泡稀釋漂白水也是可能的治療方式之一。雖然近年研究指出，泡稀釋漂白水的證據力較差",
           "correct": false,
-          "explain": "正確，膿疱內含膿液且可以是無菌性的。"
+          "explain": "敘述正確。濕敷療法（wet wraps）可用於中度惡化；稀釋漂白水浴（dilute bleach bath）曾用於減少 S. aureus 定殖，但近年研究顯示相較單純清水浴額外助益有限。"
         },
         {
           "label": "(E)",
-          "text": "病患罹患帶狀皰疹，常見的皮膚病灶為 blisters",
+          "text": "近年來，生物製劑如 dupilumab，以及小分子 JAK 抑制劑，如 upadacitinib 等藥物的發展，大大改善了患者的治療。JAK 抑制劑，主要是阻斷細胞內透過 JAK kinase 的訊息傳遞。",
           "correct": false,
-          "explain": "正確，帶狀皰疹典型表現為沿皮節分布的群聚水疱（blisters / vesicles / bullae）。"
+          "explain": "敘述正確（原文 kinase 誤植為 kinus）。Dupilumab（anti-IL-4Rα）與 Upadacitinib（口服 JAK1 抑制劑）均為目前中重度 AD 的重要標靶藥物。"
         }
       ],
-      "takeaway": "乾癬（Psoriasis）經典描述：Well-demarcated erythematous **plaques** with silvery-white **scales**。"
+      "takeaway": "Eczema herpeticum 的病原體是 HSV（單純疱疹病毒），不是 VZV！"
     },
     {
-      "year": "114-8（舊老師供參）",
-      "stem": "關於病灶或疾病與適合的檢查配對，何者最不適當？",
+      "year": "115-55（舊老師供參）",
+      "stem": "以下敘述何者正確？",
       "options": [
         {
           "label": "(A)",
-          "text": "Bullous pemphigoid - Tzanck smear",
+          "text": "富貴手，是一種 contact dermatitis: type IV hypersensitivity，需要抗原呈現過程。",
           "correct": false,
-          "explain": "註：嚴謹醫學上 Bullous pemphigoid（類天疱瘡）為表皮下水疱病，主要靠切片與 DIF 診斷，Tzanck smear 主要是區分病毒性水疱（HSV/VZV）；但相較於（E）的明確錯誤，當屆本題標準答案鎖定（E）。"
+          "explain": "錯誤。一般家庭主婦或反覆洗手引發的富貴手，主因為清水、清潔劑長期刺激角質屏障，屬於「刺激性接觸性皮膚炎（ICD，非免疫反應）」，並非 Type IV 過敏性接觸性皮膚炎（ACD）。"
         },
         {
           "label": "(B)",
-          "text": "Porphyria - wood's light [原題筆誤：Porphyira]",
+          "text": "紅色的暫時性刺青（henna）比起黑色有更多的 p-phenylenediamine（PPD），共容易造成 allergic contact dermatitis",
           "correct": false,
-          "explain": "適當，紫質症尿液在伍氏燈下會發出粉紅色螢光。"
+          "explain": "錯誤。天然紅棕色的指甲花（red henna）較少引起過敏；為了染成深黑而額外摻入高濃度 PPD 的「黑色暫時性刺青（black henna）」才最容易造成嚴重的 ACD。"
         },
         {
           "label": "(C)",
-          "text": "Erythrasma - wood's light",
+          "text": "荔枝椿象並不會噴灑毒液，其致病機轉與 sensitization 較無關聯",
           "correct": false,
-          "explain": "適當，紅癬在伍氏燈下呈現珊瑚紅螢光。"
+          "explain": "錯誤。荔枝椿象受驚嚇時會「噴射」具腐蝕刺激性的臭液（致病機轉與隱翅蟲類似，屬於非致敏性的接觸性化學灼傷／ICD）。"
         },
         {
           "label": "(D)",
-          "text": "Cutaneous macular Amyloidosis - dermoscopy",
+          "text": "在工業國家中，最常見的 contact dermatitis 原因，特別好發女性：Balsam of Peru 祕魯香膏",
           "correct": false,
-          "explain": "適當，皮膚類澱粉沉著症在皮膚鏡下可見特徵性中心白色／棕色輻射狀結構，可用皮膚鏡輔助觀察。"
+          "explain": "錯誤。在工業國家中最常見的過敏性接觸性皮膚炎元兇是「鎳（Nickel）」（與耳環、項鍊等飾品相關，女性比例較高），而非 Balsam of Peru。"
         },
         {
           "label": "(E)",
-          "text": "Irritant contact dermatitis - Patch test",
+          "text": "水泥工人的過敏性接觸性皮膚炎，常見的過敏原為 chromate",
           "correct": true,
-          "explain": "最不適當！Patch test（貼布試驗）只用於檢測第四型延遲過敏反應的「==Allergic contact dermatitis（過敏性接觸性皮膚炎）==」，不適用於直接化學傷害造成的刺激性接觸性皮膚炎（Irritant contact dermatitis）。"
+          "explain": "正確！水泥中含有微量的六價鉻（chromate / dichromate），水泥與建築工人因長期接觸濕水泥常引發對 Chromate 過敏的 ACD（2026 何老師 PPT p.12 亦列為常見過敏原）。"
         }
       ],
-      "takeaway": "Patch test ＝ Allergic contact dermatitis（Type IV hypersensitivity），看到 Irritant contact dermatitis 直接選錯！"
+      "takeaway": "水泥工人過敏原＝Chromate（鉻酸鹽）；飾品＝Nickel；黑刺青／染髮劑＝PPD；富貴手＝ICD。"
     },
     {
-      "year": "114-9（舊老師供參）",
-      "stem": "關於下圖的皮膚病灶描述，以下何者為非？",
-      "images": [
-        {
-          "image": "lec_04_q_4.jpg",
-          "caption": "114-9 附圖：手腕屈側慢性搔抓病灶，可見斑塊、苔癬化網格、脫屑與線狀／點狀抓痕。"
-        }
-      ],
-      "explain_image": "lec_04_q_5.jpg",
-      "explain_caption": "共筆標註對照圖：可見 Fissure（線性裂隙）、Scale / Lichenification，以及線狀與點狀的 Excoriation（抓痕）。",
+      "year": "115-56（舊老師供參）",
+      "stem": "下面敘述，何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "Scales",
+          "text": "自體敏感性皮膚炎，臨床上容易對稱發生。主要是 primary 發炎病灶，釋放出的 cytokines 導致遠端產生一個急性的 secondary acute dermatitis.",
           "correct": false,
-          "explain": "圖中皮膚表面可見乾燥脫屑（Scales）。"
+          "explain": "敘述正確（2026 PPT 未收錄，屬舊老師範圍）。自體敏感性皮膚炎（Autosensitization dermatitis / Id reaction）會在遠端呈現對稱性急性濕疹。"
         },
         {
           "label": "(B)",
-          "text": "Lichenification",
+          "text": "脂漏性皮膚炎的治療，除了類固醇外，也要考慮加上抗黴菌的成分，達到抑制皮屑芽孢菌的目的。常見的抗黴菌成分有 ketoconazole 與 zinc pyrithione",
           "correct": false,
-          "explain": "圖中可見皮膚增厚且紋路呈現縱橫交錯網格狀的苔癬化（Lichenification）。"
+          "explain": "敘述正確。Ketoconazole 與 Zinc pyrithione 皆為抗皮屑芽孢菌（Malassezia）常見外用洗劑成分。"
         },
         {
           "label": "(C)",
-          "text": "Petechia / Purpura",
-          "correct": true,
-          "explain": "圖中並沒有瘀點或紫斑（Petechia / Purpura）；表面一點一點暗紅色的結痂其實是點狀抓痕（punctate excoriations）。"
+          "text": "鬱血性皮膚炎，嚴重的患者可能產生 skin ulcer，通常好發在 medial malleolus",
+          "correct": false,
+          "explain": "敘述正確。鬱滯性皮膚炎與靜脈性潰瘍最常發生於內踝（medial malleolus / medial ankle）。"
         },
         {
           "label": "(D)",
-          "text": "Plaques",
-          "correct": false,
-          "explain": "圖中左側環繞手腕處可見大於 1 cm、表皮增厚且完整的浸潤斑塊（Plaques）。"
+          "text": "檸檬為常見 phytophotodermatitis 的成因之一，容易導致皮膚色素沈澱，患者通常會劇烈瘙癢",
+          "correct": true,
+          "explain": "正確答案（此選項錯誤，屬舊老師範圍）！植物光敏性皮膚炎（Phytophotodermatitis，如擠檸檬接觸呋喃香豆素後曬太陽）屬於光毒性反應，臨床表現為紅斑、水泡與明顯「發炎後色素沉澱（PIH）」，通常只伴輕微灼熱或疼痛感，很少出現劇烈搔癢。"
         },
         {
           "label": "(E)",
-          "text": "Excoriation",
+          "text": "紅皮症的患者，一般定義為皮膚病灶侵犯大於體表面積 80%，大多都建議皮膚切片，排除皮膚淋巴癌的可能性",
           "correct": false,
-          "explain": "圖中可見多條線狀及點狀因摳抓導致的抓痕（Excoriations）。"
+          "explain": "敘述正確。紅皮症（Erythroderma / Exfoliative dermatitis）定義為全身紅斑脫屑超過 80–90% BSA，因表現類似 Sézary syndrome / Mycosis fungoides，臨床常須切片排除皮膚 T 細胞淋巴瘤。"
         }
       ],
-      "takeaway": "慢性濕疹搔抓病灶上常見「點狀＋線狀血痂」，那是 Excoriation（抓痕），切勿誤判為 Petechiae / Purpura。"
+      "takeaway": "115-56 舊老師題彙整：鬱滯性潰瘍在內踝（medial malleolus）、紅皮症定義 >80–90% BSA 須排除淋巴癌。"
     },
     {
-      "year": "114-10（舊老師供參）",
-      "stem": "關於皮膚顏色以及可能代表的意義，何者較不適當？",
+      "year": "114-11（舊老師供參）",
+      "stem": "關於異位性皮膚炎的敘述，以下何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "Apple jelly - sarcoidosis",
+          "text": "雖然是濕疹的一種，但病灶未必糜爛或有許多滲出物",
           "correct": false,
-          "explain": "適當，Sarcoidosis 肉芽腫發炎於壓視法呈現蘋果醬色。"
+          "explain": "敘述正確。AD 多屬亞急性或慢性苔蘚化乾燥表現，未必皆呈現急性滲液糜爛。"
         },
         {
           "label": "(B)",
-          "text": "Violaceous / Lilac / Plum - Kaposi sarcoma",
+          "text": "角質細胞會分泌 thymic stromal lymphopoietin（TSLP）活化 dendritic cells",
           "correct": false,
-          "explain": "適當，卡波西氏肉瘤為血管腫瘤，呈暗紫／李子色。"
+          "explain": "敘述正確。TSLP 是角質細胞受損後釋放的重要警報素，可活化樹突細胞並推動 Th2 反應。"
         },
         {
           "label": "(C)",
-          "text": "Green - deep hemosiderin",
+          "text": "Atopic march 中，常見發生的順序為先 atopic dermatitis > asthma > 最後才是 allergic rhinitis 的發生。",
           "correct": false,
-          "explain": "適當，瘀青消退過程中深層真皮血鐵素降解呈綠色。"
+          "explain": "敘述正確。符合過敏進行曲的典型順序。"
         },
         {
           "label": "(D)",
-          "text": "Yellowish - xanthelasma",
-          "correct": false,
-          "explain": "適當，眼瞼黃斑瘤因脂質沉積呈現黃色。"
+          "text": "雙內側的眉毛稀疏 Rarefaction of the medial eyebrows 也是常見的臨床表現",
+          "correct": true,
+          "explain": "正確答案（此選項錯誤）！Hertoghe sign 指的是「雙外側（lateral 1/3）眉毛稀疏」，而非內側（medial）眉毛。"
         },
         {
           "label": "(E)",
-          "text": "Blue/gray - ecchymosis",
-          "correct": true,
-          "explain": "較不適當！Table 1-5 中 Blue/gray 代表的是「==深層真皮黑色素（如藍痣）==或銀沉積／刺青」；Ecchymosis（瘀血）依深淺與時期在表中列於 Plum（紫紅色）與 Green（深層血鐵素）。"
+          "text": "主要好發在五歲以前，但各個年齡層都可以分佈，但也有 Senile onset atopic dermatitis",
+          "correct": false,
+          "explain": "敘述正確。AD 雖多始於嬰幼兒期，但成人與老年期亦可新發（senile onset）。"
         }
       ],
-      "takeaway": "緊扣 Table 1-5 對應：Blue/gray＝Deep dermal melanin or tattoo/argyria；Ecchymosis＝Plum / Green。"
+      "takeaway": "Hertoghe sign＝雙「外側（lateral）」眉毛 1/3 稀疏，常因眼周發炎反覆搓揉所致。"
     },
     {
-      "year": "113-44（舊老師供參）",
-      "stem": "關於皮膚構造的敘述，以下何者為非？",
-      "images": [
-        {
-          "image": "lec_04_q_6.jpg",
-          "caption": "113-44 附圖：表皮分層圖（A 角質層、B 透明層、C 顆粒層、D 棘狀層、E 基底層）。"
-        }
-      ],
+      "year": "114-12（舊老師供參）",
+      "stem": "以下關於異位性皮膚炎診斷的四大 major features（Hanifin and Rajka），何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "A、B、C 層的角質細胞，主要是透過 tight junction 來維持皮膚表皮屏障",
+          "text": "Chronic or relapsing dermatitis",
           "correct": false,
-          "explain": "註：此為當屆考古保留選項（Tight junction 主要位於 C 層顆粒層與角質層交界維持屏障），而該屆明確錯誤選項為（E）。"
+          "explain": "正確，為 Hanifin & Rajka 四大主要特徵之一。"
         },
         {
           "label": "(B)",
-          "text": "黑色素細胞主要位於皮膚的 E 層",
-          "correct": false,
-          "explain": "正確，黑色素細胞位於 E 層（基底層）。"
+          "text": "Facial & flexural involvement in infants and young children; extensor lichenification in older children.",
+          "correct": true,
+          "explain": "正確答案（此選項錯誤）！完全寫反了：嬰幼兒（infants & young children）是「臉部與四肢伸側（facial & extensor）」（且避開尿布區）；較大兒童與成人則是「屈側苔蘚化（flexural lichenification）」。"
         },
         {
           "label": "(C)",
-          "text": "抗原呈現細胞主要分佈位於 D 層",
+          "text": "Personal or family history of atopic disease: asthma, allergic rhinitis, atopic dermatitis",
           "correct": false,
-          "explain": "正確，Langerhans cell 主要位於 D 層（棘狀層）。"
+          "explain": "正確，為 Hanifin & Rajka 四大主要特徵之一。"
         },
         {
           "label": "(D)",
-          "text": "圖片中的 C 是 Stratum granulosum，內含有許多 lamellar bodies granules，內含許多雙極性脂質",
+          "text": "Pruritus",
           "correct": false,
-          "explain": "正確，顆粒層含 Lamellar bodies，負責分泌雙極性脂質封住角質層細胞間隙。"
+          "explain": "正確，為 Hanifin & Rajka 四大主要特徵之一。"
         },
         {
           "label": "(E)",
-          "text": "圖片中 E 層的角質細胞透過 desmosome 來和基底膜連結",
-          "correct": true,
-          "explain": "錯誤！E 層（基底層）角質細胞是透過 ==Hemidesmosome（半胞橋小體）== 與基底膜相連；Desmosome 是棘狀層角質細胞彼此之間的連結。"
+          "text": "以上皆非",
+          "correct": false,
+          "explain": "因 (B) 描述相反，故不選 (E)。"
         }
       ],
-      "takeaway": "記住「一字之差」的超級考點：基底層連基底膜是 **Hemi**-desmosome！"
+      "takeaway": "嬰兒臉頰＋伸側（extensor）；兒童成人屈側（flexural），這組對調陷阱出題頻率極高！"
     },
     {
-      "year": "113-45（舊老師供參）",
-      "stem": "關於皮膚病灶的敘述，何者錯誤？",
+      "year": "114-13（舊老師供參）",
+      "stem": "關於異位性皮膚炎的敘述，以下何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "Papule: < 1cm, raised / depressed",
+          "text": "慢性發炎階段與 T helper 1 cell、IL-12、interferon gamma（IFN-γ）有關",
           "correct": false,
-          "explain": "正確，Papule 小於 1 cm 且可凸或凹。"
+          "explain": "敘述正確。慢性期會有 IL-12 驅動 Th1 活化並分泌 IFN-γ（同時有 Th22 與 Th17）。"
         },
         {
           "label": "(B)",
-          "text": "病患罹患單純性皰疹，常見的皮膚病灶為 blisters",
-          "correct": true,
-          "explain": "本題經 113 級申覆改選 (B)：單純性皰疹（HSV）最典型且考題強調的病灶為小於 1 cm 的群聚小水疱「==vesicles==」，而非泛指大水疱的 blisters（雖然概念上 vesicle 也屬於 small blister）。"
+          "text": "IL-31 與 non-histamine dependent 造成的搔癢有關",
+          "correct": false,
+          "explain": "敘述正確。AD 的搔癢主要由 IL-4、IL-13、IL-31 與 TSLP 等非組織胺路徑介導，因此一般抗組織胺止癢效果有限。"
         },
         {
           "label": "(C)",
-          "text": "病患罹患咖啡牛奶斑，常見的皮膚病灶為 patches",
+          "text": "敏感的區域如皺摺處病灶，須避免使用 ointment-based 藥膏",
           "correct": false,
-          "explain": "正確，Café-au-lait spots 為 ≥ 1 cm、平坦之褐色色素斑，屬 Patches。"
+          "explain": "敘述正確。皺摺處皮膚薄且易潮濕悶熱，應避免油膏類以免皮膚萎縮加重或浸潤。"
         },
         {
           "label": "(D)",
-          "text": "Nodule 和 plaque 最大的差異點在於 deep component 的有無",
+          "text": "亞洲型的異位性皮膚炎往往和乾癬較難鑑別診斷。主要是都有 TH17 的活化。",
           "correct": false,
-          "explain": "正確，Nodule 具真皮深層或皮下的 deep component，Plaque 沒有。"
+          "explain": "敘述正確。研究顯示亞洲 AD 患者除 Th2 外常合併顯著 Th17（IL-17）活化，使皮疹邊界較清晰、鱗屑較厚而類似乾癬。"
         },
         {
           "label": "(E)",
-          "text": "Pustule: may be sterile, fluid (pus)",
-          "correct": false,
-          "explain": "正確，膿疱可為無菌性（如 AGEP、GPP）。"
+          "text": "局部用藥 crisaborole，機轉是透過抑制 phosphodiesterase 4（PDE4），降低細胞內 cAMP 濃度。",
+          "correct": true,
+          "explain": "正確答案（此選項錯誤）！PDE4 酵素原本負責分解 cAMP，因此 PDE4 抑制劑（Crisaborole）會「增加（升高）」細胞內 cAMP 濃度，進而抑制促發炎細胞激素轉錄。"
         }
       ],
-      "takeaway": "臨床常見舉例背起來：HSV＝**vesicles**（< 1 cm）；VZV 帶狀皰疹＝**bullae**（≥ 1 cm）或 blisters；咖啡牛奶斑＝**patches**。"
+      "takeaway": "PDE4 分解 cAMP → PDE4 抑制劑（Crisaborole）使細胞內 cAMP「上升」來抗發炎！"
     },
     {
-      "year": "113-46（舊老師供參）",
-      "stem": "關於病灶或疾病與適合的檢查配對，何者較不適當？",
+      "year": "114-14（舊老師供參）",
+      "stem": "以下配對何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "Herpes simplex infection - Tzanck smear",
+          "text": "Piper betle L.（Piperaceae）檳榔荖葉可能引發 confetti-like depigmentation",
           "correct": false,
-          "explain": "適當，HSV 感染可刮水疱底部做 Tzanck smear 找多核巨細胞。"
+          "explain": "敘述正確（舊老師範圍）。荖葉（含酚類化合物）可能誘發化學性白斑（如紙屑狀色素脫失）。"
         },
         {
           "label": "(B)",
-          "text": "Demodicosis - deep skin scraping",
+          "text": "Allergic contact dermatitis: type IV hypersensitivity, 需要抗原呈現過程。",
           "correct": false,
-          "explain": "適當，蠕形蟎寄生於毛囊，需深層刮取或擠壓採樣。"
+          "explain": "敘述正確。ACD 為細胞媒介第 IV 型延遲性過敏，需 Langerhans cells 等抗原呈現細胞參與致敏。"
         },
         {
           "label": "(C)",
-          "text": "Epidermal hypopigmentation - wood's light",
-          "correct": false,
-          "explain": "適當，表皮色素減退（如白斑）在伍氏燈下會呈現清晰亮白對比。"
+          "text": "紅色的暫時性刺青（henna）比起黑色有更多的 p-phenylenediamine（PPD），共容易造成 allergic contact dermatitis",
+          "correct": true,
+          "explain": "正確答案（此選項錯誤）！應該是「黑色（Black henna）」才摻有高濃度的 PPD（常造成強烈 ACD），天然紅棕色指甲花極少引起過敏。"
         },
         {
           "label": "(D)",
-          "text": "Melanoma – dermoscopy : parallel furrow pattern",
-          "correct": true,
-          "explain": "不適當（113 級申覆後為正解）！肢端黑色素瘤（Acral melanoma）在皮膚鏡下的經典惡性特徵為 ==Parallel RIDGE pattern（平行脊狀）==；而 Parallel furrow pattern（平行溝狀）是良性肢端痣的表現。"
+          "text": "隱翅蟲皮膚炎，其致病機轉與 sensitization 較無關聯",
+          "correct": false,
+          "explain": "敘述正確。隱翅蟲體液含強刺激性的隱翅蟲素（pederin），直接引起刺激性接觸性皮膚炎（ICD），不須免疫致敏。"
         },
         {
           "label": "(E)",
-          "text": "Patch test - allergic contact dermatitis",
+          "text": "most common cause of contact dermatitis in the industrial world: Nickel",
           "correct": false,
-          "explain": "適當，貼布試驗用於診斷過敏性接觸性皮膚炎。"
+          "explain": "敘述正確。鎳（Nickel）是工業國家中最常見的過敏性接觸性皮膚炎致敏原。"
         }
       ],
-      "takeaway": "Dermoscopy 肢端色素病灶黃金口訣：惡性黑色素瘤走高處（**Ridge**＝脊）、良性痣走低谷（**Furrow**＝溝）。"
+      "takeaway": "黑色暫時性刺青（Black henna）與深色染髮劑含高量 PPD → 典型 ACD 過敏原。"
     },
     {
-      "year": "113-47（舊老師供參）",
-      "stem": "關於下圖的最主要的皮膚病灶描述，以下何者為是？",
-      "images": [
-        {
-          "image": "lec_04_q_7.jpg",
-          "caption": "113-47 附圖：以透明玻璃片按壓肢體表面多發紅色點狀病灶（壓視法 Diascopy），可見紅點完全未褪色。"
-        }
-      ],
+      "year": "114-15（舊老師供參）",
+      "stem": "下面敘述，何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "Macules",
-          "correct": false,
-          "explain": "雖然未凸起，但此圖重點在操作 Diascopy 並顯示壓後不褪色，專指紅血球外滲的出血性病灶，應精準描述為 Petechia / Purpura。"
+          "text": "自體敏感性皮膚炎，臨床上容易不對稱發生。主要是 primary 發炎病灶，釋放出的 cytokines 導致遠端產生一個急性的 secondary acute dermatitis.",
+          "correct": true,
+          "explain": "正確答案（此選項錯誤，屬舊老師範圍）！自體敏感性皮膚炎（Autosensitization dermatitis / Id reaction）的經典特徵是遠端出現「對稱性（symmetric）」急性次發性皮膚炎，而非不對稱。"
         },
         {
           "label": "(B)",
-          "text": "Petechia / Purpura",
-          "correct": true,
-          "explain": "正確！圖中正使用玻片執行 ==Diascopy（壓視法）==，玻片下的出血點並未褪色（non-blanchable），證實為紅血球滲出血管外之 ==Petechiae / Purpura==。"
+          "text": "反覆且嚴重的脂漏性皮膚炎必須考慮 HIV 感染",
+          "correct": false,
+          "explain": "敘述正確（2026 PPT 亦為重要考點）。"
         },
         {
           "label": "(C)",
-          "text": "Plaques",
+          "text": "慢性苔癬化濕疹與結節性癢疹都是一種 neurodermatitis，與反覆搔抓有關，針對頑強病灶可以給予冷凍治療或局部類固醇注射。",
           "correct": false,
-          "explain": "圖中無 > 1 cm 的隆起實質斑塊。"
+          "explain": "敘述正確。LSC 與 PN 皆屬神經性皮膚炎，二線治療包括冷凍治療（cryotherapy）與病灶內類固醇注射（intralesional steroid）。"
         },
         {
           "label": "(D)",
-          "text": "Vesicles",
+          "text": "檸檬為常見 phytophotodermatitis 的成因之一，容易導致皮膚色素沈澱",
           "correct": false,
-          "explain": "圖中無含澄清液體的小水疱。"
+          "explain": "敘述正確（舊老師範圍）。檸檬皮含 furocoumarins，日曬後引起光毒性發炎與色素沉澱。"
         },
         {
           "label": "(E)",
-          "text": "Wheals",
+          "text": "紅皮症可能會導致 high-output heart failure 與 tachycardia.",
           "correct": false,
-          "explain": "膨疹為水腫性浮腫斑塊，壓迫通常會褪色，與此圖不符。"
+          "explain": "敘述正確（舊老師範圍）。全身皮膚廣泛血管擴張使皮膚血流量劇增，可能誘發高輸出性心衰竭與心搏過速。"
         }
       ],
-      "takeaway": "只要圖片出現「一隻手拿透明玻片壓在皮膚紅點上，底下的紅點還在」＝考 **Diascopy** 鑑別 **Petechia / Purpura**！"
+      "takeaway": "LSC 與 PN 同屬 Neurodermatitis，頑固病灶二線可用病灶內類固醇注射或冷凍治療。"
     },
     {
-      "year": "113-48（舊老師供參）",
-      "stem": "關於皮膚顏色以及可能代表的意義，何者較不適當？",
+      "year": "113-49（舊老師供參）",
+      "stem": "關於異位性皮膚炎的敘述，以下何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "Apple jelly - sarcoidosis",
+          "text": "雖然是濕疹的一種，但病灶未必糜爛或有許多滲出物",
           "correct": false,
-          "explain": "適當，Sarcoidosis 肉芽腫發炎呈蘋果醬色。"
+          "explain": "敘述正確。AD 在亞急性與慢性期常表現為乾燥、紅斑、脫屑與苔蘚化斑塊，未必呈急性滲液糜爛。"
         },
         {
           "label": "(B)",
-          "text": "Yellowish - sebaceous glands",
+          "text": "角質細胞會分泌 thymic stromal lymphopoietin（TSLP）活化 dendritic cells",
           "correct": false,
-          "explain": "適當，皮脂腺增生呈現淡黃色。"
+          "explain": "敘述正確。受損或受刺激的角質細胞分泌警報素 TSLP，可活化表皮樹突細胞進而驅動 Th2 免疫路徑。"
         },
         {
           "label": "(C)",
-          "text": "Violaceous / Lilac / Plum - Kaposi sarcoma",
+          "text": "主要好發在五歲以前，但各個年齡層都可以分佈，但也有 Senile onset atopic dermatitis",
           "correct": false,
-          "explain": "適當，Kaposi sarcoma 呈紫紅色／李子色。"
+          "explain": "敘述正確。約 80–85% 患者於 5 歲前發病，但成人甚至高齡（senile onset）亦可能發生。"
         },
         {
           "label": "(D)",
-          "text": "Blue / gray - junctional nevus",
-          "correct": true,
-          "explain": "不適當！Blue / gray 來自深層真皮黑色素（如 ==Blue nevus 藍痣==）或深層刺青／銀沉積；Junctional nevus（交界痣）位於表皮真皮交界、深度較淺，臨床呈現棕色或黑色（Brown/Black），而非藍灰色。"
+          "text": "有些患者合併 Filaggrin 基因異常，導致 trans-epidermal water loss 上升",
+          "correct": false,
+          "explain": "敘述正確。FLG 突變破壞屏障，使 TEWL 上升。"
         },
         {
           "label": "(E)",
-          "text": "White - pityriasis versicolor",
-          "correct": false,
-          "explain": "適當，Pityriasis versicolor（汗斑／變色糠疹）常因抑制黑色素合成而出現脫色白斑。"
+          "text": "Late onset of diseases 往往暗示病程較為持續頑強 persistent course",
+          "correct": true,
+          "explain": "舊老師範圍答案（依 113 舊題解）！李政源老師舊講義強調「Early-onset severe disease（早期嚴重發病）」預測持續病程。\n【注意 2026 新老師差異】何翊芯老師 2026 PPT p.41 列舉持續至成人的危險因子包含：Severe disease、Later onset、FLG/FLG-2 LoF mutations、Early allergic sensitization！作答時請留意當年出題架構。"
         }
       ],
-      "takeaway": "呈 Blue/gray 的是 **Blue nevus（真皮深層）**，而不是 Junctional nevus（交界處，偏棕黑）。"
+      "takeaway": "⚠️ 留意新舊老師差異：2026 何翊芯老師 PPT 將「Later onset」列為持續至成人的風險因子之一（連同 Severe disease、FLG 突變、Early sensitization）；113 舊老師則是考 Early-onset！"
     },
     {
-      "year": "112-70（舊老師供參）",
-      "stem": "關於皮膚構造的敘述，以下何者為非？",
-      "images": [
-        {
-          "image": "lec_04_q_8.jpg",
-          "caption": "112-70 附圖：表皮五層標示圖（A 角質層、B 透明層、C 顆粒層、D 棘狀層、E 基底層）。"
-        }
-      ],
+      "year": "113-50（舊老師供參）",
+      "stem": "以下關於異位性皮膚炎診斷的四大 major features（Hanifin and Rajka），何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "圖片中 E 層的角質細胞含有許多 K5/K14 的 keratin filament",
-          "correct": false,
-          "explain": "正確，E 層基底細胞表現 K5/K14 角蛋白絲。"
+          "text": "Xerosis / skin barrier dysfunction",
+          "correct": true,
+          "explain": "正確答案（非 Hanifin & Rajka 四大 Major features）！Xerosis 屬於 H&R 次要特徵（Minor feature），而 skin barrier dysfunction 則是致病機轉描述。"
         },
         {
           "label": "(B)",
-          "text": "D 層的角質細胞，主要是透過 desmosome 來構成細胞與細胞間的連結",
+          "text": "Chronic or relapsing dermatitis",
           "correct": false,
-          "explain": "正確，D 層棘狀層角質細胞以 Desmosome 彼此連結。"
+          "explain": "屬於 H&R 四大主要特徵之一。"
         },
         {
           "label": "(C)",
-          "text": "抗原呈現細胞主要分佈位於 D 層",
+          "text": "Facial & extensor involvement in infants and young children; Flexural lichenification in older children",
           "correct": false,
-          "explain": "正確，Langerhans cell 主要位於 D 層棘狀層。"
+          "explain": "屬於 H&R 四大主要特徵之一（此選項對嬰兒與大童的分布描述皆正確！）。"
         },
         {
           "label": "(D)",
-          "text": "黑色素細胞主要位於皮膚的 E 層",
+          "text": "Personal or family history of atopic disease: asthma, allergic rhinitis, atopic dermatitis",
           "correct": false,
-          "explain": "正確，Melanocyte 位於基底層（E 層）。"
+          "explain": "屬於 H&R 四大主要特徵之一。"
         },
         {
           "label": "(E)",
-          "text": "圖片中的 C 是 Stratum granulosum，內含有許多 keratohyalin granules，內含許多雙極性脂質",
-          "correct": true,
-          "explain": "錯誤！C 層確實是 Stratum granulosum，也含有 keratohyalin granules，但 keratohyalin granules 內含的是==絲聚蛋白（Filaggrin）等蛋白質==；含雙極性脂質的是「==Lamellar granules（板層小體）==」。"
+          "text": "Pruritus",
+          "correct": false,
+          "explain": "屬於 H&R 四大主要特徵之一。"
         }
       ],
-      "takeaway": "顆粒層兩個顆粒別搞混：Keratohyalin granules＝**蛋白質（Filaggrin）**；Lamellar bodies＝**雙極性脂質**。"
+      "takeaway": "對照 113-50（C 正確、A 錯）與 114-12（B 寫反錯），完全掌握 Hanifin & Rajka 四大核心！"
     },
     {
-      "year": "112-71（舊老師供參）",
-      "stem": "關於皮膚病灶的敘述，何者不正確？",
+      "year": "113-51（舊老師供參）",
+      "stem": "關於異位性皮膚炎的敘述，以下何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "Papule: < 1cm, raised / depressed",
-          "correct": false,
-          "explain": "正確，丘疹 < 1 cm，可凸或凹。"
+          "text": "急性發炎主要和 T helper 2 cells 相關，參與的 cytokines 有 IL-4, IL-12",
+          "correct": true,
+          "explain": "正確答案（此選項錯誤）！急性期 Th2 分泌的是「IL-4、IL-5、IL-13、IL-31」；而「IL-12」是驅動慢性期 Th1 反應（分泌 IFN-γ）的細胞激素。"
         },
         {
           "label": "(B)",
-          "text": "Macule: < 1cm, non-palpable",
+          "text": "慢性與乾燥的病灶適合用 ointment-based 藥膏",
           "correct": false,
-          "explain": "正確，小斑 < 1 cm，平坦不可觸及。"
+          "explain": "敘述正確。乾燥厚皮最適合高封閉、高穿透性的 Ointment。"
         },
         {
           "label": "(C)",
-          "text": "Vesicle: size < 1 cm, fluid (serum, blood, lymph)",
+          "text": "Interferon gamma（IFN-γ），主要是在慢性發炎階段。",
           "correct": false,
-          "explain": "正確，小水疱 < 1 cm，含澄清非膿液體。"
+          "explain": "敘述正確。IFN-γ 由 Th1 於慢性階段分泌。"
         },
         {
           "label": "(D)",
-          "text": "Pustule: may be sterile, fluid (pus)",
+          "text": "Prominent TH17 activation has been observed in Asian patients with AD",
           "correct": false,
-          "explain": "正確，膿疱含膿液，可為無菌性。"
+          "explain": "敘述正確。亞洲 AD 患者常表現顯著的 Th17 軸線活化。"
         },
         {
           "label": "(E)",
-          "text": "Tumor: ≥ 1cm, raised / depressed",
-          "correct": true,
-          "explain": "不正確！Tumor（腫瘤）在定義上是較大型的實質性腫塊（通常 > 3 cm，屬 ≥ 1 cm 範疇），而且 ==Tumor 一定是隆起（raised），不會有凹陷（depressed）的 Tumor==！"
+          "text": "局部用藥除了 topical steroid and calcineurin inhibitor 外，也包含 phosphodiesterase 4（PDE4）inhibitors",
+          "correct": false,
+          "explain": "敘述正確。如 Crisaborole 2% 藥膏即為外用 PDE4 抑制劑（2026 PPT 另新增外用 JAK1/2 抑制劑 Ruxolitinib 1.5% 乳膏）。"
         }
       ],
-      "takeaway": "只有表淺無深層成分的 **Papule** 與 **Plaque** 可以是 raised/depressed；**Nodule** 與 **Tumor** 則皆為 raised（或觸診可及腫塊），不會是 depressed。"
+      "takeaway": "IL-4 / IL-13 / IL-31＝急性 Th2；IL-12 → Th1（IFN-γ）＝慢性期！"
     },
     {
-      "year": "112-72（舊老師供參）",
-      "stem": "關於右圖的最主要的 Primary 皮膚病灶描述，以下何者為是？",
-      "images": [
-        {
-          "image": "lec_04_q_9.jpg",
-          "caption": "112-72 附圖：肘部或膝部伸側可見境界明顯之大片紅斑塊，上方覆蓋銀白色厚皮屑（乾癬）。"
-        }
-      ],
+      "year": "113-52（舊老師供參）",
+      "stem": "以下配對何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "macules",
-          "correct": false,
-          "explain": "Macules 為 < 1 cm 且平坦的斑點，與圖中大片隆起厚斑塊不符。"
+          "text": "隱翅蟲皮膚炎是一種 allergic contact dermatitis",
+          "correct": true,
+          "explain": "正確答案（此選項錯誤）！隱翅蟲皮膚炎（Paederus dermatitis）是因為蟲體被拍打破裂後釋出的隱翅蟲素直接腐蝕皮膚，屬於「刺激性接觸性皮膚炎（ICD）」，不需免疫致敏。"
         },
         {
           "label": "(B)",
-          "text": "patches",
+          "text": "Piper betle L.（Piperaceae）檳榔荖葉可能引發 confetti-like depigmentation",
           "correct": false,
-          "explain": "Patches 為平坦、無隆起浸潤的色斑；圖中乾癬明顯隆起增厚。"
+          "explain": "敘述正確（舊老師範圍）。"
         },
         {
           "label": "(C)",
-          "text": "lichenifications",
+          "text": "暫時性刺青 p-phenylenediamine（PPD）- allergic contact dermatitis",
           "correct": false,
-          "explain": "Lichenification 屬於 Secondary lesion，且圖中主要是境界明顯的紅斑與銀白厚屑，非網格狀皮紋增生。"
+          "explain": "敘述正確。PPD 為典型第 IV 型過敏原。"
         },
         {
           "label": "(D)",
-          "text": "scales",
+          "text": "Atopic dermatitis 的病人，有較高比率的 irritant contact dermatitis",
           "correct": false,
-          "explain": "!!重大陷阱!!：圖中確實有明顯的銀白色皮屑（scales），但題幹問的是「==Primary 皮膚病灶==」；Scales 屬於 Secondary lesion，不能選！"
+          "explain": "敘述正確（2026 PPT p.14 亦標註：Atopic patients ↑ susceptibility to ICD）。"
         },
         {
           "label": "(E)",
-          "text": "plaques",
-          "correct": true,
-          "explain": "正確！此圖為典型乾癬（Psoriasis），其 Primary lesion 為 ≥ 1 cm、境界明顯、隆起的紅斑塊（==Plaques==），上方的銀白色皮屑（Scales）則屬 Secondary lesion。"
+          "text": "常常做家事洗手（water）- 致病機轉與 sensitization 較無關聯",
+          "correct": false,
+          "explain": "敘述正確。水與清潔劑引起的富貴手屬於非免疫性 ICD。"
         }
       ],
-      "takeaway": "看到乾癬考題圖片，先看題目問「Primary」還是「Secondary」：Primary 選 **Plaques**，Secondary 才選 **Scales**！"
+      "takeaway": "異位性皮膚炎患者因屏障缺損，極易合併刺激性接觸性皮膚炎（ICD）！"
     },
     {
-      "year": "112-73（舊老師供參）",
-      "stem": "關於病灶或疾病與適合的檢查配對，何者較不適當？",
+      "year": "113-53（舊老師供參）",
+      "stem": "下面敘述，何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "Bullous lesions - Tzanck smear",
+          "text": "反覆且嚴重的脂漏性皮膚炎必須考慮 HIV 感染",
           "correct": false,
-          "explain": "可用於水疱病灶（特別是懷疑 HSV/VZV 感染時）。"
+          "explain": "敘述正確。HIV 免疫低下患者常出現極為廣泛、頑固且難以控制的脂漏性皮膚炎。"
         },
         {
           "label": "(B)",
-          "text": "汗斑 - skin scraping",
+          "text": "慢性苔癬化濕疹與結節性癢疹都是一種 neurodermatitis，與反覆搔抓有關，針對頑強病灶可以給予冷凍治療",
           "correct": false,
-          "explain": "汗斑（Tinea versicolor）由表淺真菌 Malassezia 引起，刮取皮屑加 KOH 可見短菌絲與成群孢子（spaghetti and meatballs），是可行的檢測方式。"
+          "explain": "敘述正確。LSC 與 PN 均屬反覆搔抓循環所致之神經性皮膚炎，頑固結節可用冷凍治療或病灶內類固醇注射。"
         },
         {
           "label": "(C)",
-          "text": "Epidermal hypopigmentation – wood's light",
+          "text": "自體敏感性皮膚炎的成因，主要是 primary 發炎病灶，釋放出的 cytokines 導致遠端產生一個急性的 secondary acute dermatitis",
           "correct": false,
-          "explain": "適當，白斑等表皮色素減退在伍氏燈下對比清楚。"
+          "explain": "敘述正確。原發濕疹或感染病灶釋放發炎細胞激素進入循環，於遠端誘發對稱性急性次發性皮膚炎（Id reaction）。"
         },
         {
           "label": "(D)",
-          "text": "Skin cancer - dermoscopy",
+          "text": "紅皮症可能會導致 high-output failure",
           "correct": false,
-          "explain": "適當，皮膚鏡廣泛用於評估各種良惡性皮膚腫瘤。"
+          "explain": "敘述正確。紅皮症因全身皮膚血管擴張與血流量大增，心臟負荷劇增而可能誘發高輸出性心衰竭。"
         },
         {
           "label": "(E)",
-          "text": "Irritant contact dermatitis – Patch test",
+          "text": "紅皮症的成因，以皮膚淋巴癌 mycosis fungoides 佔最大多數，因此會建議皮膚切片排除淋巴癌可能",
           "correct": true,
-          "explain": "最不適當！Patch test（貼布試驗）測的是過敏性接觸性皮膚炎（Allergic contact dermatitis），而非刺激性接觸性皮膚炎（Irritant contact dermatitis）。"
+          "explain": "正確答案（此選項錯誤，113 釋疑）！紅皮症（Erythroderma）最常見的原因是「既有發炎性皮膚病惡化」（如乾癬 Psoriasis、異位性皮膚炎 AD 等，其中尤以乾癬最多），而非淋巴癌佔最大多數；但仍建議切片以排除 Mycosis fungoides。"
         }
       ],
-      "takeaway": "重複出現的經典錯配：Irritant contact dermatitis 不能用 Patch test 診斷！"
+      "takeaway": "紅皮症（Erythroderma）最常見成因是原有發炎性皮膚病（乾癬／AD）與藥物過敏，切片目的為「排除」淋巴癌而非它佔最大宗。"
     },
     {
-      "year": "112-74（舊老師供參）",
-      "stem": "關於皮膚顏色以及可能代表的意義，何者較不適當？",
+      "year": "112-76（舊老師供參）",
+      "stem": "關於異位性皮膚炎的描述，以下何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "Violaceous / Lilac / Plum – hemorrhage or RBC extravasation",
+          "text": "雖然是濕疹的一種，但病灶未必糜爛或有許多滲出物",
           "correct": false,
-          "explain": "適當，出血或 RBC 外滲（如瘀血 ecchymosis）可呈紫紅／李子色。"
+          "explain": "敘述正確。亞急性或慢性 AD 多以乾燥、脫屑與苔蘚化表現為主，未必見大量滲液。"
         },
         {
           "label": "(B)",
-          "text": "Blue – dermal hemosiderin",
-          "correct": true,
-          "explain": "不適當！深層真皮血鐵素（==Dermal hemosiderin==）在皮膚呈現的顏色是「==綠色（Green）==」；呈 Blue（藍灰色）的是「==深層真皮黑色素（Deep dermal melanin）==」。"
+          "text": "角質細胞會分泌 thymic stromal lymphopoietin（TSLP）活化 dendritic cells",
+          "correct": false,
+          "explain": "敘述正確。TSLP 是角質細胞受刺激後釋放的關鍵警報素，能活化樹突細胞並啟動 Th2 反應。"
         },
         {
           "label": "(C)",
-          "text": "Yellowish – sebaceous glands",
+          "text": "Family history of atopic dermatitis, allergic rhinitis, asthma.",
           "correct": false,
-          "explain": "適當，皮脂腺增生呈現淡黃色。"
+          "explain": "敘述正確，此為標準異位性體質三大疾病史。"
         },
         {
           "label": "(D)",
-          "text": "Black – oxidized keratin",
-          "correct": false,
-          "explain": "適當，開放性黑頭粉刺的黑色即來自氧化角質（oxidized keratin）。"
+          "text": "Flexural involvement in infancy",
+          "correct": true,
+          "explain": "正確答案（此選項錯誤）！嬰兒期（Infancy）好發「臉部與四肢伸側（facial & extensor）」，且尿布區不受侵犯；較大兒童與成人才轉為「屈側（flexural）」分布。"
         },
         {
           "label": "(E)",
-          "text": "Green – pyocyanin pigment",
+          "text": "絲聚合蛋白 Filaggrin 下降，導致分解成的天然保濕因子下降",
           "correct": false,
-          "explain": "適當，綠膿桿菌（Pseudomonas）產生的綠膿桿菌素（pyocyanin）使病灶（如綠甲）呈綠色。"
+          "explain": "敘述正確。Filaggrin 在角質層會分解為尿刊酸、吡咯烷酮羧酸等天然保濕因子（NMF）。"
         }
       ],
-      "takeaway": "Green ＝ Deep hemosiderin 或 Pyocyanin；Blue ＝ Deep dermal melanin（Tyndall 效應）。"
+      "takeaway": "看到「Flexural involvement in infancy」立刻警覺寫反——嬰兒是 Face + Extensors！"
     },
     {
-      "year": "112-75（舊老師供參）",
-      "stem": "關於右圖的最主要的皮膚病灶描述，以下何者為是？",
-      "images": [
-        {
-          "image": "lec_04_q_10.jpg",
-          "caption": "112-75 附圖：可見境界清晰且破損深度甚深、已達真皮或皮下組織之組織缺損。"
-        }
-      ],
+      "year": "112-77（舊老師供參）",
+      "stem": "關於異位性皮膚炎的敘述，以下何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "vesicles",
+          "text": "急性發炎主要和 T helper 2 cells 有關，參與的 cytokines 有 IL-4, IL-13",
           "correct": false,
-          "explain": "圖中無 < 1 cm 完整小水疱。"
+          "explain": "敘述正確。急性期病灶主要由 Th2 細胞分泌 IL-4、IL-5、IL-13 與 IL-31 主導發炎與搔癢。"
         },
         {
           "label": "(B)",
-          "text": "ulcerations",
-          "correct": true,
-          "explain": "正確！圖中病灶組織缺損深度明顯已吃穿基底膜、深達真皮或皮下組織，屬於 ==Ulceration（潰瘍）==。"
+          "text": "Interferon gamma（IFN-γ）和 T helper 1 cell 相關，主要是在慢性發炎階段",
+          "correct": false,
+          "explain": "敘述正確。進入慢性期後，IL-12 驅動 Th1 細胞分泌 IFN-γ（同時合併 Th22 與 Th17 活化）。"
         },
         {
           "label": "(C)",
-          "text": "bullae",
+          "text": "慢性與乾燥的病灶適合用 ointment-based 藥膏",
           "correct": false,
-          "explain": "圖中無 ≥ 1 cm 完整大水疱。"
+          "explain": "敘述正確。油膏（Ointment）封閉性最強、保濕與滲透度最佳，最適合乾燥苔蘚化的慢性濕疹。"
         },
         {
           "label": "(D)",
-          "text": "erosions",
-          "correct": false,
-          "explain": "Erosion 僅表皮淺層破損（深度限於基底層以上），外觀較淺紅濕潤；本圖破損極深、有明顯垂直邊緣與深部組織暴露，應選 Ulceration。"
+          "text": "Chronic and relapsing dermatitis. Severe late disease may predict a more persistent course",
+          "correct": true,
+          "explain": "舊老師題庫解答（此選項錯誤）！112 級舊老師授課強調「Severe early disease（早期嚴重疾病）」與早期發病預測持續至成人的病程（而非 severe late disease）。（註：2026 何老師 PPT p.41 則列 Severe disease 與 Later onset 為風險因子）。"
         },
         {
           "label": "(E)",
-          "text": "plaques",
+          "text": "容易有嚴重的單純皰疹感染，如 eczema herpeticum",
           "correct": false,
-          "explain": "圖中主要是深層組織缺損，非完整表皮的實質斑塊。"
+          "explain": "敘述正確。AD 因屏障與先天免疫缺陷易合併 HSV 感染引發 Eczema herpeticum 急症。"
         }
       ],
-      "takeaway": "深可見底（穿過基底膜達真皮／皮下）＝ **Ulceration**；淺層濕潤破皮（限表皮）＝ **Erosion**。"
+      "takeaway": "嚴重程度高＋FLG 突變＝最明確的 AD 持續至成人預測因子。"
     },
     {
-      "year": "111-66（舊老師供參）",
-      "stem": "關於皮膚構造的敘述，以下何者為非？",
-      "images": [
-        {
-          "image": "lec_04_q_11.jpg",
-          "caption": "111-66 附圖：彩色表皮分層解剖圖（A 角質層、B 透明層、C 顆粒層、D 棘狀層、E 基底層）。"
-        }
-      ],
+      "year": "112-78（舊老師供參）",
+      "stem": "以下配對何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "圖片中 E 層的角質細胞以 hemidesmosome 與 basement membrane 相連",
+          "text": "柑橘氣味的香水 - phytophotodermatitis",
           "correct": false,
-          "explain": "正確，E 層基底角質細胞透過半胞橋小體連接基底膜。"
+          "explain": "敘述正確（舊老師範圍）。柑橘類精油含呋喃香豆素（如 Bergapten），塗抹後曝曬紫外線可誘發植物光敏性皮膚炎（Berloque dermatitis）。"
         },
         {
           "label": "(B)",
-          "text": "皮膚最主要的抗原呈現細胞位於 D 層",
-          "correct": false,
-          "explain": "正確，Langerhans cell 主要位於 D 層棘狀層。"
+          "text": "暫時性刺青 p-phenylenediamine（PPD）- irritant contact dermatitis",
+          "correct": true,
+          "explain": "正確答案（此選項錯誤）！PPD（對苯二胺）引起的接觸性皮膚炎屬於「過敏性接觸性皮膚炎（Allergic contact dermatitis, Type IV）」，而非刺激性（ICD）。"
         },
         {
           "label": "(C)",
-          "text": "圖片中的 C 是 Stratum granulosum 內含有許多 keratohyalin granules，是膚色差異主因 [原題筆誤：Striatum]",
-          "correct": true,
-          "explain": "錯誤！C 層確實是含有 keratohyalin granules 的顆粒層，但==膚色差異的主因是 E 層（基底層 Stratum basale）中 Melanocyte 所分泌的 Melanin==，並非 C 層顆粒層。"
+          "text": "夜市買的 nickel 耳環過敏 - type IV hypersensitivity",
+          "correct": false,
+          "explain": "敘述正確。鎳過敏是經典 Type IV 延遲性過敏反應。"
         },
         {
           "label": "(D)",
-          "text": "圖片中的 D 內的角質細胞含有許多 K1/K10 的 keratin filament",
+          "text": "常常做家事洗手（water）- 致病機轉與 sensitization 較無關聯",
           "correct": false,
-          "explain": "正確，D 層棘狀層角質細胞主要表現 K1/K10（E 層基底層表現 K5/K14）。"
+          "explain": "敘述正確。屬非免疫性刺激性接觸性皮膚炎（ICD）。"
         },
         {
           "label": "(E)",
-          "text": "圖片中 A 是皮膚最靠外的一層，大多是 anuclear keratinocytes 構成",
+          "text": "Nickel is the most common cause of contact dermatitis in the industrial world",
           "correct": false,
-          "explain": "正確，A 層為角質層，由無細胞核的角化細胞組成。"
+          "explain": "敘述正確。金屬鎳（Nickel）常見於耳環、項鍊與皮帶釦，是工業化國家最常見的 ACD 過敏原。"
         }
       ],
-      "takeaway": "膚色差異由 E 層（基底層）黑色素細胞產生的 Melanin 決定，與 C 層顆粒層無關。"
+      "takeaway": "PPD（染髮劑／黑刺青）與 Nickel（飾品）都是經典的「Allergic contact dermatitis（Type IV）」！"
     },
     {
-      "year": "111-67（舊老師供參）",
-      "stem": "利用上課所提的描述皮膚病灶原則，您覺得下列的描述，缺少了幾個關鍵描述項目？\n[ Multiple, pruritic, oval, 1-10 cm in diameter, plaques with scales over trunk and 4 limbs ]",
+      "year": "112-79（舊老師供參）",
+      "stem": "下面敘述何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "0",
+          "text": "反覆且嚴重的脂漏性皮膚炎與 HIV 感染有關",
           "correct": false,
-          "explain": "尚有項目缺漏。"
+          "explain": "敘述正確。若成人突然出現頑固廣泛的脂漏性皮膚炎，臨床須將 HIV 感染列入評估。"
         },
         {
           "label": "(B)",
-          "text": "1",
-          "correct": false,
-          "explain": "缺少超過 1 項。"
+          "text": "鬱血性皮膚炎所導致的皮膚潰瘍，常發生在外側腳踝",
+          "correct": true,
+          "explain": "正確答案（此選項錯誤）！鬱滯性／鬱血性皮膚炎（Stasis dermatitis）最常見、最嚴重以及最易產生潰瘍的位置是「內側腳踝（medial ankle / medial malleolus）」，而非外側腳踝（2026 PPT 亦標橘字）。"
         },
         {
           "label": "(C)",
-          "text": "2",
+          "text": "汗皰疹 pompholyx 的發作與香港腳有關",
           "correct": false,
-          "explain": "缺少超過 2 項。"
+          "explain": "敘述正確。活動性足癬（tinea pedis）可經由 Id reaction 誘發或加重手足汗皰疹。"
         },
         {
           "label": "(D)",
-          "text": "3",
-          "correct": true,
-          "explain": "對照 10 項標準描述公式「Number → Symptom → Shape → Size → ==Color== → ==Consistency== → Primary lesion → Secondary lesion → Lesion site → ==Duration==」：\n題目已給：Multiple (Number)、pruritic (Symptom)、oval (Shape)、1-10 cm (Size)、plaques (Primary)、with scales (Secondary)、over trunk and 4 limbs (Site)。\n總共缺少 ==Color（顏色）、Consistency（軟硬度）、Duration（持續時間）==，共 **3 項**！"
+          "text": "慢性苔癬化濕疹與結節性癢疹（原文誤植為結節性潰瘍）都是一種 neurodermatitis，與反覆搔抓有關，針對頑強病灶可給予冷凍治療",
+          "correct": false,
+          "explain": "敘述正確。LSC 與 Prurigo nodularis（結節性癢疹）均屬神經性皮膚炎，可用冷凍治療。"
         },
         {
           "label": "(E)",
-          "text": "4",
+          "text": "自體敏感性皮膚炎的成因，主要是 primary 的發炎病灶，釋放出的 cytokines 導致遠端產生一個急性 secondary acute dermatitis",
           "correct": false,
-          "explain": "僅缺 3 項，非 4 項。"
+          "explain": "敘述正確。原發局部發炎病灶釋放的細胞激素進入血循，可在遠端皮膚誘發對稱性急性次發性皮膚炎。"
         }
       ],
-      "takeaway": "這題是 10 項描述口訣的標準考法：**Number - 3S（Symptom, Shape, Size）- 2C（Color, Consistency）- Primary - Secondary - Site - Duration**，一個一個打勾就不會數錯！"
+      "takeaway": "Stasis dermatitis 必考解剖點：內側腳踝（medial ankle / medial malleolus）！"
     },
     {
-      "year": "111-68（舊老師供參）",
-      "stem": "關於右圖的最主要的 Primary 皮膚病灶描述，以下何者為是？",
-      "images": [
-        {
-          "image": "lec_04_q_12.jpg",
-          "caption": "111-68 附圖：大片超過 1 cm、明顯向下凹陷但表面表皮完全完整的皮膚病灶。"
-        }
-      ],
+      "year": "112-80（舊老師供參）",
+      "stem": "下面何者不是可能的異位性皮膚炎治療方式？",
       "options": [
         {
           "label": "(A)",
-          "text": "macules",
+          "text": "Nemolizumab（anti-IL-31RA）",
           "correct": false,
-          "explain": "Macules 為 < 1 cm 且完全平坦的色斑，此圖大於 1 cm 且有明顯立體凹陷。"
+          "explain": "是 AD（及 PN）治療選項！透過拮抗 IL-31Rα 精準阻斷致癢訊號。"
         },
         {
           "label": "(B)",
-          "text": "patches",
-          "correct": false,
-          "explain": "Patches 雖 ≥ 1 cm，但必須是完全平坦（flat, non-palpable）；本圖明顯觸摸得到邊緣與凹陷輪廓。"
+          "text": "Nivolumab（anti-PD-1）",
+          "correct": true,
+          "explain": "正確答案（不是 AD 治療）！Nivolumab 是用於治療黑色素瘤、肺癌等惡性腫瘤的免疫檢查點抑制劑（anti-PD-1），反而可能誘發免疫相關皮膚不良反應，不可用於治療 AD。"
         },
         {
           "label": "(C)",
-          "text": "erosions",
+          "text": "Dupilumab（anti-IL-4, IL-13）",
           "correct": false,
-          "explain": "Erosion 是表皮破損缺損（且多歸類於破皮／次發性）；本圖表皮完整沒有破皮。"
+          "explain": "是 AD 一線生物製劑！藉由結合 IL-4Rα 同時阻斷 IL-4 與 IL-13。"
         },
         {
           "label": "(D)",
-          "text": "papules",
+          "text": "JAK（Janus kinase）inhibitors",
           "correct": false,
-          "explain": "Papules 雖可凹陷，但直徑 < 1 cm；本圖病灶明顯大於 1 cm。"
+          "explain": "是 AD 治療選項！包含口服 JAK1（Abrocitinib, Upadacitinib）、JAK1/2（Baricitinib）及外用 Ruxolitinib。"
         },
         {
           "label": "(E)",
-          "text": "plaques",
-          "correct": true,
-          "explain": "正確！Plaque 的定義為 ≥ 1 cm、palpable 且可以是「==凸起或凹陷（raised/depressed）==」的實質病灶；本圖為表皮完整的大片凹陷病灶（如 Atrophoderma），Primary lesion 即為 ==plaques==。"
+          "text": "Calcineurin inhibitors",
+          "correct": false,
+          "explain": "是 AD 治療選項！如外用 Tacrolimus、Pimecrolimus（不致皮膚萎縮）或全身性 Cyclosporine。"
         }
       ],
-      "takeaway": "「凹下去、表皮沒破、大於 1 cm」＝ **Depressed Plaque**，絕不是 Erosion 或 Patch！"
+      "takeaway": "N 字頭抗體別看花：Nemolizumab（抗 IL-31Rα，治 AD/PN）vs Nivolumab（抗 PD-1，抗癌免疫療法）！"
     },
     {
-      "year": "111-69（舊老師供參）",
-      "stem": "關於右圖的最主要的 Secondary 皮膚病灶描述，以下何者為是？",
-      "images": [
-        {
-          "image": "lec_04_q_13.jpg",
-          "caption": "111-69 附圖：臉部單側大片乾燥結痂覆蓋之皮膚病灶。"
-        }
-      ],
+      "year": "111-74（舊老師供參）",
+      "stem": "關於異位性皮膚炎的敘述，以下何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "vesicles",
+          "text": "Chronic relapsing dermatitis",
           "correct": false,
-          "explain": "Vesicles 是 < 1 cm 的 Primary lesion（非題幹所問之 Secondary lesion）。"
+          "explain": "敘述正確，為 AD 核心病程特徵。"
         },
         {
           "label": "(B)",
-          "text": "bullae",
+          "text": "Frequently associated with elevated serum IgE levels",
           "correct": false,
-          "explain": "Bullae 是 ≥ 1 cm 的 Primary lesion（非 Secondary lesion）。"
+          "explain": "敘述正確，約八成患者血中 IgE 升高。"
         },
         {
           "label": "(C)",
-          "text": "erosions",
-          "correct": false,
-          "explain": "圖中表面已形成乾燥固體覆蓋層，而非單純濕潤表皮缺損的糜爛面。"
+          "text": "Family history of atopic dermatitis, allergic conjunctivitis, asthma.",
+          "correct": true,
+          "explain": "正確答案（依 111 級官方答案）！在經典異位性三聯病史（Atopic triad / Hanifin & Rajka）中，標準組合為「異位性皮膚炎、過敏性鼻炎（allergic rhinitis）與氣喘（asthma）」，選項把過敏性鼻炎替換成「過敏性結膜炎（allergic conjunctivitis）」。"
         },
         {
           "label": "(D)",
-          "text": "crusts",
-          "correct": true,
-          "explain": "正確！先以定義排除屬於 Primary lesion 的 (A)(B)(E)，且圖中臉頰病灶表面覆滿乾掉的組織液／血液／膿液結塊，正是典型的 Secondary lesion —— ==Crusts（結痂）==。"
+          "text": "Facial & extensor involvement in infants",
+          "correct": false,
+          "explain": "敘述正確，嬰兒期典型分布。"
         },
         {
           "label": "(E)",
-          "text": "pustules",
+          "text": "Multiple trigger factors, including skin infection and habitual scratching",
           "correct": false,
-          "explain": "Pustules 屬於含膿液的 Primary lesion，非 Secondary lesion。"
+          "explain": "敘述正確，細菌感染與習慣性搔抓皆會惡化 AD。"
         }
       ],
-      "takeaway": "解題技巧：題目一問「**Secondary** 病灶」，先秒刪 Primary 選項（vesicles、bullae、pustules），再從圖中判斷乾燥結塊＝**Crusts**！"
+      "takeaway": "異位性家族病史經典三聯：Atopic dermatitis + Allergic rhinitis（鼻炎）+ Asthma（氣喘）。"
     },
     {
-      "year": "111-70（舊老師供參）",
-      "stem": "關於伍氏燈 wood's lamp 適合拿來診斷的皮膚疾病，何者較不適當？",
+      "year": "111-75（舊老師供參）",
+      "stem": "關於異位性皮膚炎病人的皮膚屏障（skin barrier）改變的敘述，以下何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "Erythrasma",
+          "text": "絲聚合蛋白 Filaggrin 下降",
           "correct": false,
-          "explain": "適合，紅癬在伍氏燈下會發出珊瑚紅（coral-red）螢光。"
+          "explain": "敘述正確，FLG 減少使角質屏障受損。"
         },
         {
           "label": "(B)",
-          "text": "Dermal melanosis",
-          "correct": true,
-          "explain": "較不適當！Wood's light 紫外光波長（365 nm）穿透力淺，僅能放大「==表皮層（epidermal）==」黑色素的對比度，無法有效穿透並判讀真皮層黑色素沉積（Dermal melanosis）。"
+          "text": "Increased transepidermal water loss",
+          "correct": false,
+          "explain": "敘述正確，經皮水分散失（TEWL）顯著上升。"
         },
         {
           "label": "(C)",
-          "text": "Porphyria cutanea tarda [原題筆誤：cutaneous]",
-          "correct": false,
-          "explain": "適合，遲發性皮膚紫質症（PCT）患者的尿液在伍氏燈下呈現粉紅色螢光。"
+          "text": "神經醯胺 ceramide 下降，導致 ceramide 分解成的天然保濕因子下降",
+          "correct": true,
+          "explain": "正確答案（此選項錯誤）！AD 患者角質細胞間脂質「神經醯胺（Ceramides）」確實下降，但 Ceramide 本身是脂質障壁，並不會分解成天然保濕因子（NMF）；「天然保濕因子（NMF）」是由聚絲蛋白（Filaggrin）分解產生的！"
         },
         {
           "label": "(D)",
-          "text": "Tinea capitis [原題筆誤：captis]",
+          "text": "Increased allergen absorption into the skin & microbial colonization",
           "correct": false,
-          "explain": "適合，部分引起頭癬的皮癬菌（如 Microsporum）在伍氏燈下呈黃綠色螢光。"
+          "explain": "敘述正確，屏障破洞使過敏原經皮吸收與 S. aureus 定殖雙雙上升。"
         },
         {
           "label": "(E)",
-          "text": "Epidermal hypopigmentation",
+          "text": "Increased endogenous proteolytic enzymes",
           "correct": false,
-          "explain": "適合，表皮色素減退（如白斑）在伍氏燈下會更加明顯。"
+          "explain": "敘述正確，內源性蛋白酶上升會加速角質細胞間連結降解（2026 PPT p.34 亦列）。"
         }
       ],
-      "takeaway": "Wood's lamp 看表皮色素（Epidermal），不看真皮色素（Dermal）。"
+      "takeaway": "NMF（天然保濕因子）＝Filaggrin（蛋白質）的分解產物；Ceramides＝細胞間脂質（兩者皆減少，但來源不同）。"
     },
     {
-      "year": "111-71（舊老師供參）",
-      "stem": "關於右圖皮膚 secondary 病灶描述，以下何者描述不明顯？",
-      "images": [
-        {
-          "image": "lec_04_q_14.jpg",
-          "caption": "111-71 附圖：手腕屈側慢性濕疹搔抓病灶（與 114-9 同源圖）。"
-        }
-      ],
-      "explain_image": "lec_04_q_5.jpg",
-      "explain_caption": "共筆解析標註圖：可見線狀裂隙（Fissure）、脫屑或苔癬化（Scale / Lichenification），以及線狀與點狀抓痕（Excoriation）。",
+      "year": "111-76（舊老師供參）",
+      "stem": "關於異位性皮膚炎的敘述，以下何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "Atrophy",
-          "correct": true,
-          "explain": "圖中皮膚明顯呈現慢性搔抓後的增厚與粗糙紋理，並未看到表皮變薄透亮或易見靜脈的「萎縮（Atrophy）」，故最不明顯。"
+          "text": "角質細胞會分泌 thymic stromal lymphopoietin（TSLP）活化 dendritic cells",
+          "correct": false,
+          "explain": "敘述正確。角質細胞受刺激分泌的 TSLP 可活化表皮樹突細胞並啟動 Th2 發炎級聯反應。"
         },
         {
           "label": "(B)",
-          "text": "Lichenification [原題筆誤：Lichenication]",
+          "text": "急性發炎主要參與的 cytokines 有 IL-4, IL-13",
           "correct": false,
-          "explain": "圖中可見皮膚紋路增粗成網格狀的苔癬化。"
+          "explain": "敘述正確。IL-4 與 IL-13 為急性期 Th2 細胞激素核心，造成屏障蛋白減少與搔癢發炎。"
         },
         {
           "label": "(C)",
-          "text": "Scales",
+          "text": "慢性發炎主要參與的細胞是 T helper 1 cells",
           "correct": false,
-          "explain": "圖中表面可見乾燥皮屑（Scales）。"
+          "explain": "敘述正確（與 Th22、Th17 及強化 Th2 共同參與）。"
         },
         {
           "label": "(D)",
-          "text": "Excoriation",
-          "correct": false,
-          "explain": "圖中可見明顯線狀及點狀抓痕（Excoriation）。"
+          "text": "IgE 的生成主要是在慢性發炎階段",
+          "correct": true,
+          "explain": "正確答案（此選項錯誤）！刺激 B 細胞進行抗體轉換並大量製造 IgE 的是急性期 Th2 細胞分泌的「IL-4 與 IL-13」，因此 IgE 生成主要發生在急性發炎階段，而非慢性 Th1 主導階段。"
         },
         {
           "label": "(E)",
-          "text": "Fissure",
+          "text": "容易有嚴重的單純皰疹病毒感染，如 eczema herpeticum",
           "correct": false,
-          "explain": "圖中皺褶處可見線性乾裂裂隙（Fissure）。"
+          "explain": "敘述正確。AD 患者因皮膚屏障受損與 AMPs 下降，極易發生廣泛型單純皰疹感染（疱疹性濕疹）。"
         }
       ],
-      "takeaway": "同一張圖在 111 與 114 各考過一次：它展現的是慢性搔抓增厚（Lichenification、Scales、Excoriation、Fissure），與變薄的 Atrophy 剛好相反。"
+      "takeaway": "IgE 產生（B 細胞 class switching）由急性期 Th2 的 IL-4 與 IL-13 驅動！"
     },
     {
-      "year": "111-73（舊老師供參）",
-      "stem": "關於皮膚顏色以及可能代表的意義，何者不適當？",
+      "year": "111-77（舊老師供參）",
+      "stem": "關於局部製劑的使用，以下何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "Violaceous / Lilac / Plum - vascular neoplasms",
+          "text": "急性濕疹適合 cream based 的製劑",
           "correct": false,
-          "explain": "適當，血管性腫瘤（如 Kaposi sarcoma）常呈現紫丁香或李子色。"
+          "explain": "【舊題參考】急性濕疹若已有大量滲液（wet/oozing）時，2026 PPT 建議首選濕敷（Wet dressings）；若無過度流湯或進入亞急性則可用 cream（較油膏清爽），總之不宜用厚重油膏。本題 111 官方正解為 (D)。"
         },
         {
           "label": "(B)",
-          "text": "Green - deep hemosiderin",
+          "text": "Intertriginous area 適合 cream",
           "correct": false,
-          "explain": "適當，消退期瘀血的深層血鐵素呈綠色。"
+          "explain": "敘述正確。皮膚皺摺處（腋下、腹股溝）潮濕易摩擦，應選較清爽的 cream 或 lotion，避免厚重油膏悶住引起皮膚萎縮或毛囊炎。"
         },
         {
           "label": "(C)",
-          "text": "Yellowish - lipid",
+          "text": "慢性濕疹與乾燥的病灶適合 ointment",
           "correct": false,
-          "explain": "適當，脂質沉積（如 Xanthelasma）呈淡黃色。"
+          "explain": "敘述正確。乾燥與苔蘚化增厚的慢性濕疹最適合油膏（ointment）鎖水並增加穿透力。"
         },
         {
           "label": "(D)",
-          "text": "Blue - epidermal melanin",
+          "text": "Children 適合 ointment",
           "correct": true,
-          "explain": "不適當！淺層表皮黑色素（Epidermal melanin）呈現的是「==棕色或黑色==」；藍色（Blue）代表的是經由 Tyndall 效應散射的「==深層真皮黑色素（Deep dermal melanin）==」。"
+          "explain": "正確答案（此選項錯誤，111 級原解）！在同等類固醇成分下，劑型強度順序為 Ointment > Cream > Gel > Lotion。兒童皮膚角質層較薄、體表面積相較體重比例大（經皮吸收系統性副作用風險高），一般避免常規使用強效油膏類固醇（常選用中弱效 cream 或乳液）。"
         },
         {
           "label": "(E)",
-          "text": "Apple jelly - granuloma (如 sarcoidosis)",
+          "text": "為了避免 skin atrophy，可使用 topical calcineurin inhibitors，如 tacrolimus",
           "correct": false,
-          "explain": "適當，肉芽腫發炎在玻片壓視下呈蘋果醬色。"
+          "explain": "敘述正確。TCI（Tacrolimus / Pimecrolimus）不會造成皮膚萎縮，特別適合臉部、眼周與皺摺處。"
         }
       ],
-      "takeaway": "Table 1-5 必考鐵律：淺層 Melanin＝棕色／黑色；深層真皮 Melanin＝藍色（Tyndall effect）。"
+      "takeaway": "外用劑型與強度：Ointment（最強、最保濕、治慢性乾厚）> Cream（皺摺/一般）> Lotion/Wet dressing（急性滲液）。"
+    },
+    {
+      "year": "111-78（舊老師供參）",
+      "stem": "以下是常見的 allergic contact dermatitis，以下何者為非？",
+      "options": [
+        {
+          "label": "(A)",
+          "text": "墾丁大街的旅遊，暫時性刺青 --> p-phenylenediamine（PPD）",
+          "correct": false,
+          "explain": "配對正確。黑色暫時性刺青摻入 PPD，會引發 Type IV 過敏性接觸性皮膚炎（ACD）。"
+        },
+        {
+          "label": "(B)",
+          "text": "夜市買的耳環 --> nickel",
+          "correct": false,
+          "explain": "配對正確。廉價金屬飾品含鎳，為最常見的 ACD 過敏原。"
+        },
+        {
+          "label": "(C)",
+          "text": "超市購買染髮劑 --> p-phenylenediamine（PPD）",
+          "correct": false,
+          "explain": "配對正確。深色永久染髮劑含 PPD，常導致頭皮、額頭與耳周 ACD。"
+        },
+        {
+          "label": "(D)",
+          "text": "常常做家事洗手 --> water",
+          "correct": true,
+          "explain": "正確答案（此選項非 ACD）！反覆洗手、接觸清潔劑與清水引起的富貴手屬於「刺激性接觸性皮膚炎（ICD）」，為非免疫機轉的直接屏障破壞，並非過敏性接觸性皮膚炎。"
+        },
+        {
+          "label": "(E)",
+          "text": "水泥工人 --> chromate",
+          "correct": false,
+          "explain": "配對正確。水泥中的鉻酸鹽（chromate）是職業性 ACD 重要過敏原。"
+        }
+      ],
+      "takeaway": "看到「洗手 / 清水 / 清潔劑 / 隱翅蟲」→ 立刻歸類為非免疫性的「ICD」，而非 ACD！"
+    },
+    {
+      "year": "111-79（舊老師供參）",
+      "stem": "下面敘述，何者為非？",
+      "options": [
+        {
+          "label": "(A)",
+          "text": "缺脂性皮膚炎與慣用熱水洗澡、浸泡溫泉有關",
+          "correct": false,
+          "explain": "敘述正確。高溫熱水與過度清潔會洗去皮脂並增加 TEWL，誘發冬季缺脂性濕疹。"
+        },
+        {
+          "label": "(B)",
+          "text": "缺脂性皮膚炎好發手臂前側",
+          "correct": true,
+          "explain": "正確答案（此選項錯誤）！缺脂性皮膚炎（Asteatotic eczema / 冬季濕疹）最典型的好發部位是「小腿前側（anterior shins）」，呈現乾裂如碎瓷或乾涸河床的外觀（eczema craquelé），並非手臂前側。"
+        },
+        {
+          "label": "(C)",
+          "text": "汗皰疹 pompholyx 的發作與香港腳有關",
+          "correct": false,
+          "explain": "敘述正確。足癬（tinea pedis）可經 Id reaction 誘發汗皰疹發作，鑑別時須驗 KOH。"
+        },
+        {
+          "label": "(D)",
+          "text": "慢性苔癬化濕疹 lichen simplex chronicus 與反覆搔抓有關，針對頑強病灶可以給予冷凍治療",
+          "correct": false,
+          "explain": "敘述正確。LSC 屬神經性皮膚炎，頑固增厚斑塊可考慮病灶內類固醇注射或冷凍治療。"
+        },
+        {
+          "label": "(E)",
+          "text": "慢性頑強不好的濕疹，甚至於紅皮症，可能是皮膚淋巴癌 mycosis fungoides 的表現",
+          "correct": false,
+          "explain": "敘述正確。長期治療反應不佳的慢性濕疹斑塊或紅皮症，臨床須切片排除皮膚 T 細胞淋巴瘤（Mycosis fungoides）。"
+        }
+      ],
+      "takeaway": "缺脂性皮膚炎（冬季癢）：熱水泡湯惡化、好發「小腿前側（anterior shins）」、碎瓷裂紋！"
     }
   ]
 };

@@ -1,1345 +1,1409 @@
 window.DERM_LECTURES["06"] = {
   "meta": {
     "id": "06",
-    "code": "20261204-1",
-    "title": "常見內科疾病之皮膚表現 Systemic Diseases",
-    "short_title": "心肺肝腎代謝、自體免疫結締組織與副腫瘤症候群",
-    "teacher": "何翊芯",
-    "category": 1,
-    "cat_label": "類別一｜最不考古",
-    "difficulty": 3,
-    "recommended_years": "117 為主（116 以前為舊老師命題，考點完全不同）",
-    "exam_trend": "==何翊芯醫師自 117 級接手==，與 116 以前舊老師考點完全不同（!!116 以前舊考古僅供參考!!）。2026 年全面改版 AI 投影片並微調細節，老師明示不會出太難，==考點高度集中於 PPT 橘色字（共筆粗體網底）==，測驗臨床影像辨識與鑑別（==發紺中樞 vs 末梢、PAOD／ABI 與 Blue toe、Livedo reticularis vs racemosa、靜脈內踝 vs 動脈外側潰瘍、Calciphylaxis 急症、糖尿病黑棘皮／祈禱手／突發性黃瘤／NL、十大副腫瘤配對==）。!!原 Topic 05 自體免疫結締組織疾病因馬聖翔老師已於 L09 授課，何老師今年直接跳過未上!!。"
+    "code": "20261119-2",
+    "title": "Autoimmune Bullous Diseases",
+    "short_title": "自體免疫水疱疾病（PV、PF、PNP、BP、DH、EBA、MMP、LAD）",
+    "teacher": "洪千惠",
+    "category": 2,
+    "cat_label": "類別二｜相對考古",
+    "difficulty": 4,
+    "recommended_years": "116–117（洪千惠老師親出，搭配新版老師螢光重點精準鎖定考點）；108–115 舊老師題供機制參考",
+    "exam_trend": "原列類別一（難度 5），因新版共筆已有==老師親標螢光重點版==、命題邊界清晰集中且 117 起續考中文（與洪千惠老師 L10 防曬課風格一致），調整至==類別二｜相對考古（難度 4★）==。核心考點鎖定：==棘層鬆解（表皮內）與 Nikolsky 須搭病理/DIF、Dsg1/3 表型（PF 不犯黏膜）、PV 鬆弛易破水疱與 suprabasal 墓碑排列、DIF 四病染色表與 H&E/DIF 切片方式、PNP 頑固口炎／多型態／閉塞性細支氣管炎／唇出血痂／envoplakin & periplakin、BP BP180/BP230／緊繃水疱／Salt-split roof vs floor／DPP-4i／BMZ 抗原表／PV vs BP 比較（尤重 H&E、DIF）、DH 伸側群聚劇癢／TG3／顆粒狀 IgA／嗜中性球／IgA anti-TG2 & 總 IgA==，並含==三種臨床情境==；另雖老師原說治療不考，但==螢光重點仍畫到 B 肝篩檢、Ritux 3、PEMPHIX、ADEPT 主數據與 Dapsone 安全監測==（建議背熟）。!!PF 整節老師沒標任何重點，其餘未畫重點藥名與子群列為灰體參考!!。"
   },
   "sections": [
     {
       "layout": "editorial_lead",
-      "title": "課程導論：從皮膚讀懂全身內科疾病",
-      "subtitle": "A Visual Guide to Internal Medicine: Reading the Clues on the Skin",
-      "source_ref": "PPT p.1–3｜共筆 p.1–2",
+      "title": "課程總覽與新版老師螢光重點地圖",
+      "subtitle": "依 20261119-2 新版重點整理（老師螢光重點版），區分「必背考點」與「灰體輔助理解」",
+      "source_ref": "共筆 p.1–2 + 新版老師螢光重點整理 p.1–4｜PPT p.1–3, p.65",
       "paragraphs": [
-        "皮膚是人體最大的器官，也是內科疾病最容易在床邊直接觀察到的「視窗」。本堂課由台北榮總皮膚部何翊芯醫師授課，以「視覺化線索（visual clues）」為核心，串聯心肺血管、肝膽、腎臟、代謝內分泌、自體免疫結締組織疾病，以及隱藏在皮膚警訊背後的內臟惡性腫瘤（副腫瘤症候群）。",
-        "即使完全沒有皮膚科基礎，只要掌握「@@病灶長相（型態）＋好發解剖位置＋系統性關聯@@」三軸判讀法，就能快速將皮膚表現轉化為具體的內科檢查行動（例如看到下肢遠端非癒合潰瘍先測脈搏與 ABI、看到成人新發皮肌炎立即安排鼻咽癌或卵巢癌等癌症篩檢）。"
+        "皮膚就像一面層層堆疊的磚牆：角質形成細胞（keratinocytes）是一塊塊磚頭，相鄰磚頭之間靠@@橋粒（desmosome）@@像水泥一樣緊密黏合；最底層的基底細胞則靠@@半橋粒（hemidesmosome）@@與基底膜帶（BMZ）像地基螺絲一樣鎖在真皮上。",
+        "當自體免疫抗體攻擊「磚與磚之間的水泥（Dsg1／Dsg3）」，表皮內部就會裂開形成==表皮內水疱（intraepidermal blister）==，疱頂薄且鬆弛、一碰就破，留下疼痛糜爛（如天疱瘡 PV）；當抗體攻擊「地基螺絲（BP180／BP230／Col VII）」，整片表皮與真皮分離形成==表皮下水疱（subepidermal blister）==，水疱緊繃像氣球且常伴劇癢（如類天疱瘡 BP、疱疹樣皮膚炎 DH）。"
       ],
       "bullets": [
         {
-          "head": "六大系統架構",
-          "body": "01 心血管與肺部（發紺、Livedo、PAOD、靜脈與淋巴水腫、指甲）→ 02 肝膽（血管病灶、黃疸、搔癢）→ 03 腎臟（尿毒搔癢、鈣化性小動脈病、類紫質症、穿通性皮膚病）→ 04 代謝內分泌（糖尿病九大表徵、甲狀腺亢進）→ 05 自體免疫 CTD（紅斑性狼瘡、皮肌炎、硬皮症）→ 06 副腫瘤症候群。"
-        },
-        {
-          "head": "本講義強化標註",
-          "body": "黃色螢光為 ==2026 PPT 橘色字核心考點與近年命題熱區==；紅色字體為 !!臨床急症與考題常見陷阱!!；海軍藍為 @@核心病理機轉與特徵徵象@@；綠色字體為 ++首選處置與診斷金標準++。"
-        }
-      ],
-      "exam_focus": "何翊芯醫師自 117 級接手本堂課，明確指出「==PPT 上標示橘色文字處（共筆粗體＋灰底）為考試核心重點==」，考題多測驗圖片辨識、兩個相似表現的關鍵鑑別（例如 ACLE 避開關節 vs Gottron 位於關節；Livedo reticularis vs racemosa；靜脈潰瘍在內踝 vs 動脈潰瘍在外側或腳趾），以及急症與腫瘤配對。",
-      "skip_scope": "!!116 級以前（107–116）的舊老師考古題考點差異極大!!（舊題大量偏重 Porphyria Cutanea Tarda 與 Xanthoma 細節），老師與共筆皆建議優先精讀 2026 新版 PPT 與 117 級新題；本講義仍於相關章節與題庫完整保留 PCT、Terry's nails、Lindsay's nails、NSF 等跨考題知識並明確標註供參。",
-      "study_route": "建議先建立 Topic 01–04 器官系統的「位置與型態直覺」，接著利用 Topic 05 比較表徹底分清 SLE、DM 與 SSc 的手部與臉部特徵，最後背熟 Topic 06 副腫瘤「皮膚徵象 ↔ 對應癌症」總表，即可在類別一拿穩高分。"
-    },
-    {
-      "layout": "narrative_figure",
-      "title": "Topic 01A｜發紺（Cyanosis）：中樞型 vs 末梢型鑑別與影像",
-      "subtitle": "缺氧血紅素「絕對量」增加導致藍紫色變化",
-      "source_ref": "PPT p.4–5｜共筆 p.3, p.19",
-      "prose": "發紺取決於缺氧血紅素（deoxyhemoglobin）的==絕對量增加==（> 4–5 g/dL），而非單純血氧飽和度百分比下降（嚴重貧血者反而不易發紺）。",
-      "bullets": [
-        {
-          "head": "==中樞型發紺（Central cyanosis）==",
-          "body": "動脈血氧本身下降；好發於==溫暖黏膜部位（舌頭、口腔黏膜、結膜）==。原因包含右左分流心臟病、重度肺病、低通氣、異常血紅素（正鐵／硫代血紅素）、OSA、紅血球增多症或低體溫。"
-        },
-        {
-          "head": "==末梢型發紺（Peripheral cyanosis）==",
-          "body": "動脈血氧正常，但末梢血管收縮或灌流差導致組織攝氧增加；==舌與口腔黏膜不受影響==，主要見於==冰冷四肢、鼻尖、耳垂、指尖==。"
-        }
-      ],
-      "figures": [
-        {
-          "image": "lec_06_fig_1.jpg",
-          "caption": "==中樞型發紺（Central cyanosis）==：舌頭與嘴唇呈現均勻暗紫藍色，代表動脈血氧飽和度下降或異常血紅素血症。"
-        },
-        {
-          "image": "lec_06_fig_2.jpg",
-          "caption": "==末梢型發紺（Peripheral cyanosis）==：下肢與足部冰冷且合併明顯 @@livedo 與斑駁（mottling）@@，反映低心輸出量或末梢灌流不足。"
-        }
-      ]
-    },
-    {
-      "layout": "narrative_figure",
-      "title": "Topic 01C｜動脈阻塞疾病：PAOD 與粥狀斑塊栓塞（Blue Toe Syndrome）",
-      "subtitle": "下肢遠端非癒合潰瘍必測脈搏與 ABI；血管攝影後出現藍趾切忌忽略膽固醇結晶",
-      "source_ref": "PPT p.6–7｜共筆 p.3–4, p.19",
-      "fig_pos": "bottom",
-      "fig_grid": true,
-      "figures": [
-        {
-          "image": "lec_06_fig_3.jpg",
-          "caption": "==PAOD 抬高蒼白（Elevation pallor）==：嚴重缺血肢體抬高後，微血管內血液因重力排空而呈現蒼白，足背可見缺血性潰瘍。"
-        },
-        {
-          "image": "lec_06_fig_4.jpg",
-          "caption": "==PAOD 下垂潮紅（Dependent rubor）==：同一患肢自然垂下後，因長期缺氧使微血管失去張力並代償性擴張，血液迅速灌注呈現暗紅色。"
-        },
-        {
-          "image": "lec_06_fig_5.jpg",
-          "caption": "==藍趾症候群（Blue toe syndrome）==：近端動脈粥狀斑塊碎片脫落塞住趾端微動脈，導致雙足趾頭紫藍缺血與壞死，特徵是病人常「還摸得到足背脈搏」。"
-        },
-        {
-          "image": "lec_06_fig_6.jpg",
-          "caption": "==病理診斷金標準（Cholesterol clefts）==：皮膚、腎臟或肌肉切片可見血管腔內被粉紅色纖維物質包圍的@@針狀／裂縫狀透明空隙@@，即膽固醇結晶溶解後留下的痕跡。"
-        }
-      ],
-      "prose": "下肢動脈缺血疾病分為「慢性狹窄（PAOD）」與「急性微栓塞（Cholesterol embolism）」，兩者在臨床表現、理學檢查與診斷工具上有明確分工：",
-      "bullets": [
-        {
-          "head": "周邊動脈阻塞疾病（PAOD）",
-          "body": "主因動脈粥狀硬化。症狀由早期==間歇性跛行（intermittent claudication）==進展為晚期==休息痛（rest pain，夜間常痛醒，垂下床沿可稍緩解）==。皮膚因慢性缺氧出現@@萎縮、光亮、毛髮脫落、指甲脆弱、潰瘍（好發於外側踝或腳趾）或壞疽@@。"
-        },
-        {
-          "head": "嚴重缺血特殊徵象",
-          "body": "==Elevation pallor（抬高蒼白）與 Dependent rubor（下垂潮紅）==同時出現，代表微血管已因長期缺氧而失去自動調節能力，屬於嚴重肢體缺血！",
+          "head": "★ 老師螢光重點一｜天疱瘡基礎與 PV",
+          "body": "破壞 junction 使==水疱形成於表皮內==；Nikolsky sign 須搭==組織病理與 DIF 鑑別==；記熟 Dsg1/3 臨床表型表（PF 不犯黏膜）與 PV ==鬆弛易破、suprabasal 墓碑排列==。",
           "exam": true
         },
         {
-          "head": "床邊必做評估",
-          "body": "老師特別叮嚀：看到==下肢遠端難癒合潰瘍，排除感染後務必檢查足背脈搏與上下肢收縮壓比值 ABI（Ankle-Brachial Index）==（正常 0.9–1.3；小於 0.9 提示 PAOD）。"
+          "head": "★ 老師螢光重點二｜DIF 模式與切片比較",
+          "body": "必背天疱瘡==表皮細胞間網狀螢光==、==四大疾病 DIF 染色模式表==（Pemphigus／BP／LAD／DH），以及 ==H&E（新鮮水疱邊緣進福馬林）vs DIF（水疱旁正常皮膚進 Michel 液，不可放福馬林）==。",
+          "exam": true
         },
         {
-          "head": "粥狀斑塊栓塞（Atheromatous / Cholesterol embolism）",
-          "body": "又稱 blue toe syndrome。危險因子為==年長者、剛接受侵入性血管處置（如心導管、血管攝影 angiography、血管手術）或抗凝血／溶栓治療後==。皮膚表現為==藍趾（blue toes）、livedo racemosa、點狀出血（petechiae）、潰瘍壞死==。切片檢查（皮膚、腎、肌肉）見血管內 ==cholesterol clefts 為診斷金標準（gold standard）==。"
+          "head": "★ 老師螢光重點三｜PNP、BP 與 DH 核心",
+          "body": "PNP 鎖定==頑固口炎、多型態、閉塞性細支氣管炎、唇出血痂、suprabasal＋interface、envoplakin/periplakin==；BP 鎖定==BP180/230、緊繃水疱、salt-split roof vs floor、DPP-4i、BMZ 抗原表與 PV vs BP 比較==；DH 鎖定==伸側群聚劇癢、TG3、顆粒狀 IgA、嗜中性球、anti-TG2＋總 IgA==。",
+          "exam": true
+        },
+        {
+          "head": "★ 老師螢光重點四｜4 處治療安全與試驗數字",
+          "body": "老師原說不考但重點仍有畫到：==Rituximab 前驗 HBsAg／anti-HBc==、==Ritux 3（89% vs 34%）與 PEMPHIX（40% vs 10%）==、==ADEPT（18.3% vs 6.1%，95% CI 包含 0）==、==Dapsone 前驗 G6PD／CBC／肝腎並追蹤溶血及變性血紅素血症==。",
+          "exam": true
+        }
+      ],
+      "exam_focus": "本堂因新版共筆附有「老師螢光重點版」，已由類別一（難度 5）調整為類別二｜相對考古（難度 4★）。請優先背熟下列 9 大螢光考點：\n1. 天疱瘡簡介：==acantholysis 致表皮內水疱==、==Nikolsky sign 非獨有（搭病理＋DIF 鑑別）==、==Dsg1/3 臨床表型表（PF 通常不侵犯黏膜）==\n2. PV：==鬆弛易破水疱==、病理三要點（==suprabasal acantholysis、基底細胞貼基底膜、tombstone appearance==）\n3. 診斷：==表皮細胞間網狀螢光==、==四病 DIF 表==（Pemphigus／BP／LAD／DH）、==H&E vs DIF 切片位置與保存液==\n4. PNP：==頑固疼痛口炎、多型態皮疹、閉塞性細支氣管炎、唇部出血結痂、suprabasal＋interface dermatitis、envoplakin/periplakin==\n5. BP：==BP180/BP230、典型緊繃水疱、salt-split roof vs EBA floor（需進一步鑑別）、DPP-4i（考古有、重點有畫）、半橋粒與 BMZ 抗原表（含 Anti-p200/laminin γ1）==\n6. ==PV vs BP 比較表==（超級重要，尤其 ==H&E== 與 ==DIF== 兩列）\n7. DH：==超癢成群丘疹小水疱、TG3、對稱伸側且腸胃症狀不明顯、DIF 顆粒狀 IgA／H&E 嗜中性球聚集、IgA anti-TG2＋總 IgA、Dapsone 前驗 G6PD/CBC/肝腎並追蹤溶血及變性血紅素血症==\n8. 治療安全與試驗 4 處：==HBsAg/anti-HBc、Ritux 3（89% vs 34%）、PEMPHIX（40% vs 10%）、ADEPT（18.3% vs 6.1%，95% CI 包含 0）、Dapsone 監測==\n9. ==三種臨床情境==（PV 口腔糜爛＋易破水疱；BP 高齡劇癢＋緊繃水疱或非水疱斑塊；DH 對稱伸側劇癢＋成群抓痕）",
+      "skip_scope": "1. ==PF（落葉型天疱瘡）整節老師沒標任何重點==（含淺層糜爛、subcorneal acantholysis、Fogo selvagem），僅需在 Dsg 表中背熟「Anti-Dsg1、通常不侵犯黏膜」。\n2. 治療藥物細節與未畫重點試驗子數據皆為灰體參考：如 Rituximab 機轉與一線替代藥（AZA/MMF）、Ritux 3 PV 子群（90% vs 28%；prednisone 5.8 g vs 20.5 g）、BP 傳統治療與 BLISTER、FDA 2025/6 核准 dupilumab、ADEPT 搔癢（38.3% vs 10.5%）與類固醇劑量（2.8 vs 4.1 g）、PNP 治療與腫瘤細目。**但螢光重點仍有畫到上述 4 處安全與主數據，建議仍背熟！**\n3. 灰體輔助理解文字（Nikolsky 機轉敘述、PV 繼發感染、PNP 壞死角質細胞與唇炎鑑別細表），以及 108–115 舊老師題中過時數字（如 PNP 固定死亡率 90%、半數 BP 併重症肌無力）僅供理解與參考。",
+      "study_route": "建議依新版螢光重點走 5 步：\n1. 先看總分類表與結構（p.3–5）：建立「表皮內 vs 表皮下」與半橋粒／基底膜帶抗原地圖。\n2. 讀天疱瘡核心與診斷（p.6–10）：重點讀 p.6（棘層鬆解／Nikolsky／Dsg 表）、p.8（PV 墓碑排列）與 p.10（DIF 四病表＋H&E/DIF 切片保存）；p.7 舊題背景與 p.9 PF（老師沒標任何重點）快速掃過即可。\n3. 讀 PNP 與 BP（p.12–18）：牢記 PNP（p.12–14）、BP 抗原與 DPP-4i（p.15–16）、Salt-split roof vs floor 與 BMZ 抗原（p.17–18）。\n4. 讀 DH 與 4 處治療安全／試驗數字（p.11、p.19–22）：p.11（HBsAg/anti-HBc、Ritux 3、PEMPHIX）、p.19（ADEPT 18.3% vs 6.1%）、p.20–22（DH 六大考點＋Dapsone 監測）。\n5. 考前衝刺（p.23–24）：背熟 p.23（PV vs BP 比較，尤重 H&E／DIF）與 p.24（三種臨床情境），最後做 21 題考古驗收。"
+    },
+    {
+      "layout": "comparison_table",
+      "title": "自體免疫水疱疾病總分類：==表皮內 vs 表皮下==",
+      "subtitle": "先把所有疾病放進「表皮內」或「表皮下」兩個抽屜，再對照老師螢光標記的核心欄位",
+      "source_ref": "共筆 p.3 + 螢光重點 p.1–4｜PPT p.3, p.20, p.63",
+      "headers": [
+        "大類與疾病",
+        "分離層次（H&E）",
+        "典型水疱與症狀",
+        "主要標的抗原",
+        "典型 DIF 染色模式"
+      ],
+      "rows": [
+        [
+          "尋常型天疱瘡（PV）\nPemphigus vulgaris",
+          "表皮內｜==基底層上方（suprabasal）==\n==墓碑排列（row of tombstones）==",
+          "==鬆弛性、易破水疱==與廣泛糜爛；疼痛性口腔黏膜糜爛常早於皮膚",
+          "黏膜型：==Anti-Dsg3==\n黏膜皮膚型：==Anti-Dsg3＋Dsg1==",
+          "==表皮細胞間、網狀、IgG 常伴 C3=="
+        ],
+        [
+          "落葉型天疱瘡（PF）\nPemphigus foliaceus",
+          "表皮內｜角質層下／顆粒層（subcorneal）\n（整節老師沒標任何重點，僅供參考）",
+          "極淺易破僅見糜爛與鱗屑結痂；==通常不侵犯黏膜==",
+          "==Anti-Dsg1==",
+          "表皮細胞間、網狀、IgG 常伴 C3"
+        ],
+        [
+          "副腫瘤性天疱瘡（PNP / PAMS）\nParaneoplastic pemphigus",
+          "==基底層上方棘層鬆解==＋==界面性皮膚炎（interface dermatitis）==（壞死細胞為補充理解）",
+          "==頑固疼痛口腔黏膜炎==（==唇部出血結痂==）＋==多型態皮疹==；伴淋巴增生疾病（CLL、Castleman、NHL）；==閉塞性細支氣管炎==",
+          "==Envoplakin、periplakin==\n（大鼠膀胱 IIF 陽性）",
+          "表皮細胞間 IgG/C3 合併（或單見）基底膜帶線狀／顆粒狀"
+        ],
+        [
+          "IgA 型天疱瘡\nIgA pemphigus",
+          "表皮內（SPD／IEN 型；未畫重點僅供參考）",
+          "膿疱與嗜中性球浸潤",
+          "Desmocollin 1 等",
+          "表皮細胞間網狀 IgA"
+        ],
+        [
+          "類天疱瘡（BP）\nBullous pemphigoid",
+          "表皮下（subepidermal）\n早期 eosinophilic spongiosis；水疱含==嗜酸性球==",
+          "高齡、劇癢（可早於水疱）、==典型緊繃水疱==；少犯黏膜",
+          "==BP180（type XVII collagen）與 BP230==\nSalt-split：==epidermal side（roof）==",
+          "==基底膜帶、線狀、IgG 或 C3=="
+        ],
+        [
+          "疱疹樣皮膚炎（DH）\nDermatitis herpetiformis",
+          "表皮下裂隙\n==真皮乳頭嗜中性球聚集==",
+          "==超癢成群丘疹與小水疱==、對稱==伸側（肘、膝、臀）==、==腸胃道症狀不明顯==",
+          "==TG3（epidermal transglutaminase）==\n腸病評估：==IgA anti-TG2＋總 IgA==",
+          "==真皮乳頭、顆粒狀、IgA=="
+        ],
+        [
+          "後天性表皮溶解水疱症（EBA）\nEpidermolysis bullosa acquisita",
+          "表皮下水疱",
+          "摩擦部位水疱、疤痕與粟粒腫",
+          "==Type VII collagen（錨定纖維）==\nSalt-split：==dermal side（floor）==",
+          "基底膜帶、線狀、IgG / C3"
+        ],
+        [
+          "黏膜類天疱瘡（MMP）與線狀 IgA 疾病（LAD）",
+          "表皮下水疱",
+          "MMP：黏膜瘢痕（注意眼部失明）；LAD：環狀小水疱",
+          "MMP：BP180、==laminin 332== 等\nLAD：LAD-1（BP180 片段）",
+          "MMP：基底膜帶線狀 IgG/IgA/C3\nLAD：==基底膜帶、線狀、IgA=="
+        ]
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "台灣天疱瘡背景流行病學（輔助理解）",
+        "body": "台灣健保資料庫估計 2010 年整體天疱瘡發生率約每百萬人年 4.7 例；雖少見但若未及時控制，大面積皮膚與黏膜剝離會造成感染、脫水與養分流失。"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "細胞黏附構造與==半橋粒／基底膜帶抗原表==",
+      "subtitle": "對照結構圖與新版螢光重點 §六(六) 基底膜帶抗原配對（含 Anti-p200）",
+      "source_ref": "共筆 p.4–5, p.23–24 + 螢光重點 p.3｜PPT p.4–5, p.46",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_02_fig_01.jpg",
+          "caption": "圖 1（PPT p.4）：(A) 黏附連接（Adherens junction）與 (B) 橋粒（Desmosome，由跨膜 Dsg 與 Dsc 透過 PG、PKP、DP 連接 keratin 中間絲）。"
+        },
+        {
+          "image": "lec_02_fig_02.jpg",
+          "caption": "圖 2（PPT p.5）：上方為橋粒（Dsg1/3、Desmocollin、Desmoplakin、Envoplakin、Periplakin）；下方為半橋粒與基底膜帶（由上至下：BP230、BP180、Integrin α6β4、Laminin γ1、Laminin 332 與 Type VII collagen 錨定纖維）。"
+        }
+      ],
+      "panel_title": "從微觀結構記住螢光重點抗原",
+      "prose": "抗體攻擊不同深度的分子膠水，會造成不同層次的水疱與 Salt-split 位置：",
+      "bullets": [
+        {
+          "head": "上方｜橋粒（Desmosome）",
+          "body": "維持相鄰角質形成細胞連結。跨膜蛋白為 Dsg1、Dsg3 與 Dsc；胞內 plakin 家族含 ==envoplakin、periplakin==（PNP 重要標的）與 desmoplakin。破壞後發生棘層鬆解，==水疱形成於表皮內==。"
+        },
+        {
+          "head": "★ 老師螢光考點｜半橋粒與基底膜帶抗原（§六(六)）",
+          "body": "皆攻擊基底膜帶並產生表皮下水疱，但標的結構不同：\n• BP：==BP180（type XVII collagen）、BP230==\n• EBA：==Type VII collagen（位在錨定纖維）==\n• 部分 MMP：BP180、==laminin 332== 等\n• Anti-p200 pemphigoid：==p200，部分抗體辨識 laminin γ1==",
+          "exam": true
+        },
+        {
+          "head": "結構高度決定 Salt-split 結合側",
+          "body": "1M NaCl 將基底膜帶從 lamina lucida 人工撐開：偏上側的 BP180/BP230 留在==表皮側（epidermal side / roof）→ BP==；偏下側的 Type VII collagen／Laminin 332 留在==真皮側（dermal side / floor）→ EBA==（或其他表皮下水疱病，須進一步鑑別）。"
         }
       ],
       "callout": {
-        "kind": "trap",
-        "title": "考題陷阱：為何 Blue Toe Syndrome 摸得到足背脈搏？",
-        "body": "!!PAOD 塞住的是大中型動脈，故足背脈搏減弱或消失（ABI 下降）!!；而@@膽固醇栓塞是極細小的斑塊微粒塞住末端小動脈@@，主幹動脈仍暢通，因此即使腳趾已經發黑發紫，++足背動脈脈搏往往依然可摸到++，切勿因此排除缺血！"
+        "kind": "exam",
+        "title": "考題高頻陷阱對照",
+        "body": "!!BP180 與 BP230 屬於半橋粒（hemidesmosome），不是橋粒（desmosome）!! 看到題目寫「Pemphigus 的 target antigen 包括 BP180、BP230」立刻判錯！"
       }
     },
     {
       "layout": "narrative_figure",
-      "title": "Topic 01C｜網狀青斑 Livedo Reticularis vs 樹枝狀青斑 Livedo Racemosa",
-      "subtitle": "規則完整網格（生理/良性多）vs 斷裂樹枝狀（系統性血管病變警訊）",
-      "source_ref": "PPT p.8｜共筆 p.4, p.19",
-      "prose": "==2026 PPT 橘字核心鑑別==：兩者皆源於皮膚微血管血流淤滯，但型態與臨床意義截然不同：",
-      "bullets": [
-        {
-          "head": "==Livedo Reticularis（網狀青斑）==",
-          "body": "呈==規則、完整閉合的多邊形網格==，雙側對稱（常見於大腿與膝部）；多與低溫、生理性反應（cutis marmorata）或良性血管痙攣相關，回溫常可消退。"
-        },
-        {
-          "head": "==Livedo Racemosa（樹枝狀青斑）==",
-          "body": "呈==不規則、斷裂不閉合、分枝不均的樹枝狀（常偏粗糙且不對稱於臀部／大腿後側）==；提示局灶血管阻塞或病理性變化（如 ==APS 抗磷脂抗體症候群、SLE、Sneddon syndrome、PAN、冷球蛋白血症==），屬必查系統病因之病理表現！"
-        }
-      ],
+      "title": "棘層鬆解、Nikolsky Sign 與 ==Dsg 抗體臨床表型==",
+      "subtitle": "對應新版螢光重點 §一(一)(二)：看懂代償理論，秒解黏膜型 PV、黏膜皮膚型 PV 與 PF",
+      "source_ref": "共筆 p.5–7 + 螢光重點 p.1｜PPT p.6–8, p.10",
+      "fig_pos": "right",
       "figures": [
         {
-          "image": "lec_06_fig_7.jpg",
-          "caption": "==Livedo reticularis（網狀青斑）==：雙側大腿與膝部對稱分佈，形成規則、完整閉合的粉紫網格。"
+          "image": "lec_02_fig_03.jpg",
+          "caption": "圖 3（PPT p.8）：Desmoglein compensation theory。(A) 皮膚中 Dsg1 全層皆有且淺層極強，Dsg3 僅局限深層；(B) 黏膜中 Dsg3 全層高表現，Dsg1 僅少許分布。"
+        }
+      ],
+      "prose": "天疱瘡簡介聚焦兩大觀念：棘層鬆解造成表皮內裂隙，以及不同 Dsg 抗體組合對應的侵犯部位。",
+      "bullets": [
+        {
+          "head": "★ 老師螢光考點｜棘層鬆解（Acantholysis）",
+          "body": "天疱瘡破壞 keratinocyte（角質形成細胞）間的 junction，失去連結後讓==水疱形成於表皮內==。",
+          "exam": true
         },
         {
-          "image": "lec_06_fig_8.jpg",
-          "caption": "==Livedo racemosa（樹枝狀青斑）==：雙側臀部與大腿後側可見不對稱、粗糙且斷裂不閉合的樹枝狀紫斑，常見於 APS、血管炎與膽固醇栓塞。"
+          "head": "★ 老師螢光考點｜Nikolsky Sign 不是天疱瘡獨有",
+          "body": "（輔助理解：輕推病灶附近皮膚表皮可能剝離 → Nikolsky sign；直接垂直按壓水疱頂部擴大則為 Asboe-Hansen sign。）重要考點：Nikolsky sign !!不是獨屬於天疱瘡的表徵!!，需要搭配==組織病理與 DIF 和其他疾病做鑑別==。",
+          "exam": true
+        },
+        {
+          "head": "★ 老師螢光考點｜Dsg 抗體與臨床表型表（§一(二)）",
+          "body": "• 黏膜型 PV：==Anti-Dsg3== → 基底層上方，以黏膜為主\n• 黏膜皮膚型 PV：==Anti-Dsg3 與 anti-Dsg1== → 基底層上方，黏膜及皮膚\n• 落葉型天疱瘡 PF：==Anti-Dsg1== → 淺層皮膚病灶，==通常不侵犯黏膜==",
+          "exam": true
+        }
+      ],
+      "callout": {
+        "kind": "mnemonic",
+        "title": "一句話記住 Dsg 代償理論",
+        "body": "「皮膚靠 Dsg1 撐全場，黏膜靠 Dsg3 當老大」——單打 Dsg1 只傷表皮淺層（PF，通常不侵犯黏膜）；單打 Dsg3 先爛黏膜（黏膜型 PV）；Dsg3 與 Dsg1 一起打則皮膜全爛（黏膜皮膚型 PV）。"
+      }
+    },
+    {
+      "layout": "comparison_table",
+      "title": "天疱瘡亞型與藥物誘發型天疱瘡（背景補充／舊老師考古延伸）",
+      "subtitle": "新版老師螢光重點未額外劃記此頁細項，保留作為 108–115 舊老師考古題與機轉延伸參考",
+      "source_ref": "共筆 p.7, p.18, p.34–35｜PPT p.9, p.11",
+      "low_priority": true,
+      "headers": [
+        "天疱瘡亞型",
+        "相對比例與變異型",
+        "關鍵臨床與病理特徵",
+        "標的與備註"
+      ],
+      "rows": [
+        [
+          "Pemphigus vulgaris（PV）\n尋常型天疱瘡",
+          "最常見，約 70%\n含增殖型（P. vegetans）",
+          "疼痛黏膜糜爛＋鬆弛性水疱；suprabasal acantholysis。增殖型好發腹股溝、腋下呈疣狀增生斑塊。",
+          "Anti-Dsg3 ± Dsg1；主要致病亞型常見 IgG4（亦可見 IgG1）"
+        ],
+        [
+          "Pemphigus foliaceus（PF）\n落葉型天疱瘡",
+          "約 20%\n含紅斑型與 Fogo selvagem",
+          "淺層糜爛、鱗屑、cornflake 結痂；subcorneal acantholysis；通常不侵犯黏膜。",
+          "Anti-Dsg1"
+        ],
+        [
+          "Paraneoplastic pemphigus（PNP / PAMS）",
+          "約 6–7%，預後差",
+          "頑固口炎（唇出血痂）＋多型態皮疹；suprabasal＋interface dermatitis；伴淋巴增生腫瘤與閉塞性細支氣管炎。",
+          "Envoplakin、Periplakin 等；大鼠膀胱 IIF 陽性"
+        ],
+        [
+          "IgA pemphigus\nIgA 型天疱瘡",
+          "少見亞型（SPD 型 & IEN 型）",
+          "角質層下膿疱型與表皮內嗜中性球型，臨床見膿疱。",
+          "DIF 見表皮細胞間網狀 IgA"
+        ],
+        [
+          "Drug-induced pemphigus\n藥物誘發型天疱瘡",
+          "D-penicillamine、captopril、penicillin 衍生物、NSAIDs",
+          "含 sulfhydryl（-S-H / thiol）藥物改變 cysteine 鍵結（biochemical acantholysis）或活化 plasminogen activator。病理多似 PF，常見 eosinophilic spongiosis。",
+          "DIF 多呈陽性（無法單靠 DIF 區分原發 PV 與藥物誘發型）；效價與嚴重度未必平行；停藥後多緩解"
+        ]
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "其他物理／生理誘發因子（舊題參考）",
+        "body": "UV 曝曬、燒燙傷、手術、病毒感染與情緒壓力皆曾報告誘發或惡化天疱瘡；高鹽高脂飲食則非典型誘發因子。"
+      }
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "尋常型天疱瘡（PV）：==鬆弛易破水疱==與「==墓碑排列==」",
+      "subtitle": "對應新版螢光重點 §二(一)(二)：臨床表現與三條 H&E 病理特徵全部劃記",
+      "source_ref": "共筆 p.8–9 + 螢光重點 p.1｜PPT p.12–14",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_02_fig_04.jpg",
+          "caption": "圖 4（PPT p.12）：PV 臨床表現。鬆弛性水疱極易破裂，常在腋下 (A)、背部 (B、C)、顏面 (D) 及甲周／趾端 (E) 留下大範圍紅色糜爛、滲液與結痂。"
+        },
+        {
+          "image": "lec_02_fig_05.jpg",
+          "caption": "圖 5（PPT p.14）：PV 組織病理 H&E。(A) 基底層上方棘層鬆解（suprabasal acantholysis）與基底細胞附著於基底膜上的「tombstone appearance（墓碑排列）」（紅圈高倍）；(B) 陳舊糜爛病灶失去疱頂結構。"
+        }
+      ],
+      "prose": "因水疱位於基底層上方、疱頂相對脆弱，PV 臨床往往來不及看到完整水疱就已破成疼痛性糜爛面：",
+      "bullets": [
+        {
+          "head": "★ 老師螢光考點｜PV 臨床表現（§二(一)）",
+          "body": "皮膚會出現==鬆弛性的水疱，非常容易破裂==。（灰體補充理解：也常見廣泛性糜爛和結痂，容易伴隨 secondary infection；口腔疼痛常比皮膚更早發作，須問進食與體重變化。）",
+          "exam": true
+        },
+        {
+          "head": "★ 老師螢光考點｜PV 三大病理特徵（§二(二)）",
+          "body": "1. ==基底層上方棘層鬆解（suprabasal acantholysis）與水疱==\n2. ==基底細胞附著在基底膜上==\n3. ==典型 tombstone appearance（墓碑排列）==（輔助理解：基底細胞彼此分開、只剩底部貼著基底膜，一排站著像墓碑）",
+          "exam": true
+        },
+        {
+          "head": "系統性照護補充（理解用）",
+          "body": "大面積表皮缺失易感染、脫水與電解質不平衡，傷口照護、止痛、預防感染與營養支持需與免疫治療同步進行。"
         }
       ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "落葉型天疱瘡（PF）與 Fogo Selvagem（老師沒標任何重點／僅供參考）",
+      "subtitle": "新版重點整理明註本節「老師沒標任何重點」（全段灰體輔助理解；僅需於 Dsg 表背熟 Anti-Dsg1 與通常不侵犯黏膜）",
+      "source_ref": "共筆 p.10–11 + 螢光重點 p.1｜PPT p.15–17",
+      "low_priority": true,
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_02_fig_06.jpg",
+          "caption": "圖 6（PPT p.15）：PF 臨床表現（輔助理解）。好發胸背、頭臉等皮脂區 (A、B)，極淺水疱一破即形成鱗屑與玉米片樣薄痂 (C)；廣泛發作可呈剝脫性紅皮症 (D、E)。"
+        },
+        {
+          "image": "lec_02_fig_07.jpg",
+          "caption": "圖 7（PPT p.16）：PF 組織病理 H&E（輔助理解）。裂隙位於表皮極淺層的角質層下（subcorneal）或顆粒層附近，疱頂極薄常已脫落。"
+        }
+      ],
+      "prose": "提醒：新版老師螢光重點於「三、落葉型天疱瘡（PF）」整節註記『老師沒標任何重點』，以下內容全數降為灰體僅供參考：",
+      "bullets": [
+        {
+          "head": "淺層易破只見糜爛（僅供參考）",
+          "body": "PF 的水疱位置非常淺、容易破掉，所以臨床多只看得到糜爛與玉米片樣鱗屑結痂，通常不侵犯黏膜。"
+        },
+        {
+          "head": "角質層下棘層鬆解（僅供參考）",
+          "body": "病理見表皮淺層或角質層下棘層鬆解（subcorneal acantholysis），廣泛發作時仍可能需依範圍給予全身性治療。"
+        },
+        {
+          "head": "地方性 PF：Fogo selvagem（僅供參考）",
+          "body": "流行於巴西特定農村地區，可影響兒童與年輕成人，抗 Dsg1 IgG4 抗體可與沙蠅唾液抗原 LJM11 產生交叉反應。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "天疱瘡診斷：==DIF 四大染色模式==與 ==H&E／DIF 切片比較==",
+      "subtitle": "對應新版螢光重點 §四(一)(二)(三)：取錯位置或放錯福馬林會直接造成偽陰性",
+      "source_ref": "共筆 p.12–14 + 螢光重點 p.1–2｜PPT p.18–23",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_02_fig_08.jpg",
+          "caption": "圖 8（PPT p.18）：DIF 與 IIF 原理。(A) DIF 偵測病人皮膚切片內已沉積的抗體；(B) IIF 將病人血清滴在正常組織基質上偵測循環抗體。"
+        },
+        {
+          "image": "lec_02_fig_09.jpg",
+          "caption": "圖 9（PPT p.19）：天疱瘡典型「表皮細胞間網狀螢光（fishnet／chicken-wire pattern）」。(A) PV 病灶旁 DIF 網狀 IgG；(B) PF 血清 IIF 網狀結合。"
+        }
+      ],
+      "panel_title": "★ 老師螢光重點必背診斷兩表",
+      "prose": "天疱瘡典型 DIF 為==表皮細胞間網狀螢光==（§四(一)）。請將下方兩組核心對照表完整背熟：",
+      "bullets": [
+        {
+          "head": "★ 老師螢光考點｜DIF 主要染色模式（§四(二)）",
+          "body": "• 天疱瘡 Pemphigus：==表皮細胞間、網狀、IgG 常伴 C3==\n• 類天疱瘡 BP：==基底膜帶、線狀、IgG 或 C3==\n• Linear IgA disease：==基底膜帶、線狀、IgA==\n• 疱疹樣皮膚炎 DH：==真皮乳頭、顆粒狀、IgA==",
+          "exam": true
+        },
+        {
+          "head": "★ 老師螢光考點｜DIF 與 H&E 兩種切片方式比較（§四(三)）",
+          "body": "• H&E：取==新鮮水疱邊緣的病灶切片== → 依常規==置入福馬林==\n• DIF：取==水疱旁外觀正常的皮膚== → !!不可放福馬林!!，一般用 ==Michel transport medium==",
+          "exam": true
+        },
+        {
+          "head": "DIF 定義與血清學補充（理解用）",
+          "body": "DIF 直接偵測病人皮膚／黏膜內已沉積的抗體或補體。血清學可測 anti-Dsg1/3、anti-BP180/230 ELISA，但陰性無法單獨排除疾病，且效價與活動度未必完全平行。"
+        }
+      ],
+      "callout": {
+        "kind": "answer",
+        "title": "切片鐵則一句記",
+        "body": "H&E 看結構 → ==新鮮水疱邊緣==進福馬林；DIF 看沉積 → ==水疱旁外觀正常皮膚==進 Michel transport medium（禁放福馬林）。"
+      }
     },
     {
       "layout": "pathway_steps",
-      "title": "Topic 01F｜慢性靜脈疾病病程演進與動靜脈潰瘍鑑別",
-      "subtitle": "靜脈疾病佔美國醫療支出 1–3%；急性脂肪皮膚硬化極易被誤診為蜂窩性組織炎",
-      "source_ref": "PPT p.9–11｜共筆 p.4–5, p.19–20",
-      "prose": "慢性靜脈不全（Chronic venous insufficiency）因靜脈瓣膜逆流導致下肢靜脈高壓，危險因子包括@@基因、肥胖、女性、懷孕、久站、手術、創傷、惡性腫瘤@@，臨床依病程分為三階段：",
+      "title": "天疱瘡治療、Rituximab 試驗數字與用藥安全",
+      "subtitle": "老師原說治療不考，但新版螢光重點仍有畫到下列 B 肝篩檢與 Ritux 3／PEMPHIX 主數據（建議仍背熟）；其餘藥名與子群為未畫重點補充參考",
+      "source_ref": "共筆 p.15–16, p.32 + 螢光重點 p.4｜PPT p.24–29",
+      "prose": "下表嚴格區分「新版老師螢光重點有畫到的安全／主試驗數字」與「灰體補充參考（未畫重點）」：",
       "steps": [
         {
-          "step_label": "早期",
-          "title": "水腫、靜脈曲張與血鐵質色素沉澱",
-          "detail": "下肢傍晚易凹陷性水腫、出現靜脈曲張（varicose veins）；紅血球滲出血管外分解後留下棕褐色血鐵質（hemosiderin）沉澱。"
+          "step_label": "參考",
+          "title": "Rituximab 機轉與一線替代藥（未畫重點／僅供參考）",
+          "detail": "美國 FDA（2018）核准 rituximab（anti-CD20）合併短期類固醇作為中重度 PV 第一線；替代藥為 AZA、MMF。成熟漿細胞一般不表現 CD20，故既有循環抗體仍會持續一段時間，臨床療效需數週至數月展現。"
         },
         {
-          "step_label": "停滯期",
-          "title": "靜脈鬱積性皮膚炎（Stasis dermatitis）",
-          "detail": "常見於==小腿內側、內踝上方（medial supramalleolar）==，呈現紅色斑塊、脫屑、搔癢、糜爛、結痂甚至水疱（屬於內因性濕疹之一）。"
+          "step_label": "考點 1",
+          "title": "★ 老師螢光考點｜用藥前驗 HBsAg、anti-HBc",
+          "detail": "使用 rituximab 前必須檢驗 ==HBsAg 與 anti-HBc==，評估 B 型肝炎再活化風險（陽性或既往感染須會診肝膽科預防與監測）。輸注反應與疫苗／CBC／免疫球蛋白追蹤為補充理解。"
         },
         {
-          "step_label": "晚期 A",
-          "title": "脂肪皮膚硬化（Lipodermatosclerosis, LDS / Sclerosing panniculitis）",
-          "detail": "好發於==肥胖女性==。==急性發炎期==：小腿前內側紅腫熱痛，!!外觀酷似蜂窩性組織炎（cellulitis-like），常被誤用抗生素無效!!。==慢性纖維期==：皮膚硬化如木頭般（woody induration）並色素沉澱，因小腿與腳踝交界處嚴重纖維化萎縮，形成特徵性的 ==inverted champagne bottle leg（倒置香檳酒瓶腿）==。"
+          "step_label": "考點 2",
+          "title": "★ 老師螢光考點｜Ritux 3：89% vs 34%（24 個月 CR off therapy）",
+          "detail": "比較 Rituximab＋短期 prednisone vs Prednisone 單用，第 24 個月完全緩解且停治療（CR off therapy）：==89%（41/46）vs 34%（15/44）==。"
         },
         {
-          "step_label": "晚期 B",
-          "title": "白萎縮（Atrophie blanche）與靜脈性潰瘍（Venous ulcers）",
-          "detail": "==Atrophie blanche==：在纖維化硬化區域上方出現==瓷白色（porcelain-white）、星狀疤痕（stellate scar）==，平坦萎縮且周圍伴色素沉澱與微血管擴張。==靜脈性潰瘍==：通常==淺層、形狀不規則、壓痛、具紅色肉芽潰瘍底部==，好發於==內踝（medial ankle）或沿大／小隱靜脈走行==。"
+          "step_label": "參考",
+          "title": "Ritux 3 PV 事後子群數據（未畫重點／僅供參考）",
+          "detail": "PV 子群 74 人：完全緩解 90% vs 28%；prednisone 累積劑量中位數 5.8 g（5,800 mg）vs 20.5 g（20,520 mg）；第 3／4 級類固醇不良事件 34% vs 67%。"
+        },
+        {
+          "step_label": "考點 3",
+          "title": "★ 老師螢光考點｜PEMPHIX（vs MMF）：40% vs 10%（52 週）",
+          "detail": "兩組相同類固醇減量方案下直接對決 MMF，第 52 週持續完全緩解（PDAI 活動度 0 且停類固醇 ≥16 週）：==40% vs 10%==。"
         }
       ],
       "footer": {
         "kind": "exam",
-        "title": "橘字必考比較：腳踝「內側」vs「外側／腳趾」潰瘍",
-        "body": "PPT 第 9 頁橘色核心原則：==內踝潰瘍（Medial malleolus ulcer）→ 優先考慮靜脈性問題（Venous）；外側踝或腳趾潰瘍（Lateral malleolus / toes）→ 優先考慮動脈阻塞問題（Arterial / PAOD）==！"
+        "title": "螢光重點提醒（到底要不要背？）",
+        "body": "原重點整理表頭誠實註記：「老師明明說不考但重點有畫到？就看你敢不敢賭一把了喔」。建議把有畫到的三項（==HBsAg／anti-HBc==、==Ritux 3：89% vs 34%==、==PEMPHIX：40% vs 10%==）記熟，子群數據則略讀即可。"
       }
     },
     {
-      "layout": "figure_study",
-      "title": "Topic 01G｜靜脈鬱積、淋巴水腫與心肺指甲線索圖譜",
-      "subtitle": "一次掌握倒置香檳瓶腿、白萎縮、象皮腫、杵狀指與黃甲症候群",
-      "source_ref": "PPT p.10–13｜共筆 p.5–6, p.20",
-      "fig_grid": true,
-      "figures": [
-        {
-          "image": "lec_06_fig_9.jpg",
-          "caption": "==慢性脂肪皮膚硬化（Chronic LDS）==：遠端小腿與腳踝交界處因嚴重纖維化縮窄，上段相對腫脹，呈典型「倒置香檳酒瓶（inverted champagne bottle）」外觀。"
-        },
-        {
-          "image": "lec_06_fig_10.jpg",
-          "caption": "==白萎縮（Atrophie blanche）==：內踝皮膚可見多發瓷白色星狀萎縮疤痕，夾雜周圍紅褐色點狀微血管擴張與色素沉澱。"
-        },
-        {
-          "image": "lec_06_fig_11.jpg",
-          "caption": "==靜脈性潰瘍（Venous ulcer）==：位於內踝上方，邊緣不規則、深度較淺，周圍皮膚常合併色素沉澱或靜脈曲張。"
-        },
-        {
-          "image": "lec_06_fig_12.jpg",
-          "caption": "==Elephantiasis nostras verrucosa==：慢性嚴重淋巴水腫（lymphedema）導致皮膚呈現==疣狀（verrucous）與乳頭狀增生（papillomatosis）的鵝卵石／顆粒狀變化==。"
-        },
-        {
-          "image": "lec_06_fig_13.jpg",
-          "caption": "==杵狀指（Digital clubbing）==：近端指褶與甲板夾角（==Lovibond angle）大於 180 度==（正常小於 160 度），常見於肺癌、間質性肺病（ILD）、發紺性先天性心臟病。"
-        },
-        {
-          "image": "lec_06_fig_14.jpg",
-          "caption": "==黃甲症候群（Yellow nail syndrome）==：排除灰指甲後，若==全部 20 隻指甲變黃、變厚、變彎且生長極慢==，須高度懷疑合併@@淋巴水腫與呼吸道疾病（肋膜積水、支氣管擴張症）@@。"
-        }
-      ],
-      "panel_title": "淋巴水腫與指甲考點補充",
-      "prose": "淋巴水腫（Lymphedema）依發生時間與病因分為先天性與後天性，兩者皆容易併發嚴重細菌感染：",
-      "bullets": [
-        {
-          "head": "先天性淋巴水腫",
-          "body": "多於兒童或年輕成人發病，常見基因缺陷為 @@VEGFR3（Milroy disease）與 FOXC2（Lymphedema-distichiasis syndrome）@@。"
-        },
-        {
-          "head": "後天性淋巴水腫",
-          "body": "病因包括慢性靜脈疾病、乳癌手術（乳房切除合併放療／腋下淋巴結清除）、寄生蟲感染（如血絲蟲病 filariasis）。"
-        },
-        {
-          "head": "最重要併發症",
-          "body": "==反覆性蜂窩性組織炎（recurrent cellulitis）==，因淋巴引流受阻使局部免疫清除下降，一旦發生++必須積極給予抗生素治療與壓力／皮膚照護++。"
-        },
-        {
-          "head": "黃甲症候群三聯徵",
-          "body": "==黃色厚慢指甲（20 指）＋ 淋巴水腫 ＋ 慢性呼吸道疾病（pleural effusion, bronchiectasis）==。"
-        }
-      ]
-    },
-    {
       "layout": "narrative_figure",
-      "title": "Topic 02｜肝臟疾病之皮膚表現：血管病灶、黃疸、搔癢與 PCT",
-      "subtitle": "VEGF/bFGF 升高誘發蜘蛛斑；膽紅素 > 3 mg/dL 顯現黃疸；同步補充經典舊題 PCT 與 Terry's nails",
-      "source_ref": "PPT p.14–17｜共筆 p.7, p.20",
+      "title": "副腫瘤性天疱瘡（PNP / PAMS）：==頑固口炎、肺併發症與 Plakin 抗體==",
+      "subtitle": "對應新版螢光重點 §五(一)–(七)：把唇部出血結痂、界面性皮膚炎與閉塞性細支氣管炎一次串起來",
+      "source_ref": "共筆 p.17–20 + 螢光重點 p.2, p.4｜PPT p.30–38",
       "fig_pos": "bottom",
       "fig_grid": true,
       "figures": [
         {
-          "image": "lec_06_fig_15.jpg",
-          "caption": "==蜘蛛斑（Spider angioma）==：中央有一條明顯的供應小動脈（central arteriole），周圍放射狀分出微血管；用玻片或棉棒按壓中央小動脈時整個病灶會變白（blanch）。"
+          "image": "lec_02_fig_10.jpg",
+          "caption": "圖 10（PPT p.31）：PNP 組織病理 H&E。左下可見「基底層上方棘層鬆解」，右下同時出現「界面性皮膚炎（interface dermatitis）」；散在偏紅偏圓的壞死角質細胞為補充理解。"
         },
         {
-          "image": "lec_06_fig_16.jpg",
-          "caption": "==掌紅斑（Palmar erythema）==：雙側手掌大小魚際肌（thenar and hypothenar eminences）對稱性潮紅。"
+          "image": "lec_02_fig_11.jpg",
+          "caption": "圖 11（PPT p.32）：PNP 典型「唇部出血結痂」與嚴重口腔黏膜潰爛。臨床鑑別 HSV/VZV、多形性紅斑、SJS/TEN、自體免疫疾病與接觸性唇炎為補充理解。"
         },
         {
-          "image": "lec_06_fig_17.jpg",
-          "caption": "==後天性多發斑狀微血管擴張症（TMMA）==：雙側上臂對稱分佈成群的微血管擴張，出現在紅色斑塊（erythematous macules）上，與 B/C 型肝炎、糖尿病或心血管疾病有關。"
+          "image": "lec_02_fig_12.jpg",
+          "caption": "圖 12（PPT p.35）：PNP 相關淋巴增生性疾病分布：NHL 最多，其次為慢性淋巴球性白血病（CLL）與 Castleman disease（治療與腫瘤細目未畫重點，僅供參考）。"
         },
         {
-          "image": "lec_06_fig_18.jpg",
-          "caption": "==鞏膜黃疸（Scleral icterus）==：富含彈性纖維的鞏膜最容易沉積膽紅素，通常在總血清膽紅素（total serum bilirubin）> 3 mg/dL 時於皮膚、黏膜與鞏膜清晰可見。"
+          "image": "lec_02_fig_13.jpg",
+          "caption": "圖 13（PPT p.37）：疑似 PNP 評估流程圖：從疼痛性口炎出發，整合病理／DIF／大鼠膀胱 IIF 與影像找潛在腫瘤。"
         }
       ],
-      "prose": "慢性肝病與肝硬化（liver cirrhosis）在皮膚上主要表現為「血管性病灶」、「膽紅素沉積」與「膽汁鬱積性搔癢」三大類；此外，歷年國考與舊老師題庫常考的「Terry's nails」與「緩發性皮膚病變紫質症（PCT）」也整理於下以確保零死角：。",
+      "prose": "PNP（亦稱 PAMS）因抗體可結合複層扁平、單層柱狀及移行上皮，除了皮膚黏膜外還會侵犯肺部呼吸道：",
       "bullets": [
         {
-          "head": "蜘蛛斑（Spider angiomas）",
-          "body": "大小從針頭至 2 cm，==好發於上腔靜脈回流區（臉部、頸部、上胸部）==。機轉除雌激素代謝減少外，2026 PPT 特別強調肝硬化患者血漿中 ==VEGF 與 bFGF 顯著升高==導致血管新生。"
-        },
-        {
-          "head": "掌紅斑（Palmar erythema）",
-          "body": "好發於 ==thenar 與 hypothenar eminence（大／小魚際）==；臨床須與==懷孕（正常高雌激素）及化學治療（如化療藥物相關紅斑）==做鑑別。"
-        },
-        {
-          "head": "TMMA（Telangiectasia macularis multiplex acquisita）",
-          "body": "==2026 新投影片重點==：好發於中年人，表現為@@對稱分佈、成群的微血管擴張位於紅色斑塊上@@，主要位於==雙側上臂==（可延伸至前臂、肩膀、胸部 V 區、背或大腿），與==肝炎（HBV/HCV）、糖尿病或心血管疾病==有關。"
-        },
-        {
-          "head": "黃疸與膽汁鬱積性搔癢（Cholestatic pruritus）",
-          "body": "Total bilirubin > 3 mg/dL 時明顯可見；膽汁鬱積搔癢劇烈且難治，==通常在四肢最嚴重==，尤其常見於 ==PBC（原發性膽道性膽管炎）、PSC（硬化性膽管炎）與膽道阻塞==。"
-        },
-        {
-          "head": "補充｜泰瑞氏甲（Terry's nails）與肝病關聯（116 以前舊師高頻考點／僅供參考）",
-          "body": "（歷年內科／皮膚科常考）指甲近端約 80% 呈現霧面毛玻璃樣泛白（半月弧消失），僅遠端剩 0.5–3 mm 窄窄的粉紅或褐色帶，最常見於@@肝硬化（約 80% 患者）@@，亦可見於充血性心衰竭與第 2 型糖尿病。"
-        },
-        {
-          "head": "補充｜緩發性皮膚病變紫質症（Porphyria cutanea tarda, PCT，107–116 舊題高頻）（116 以前舊師高頻考點／僅供參考）",
-          "body": "最常見的紫質症（屬於@@非急性／皮膚型紫質症@@），缺乏肝臟酵素 ==Uroporphyrinogen decarboxylase（UROD）==。可為偶發或遺傳，常見誘發因子為@@酒精、雌激素／口服避孕藥、C 型肝炎、鐵質過高（血清鐵與 ferritin 上升）、六氯苯（hexachlorobenzene）@@。表現：日光曝露處（手背）皮膚脆弱、==水疱、糜爛、粟丘疹（milia）、顴骨多毛症（hypertrichosis，非無毛！）==；無論日照或防曬處皆可能出現@@硬皮樣變化（sclerodermoid change）@@。切片為@@無發炎細胞浸潤的表皮下水疱（cell-poor subepidermal blister）且血管壁周圍可見 PAS 陽性透明物質@@；Wood's lamp 下尿液呈@@珊瑚紅／粉紅螢光@@。治療++首選為放血術（phlebotomy）降低鐵負荷，無法放血時才改用低劑量 chloroquine（高劑量會引發急性肝毒性）++。"
-        }
-      ],
-      "callout": {
-        "kind": "basic",
-        "title": "考古風向提醒：為何 116-12 考 PCT 與肝病？",
-        "body": "116 級以前舊老師極愛考 PCT（107–116 共出現 7 題！）；何翊芯醫師接手後已將講義重心轉向蜘蛛斑、掌紅斑、TMMA、黃疸與膽汁鬱積搔癢，但建議花 2 分鐘記住 PCT 關鍵字（UROD 缺乏、放血首選、無發炎細胞表皮下水疱、Wood's lamp 紅螢光）以備不時之需。"
-      }
-    },
-    {
-      "layout": "narrative_figure",
-      "title": "Topic 03｜腎臟疾病之皮膚表現：尿毒搔癢、鈣化性小動脈病與透析病變",
-      "subtitle": "ESRD 病人的疼痛性網狀紫斑與黑色焦痂是「致命急症 Calciphylaxis」，一年死亡率高達 50%！",
-      "source_ref": "PPT p.18–21｜共筆 p.8, p.20–21",
-      "fig_pos": "right",
-      "fig_grid": true,
-      "figures": [
-        {
-          "image": "lec_06_fig_19.jpg",
-          "caption": "==鈣化性小動脈病（Calciphylaxis）==：下肢出現劇痛的紫羅蘭色斑駁並迅速壞死，進展為境界分明的黑色壞死焦痂（necrotic eschars）與深部潰瘍。"
-        },
-        {
-          "image": "lec_06_fig_20.jpg",
-          "caption": "==透析性水皰／類紫質症（Pseudoporphyria of dialysis）==：陽光曝露的手背出現皮膚脆弱、水疱與糜爛結痂，外觀酷似 PCT 但血中及尿中紫質正常。"
-        },
-        {
-          "image": "lec_06_fig_21.jpg",
-          "caption": "==後天性穿透性皮膚病（Acquired perforating dermatosis）==：末期腎病或糖尿病患者於四肢伸側或軀幹出現丘疹，中央帶有緊實的==角質栓（central keratotic plug）==，常因搔抓呈現線狀（Koebner 現象）。"
-        }
-      ],
-      "prose": "慢性腎臟病（CKD）與末期腎病（ESRD）透析患者常出現極具辨識度的皮膚病變，其中 Calciphylaxis（鈣化性防禦／鈣化性小動脈病）屬於內科與皮膚科聯合急症：",
-      "bullets": [
-        {
-          "head": "腎性搔癢（Uremic / CKD-associated pruritus）",
-          "body": "高達 ==90% 接受血液透析（hemodialysis）==的患者會發生。機轉為多重因素：皮膚乾燥（xerosis）、周邊神經病變、肥大細胞增生與組織胺、維生素 A 升高、副甲狀腺素（PTH）與發炎細胞激素上升。皮膚原發病灶可能看起來完全正常，僅見長期搔抓造成的次發性改變（==苔癬化 lichenification、抓痕 excoriation、色素沉澱==）。"
-        },
-        {
-          "head": "鈣化性小動脈病（Calciphylaxis）★極重要急症",
-          "body": "因 ==ESRD 鈣與磷恆定調控失衡（如高血磷、次發性副甲狀腺亢進）導致皮下小動脈血管壁鈣化與血栓阻塞，引發缺血性壞死==。臨床特徵：初期為==下肢極度劇痛、紫羅蘭色斑駁（violaceous mottling）或網狀青斑==；後期迅速進展為==黑色壞死焦痂（necrotic eschars）與深層潰瘍==。==一年死亡率高達 50% 以上，主要死因為敗血症（sepsis）==。",
+          "head": "★ 老師螢光考點｜臨床與腫瘤警訊（§五(一)–(五)）",
+          "body": "• 合併==頑固、疼痛的口腔黏膜炎==與==唇部出血結痂==（鑑別 HSV/VZV、EM、SJS/TEN、自體免疫、接觸性唇炎屬灰體補充）。\n• 皮疹可像天疱瘡、扁平苔蘚或多形性紅斑 → ==病灶呈多種型態==。\n• 常伴隨淋巴增生疾病（CLL、Castleman disease、NHL）；出現咳嗽或呼吸困難務必評估==閉塞性細支氣管炎（bronchiolitis obliterans）==。",
           "exam": true
         },
         {
-          "head": "透析性水皰（Pseudoporphyria）",
-          "body": "於==日光曝露部位（尤其手背）出現皮膚脆弱、水疱與破皮==。外觀與病理幾乎和 PCT 一模一樣，最大鑑別點是 ==porphyrins（紫質）檢驗完全正常==。"
+          "head": "★ 老師螢光考點｜雙重病理特徵（§五(六)）",
+          "body": "1. ==基底層上方棘層鬆解==（左下：基底細胞留基底膜，上方分開）\n2. 同時合併==界面性皮膚炎（interface dermatitis）==（右下：真皮表皮間大量淋巴球）\n（灰體補充：散在表皮內的壞死角質細胞，偏紅偏圓。）",
+          "exam": true
         },
         {
-          "head": "後天性穿透性皮膚病（Acquired perforating dermatosis, APD）",
-          "body": "常見於 ==ESRD 與糖尿病患者==（注意：!!不屬於肝病常見表現!!，為 116-12 考點）。病生理為對外傷（如慢性腎性搔癢導致的搔抓）之反應，引發真皮膠原蛋白或彈性纖維的@@經表皮排除（transepidermal elimination）@@。外觀類似結節性癢疹，典型病灶為==中央帶有充滿痂皮與角質栓（central keratotic plug）的丘疹==，常沿軀幹或四肢伸側呈線狀分佈。"
+          "head": "★ 老師螢光考點｜抗體標的（§五(七)）",
+          "body": "==Envoplakin、periplakin== 是 PNP 重要的抗體標的（移行上皮富含 plakin 類蛋白且缺乏 Dsg，故大鼠膀胱 IIF 陽性可助鑑別）。",
+          "exam": true
         },
         {
-          "head": "補充｜半紅半白甲（Half-and-half nails / Lindsay's nails）與腎源性全身纖維化（NSF）（舊師參考重點）",
-          "body": "（歷年常考補充）@@Lindsay's nails（Half-and-half nails）@@：指甲近端呈白色、遠端 20–60% 呈紅褐色且界線分明，最具代表性的腎衰竭指甲徵象（對比肝病的 Terry's nails 遠端僅 1–2 mm 窄帶）。@@腎源性全身纖維化（Nephrogenic systemic fibrosis, NSF）@@：重度腎衰竭患者施打含釓（Gadolinium）MRI 顯影劑後，四肢皮膚出現對稱性木質樣硬化斑塊，應嚴格避免高風險線性 gadolinium 製劑。"
+          "head": "PNP 治療與舊題概念（未畫重點／僅供參考）",
+          "body": "治療原則為處理腫瘤＋控制自體免疫（類固醇、rituximab、IVIG、血漿置換）。另舊題提醒：皮膚嚴重度不反映腫瘤負荷，抗體種類多寡也不代表臨床嚴重度。"
         }
       ]
     },
     {
-      "layout": "comparison_table",
-      "title": "Topic 04A｜糖尿病皮膚病變三大機轉與黃瘤（Xanthoma）亞型總整理",
-      "subtitle": "先搞懂糖尿病為何傷皮膚，再區分各種黃瘤對應的高血脂類型",
-      "source_ref": "PPT p.22–26｜共筆 p.9–10, p.21, p.24–25",
-      "headers": [
-        "黃瘤／病變名稱",
-        "好發解剖位置與外觀特徵",
-        "對應血脂異常與臨床關聯"
-      ],
-      "rows": [
-        [
-          "==突發性黃瘤 Eruptive xanthoma==",
-          "==臀部與四肢伸側==突然成群冒出黃橘色丘疹（通常無症狀）",
-          "==最常與控制不佳的糖尿病有關==；代表嚴重高三酸甘油酯血症（==TG 常 > 1000 mg/dL==），有==急性胰臟炎==風險"
-        ],
-        [
-          "==眼瞼黃斑瘤 Xanthelasma==",
-          "上下眼瞼內側對稱性柔軟黃色斑塊（!!無痛無癢!!，非好發於前臂）",
-          "約 50% 患者血脂正常，其餘可伴高膽固醇血症（LDL 上升）"
-        ],
-        [
-          "==肌腱黃瘤 Tendinous xanthoma==",
-          "阿基里斯腱（Achilles tendon）或手背伸肌腱上深部硬結節",
-          "家族性高膽固醇血症（Familial hypercholesterolemia, Type IIa）"
-        ],
-        [
-          "扁平黃瘤 Planar xanthoma",
-          "手掌紋（palmar creases）或全身廣泛扁平黃橘斑塊",
-          "膽汁鬱積性肝病（PBC）或單株伽瑪球蛋白病變／多發性骨髓瘤"
-        ],
-        [
-          "結節性黃瘤 Tuberous xanthoma",
-          "手肘、膝蓋等壓力關節處無痛融合黃紅結節",
-          "家族性異常脂蛋白血症（Type III）或嚴重高膽固醇／高三酸甘油酯血症"
-        ]
-      ],
-      "footer": {
-        "kind": "basic",
-        "title": "2026 PPT 糖尿病皮膚病變三大機轉分類",
-        "body": "① ==葡萄糖與胰島素恆定異常==：Diabetic thick skin、關節活動受限、硬化性水腫（Scleredema）、突發性黃瘤、黑棘皮症。② ==神經／血管／免疫異常==：下肢潰瘍（糖尿病足）、皮膚感染（念珠菌、蜂窩性組織炎）。③ ==相關但機轉未明==：脂膜樣壞死（NL）、環狀肉芽腫（GA）、糖尿病性皮膚病變（diabetic dermopathy）、後天性穿透性皮膚病（APD）、糖尿病性水疱（bullosis diabeticorum）。"
-      }
-    },
-    {
       "layout": "figure_study",
-      "title": "Topic 04B｜糖尿病高頻表徵圖譜（一）：黑棘皮症、祈禱手、突發性黃瘤與足潰瘍",
-      "subtitle": "檢查糖尿病患務必看四處：後頸腋下皺褶、雙手合掌、伸側臀部與足底受壓點",
-      "source_ref": "PPT p.24–27｜共筆 p.9–10, p.21",
+      "title": "類天疱瘡（BP）：==BP180/BP230、緊繃水疱與 DPP-4 抑制劑==",
+      "subtitle": "對應新版螢光重點 §六(一)(二)(三)(五)：高齡劇癢族群別等到氣球狀水疱才想到 BP",
+      "source_ref": "共筆 p.21–22 + 螢光重點 p.2–3｜PPT p.39–43",
       "fig_grid": true,
       "figures": [
         {
-          "image": "lec_06_fig_22.jpg",
-          "caption": "==黑棘皮症（Acanthosis nigricans）==：腋下對稱性棕色至灰黑色、天鵝絨般柔軟（velvety）且伴乳頭狀增生之斑塊，是胰島素阻抗的經典標記。"
+          "image": "lec_02_fig_14.jpg",
+          "caption": "圖 14（PPT p.40）：BP 典型「緊繃性水疱（tense bullae）」。疱壁厚不易破，疱液清澈或出血性 (B)，周圍可伴蕁麻疹樣斑塊 (C)。"
         },
         {
-          "image": "lec_06_fig_23.jpg",
-          "caption": "==關節活動受限（Limited joint mobility）— Prayer sign==：雙手合十時因手指與關節周圍結締組織無痛性緊縮增厚，導致手掌與指間無法完全貼合（注意：這不是關節炎 arthropathy）。"
+          "image": "lec_02_fig_15.jpg",
+          "caption": "圖 15（PPT p.41）：BP 非水疱期（一）蕁麻疹樣表現，見環狀／多環狀紅色斑塊伴劇烈搔癢。"
         },
         {
-          "image": "lec_06_fig_24.jpg",
-          "caption": "==突發性黃瘤（Eruptive xanthomas）==：四肢伸側或臀部密集黃橘色小丘疹，見此徵象++應立即抽血檢查三酸甘油酯（TG），防範急性胰臟炎++。"
+          "image": "lec_02_fig_16.jpg",
+          "caption": "圖 16（PPT p.42）：BP 非水疱期（二）濕疹樣表現，易誤認為慢性濕疹。"
         },
         {
-          "image": "lec_06_fig_25.jpg",
-          "caption": "==糖尿病足潰瘍（Diabetic foot ulcer）==：好發於大腳趾與足底第一、二蹠骨頭等受壓處，潰瘍周圍有一圈厚繭（callus rim），若探針可觸及骨頭（probe-to-bone positive）需高度懷疑併發==骨髓炎（osteomyelitis）==。"
+          "image": "lec_02_fig_17.jpg",
+          "caption": "圖 17（PPT p.43）：BP 非水疱期（三）抓痕與癢疹結節表現。"
         }
       ],
-      "panel_title": "黑棘皮症與糖尿病硬皮症補充",
-      "prose": "除了圖像所示四項，還須牢記黑棘皮症的良惡性警示線與糖尿病硬皮症：",
+      "panel_title": "★ 老師螢光重點：BP 臨床辨識三大軸線",
+      "prose": "BP 是最常見的自體免疫表皮下水疱疾病，好發高齡且劇癢可早於水疱出現（灰體補充，亦呼應 §九 情境二）：",
       "bullets": [
         {
-          "head": "黑棘皮症（Acanthosis nigricans）",
-          "body": "民眾最有警覺的變化，好發後頸外側、腋下、腹股溝，與胰島素阻抗（肥胖、糖尿病、PCOS）相關。!!若在老年人突然發生、快速廣泛擴散或侵犯口腔黏膜，必須警戒惡性腫瘤（胃癌佔 60%）!!。"
+          "head": "★ 老師螢光考點｜主要標的抗原（§六(二)）",
+          "body": "主要標的抗原為 ==BP180 與 BP230==（位於半橋粒 hemidesmosome；BP180 亦稱 type XVII collagen）。",
+          "exam": true
         },
         {
-          "head": "糖尿病硬皮症（Scleredema diabeticorum）",
-          "body": "影響 2.5–14% 糖友，最初出現在==上背部與頸部==，呈現==無痛、非凹陷（nonpitting）、木質般、橘皮樣（peau d'orange）增厚硬化==，患部痛觸覺減弱且上肢頸部活動受限；機轉為纖維母細胞過度製造膠原蛋白與黏多醣（如玻尿酸）。"
+          "head": "★ 老師螢光考點｜臨床表現：典型緊繃水疱（§六(三)）",
+          "body": "典型表現為==緊繃水疱（tense bullae）==。（灰體補充理解：因水疱在表皮下、頂層是完整表皮故可撐很大不易破；疱液清澈或出血，可長在紅斑或正常皮膚上，有時合併蕁麻疹／濕疹樣非水疱斑塊。）",
+          "exam": true
+        },
+        {
+          "head": "★ 老師螢光考點｜DPP-4 抑制劑用藥史（§六(五)）",
+          "body": "==DPP-4 抑制劑與 BP 風險增加相關，要問用藥史==。（註記：116-8 考古有考；共筆編者備註老師課堂未細講但新版螢光重點明確畫到，務必記熟！）",
+          "exam": true
         }
       ]
     },
     {
       "layout": "narrative_figure",
-      "title": "Topic 04C｜糖尿病高頻表徵圖譜（二）與甲狀腺亢進（Graves Disease）",
-      "subtitle": "看懂前脛部的三大糖尿病病灶與甲狀腺亢進的非凹陷性脛前黏液水腫",
-      "source_ref": "PPT p.28–30｜共筆 p.10–11, p.21",
+      "title": "BP 病理機制、==Salt-Split Skin（Roof vs Floor）== 與 BMZ 抗原表",
+      "subtitle": "對應新版螢光重點 §六(四)(六)：用 1M NaCl 把 BP（天花板）與 EBA（地板）一刀切開",
+      "source_ref": "共筆 p.23–24 + 螢光重點 p.3｜PPT p.44–48",
       "fig_pos": "bottom",
       "fig_grid": true,
       "figures": [
         {
-          "image": "lec_06_fig_26.jpg",
-          "caption": "==脂膜樣壞死（Necrobiosis lipoidica, NL）==：前脛部界線清楚的黃褐色斑塊，邊緣紫紅隆起硬化，中央萎縮呈黃橘色並見微血管擴張，具「==瓷釉光澤（glazed-porcelain sheen）==」。"
+          "image": "lec_02_fig_18.jpg",
+          "caption": "圖 18（PPT p.44）：BP 早期蕁麻疹期 H&E 病理，可見「嗜酸性球海綿狀變化（eosinophilic spongiosis）」。"
         },
         {
-          "image": "lec_06_fig_27.jpg",
-          "caption": "==糖尿病性皮膚病變（Diabetic dermopathy）==：雙側脛前區多發小塊萎縮性棕色斑點（shin spots），完全無症狀且無需治療。"
+          "image": "lec_02_fig_19.jpg",
+          "caption": "圖 19（PPT p.45）：BP 水疱期 H&E 病理，呈「表皮下水疱＋大量嗜酸性球」（不同於 DH 的嗜中性球微膿瘍）。"
         },
         {
-          "image": "lec_06_fig_28.jpg",
-          "caption": "==糖尿病性水疱（Bullosis diabeticorum）==：下肢突然自發性冒出無痛、不癢的緊繃大水疱（tense bullae），2–5 週內可自癒且少留疤痕，須與類天疱瘡（BP）鑑別。"
-        },
-        {
-          "image": "lec_06_fig_29.jpg",
-          "caption": "==脛前黏液水腫（Pretibial myxedema）==：Graves disease 典型甲狀腺皮膚病變，雙小腿前側與足背可見無痛、==非凹陷（nonpitting）==、蠟樣（waxy）結節與斑塊。"
+          "image": "lec_02_fig_20.jpg",
+          "caption": "圖 20（PPT p.47）：Salt-split skin（1M NaCl 鹽析皮膚）IIF。(A) 螢光貼「表皮側（epidermal side / roof）」→ BP；(B) 螢光貼「真皮側（dermal side / floor）」→ EBA（亦需鑑別 anti-laminin 332 MMP 或 anti-p200）。"
         }
       ],
-      "prose": "小腿前側（pretibial / shins）是內分泌疾病表現的大本營，鑑別重點在於病灶的「顏色、質地、邊緣與水疱有無」：",
+      "prose": "當 DIF 皆顯示基底膜帶線狀 IgG／C3 時，利用 1M NaCl 鹽析皮膚將基底膜帶人工撐開於 lamina lucida，即可判斷抗原在上方還是下方：",
       "bullets": [
         {
-          "head": "脂膜樣壞死（NL）",
-          "body": "老師提醒「有特色但不常見（僅 < 1% 糖友，但患者中多數有 DM）」。早期為紅褐色丘疹結節，晚期中央萎縮黃橘色＋微血管擴張呈==瓷釉光澤（glazed-porcelain）==，病灶內可能感覺喪失（anesthesia）或潰瘍。"
+          "head": "★ 老師螢光考點｜Salt-split Skin（鹽析皮膚，§六(四)）",
+          "body": "1. BP 會和裂隙的 ==epidermal side（roof）結合==，訊號貼著表皮側。\n2. EBA 會和裂隙的 ==dermal side（floor）結合==，訊號沿真皮側；但也可能是其他表皮下水疱疾病，==需要進一步鑑別==。",
+          "exam": true
         },
         {
-          "head": "糖尿病性皮膚病變（Diabetic dermopathy）",
-          "body": "糖友最常見的皮膚標記之一，為==脛前區小萎縮性棕色斑點（macules）==，無症狀、免治療。"
+          "head": "★ 老師螢光考點｜半橋粒與基底膜帶抗原（§六(六)）",
+          "body": "• BP：==BP180（type XVII collagen）、BP230==\n• EBA：==Type VII collagen（位在錨定纖維）==\n• 部分 MMP：BP180、==laminin 332== 等\n• Anti-p200 pemphigoid：==p200，部分抗體辨識 laminin γ1==",
+          "exam": true
         },
         {
-          "head": "甲狀腺功能亢進（Hyperthyroidism / Graves disease）",
-          "body": "經典三聯徵：==自體免疫甲狀腺疾病 ＋ 眼病變（ophthalmopathy）＋ 甲狀腺皮膚病變（thyroid dermopathy / pretibial myxedema）==。其他全身表徵：皮膚搔癢、頭髮柔軟細薄伴瀰漫性非疤痕掉髮；指甲==柔軟、有光澤且脆弱、生長速度加快，並可能出現甲床分離（onycholysis / Plummer's nails）==。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "low_priority": true,
-      "title": "Topic 05｜自體免疫結締組織疾病（何老師今年跳過未上，詳見 L09 馬聖翔老師）",
-      "subtitle": "因與 L09 重複，何老師今年直接跳過；僅留 2026 PPT 橘字高頻鑑別供考前互參",
-      "source_ref": "PPT Topic 05；共筆 p.12–15（詳見第 09 堂完整筆記）",
-      "figures": [
-        {
-          "image": "lec_06_fig_31.jpg",
-          "caption": "==廣泛型 ACLE（手背）==：紅斑丘疹分佈於指節之間的指背皮膚，==MCP 與 IP 關節伸側處完全乾淨（knuckle sparing）==，與皮肌炎恰好相反。"
-        },
-        {
-          "image": "lec_06_fig_35.jpg",
-          "caption": "==Gottron papules==：位於掌指關節（MCP）與近／遠端指間關節（PIP/DIP）伸側的紫紅色扁平丘疹或斑塊，為皮肌炎具診斷特異性（pathognomonic）之表徵。"
+          "head": "H&E 與 DIF 核心配對（呼應 PV vs BP 表）",
+          "body": "BP 致病經抗體結合 BP180（NC16A）活化 C5a 與肥大細胞後招募嗜酸性球。H&E 見==表皮下水疱（subepidermal）與嗜酸性球==；DIF 見==基底膜帶線狀 IgG 或 C3==。"
         }
       ],
-      "panel_title": "僅留何老師簡報橘字核心對比（詳細分型、MSAs 與臨床圖譜請直接看 L09）",
-      "prose": "共筆註記何老師因時間與重複因素今年跳過此段未授課，以下僅摘要 2026 簡報橘色核心鑑別，避免與 L09 重複耗時：",
-      "bullets": [
-        {
-          "head": "==皮膚型紅斑性狼瘡關鍵鑑別（手背指節）==",
-          "body": "廣泛型 ACLE 紅斑丘疹分佈於==指節之間的指背皮膚（刻意避開 MCP 與 IP 關節面）==；與皮肌炎恰好完全相反！SCLE 好發於日照處呈現環狀或多環狀無疤紅斑；DLE 則伴毛囊角質栓塞與萎縮疤痕。"
-        },
-        {
-          "head": "==皮肌炎關鍵鑑別（Gottron & Heliotrope）==",
-          "body": "==Gottron papules（丘疹）好發於 MCP、PIP、DIP 關節背面==（與 ACLE 避開關節成經典對比！）；另可見上眼瞼 Heliotrope sign、V-neck/Shawl sign。"
-        },
-        {
-          "head": "系統性硬化症（SSc）重點（國考考過）",
-          "body": "雷諾現象（>90%）；經典 ==CREST 症候群==（Calcinosis、Raynaud、Esophageal dysmotility、Sclerodactyly、Telangiectasia）見於局限型 lcSSc；面具臉、小口症與鹽胡椒色素變化（salt-and-pepper）。"
-        }
-      ]
-    },
-    {
-      "layout": "criteria_checklist",
-      "title": "Topic 06A｜何時懷疑皮膚副腫瘤症候群？Curth 五大假說與紅旗警訊",
-      "subtitle": "副腫瘤症候群是腫瘤分泌激素／細胞激素或免疫交叉反應的「遠距效應」，並非癌細胞皮膚轉移！",
-      "source_ref": "PPT p.41–42｜共筆 p.16",
-      "criteria_meta": "Curth's Postulates（符合愈多項，與潛在惡性腫瘤的因果關聯愈強）",
-      "bullets": [
-        {
-          "head": "1. 同時發生（Concurrent onset）",
-          "body": "皮膚病灶與內臟腫瘤出現的時間點相近（皮膚表現常為隱匿癌症的首發徵兆）。"
-        },
-        {
-          "head": "2. 病程平行同步（Parallel course）",
-          "body": "皮膚病灶隨著腫瘤切除或治療而明顯改善，也會隨著腫瘤復發轉移而再度惡化。"
-        },
-        {
-          "head": "3. 特定腫瘤關聯（Specific tumor）",
-          "body": "某種特定皮膚病灶高度對應特定種類或解剖部位的腫瘤（如 NME 對應升糖素瘤、Bazex 對應上呼吸消化道 SCC）。"
-        },
-        {
-          "head": "4. 罕見皮膚病（Uncommon dermatosis）",
-          "body": "該皮膚病在一般健康族群中極為罕見，若出現則腫瘤機率大幅攀升。"
-        },
-        {
-          "head": "5. 臨床警示紅旗（Red flags）",
-          "body": "==突然急性發作（abrupt onset）、高齡患者、病灶極為廣泛或位於非典型部位（如黏膜）、對常規皮膚科治療完全無效==。"
-        }
-      ],
-      "trap": {
-        "kind": "trap",
-        "title": "概念釐清：副腫瘤症候群 vs 皮膚轉移 vs 柏哲德氏病（Paget's disease）",
-        "body": "① ==副腫瘤症候群（Paraneoplastic）==皮膚切片內「沒有」癌細胞，是遠端腫瘤分泌因子或自體抗體引起。② @@乳房／乳房外柏哲德氏病（Mammary / Extramammary Paget's disease）@@則屬於「表皮內腺癌浸潤（切片可見 Paget cells）」，臨床表現為乳頭乳暈或會陰部單側濕疹樣紅斑且對類固醇無效，分別提示潛在乳癌（DCIS/IDC）或皮膚附屬器／直腸／泌尿生殖道惡性腫瘤。"
+      "callout": {
+        "kind": "mnemonic",
+        "title": "快速記憶口訣",
+        "body": "天花板（Roof / epidermal side）→ BP；地板（Floor / dermal side）→ EBA（仍須排除 anti-laminin 332 MMP 與 anti-p200）。"
       }
     },
     {
+      "layout": "contrast_columns",
+      "title": "BP 治療策略與 ==ADEPT 主要試驗數據==",
+      "subtitle": "嚴格區分「未畫重點的傳統治療／子數據（灰體參考）」與「螢光重點畫到的 ADEPT 持續緩解數字」",
+      "source_ref": "共筆 p.25 + 螢光重點 p.4｜PPT p.49–53",
+      "columns": [
+        {
+          "title": "BP 傳統治療與 BLISTER（未畫重點／僅供參考）",
+          "prose": "高齡共病患者治療目標為控制水疱並減少類固醇暴露，但以下藥名與 BLISTER 於新版重點皆為灰體參考：",
+          "bullets": [
+            {
+              "head": "外用／口服類固醇（未畫重點／僅供參考）",
+              "body": "條件允許時以強效外用類固醇（如 clobetasol）為主；廣泛或無法外用時以口服 prednisone 替代。"
+            },
+            {
+              "head": "減量替代藥與 BLISTER（未畫重點／僅供參考）",
+              "body": "MTX、AZA、MMF 或 doxycycline。BLISTER 試驗顯示 doxycycline 起始策略短期水疱控制較口服類固醇略弱，但長期嚴重不良事件較少。"
+            }
+          ]
+        },
+        {
+          "title": "★ 老師螢光考點｜ADEPT 主要試驗數據（§八）",
+          "prose": "Dupilumab（anti-IL-4Rα，同時抑制 IL-4 與 IL-13）於 2025/6 獲美國 FDA 核准成人 BP（核准時間本身為灰體參考）。",
+          "bullets": [
+            {
+              "head": "★ 老師螢光考點｜ADEPT 持續緩解率",
+              "body": "老師原說不考但螢光重點有畫到：==ADEPT：持續緩解 18.3% vs 6.1%（95% CI 包含 0）==！（106 位成人 BP 第 36 週結局，95% CI −0.8 至 26.1 跨 0，代表統計上仍有不確定性。）",
+              "exam": true
+            },
+            {
+              "head": "ADEPT 次要終點與核准時程（未畫重點／僅供參考）",
+              "body": "FDA 2025/6 核准 dupilumab；搔癢 NRS 改善 ≥4 分為 38.3% vs 10.5%；累積類固醇中位數為 2.8 g vs 4.1 g（新版重點列灰體參考）。"
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "實務提醒（輔助理解）",
+        "body": "雖美國 FDA 於 2025/6 核准 dupilumab 治療成人 BP，臨床用藥仍依台灣最新適應症與健保給付規範執行。"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "疱疹樣皮膚炎（DH）：==伸側群聚劇癢、TG3、顆粒狀 IgA 與 Dapsone 安全監測==",
+      "subtitle": "對應新版螢光重點 §七(一)–(六) 與 §八：整節幾乎全為老師螢光考點，請完整背熟",
+      "source_ref": "共筆 p.27–29 + 螢光重點 p.3–4｜PPT p.56–62",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_02_fig_21.jpg",
+          "caption": "圖 21（PPT p.57 左）：DH 臨床表現，背部成群聚集的紅斑丘疹、小水疱與抓痕結痂。"
+        },
+        {
+          "image": "lec_02_fig_22.jpg",
+          "caption": "圖 22（PPT p.57 右）：DH 臀部病灶，緊實小水疱與抓破後糜爛色素沉澱。"
+        },
+        {
+          "image": "lec_02_fig_23.jpg",
+          "caption": "圖 23（PPT p.58）：DH 典型對稱分布於伸側：手肘、膝部、臀部、肩胛與後頸。"
+        },
+        {
+          "image": "lec_02_fig_24.jpg",
+          "caption": "圖 24（PPT p.59）：DH 直接免疫螢光（DIF）見「真皮乳頭頂端顆粒狀 IgA 沉積」，區別於 LAD 基底膜帶線狀 IgA。"
+        }
+      ],
+      "panel_title": "★ 老師螢光重點：DH 必背六大條",
+      "prose": "與疱疹病毒無關！與麩質敏感性腸病（celiac disease）高度相關，是新版重點畫最多螢光處之一：",
+      "bullets": [
+        {
+          "head": "★ 老師螢光考點｜症狀、部位與 TG3（§七(一)–(三)）",
+          "body": "• ==超級癢，會有成群的丘疹和小水疱==\n• 主要自體抗原：==TG3（epidermal transglutaminase，表皮轉麩醯胺酶）==\n• 分布：==手肘、膝部、臀部等伸側部位（對稱）==，雖有相關腸病但==腸胃道症狀不明顯==",
+          "exam": true
+        },
+        {
+          "head": "★ 老師螢光考點｜病理雙特徵（§七(四)）",
+          "body": "1. DIF：==真皮乳頭、顆粒狀、IgA==\n2. H&E：==真皮乳頭、嗜中性球聚集==",
+          "exam": true
+        },
+        {
+          "head": "★ 老師螢光考點｜腸病血清篩檢（§七(五)）",
+          "body": "以臨床症狀和皮膚 DIF 診斷 DH，並評估 ==IgA anti-TG2==（麩質敏感腸病自體抗原）與 ==總 IgA==（確認沒有選擇性 IgA 缺乏導致的假陰性）。",
+          "exam": true
+        },
+        {
+          "head": "★ 老師螢光考點｜治療與 Dapsone 安全監測（§七(六)、§八）",
+          "body": "==嚴格無麩質飲食==為長期治療基礎，Dapsone 快速控制皮膚症狀（不能取代飲食）。==Dapsone 治療前要先檢驗 G6PD 活性、血球數和肝腎功能，並追蹤溶血及變性血紅素血症（methemoglobinemia）==（即使 G6PD 正常仍可能發生！）。",
+          "exam": true
+        }
+      ]
+    },
+    {
       "layout": "comparison_table",
-      "title": "Topic 06B｜十大皮膚副腫瘤症候群「皮疹 ↔ 癌症」速查總表",
-      "subtitle": "PPT 第 43 頁完整對照表：依五大臨床型態分類，考前背熟此表即可秒殺所有配對題",
-      "source_ref": "PPT p.43–48｜共筆 p.16–18, p.22–23",
+      "title": "★ 老師螢光考點：==尋常型天疱瘡 PV vs 類天疱瘡 BP 比較（超級重要）==",
+      "subtitle": "完全對應新版螢光重點 §六(七) 六列核心對照表，其中 H&E 與 DIF 兩列特別劃記必考",
+      "source_ref": "共筆 p.26 + 螢光重點 p.3｜PPT p.54–55, p.63",
       "headers": [
-        "臨床分類",
-        "副腫瘤皮膚病名稱",
-        "典型皮膚表現與關鍵字",
-        "主要關聯惡性腫瘤與關聯強度"
+        "比較特徵",
+        "尋常型天疱瘡（PV）",
+        "類天疱瘡（BP）"
       ],
       "rows": [
         [
-          "角化過度型 Hyperkeratotic",
-          "==惡性黑棘皮症 Malignant AN==",
-          "==老年人突然出現、快速廣泛擴散、侵犯口腔等黏膜==之天鵝絨斑塊",
-          "==胃腺癌（Gastric adenocarcinoma，約 60%）==｜關聯強"
+          "水疱",
+          "==鬆弛、易破==",
+          "==緊繃=="
         ],
         [
-          "角化過度型 Hyperkeratotic",
-          "牛肚手 Tripe palms",
-          "手掌粗厚天鵝絨化、==皮紋極度加深如牛肚（exaggerated dermatoglyphics）==",
-          "==肺癌（單獨出現時）、胃癌（合併 AN 時）==｜> 90%"
+          "主要症狀",
+          "==疼痛、糜爛==",
+          "==搔癢==（可能早於水疱）"
         ],
         [
-          "角化過度型 Hyperkeratotic",
-          "==Leser-Trélat sign==",
-          "短期內==突然大量冒出且劇烈搔癢的脂漏性角化病（eruptive, pruritic SKs）==",
-          "==消化道腺癌（GI adenocarcinoma，非肺腺癌！）==、淋巴增生疾病｜具爭議但必考"
+          "黏膜",
+          "常見",
+          "較少見"
         ],
         [
-          "肢端與鱗屑型 Acral & Scaly",
-          "==Bazex syndrome（Acrokeratosis paraneoplastica）==",
-          "==耳朵（耳輪）、鼻子與手指／腳趾==出現==乾癬樣斑塊==，常伴疼痛性==甲周炎與甲下角化==",
-          "==上呼吸消化道鱗狀細胞癌（Upper aerodigestive SCC）==｜~100%"
+          "分離層次",
+          "==表皮內==",
+          "==表皮下==（水疱可撐很大不破）"
         ],
         [
-          "肢端與鱗屑型 Acral & Scaly",
-          "後天性魚鱗病 Acquired ichthyosis",
-          "成人發病、軀幹與四肢伸側全身對稱==板狀魚鱗樣脫屑，屈側相對保留==",
-          "==何杰金氏淋巴瘤（Hodgkin lymphoma）==｜強度不定"
+          "★ ==H&E（必考）==",
+          "==基底層上方棘層鬆解（suprabasal）==",
+          "==表皮下水疱（subepidermal）、嗜酸性球=="
         ],
         [
-          "發炎型 Inflammatory",
-          "旋環紅斑 Erythema gyratum repens",
-          "快速游走（每日移動可達 1 cm）的同心波紋狀==木紋紅斑（wood-grain erythema）==",
-          "==肺癌（Lung cancer）==｜~70%"
-        ],
-        [
-          "發炎型 Inflammatory",
-          "==壞死性游走性紅斑 Necrolytic migratory erythema (NME)==",
-          "==口周與腹股溝==環狀／地圖狀糜爛結痂，常伴==口角炎（angular cheilitis）與舌炎（glossitis）==",
-          "==胰臟升糖素瘤（Glucagonoma）==｜疾病標誌 Hallmark"
-        ],
-        [
-          "嗜中性球型 Neutrophilic",
-          "史維特氏症候群 Sweet syndrome",
-          "突發高燒＋壓痛紅色水腫斑塊；警訊：==水疱潰瘍、口腔黏膜、貧血或血小板異常==",
-          "==急性骨髓性白血病（AML）==｜約 21%"
-        ],
-        [
-          "嗜中性球型 Neutrophilic",
-          "==壞疽性膿皮症 Pyoderma gangrenosum (PG)==",
-          "痛性潰瘍具==紫紅色潛行性邊緣（violaceous undermined borders）==；非典型為上肢水疱型",
-          "血液惡性腫瘤（==AML、多發性骨髓瘤 myeloma==）；另多與 IBD 相關｜4–20%"
-        ],
-        [
-          "危及生命型 Life-threatening",
-          "==副腫瘤性天皰瘡 Paraneoplastic pemphigus (PNP)==",
-          "==頑固性、劇痛且出血結痂的口腔炎（intractable painful stomatitis）==＋多形性皮膚水疱",
-          "==非何杰金氏淋巴瘤（NHL）、慢性淋巴性白血病（CLL）、Castleman disease==｜~100%，死亡率極高"
-        ],
-        [
-          "危及生命型 Life-threatening",
-          "後天性絨毛過度生長症 Hypertrichosis lanuginosa acquisita",
-          "臉部與耳朵突然長出柔軟細長的白色／無色素新生絨毛（\"malignant down\"）",
-          "男性：==肺癌、大腸直腸癌==；女性：==大腸直腸癌、肺癌、乳癌==｜~100%"
+          "★ ==DIF（必考）==",
+          "==細胞間、網狀、IgG ± C3==",
+          "==基底膜帶、線狀、IgG 或 C3=="
         ]
       ],
       "footer": {
         "kind": "exam",
-        "title": "117 新考題實證：這張表直接命中兩題！",
-        "body": "117-25 考 ==NME ↔ Glucagonoma==；117-28 考 ==Leser-Trélat sign ↔ 腸胃道腺癌（而非肺腺癌）==！務必把每一格「皮膚關鍵字 ↔ 對應腫瘤」滾瓜爛熟。"
+        "title": "延伸對照（回到前面表格複習）",
+        "body": "若需一次橫向複習 PF、PNP、DH、EBA、MMP、LAD 全部八大疾病，請回前面「自體免疫水疱疾病總分類表」與「半橋粒與基底膜帶抗原表（BP／EBA／部分 MMP／Anti-p200）」。"
       }
     },
     {
-      "layout": "figure_study",
-      "title": "Topic 06C｜副腫瘤臨床圖譜（一）：角化過度型、肢端鱗屑型與發炎型",
-      "subtitle": "記住這些過目不忘的特殊皮膚圖像：口腔乳突增生、牛肚掌紋、木紋紅斑與口周糜爛",
-      "source_ref": "PPT p.44–46",
-      "fig_grid": true,
-      "figures": [
-        {
-          "image": "lec_06_fig_40.jpg",
-          "caption": "==惡性黑棘皮症（口腔侵犯）==：上下唇與舌背出現廣泛鵝卵石狀乳突增生，見到黏膜受累的黑棘皮症高度指向胃癌（60%）。"
-        },
-        {
-          "image": "lec_06_fig_41.jpg",
-          "caption": "==牛肚手（Tripe palms）==：手掌天鵝絨狀增厚且皮紋脊線極度深陷，外觀如反芻動物胃壁（牛肚），> 90% 合併肺癌或胃癌。"
-        },
-        {
-          "image": "lec_06_fig_42.jpg",
-          "caption": "==Leser-Trélat sign==：老年人背部短期內暴發性長出數十至數百顆搔癢的脂漏性角化症（老人斑），對應消化道腺癌。"
-        },
-        {
-          "image": "lec_06_fig_43.jpg",
-          "caption": "==Bazex syndrome==：趾端腫脹、疼痛性甲周炎與明顯甲下角化過度（亦常見於耳輪與鼻尖乾癬樣斑塊），100% 關聯上呼吸消化道 SCC。"
-        },
-        {
-          "image": "lec_06_fig_44.jpg",
-          "caption": "==後天性魚鱗病（Acquired ichthyosis）==：成人四肢伸側出現乾燥褐色多角形板狀鱗屑，屈側皮膚乾淨，最常見對應 Hodgkin lymphoma。"
-        },
-        {
-          "image": "lec_06_fig_45.jpg",
-          "caption": "==旋環紅斑（Erythema gyratum repens）==：腋下與上臂呈現平行波浪狀、如木頭年輪紋路般的紅斑，約 70% 關聯肺癌。"
-        },
-        {
-          "image": "lec_06_fig_46.jpg",
-          "caption": "==壞死性游走性紅斑（NME）==：口周、唇緣與下頷出現對稱性紅斑、脫屑、結痂與糜爛，伴明顯口角炎，為胰臟升糖素瘤（glucagonoma）經典標誌。"
-        }
-      ],
-      "panel_title": "第一組圖譜記憶重點",
-      "prose": "這七張圖幾乎都是皮膚科教科書（Bolognia）經典原圖：",
-      "bullets": [
-        {
-          "head": "口腔＋手掌＋背部一起出現",
-          "body": "Malignant AN ＋ Tripe palms ＋ Leser-Trélat 常可在同一位胃腸道腺癌或肺癌病人身上同時出現，共同致病機轉皆與腫瘤分泌 TGF-α／EGF 刺激表皮增生有關。"
-        },
-        {
-          "head": "木紋 vs 口周腹股溝糜爛",
-          "body": "看到木紋（wood-grain）選肺癌（Erythema gyratum repens）；看到口周／腹股溝糜爛＋舌炎＋高血糖／體重減輕選升糖素瘤（NME）。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "Topic 06D｜副腫瘤臨床圖譜（二）：嗜中性球型與危及生命型",
-      "subtitle": "認識紫紅色潛行性邊緣潰瘍（PG）、出血性口腔炎（PNP）與惡性絨毛（Malignant down）",
-      "source_ref": "PPT p.47–48",
-      "fig_grid": true,
-      "figures": [
-        {
-          "image": "lec_06_fig_47.jpg",
-          "caption": "==Sweet syndrome==：頭頸部與上軀幹突發多發壓痛、鮮紅色水腫性斑塊（有時看似水疱），若合併血球減少或黏膜潰瘍須高度警覺 AML。"
-        },
-        {
-          "image": "lec_06_fig_48.jpg",
-          "caption": "==壞疽性膿皮症（Pyoderma gangrenosum, PG）==：深部痛性潰瘍，最經典特徵是邊緣呈==紫羅蘭色且向內懸垂掏空（violaceous undermined borders）==；!!切忌輕易清創（debridement）以免 Pathergy 現象惡化!!。"
-        },
-        {
-          "image": "lec_06_fig_49.jpg",
-          "caption": "==副腫瘤性天皰瘡（Paraneoplastic pemphigus）==：上下唇與口腔黏膜極度嚴重、劇痛難治的出血性糜爛與黑褐色血痂，100% 關聯淋巴瘤／CLL，預後極差。"
-        },
-        {
-          "image": "lec_06_fig_50.jpg",
-          "caption": "==後天性絨毛過度生長症（Hypertrichosis lanuginosa acquisita）==：鼻尖、雙頰與下巴突然長出細長柔軟的胎毛狀絨毛（malignant down），高度預示肺、大腸或乳癌。"
-        }
-      ],
-      "panel_title": "危及生命與處置警訊",
-      "prose": "面對嗜中性球性皮膚病與危及生命的副腫瘤症候群，內科鑑別與處置陷阱極多：",
-      "bullets": [
-        {
-          "head": "PG 絕不可當成感染猛開刀清創",
-          "body": "PG 因外觀潰瘍流膿常被誤診為壞死性筋膜炎而送去外科清創，但 PG 具有顯著的 ==Pathergy phenomenon（受創傷後病灶反而急速擴大）==，++首選治療是系統性類固醇或免疫調節劑++，而非反覆清創！"
-        },
-        {
-          "head": "PNP 的死亡主因",
-          "body": "副腫瘤性天皰瘡除了劇痛口腔炎，還常併發致命的@@阻塞性細支氣管炎（bronchiolitis obliterans）@@導致呼吸衰竭，需立即轉介專科與尋找潛在 NHL/CLL/Castleman 腫瘤。"
-        }
-      ]
-    },
-    {
       "layout": "clinical_takeaways",
-      "title": "考前最後檢核與高頻記憶錨點",
-      "subtitle": "See the skin. Think systemically. Act early.",
-      "source_ref": "PPT p.50｜共筆重點整理",
+      "title": "考前實戰總整理：三大臨床情境與 4 項螢光試驗／安全口訣",
+      "subtitle": "對應新版螢光重點 §九 三種情境與 §八 四項治療安全／主要數據",
+      "source_ref": "共筆 p.30, p.32 + 螢光重點 p.4｜PPT p.64–65",
       "take_homes": [
-        {
-          "head": "1. 血管與潰瘍位置雙軸",
-          "body": "舌紫＝中樞發紺；手冷斑駁＝末梢發紺。PAOD 見 elevation pallor ＋ dependent rubor（外踝／腳趾潰瘍，測 ABI）；靜脈疾病見倒置香檳腿、白萎縮與內踝潰瘍。血管攝影後藍趾＋切片 cholesterol clefts＝膽固醇栓塞。"
-        },
-        {
-          "head": "2. Livedo 必殺區分",
-          "body": "對稱閉合環、天冷出現保暖會退＝Livedo reticularis（良性）；不對稱破碎不完整環、保暖不退＝Livedo racemosa（病理性：APS、血管炎、栓塞）。"
-        },
-        {
-          "head": "3. 絕不可漏診的兩大內科急症",
-          "body": "==Calciphylaxis（ESRD＋劇痛紫斑→黑焦痂，敗血症一年死亡率 ≥ 50%）== 與 ==Paraneoplastic pemphigus（難治痛性出血口腔炎，NHL/CLL）==。"
-        },
-        {
-          "head": "4. 手背紅疹與指甲線索",
-          "body": "Gottron papules 在指關節「上」（DM）；ACLE 閃避指關節「間」（SLE）。Lovibond > 180°＝杵狀指；20 指黃厚慢＋淋巴水腫＋肺病＝黃甲症候群；Terry's nails＝肝硬化；Lindsay's half-and-half nails＝慢性腎病。"
-        },
-        {
-          "head": "5. 副腫瘤五大配對速背",
-          "body": "老年廣泛／黏膜 AN（胃癌）；Tripe palms（肺／胃）；Leser-Trélat（GI 腺癌）；Bazex（上呼吸消化道 SCC）；Acquired ichthyosis（Hodgkin）；EGR 木紋（肺癌）；NME（升糖素瘤）；Sweet/PG（AML/骨髓瘤）。"
-        }
+        "★ 老師螢光考點｜情境一：==疼痛性口腔糜爛 ＋ 容易破的水疱== → ==尋常型天疱瘡 PV==（Dsg3 ± Dsg1、suprabasal＋墓碑排列、網狀 IgG ± C3）。若伴頑固口炎／唇出血痂／多型態皮疹 → 警覺 ==PNP==（envoplakin/periplakin、interface dermatitis、閉塞性細支氣管炎）。",
+        "★ 老師螢光考點｜情境二：==高齡 ＋ 劇癢 ＋ 緊繃水疱（或只有蕁麻疹樣、濕疹樣斑塊）== → ==類天疱瘡 BP==（BP180/BP230、表皮下＋嗜酸性球、BMZ 線狀 IgG/C3、salt-split roof、問 DPP-4i）。",
+        "★ 老師螢光考點｜情境三：==對稱的伸側劇癢 ＋ 成群抓痕== → ==疱疹樣皮膚炎 DH==（TG3、真皮乳頭嗜中性球＋顆粒狀 IgA、測 IgA anti-TG2＋總 IgA、無麩質飲食＋Dapsone）。",
+        "切片保存鐵則：==H&E 取新鮮水疱邊緣進福馬林==；==DIF 取水疱旁外觀正常皮膚進 Michel transport medium（禁放福馬林）==。",
+        "DIF 四病一口記：Pemphigus ==表皮細胞間網狀 IgG±C3==；BP ==BMZ 線狀 IgG/C3==；LAD ==BMZ 線狀 IgA==；DH ==真皮乳頭顆粒狀 IgA==。"
       ],
-      "mnemonic_title": "10 秒考前鑑別口訣卡",
-      "mnemonics": "• @@舌藍中樞、指冷末梢@@：氧不夠看舌頭，灌流差看指尖。\n• @@內靜脈、外動脈@@：內踝淺潰瘍找靜脈，外踝／趾頭找 PAOD 測 ABI。\n• @@狼瘡躲溝也躲節，皮肌專踩指關節@@：ACLE spares nasolabial fold & knuckles；DM Gottron sits on MCP/IP.\n• @@肝吃蜘蛛掌紅斑，腎怕鈣化黑焦痂，糖看黑棘黃瘤前脛斑@@。\n• @@木頭肺癌、糜爛升糖、牛肚胃肺、老人斑腸腺、耳朵喉癌、胎毛大腸肺乳@@。"
+      "mnemonic_title": "4 項螢光畫到的試驗／安全數字 ＋ Salt-split 口訣",
+      "mnemonics": "• ==PV（Rituximab）==：用藥前驗 ==HBsAg、anti-HBc==；==Ritux 3：89% vs 34%（24 個月 CR off therapy）==；==PEMPHIX（vs MMF）：40% vs 10%（52 週）==。\n• ==BP（Dupilumab）==：==ADEPT：持續緩解 18.3% vs 6.1%（95% CI 包含 0）==。\n• ==DH（Dapsone）==：前驗 ==G6PD、血球、肝腎功能==；追蹤==溶血及變性血紅素血症==。\n• ==Salt-split==：天花板（epidermal side / roof）→ BP；地板（dermal side / floor）→ EBA（需進一步鑑別）。"
     }
   ],
   "quizzes": [
     {
-      "year": "117-25",
-      "stem": "下列哪一種皮膚腫瘤伴隨症候群（Cutaneous paraneoplastic syndrome）的出現最常與升糖素瘤（Glucagonoma）有關？",
+      "year": "117-43（洪千惠老師）",
+      "stem": "尋常型天疱瘡（PV）下列何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "Necrolytic migratory erythema (NME)",
-          "correct": true,
-          "explain": "==壞死性游走性紅斑（NME）==是胰臟 α 細胞升糖素瘤（glucagonoma）最具特異性的標誌（hallmark），好發於口周、腹股溝與摩擦處，呈現環狀／地圖狀糜爛結痂，常合併口角炎（angular cheilitis）、舌炎（glossitis）、體重減輕與新發糖尿病。"
+          "text": "臨床表現為黏膜與皮膚的糜爛病灶",
+          "correct": false,
+          "explain": "正確敘述。PV 典型影響口腔等黏膜與皮膚，因水疱位於基底層上方易破裂，臨床常呈現廣泛疼痛性糜爛。"
         },
         {
           "label": "(B)",
-          "text": "Malignant acanthosis nigricans",
+          "text": "基底層上方棘層鬆解（suprabasal acantholysis）",
           "correct": false,
-          "explain": "惡性黑棘皮症（Malignant AN）好發於高齡突然發作且廣泛侵犯口腔等黏膜，最常相關的惡性腫瘤為==胃腺癌（約 60%）==等消化道惡性腫瘤，而非升糖素瘤。"
+          "explain": "正確敘述。PV 的經典 H&E 病理變化即為基底層上方棘層鬆解（suprabasal acantholysis）與墓碑排列（row of tombstones）。"
         },
         {
           "label": "(C)",
-          "text": "Sign of Leser-Trélat",
-          "correct": false,
-          "explain": "Leser-Trélat sign 為短期內大量冒出且搔癢的脂漏性角化病（eruptive pruritic seborrheic keratoses），最常相關腫瘤為==胃腸道腺癌（GI adenocarcinoma）==與淋巴增生疾病。"
+          "text": "水泡位於表皮淺層",
+          "correct": true,
+          "explain": "錯誤陳述（本題正解）。水疱位於表皮淺層（角質層下 subcorneal 或顆粒層附近）是落葉型天疱瘡（PF）的特徵；PV 的裂隙位於較深層的基底層上方（suprabasal）。"
         },
         {
           "label": "(D)",
-          "text": "Sweet syndrome",
+          "text": "由於體內的 B 淋巴球產生了對抗皮膚表皮蛋白 desmoglein 1（Dsg 1）及 desmoglein 3（Dsg 3）的自體免疫抗體",
           "correct": false,
-          "explain": "Sweet syndrome（急性發熱性嗜中性球皮膚病）約 21% 與癌症相關，最常見為血液惡性腫瘤（尤其是==急性骨髓性白血病 AML==）。"
-        },
-        {
-          "label": "(E)",
-          "text": "Pyoderma gangrenosum",
-          "correct": false,
-          "explain": "壞疽性膿皮症（PG）約 4–20% 與惡性腫瘤相關，主要同樣為==血液系統惡性腫瘤（如 AML、多發性骨髓瘤 myeloma）==，另常伴發發炎性腸道疾病（IBD）。"
+          "explain": "正確敘述。PV 黏膜型主要為 anti-Dsg3，黏膜皮膚型則常同時具備 anti-Dsg3 與 anti-Dsg1 自體抗體。"
         }
       ],
-      "takeaway": "看到胰臟升糖素瘤（Glucagonoma）直接鎖定 ==Necrolytic migratory erythema（NME）==，經典部位是口周與腹股溝糜爛＋舌炎口角炎。"
+      "takeaway": "PV 的裂隙在深層的 ==suprabasal（基底層上方）==；表皮極淺層 ==subcorneal== 則是 PF 的特徵。"
     },
     {
-      "year": "117-26",
-      "stem": "皮肌炎（Dermatomyositis）與紅斑性狼瘡（Lupus erythematosus）的皮疹有時難以區分，但下列哪一種皮膚表現是皮肌炎（Dermatomyositis）特有，且通常位於掌指關節（MCP）或指間關節（IP）的伸側？",
+      "year": "117-44（洪千惠老師）",
+      "stem": "關於「尋常型天疱瘡（PV）」與「類天疱瘡（Bullous pemphigoid, BP）」的比較，下列何者正確？",
       "options": [
         {
           "label": "(A)",
-          "text": "Malar rash",
+          "text": "PV 為表皮下水泡，BP 為表皮內水泡",
           "correct": false,
-          "explain": "蝴蝶斑（Malar rash）為局部急性皮膚型紅斑性狼瘡（localized ACLE）的典型表現，分佈於雙頰與鼻樑且特徵性地避開鼻唇溝。"
+          "explain": "錯誤。兩者正好相反：PV 為表皮內水疱（suprabasal），BP 為表皮下水疱（subepidermal）。"
         },
         {
           "label": "(B)",
-          "text": "Discoid rash",
+          "text": "PV 主要見嗜酸性球浸潤，BP 為中性球為主",
           "correct": false,
-          "explain": "盤狀紅斑（Discoid rash / DLE）屬於慢性皮膚型紅斑性狼瘡（CCLE），常見於臉部、頭皮與耳朵，呈邊緣色素沉澱、鱗屑、毛囊角質栓塞與中央萎縮性疤痕。"
+          "explain": "錯誤。BP 典型以大量「嗜酸性球（eosinophils）」浸潤與嗜酸性球海綿狀變化（eosinophilic spongiosis）為主；真皮乳頭嗜中性球聚集則是疱疹樣皮膚炎（DH）的典型表現。"
         },
         {
           "label": "(C)",
-          "text": "Gottron papules",
+          "text": "PV 的直接免疫螢光為表皮細胞間 IgG 網狀沉積，BP 則為基底膜帶線狀 IgG 沉積",
           "correct": true,
-          "explain": "==Gottron papules== 為皮肌炎具診斷特異性（pathognomonic）且屬於 Sontheimer 主要診斷標準之表徵，分佈於==掌指關節（MCP）及近／遠端指間關節（PIP/DIP）的伸側骨突處==。相反地，SLE 的泛發性 ACLE 手背皮疹會避開關節（knuckle sparing）而分佈於指節之間的皮膚。"
+          "explain": "正確（本題正解）。PV 的 DIF 呈現表皮細胞間網狀（fishnet）IgG ± C3；BP 的 DIF 則呈現基底膜帶連續線狀 IgG 及／或 C3 沉積。"
         },
         {
           "label": "(D)",
-          "text": "Livedo reticularis",
+          "text": "BP 多侵犯口腔黏膜，PV 幾乎不侵犯黏膜",
           "correct": false,
-          "explain": "網狀青斑（Livedo reticularis）為紫羅蘭色網狀血管紋路，可見於生理性受寒、SLE、血管炎或發紺等，並非皮肌炎特有之指關節伸側丘疹。"
-        },
-        {
-          "label": "(E)",
-          "text": "Periungual telangiectasia",
-          "correct": false,
-          "explain": "甲周微血管擴張（Periungual telangiectasia）雖常見於皮肌炎，但同樣普遍見於 SLE、系統性硬化症（SSc）等結締組織疾病，因此並非皮肌炎所特有。"
+          "explain": "錯誤。正好相反：PV 極常侵犯口腔黏膜且疼痛性口腔糜爛常早於皮膚病灶；BP 較少侵犯黏膜。"
         }
       ],
-      "takeaway": "手背紅疹「==上關節（MCP/IP 伸側）＝皮肌炎 Gottron papules；避開關節（指節間）＝紅斑性狼瘡 ACLE==」，兩者絕不可搞混。"
+      "takeaway": "PV vs BP 五大對比：表皮內 vs 表皮下、鬆弛痛 vs 緊繃癢、黏膜常見 vs 少見、棘層鬆解 vs 嗜酸性球、細胞間網狀 IgG vs 基底膜帶線狀 IgG/C3。"
     },
     {
-      "year": "117-27",
-      "stem": "關於 Calciphylaxis 的敘述，下列何者正確？",
+      "year": "117-45（洪千惠老師）",
+      "stem": "一位病人皮膚有廣泛淺層結痂、鱗屑糜爛病灶，幾乎不侵犯口腔黏膜。血清檢查發現只有 anti-Dsg1 抗體，沒有 anti-Dsg3 抗體。最可能的診斷為：",
       "options": [
         {
           "label": "(A)",
-          "text": "常見於甲狀腺功能低下的患者",
+          "text": "黏膜優勢型尋常型天疱瘡",
           "correct": false,
-          "explain": "Calciphylaxis（鈣化性小動脈病）最常見於==末期腎臟病（ESRD）接受血液／腹膜透析的病人==（常伴次發性副甲狀腺功能亢進，而非甲狀腺功能低下）。"
+          "explain": "錯誤。黏膜優勢型 PV 主要是 anti-Dsg3 陽性，且以疼痛性口腔黏膜糜爛為主。"
         },
         {
           "label": "(B)",
-          "text": "是一種良性的皮膚鈣化沈積，通常無痛且會自行痊癒",
-          "correct": false,
-          "explain": "Calciphylaxis 絕非良性！它是伴隨==極度劇烈疼痛的致命急症，一年死亡率高達 50% 以上==，主要死因為繼發性敗血症（sepsis）。"
+          "text": "落葉型天疱瘡（PF）",
+          "correct": true,
+          "explain": "正確（本題正解）。依 Desmoglein 代償理論，單獨 anti-Dsg1 抗體只破壞表皮淺層黏附（因表皮淺層缺乏 Dsg3 代償），造成淺層鱗屑結痂與糜爛，而黏膜有充足的 Dsg3 代償因此通常不受累，為典型 PF 表現。"
         },
         {
           "label": "(C)",
-          "text": "臨床表現初期為網狀青斑（Livedo reticularis）或紫色斑駁，後期進展為黑色焦痂（Necrotic eschars）",
-          "correct": true,
-          "explain": "正確！疾病初期因皮下小動脈鈣化與痙攣灌注不足，出現劇痛性硬結、紫羅蘭色斑駁（violaceous mottling）或網狀青斑；當管腔完全血栓阻塞後，會迅速缺血壞死形成深部潰瘍與==黑色壞死焦痂（necrotic eschars）==。"
+          "text": "黏膜類天疱瘡",
+          "correct": false,
+          "explain": "錯誤。黏膜類天疱瘡（MMP）主要侵犯黏膜（特別是口腔與眼結膜易留疤），標的為 BP180、laminin 332 等基底膜帶抗原，非 Dsg1。"
         },
         {
           "label": "(D)",
-          "text": "主要發生在頭頸部及上肢末端",
+          "text": "類天疱瘡",
           "correct": false,
-          "explain": "病灶主要好發於==下肢（小腿、大腿）以及脂肪豐富區域（如腹部、臀部）==，較少單獨發生於頭頸部。"
-        },
-        {
-          "label": "(E)",
-          "text": "與鈣磷代謝平衡無關，主要是病毒感染造成",
-          "correct": false,
-          "explain": "核心致病機轉正是 ESRD 中==鈣與磷恆定調控失衡（高血磷、高鈣磷乘積、PTH 過高）==導致血管壁中層鈣化與內膜纖維化血栓，與病毒感染無關。"
+          "explain": "錯誤。類天疱瘡（BP）好發高齡、呈現劇癢緊繃性水疱，抗體標的為 BP180 與 BP230。"
         }
       ],
-      "takeaway": "ESRD 透析病患出現下肢「==劇痛紫色斑駁 → 黑色壞死焦痂==」＝ ==Calciphylaxis（內科急症，一年死亡率 ≥ 50%）==。"
+      "takeaway": "==只有 anti-Dsg1 ＋ 淺層鱗屑結痂 ＋ 不犯口腔黏膜 → 落葉型天疱瘡（PF）==。"
     },
     {
-      "year": "117-28",
-      "stem": "下列配對，何者為非？",
+      "year": "117-46（洪千惠老師）",
+      "stem": "關於疱疹樣皮膚炎（Dermatitis herpetiformis），下列何者正確？",
       "options": [
         {
           "label": "(A)",
-          "text": "Dermatofibroma: dimple / retraction sign",
+          "text": "與麩質敏感腸病無關",
           "correct": false,
-          "explain": "配對正確。皮膚纖維瘤（Dermatofibroma）為良性真皮纖維組織細胞增生，從兩側向內擠壓時，中央會因真皮膠原纖維向下牽扯而凹陷，稱為 ==dimple sign（酒窩徵象）或 Fitzpatrick sign==。"
+          "explain": "錯誤。DH 與麩質敏感性腸病（gluten-sensitive enteropathy / celiac disease）高度相關，即使沒有明顯腹瀉腹痛也須評估腸病。"
         },
         {
           "label": "(B)",
-          "text": "Eruptive seborrheic keratosis : Leser-Trélat sign，最常與肺腺癌相關",
+          "text": "直接免疫螢光顯示真皮乳頭頂端顆粒狀 IgA 沉積",
           "correct": true,
-          "explain": "本選項敘述錯誤（故為本題應選之「非」）。短期內突然大量出現且搔癢的脂漏性角化病確實稱為 ==Leser-Trélat sign==，但最常相關的內臟惡性腫瘤為==腸胃道腺癌（gastrointestinal adenocarcinoma，特別是胃癌與大腸癌）==，而非肺腺癌。"
+          "explain": "正確（本題正解）。DH 的 DIF（取病灶旁外觀正常皮膚）典型為真皮乳頭頂端顆粒狀（granular）IgA 沉積，需與線狀 IgA 疾病（基底膜帶線狀 IgA）區分。"
         },
         {
           "label": "(C)",
-          "text": "Melanoma: parallel ridge pattern",
+          "text": "主要自體抗原為 BP180",
           "correct": false,
-          "explain": "配對正確。發生於手掌或腳底（肢端）的黑色素瘤（ALM）在皮膚鏡下最典型的惡性特徵為 ==parallel ridge pattern（平行脊狀型態）==；相對地，良性肢端痣多沿著較細的皮溝分佈，稱為 parallel furrow pattern。"
+          "explain": "錯誤。DH 的主要皮膚自體抗原為表皮轉麩醯胺酶（TG3, epidermal transglutaminase）；BP180 是類天疱瘡（BP）的主要標的。"
         },
         {
           "label": "(D)",
-          "text": "Dysplastic nevus: signature pattern",
+          "text": "對類固醇口服治療反應快速且為首選",
           "correct": false,
-          "explain": "配對正確。多發性非典型痣（dysplastic nevi）患者身上的痣往往呈現一致的個人特定皮膚鏡形態，稱為 ==signature pattern==，臨床藉此配合醜小鴨徵象（ugly duckling sign）篩檢異常病灶。"
-        },
-        {
-          "label": "(E)",
-          "text": "以上配對均正確",
-          "correct": false,
-          "explain": "因選項 (B) 將 Leser-Trélat sign 對應腫瘤誤寫為肺腺癌，故本項不正確。"
+          "explain": "錯誤。DH 對全身性類固醇反應不佳。嚴格無麩質飲食（gluten-free diet）是長期治療基礎，而 dapsone 才是快速控制皮膚劇癢與水疱的首選藥物（用藥前需驗 G6PD）。"
         }
       ],
-      "takeaway": "==Leser-Trélat sign==（突發搔癢多發脂漏性角化病）最常關聯==腸胃道腺癌（GI adenocarcinoma）==；另外順便複習肢端黑色素瘤看皮「脊」（parallel ridge）。"
+      "takeaway": "DH 四核心：==伸側對稱成群劇癢、TG3 與麩質腸病、真皮乳頭顆粒狀 IgA、無麩質飲食＋Dapsone（前驗 G6PD）==。"
     },
     {
-      "year": "116-12（舊老師供參）",
-      "stem": "Which of the following is \"not\" the common skin manifestation in hepatic disease?",
+      "year": "116-5（洪千惠老師）",
+      "stem": "Pemphigus Vulgaris 下列何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "Pruritus",
+          "text": "Pemphigus vulgaris (PV) is an autoimmune disease that results in blisters on cutaneous and mucosal surfaces and is characterized primarily by acantholysis.",
           "correct": false,
-          "explain": "膽汁鬱積性搔癢（Cholestatic pruritus）是肝膽疾病（如 PBC、PSC、膽道阻塞）極常見且難治的皮膚症狀，通常四肢最嚴重。"
+          "explain": "正確敘述。PV 是由抗 Dsg 自體抗體導致角質形成細胞棘層鬆解（acantholysis）的自體免疫疾病，影響皮膚與黏膜。"
         },
         {
           "label": "(B)",
-          "text": "Spider angioma",
+          "text": "Pemphigus vulgaris is the most common form of pemphigus.",
           "correct": false,
-          "explain": "蜘蛛斑（Spider angioma）常見於肝硬化，好發臉、頸與上胸部，與雌激素代謝下降及血中 VEGF、bFGF 升高有關。"
+          "explain": "正確敘述。PV 約佔所有天疱瘡的 70%，是最常見的亞型。"
         },
         {
           "label": "(C)",
-          "text": "Porphyria cutanea tarda",
+          "text": "Exposure to certain medications like penicillamine and captopril can trigger PV.",
           "correct": false,
-          "explain": "緩發性皮膚病變紫質症（PCT）因肝臟 UROD 酵素缺乏引起，常與酒精性肝病、C 型肝炎（HCV）及肝臟鐵質沉積高度相關。"
+          "explain": "正確敘述。Penicillamine 與 captopril 等含硫醇（thiol / -SH）藥物可誘發藥物性天疱瘡。"
         },
         {
           "label": "(D)",
-          "text": "Acquired perforating dermatosis",
-          "correct": true,
-          "explain": "本題應選 (D)。==後天性穿透性皮膚病（Acquired perforating dermatosis, APD）==主要是==末期腎臟病（ESRD，尤其透析患者）與糖尿病==的典型相關皮膚病變，並非肝臟疾病的常見表現。"
+          "text": "In patients with PV, autoantibodies against desmoglein 1 (Dsg 1) and desmoglein 3 (Dsg 3) is the purported cause.",
+          "correct": false,
+          "explain": "正確敘述。黏膜型 PV 針對 Dsg3，黏膜皮膚型 PV 同時針對 Dsg3 與 Dsg1。"
         },
         {
           "label": "(E)",
-          "text": "Terry's nail",
-          "correct": false,
-          "explain": "Terry's nail（指甲近端 80% 呈毛玻璃狀泛白、僅遠端保留 1–2 mm 粉紅帶）高度與肝硬化相關（約見於 80% 肝硬化患者）。"
+          "text": "The classic histopathologic finding is subcorneal acantholysis.",
+          "correct": true,
+          "explain": "錯誤陳述（本題正解）。Subcorneal acantholysis（角質層下棘層鬆解）是落葉型天疱瘡（PF）的病理特徵；PV 的典型病理是 suprabasal acantholysis（基底層上方棘層鬆解）。"
         }
       ],
-      "takeaway": "系統疾病歸類必記：==Acquired perforating dermatosis ＝ 腎臟（ESRD）＋ 糖尿病==；==Terry's nail ＝ 肝硬化==；==Lindsay's half-and-half nail ＝ CKD==。"
+      "takeaway": "英文題核心一樣考分離層次：==PV 為 suprabasal acantholysis==；==PF 為 subcorneal acantholysis==。"
     },
     {
-      "year": "116-14 / 110（舊老師供參）",
-      "stem": "Which of the following is the \"incorrect\" statement regarding xanthoma?（應選兩項）",
+      "year": "116-6（洪千惠老師）",
+      "stem": "Pemphigus Vulgaris 下列何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "Xanthoma is often associated with hyperlipidemia.",
+          "text": "The diagnosis of PV is based on clinical, histopathologic, and laboratory studies.",
           "correct": false,
-          "explain": "敘述正確。黃瘤（Xanthoma）大多反映血脂異常或脂蛋白代謝障礙（部分平面型或眼瞼黃斑瘤也可出現於正常血脂者）。"
+          "explain": "正確敘述。PV 診斷須整合臨床表現、H&E 組織病理與 DIF／IIF／ELISA 等實驗室免疫檢查。"
         },
         {
           "label": "(B)",
-          "text": "Xanthelasma often occurs in eyelids.",
-          "correct": false,
-          "explain": "敘述正確。眼瞼黃斑瘤（Xanthelasma palpebrarum）是最常見的黃瘤亞型，典型對稱出現於上下眼瞼內眥處。"
+          "text": "Direct immunofluorescence is an important tool for the diagnosis of PV, which shows an intercellular pattern of IgA in the epidermis.",
+          "correct": true,
+          "explain": "錯誤陳述（本題正解）。PV 的 DIF 典型呈現表皮細胞間網狀的「IgG」沉積（常伴 C3），而非 IgA！表皮細胞間 IgA 見於少見的 IgA pemphigus。"
         },
         {
           "label": "(C)",
-          "text": "Eruptive xanthoma often occurs in patients with cholestasis or diabetes.",
+          "text": "The first-line treatment of mild PV is systemic corticosteroids, which take several weeks to achieve a response.",
           "correct": false,
-          "explain": "敘述正確。突發性黃瘤（Eruptive xanthoma）常見於控制不良之糖尿病合併嚴重高三酸甘油酯血症（TG > 1000 mg/dL），亦可見於部分膽汁鬱積或脂蛋白代謝異常患者。"
+          "explain": "正確敘述。全身性類固醇仍是輕度 PV 控制病情的傳統基礎治療選項之一，通常需數週達到反應。"
         },
         {
           "label": "(D)",
-          "text": "Planar xanthoma is associated with liver diseases.",
+          "text": "Anti-CD20 monoclonal antibodies, such as rituximab, are the preferred modality to use in conjunction with corticosteroids for first-line treatment in moderate-to-severe pemphigus.",
           "correct": false,
-          "explain": "敘述正確。扁平黃瘤（Planar xanthoma，尤其手掌紋掌皺褶黃瘤 palmar crease xanthoma）常與膽汁鬱積性肝病（如 PBC）或多發性骨髓瘤等單株免疫球蛋白異常相關。"
+          "explain": "正確敘述。Rituximab 合併短期全身性類固醇是成人中重度 PV 的首選第一線治療方案（Ritux 3 試驗支持）。"
         },
         {
           "label": "(E)",
-          "text": "Xanthelasma often presents as severe itching yellow plaques.",
-          "correct": true,
-          "explain": "敘述錯誤（應選）。==眼瞼黃斑瘤（Xanthelasma）通常完全無痛且不癢（asymptomatic）==，患者就醫多為美觀考量，不會有劇烈搔癢。"
-        },
-        {
-          "label": "(F)",
-          "text": "Lesions are consisted of abnormal lipid deposition and foam cells.",
+          "text": "Paraneoplastic pemphigus also presents with mucocutaneous vesicles and bullae similar to PV.",
           "correct": false,
-          "explain": "敘述正確。所有黃瘤的組織病理共同特徵皆為真皮內吞噬脂質的巨噬細胞，即泡沫細胞（foam cells / Touton giant cells）聚集。"
-        },
-        {
-          "label": "(G)",
-          "text": "Xanthelasma most commonly occurs in forearms.",
-          "correct": true,
-          "explain": "敘述錯誤（應選）。Xanthelasma 專指發生於==眼瞼（eyelids）==的黃瘤，而非前臂（forearms）。"
-        },
-        {
-          "label": "(H)",
-          "text": "Tendinous xanthoma most commonly occurs in tendon.",
-          "correct": false,
-          "explain": "敘述正確。肌腱黃瘤（Tendinous xanthoma）好發於阿基里斯腱與手背伸肌腱，高度提示家族性高膽固醇血症。"
+          "explain": "正確敘述。PNP 同樣會有嚴重的黏膜口炎與皮膚水疱糜爛，臨床須與 PV 鑑別。"
         }
       ],
-      "takeaway": "Xanthelasma 專長在==眼瞼==、且==無痛無癢（不會劇癢）==；若要找與糖尿病／高三酸甘油酯相關則選 ==Eruptive xanthoma==。"
+      "takeaway": "PV 的 DIF 是細胞間網狀 ==IgG ± C3==（不是 IgA！）；中重度 PV 第一線首選為 ==rituximab 合併短期類固醇==。"
     },
     {
-      "year": "116–107 合併題（舊老師供參）",
-      "stem": "Which of the following is \"not\" the common skin manifestation in patients with porphyria cutanea tarda (PCT)?（應選五項）",
+      "year": "116-7（洪千惠老師）",
+      "stem": "水泡病下列何者為是？",
       "options": [
         {
           "label": "(A)",
-          "text": "Blisters",
+          "text": "Pemphigus foliaceus: Cutaneous involvement only, subcorneal acantholytic blisters, IgG autoantibodies against desmoglein 1.",
           "correct": false,
-          "explain": "屬於 PCT 常見表現：日光曝露部位（尤其手背與前臂）易因輕微摩擦產生水疱（vesicles / bullae）。"
+          "explain": "單看敘述正確：PF 僅侵犯皮膚（不犯黏膜）、呈角質層下棘層鬆解水疱、具抗 Dsg1 IgG 抗體。但因本題有「All of the above」，歷屆參考答案選 (E)。"
         },
         {
           "label": "(B)",
-          "text": "Erosions",
+          "text": "Paraneoplastic pemphigus: Extensive, intractable stomatitis and variable cutaneous findings with multiform exanthems, associated neoplastic disease, suprabasal acantholytic blisters, autoantibodies against desmoplakins or other desmosomal antigens.",
           "correct": false,
-          "explain": "屬於 PCT 常見表現：水疱破裂後因皮膚脆弱形成糜爛（erosions），癒合常留下粟丘疹（milia）與萎縮疤痕。"
+          "explain": "單看敘述正確：PNP 表現為頑固性口炎、多型態皮疹、伴隨腫瘤、基底層上方棘層鬆解與抗 plakin／橋粒抗體。"
         },
         {
           "label": "(C)",
-          "text": "Photosensitivity",
+          "text": "While most cases of pemphigus foliaceus are idiopathic, environmental factors appear to contribute in the development of endemic pemphigus foliaceus (fogo selvagem).",
           "correct": false,
-          "explain": "屬於 PCT 常見表現：紫質沉積於皮膚吸收 400 nm 左右 Soret 波段藍紫光後產生活性氧造成光敏感皮膚脆弱。"
+          "explain": "單看敘述正確：地方流行型 PF（巴西 fogo selvagem）與遺傳易感性及環境暴露（如沙蠅唾液抗原 LJM11 交叉反應）有關。"
         },
         {
           "label": "(D)",
-          "text": "Hairless",
-          "correct": true,
-          "explain": "非 PCT 表現（應選）。==PCT 會出現多毛症（hypertrichosis），特別是在雙頰顴骨與顳部（malar/temporal）長出細毛，而非無毛（hairless）==。"
+          "text": "Tumors associated with PNP (paraneoplastic pemphigus) are mostly hematologic malignancies, including lymphoma, leukemia, and Castleman disease.",
+          "correct": false,
+          "explain": "老師校訂提醒：選項將屬於淋巴增生性疾病的 Castleman disease 一併稱為血液「惡性腫瘤」，分類較不精確；正確說法為 PNP 常伴「淋巴增生性疾病（包括 NHL、CLL 與 Castleman disease）」。本題歷屆參考答案仍為 (E)。"
         },
         {
           "label": "(E)",
-          "text": "Mucinosis",
+          "text": "All of the above",
           "correct": true,
-          "explain": "非 PCT 表現（應選）。皮膚黏液沉積症（Mucinosis）主要與甲狀腺疾病（如 Graves 脛前黏液水腫）或腫脹性紅斑狼瘡相關，與 PCT 無關。"
-        },
-        {
-          "label": "(F)",
-          "text": "Sclerodermoid change",
-          "correct": false,
-          "explain": "屬於 PCT 表現：慢性患者可於頭頸、前胸甚至防曬部位出現硬皮樣皮膚硬化變化（sclerodermoid plaques）。"
-        },
-        {
-          "label": "(G)",
-          "text": "Hyperpigmentation",
-          "correct": false,
-          "explain": "屬於 PCT 表現：日曬部位常見瀰漫性或如肝斑（melasma-like）的色素沉著。"
-        },
-        {
-          "label": "(H)",
-          "text": "Hypopigmentation",
-          "correct": false,
-          "explain": "屬於 PCT 表現：水疱糜爛癒合後的萎縮疤痕處常伴隨色素減退。"
-        },
-        {
-          "label": "(I)",
-          "text": "Hypertrichosis",
-          "correct": false,
-          "explain": "屬於 PCT 經典表現（尤其顴骨與眼周顳部多毛）。"
-        },
-        {
-          "label": "(J)",
-          "text": "Hyperkeratosis",
-          "correct": true,
-          "explain": "非 PCT 常見典型表徵（應選，依舊老師題庫標準答案）。"
-        },
-        {
-          "label": "(K)",
-          "text": "Eczema",
-          "correct": true,
-          "explain": "非 PCT 常見典型表徵（應選，PCT 主為水疱、糜爛與疤痕粟丘疹，而非濕疹）。"
-        },
-        {
-          "label": "(L)",
-          "text": "Keloid",
-          "correct": true,
-          "explain": "非 PCT 表現（應選）。蟹足腫為創傷後膠原過度增生之產物，與 PCT 無關。"
+          "explain": "歷屆參考答案（本題正解）。綜合 (A)(B)(C)(D) 呈現 PF 與 PNP 的典型特徵（唯須留意 D 選項對 Castleman disease 歸類的精確性）。"
         }
       ],
-      "takeaway": "記憶 PCT 四大皮膚關鍵字：==日照手背水疱糜爛＋粟丘疹（milia）、顴骨多毛（hypertrichosis，非無毛！）、色素變化、硬皮樣變（sclerodermoid）==。"
+      "takeaway": "注意老師補充：==Castleman disease 屬於淋巴增生性疾病（lymphoproliferative disorder）==，與 NHL、CLL 並列為 PNP 最常見的相關腫瘤／疾病。"
     },
     {
-      "year": "115–108 合併題（舊老師供參）",
-      "stem": "Which of the following is the \"incorrect\" statement regarding porphyria cutanea tarda?（應選四項）",
+      "year": "116-8（洪千惠老師）",
+      "stem": "有關 bullous pemphigoid 的敘述，何者錯誤？",
       "options": [
         {
           "label": "(A)",
-          "text": "Porphyria cutanea tarda can be acquired or inherited.",
+          "text": "Most frequently affects older adults and classically presents with generalized, pruritic, urticarial plaques and tense, subepithelial blisters.",
           "correct": false,
-          "explain": "敘述正確。約 80% 為偶發／後天型（Type I，僅肝臟酵素缺乏），約 20% 為體染色體顯性遺傳型（Type II，全身細胞皆缺乏 UROD）。"
+          "explain": "正確敘述。BP 好發高齡者，典型呈現泛發性劇癢蕁麻疹樣斑塊與緊繃性表皮下水疱。"
         },
         {
           "label": "(B)",
-          "text": "Porphyria cutanea tarda is the most common form of porphyria.",
+          "text": "The affected areas may be painful and are usually very itchy.",
           "correct": false,
-          "explain": "敘述正確。PCT 是人類最常見的紫質症（porphyria）。"
+          "explain": "正確敘述。BP 以劇烈搔癢為最主要症狀，水疱破後或發炎部位亦可能伴隨疼痛。"
         },
         {
           "label": "(C)",
-          "text": "Contraceptive agent is one of the predisposing factors.",
+          "text": "Bullous pemphigoid is an autoimmune cutaneous blistering disease characterized by autoantibody deposition at the epithelial basement membrane zone.",
           "correct": false,
-          "explain": "敘述正確。口服避孕藥中的雌激素（estrogens）是誘發 PCT 的經典因子之一。"
+          "explain": "正確敘述。BP 特徵為自體抗體沉積於表皮基底膜帶（DIF 呈線狀 IgG／C3）。"
         },
         {
           "label": "(D)",
-          "text": "Alcohol can provoke PCT in exposed individuals.",
-          "correct": false,
-          "explain": "敘述正確。酒精會抑制 UROD 並增加肝臟鐵吸收與 ALA synthase 活性，進而誘發發病。"
+          "text": "The histopathologic finding of neutrophilic microabscesses in dermal papillary tips by hematoxylin and eosin (H&E) and the immunohistopathologic detection of granular and/or fibrillar IgA deposits in the papillary dermis by DIF are consistent with this diagnosis.",
+          "correct": true,
+          "explain": "錯誤陳述（本題正解）。「真皮乳頭頂端嗜中性球微膿瘍（H&E）」加上「真皮乳頭顆粒狀 IgA 沉積（DIF）」是疱疹樣皮膚炎（DH）的典型表現，並非類天疱瘡（BP）！BP 是表皮下水疱伴嗜酸性球浸潤與基底膜帶線狀 IgG／C3。"
         },
         {
           "label": "(E)",
-          "text": "Alcohol is one of the predisposing factors.",
+          "text": "Dipeptidyl peptidase 4 (DPP-4) inhibitors, a class of drugs commonly used to treat type 2 diabetes, are associated with an increased risk of developing bullous pemphigoid.",
           "correct": false,
-          "explain": "敘述正確。長期飲酒是 PCT 最常見的誘發因子之一。"
-        },
-        {
-          "label": "(F)",
-          "text": "Phlebotomy can be used to treat porphyria cutanea tarda.",
-          "correct": false,
-          "explain": "敘述正確。++放血術（Phlebotomy）可有效排鐵並使病情長期緩解，是 PCT 的標準第一線治療++。"
-        },
-        {
-          "label": "(G)",
-          "text": "A lot of neutrophils can be seen in skin biopsy of patients with porphyria cutanea tarda.",
-          "correct": true,
-          "explain": "敘述錯誤（應選）。PCT 水疱切片下為==極少或無發炎細胞浸潤的表皮下水疱（cell-poor / pauci-inflammatory subepidermal blister）==，伴有真皮乳頭節狀突起（festooning），不會見到大量嗜中性球。"
-        },
-        {
-          "label": "(H)",
-          "text": "Hexachlorobenzene can provoke PCT in exposed individuals.",
-          "correct": false,
-          "explain": "敘述正確。歷史上 1950 年代土耳其曾因小麥種子摻入殺菌劑六氯苯（Hexachlorobenzene）引發大規模 PCT 流行。"
-        },
-        {
-          "label": "(I)",
-          "text": "Chloroquine is the first line treatment of porphyria cutanea tarda.",
-          "correct": true,
-          "explain": "敘述錯誤（應選）。依舊老師講義設定，==放血（Phlebotomy）才是第一線治療==；Chloroquine 屬於無法耐受放血（如貧血）或放血無效時之二線／替代用藥。"
-        },
-        {
-          "label": "(J)",
-          "text": "Low dose chloroquine is the first line treatment of porphyria cutanea tarda.",
-          "correct": true,
-          "explain": "敘述錯誤（應選）。雖然使用 chloroquine 治療 PCT 時確實「必須用低劑量」，但在本合併考題架構中其並非首選第一線（應先試 phlebotomy，無效或禁忌時再用 low-dose chloroquine）。"
-        },
-        {
-          "label": "(K)",
-          "text": "High dose chloroquine is the first line treatment of porphyria cutanea tarda.",
-          "correct": true,
-          "explain": "敘述錯誤（應選）。!!高劑量 chloroquine 絕對禁忌!!：它會使肝臟儲存的紫質在短時間內大量釋出並造成急性肝細胞壞死與嚴重肝毒性！"
+          "explain": "正確敘述（原共筆排版遺漏 (E) 標號）。第 2 型糖尿病用藥 DPP-4 抑制劑確實會增加 BP 發生風險，臨床遇糖尿病患新發 BP 應檢視用藥史。"
         }
       ],
-      "takeaway": "PCT 舊題三大必考陷阱：① 切片是==無發炎細胞（cell-poor）表皮下水疱==；② 治療首選 ==Phlebotomy（放血）==；③ Chloroquine 僅能用==低劑量==作為替代，!!高劑量會引發急性肝毒性!!。"
+      "takeaway": "看到 ==真皮乳頭嗜中性球微膿瘍 ＋ 顆粒狀 IgA → 立刻聯想 DH==；看到 ==DPP-4 抑制劑 → 聯想藥源性 BP==。"
     },
     {
-      "year": "115-67 / 114-27 / 113-1 / 112-50 / 107–111（舊老師供參）",
-      "stem": "Which enzyme deficiency occurred in porphyria cutanea tarda?",
+      "year": "115-5 / 114-45 / 113-68 / 112-37 / 111-30 / 110-63 / 109-71 / 108s-76（舊老師供參）",
+      "stem": "有關 pemphigus 和 bullous pemphigoid 的敘述，以下何者有誤？（註：114-45 當時刪除 B 選項；老師校訂指出本題具多重歧義）",
       "options": [
         {
           "label": "(A)",
-          "text": "Urogen III synthase",
+          "text": "臨床上可用 Nikolsky sign 的有無區分 pemphigus 或 pemphigoid",
           "correct": false,
-          "explain": "Uroporphyrinogen III synthase 缺乏造成的是先天性紅血球生成性紫質症（Congenital erythropoietic porphyria, CEP / Gunther disease），症狀極度嚴重且自幼發病。"
+          "explain": "舊題本意視其為正確，但洪千惠老師校訂特別提醒：Nikolsky sign 也可見於其他造成表皮脆弱的疾病（如 SJS/TEN），不能當成單獨鑑別依據，須搭配組織病理與 DIF 判讀。"
         },
         {
           "label": "(B)",
-          "text": "Urogen decarboxylase",
-          "correct": true,
-          "explain": "正解！PCT 是由於血基質（heme）生合成途徑中的第五個酵素 ==Uroporphyrinogen III decarboxylase（UROD）== 活性下降所致。"
+          "text": "直接在 pemphigus 的水泡上按壓，可以見到水泡裂解面積擴大，成為陽性的 Nikolsky sign",
+          "correct": false,
+          "explain": "老師校訂提醒：直接按壓完整水疱使其面積向外擴大的描述，較符合「Asboe–Hansen sign」（而非輕推病灶旁正常皮膚的經典 Nikolsky sign），故原題具歧義。"
         },
         {
           "label": "(C)",
-          "text": "ALA synthase",
+          "text": "Bullous pemphigoid 大都不會有黏膜糜爛或潰瘍的表現",
           "correct": false,
-          "explain": "ALAS2 缺乏會導致 X-linked sideroblastic anemia，而 X-linked protoporphyria 則是由 ALAS2 功能增強突變（gain-of-function）引起。"
+          "explain": "正確敘述。與 PV 相比，BP 黏膜受累比例較低，大都以皮膚劇癢與緊繃水疱為主。"
         },
         {
           "label": "(D)",
-          "text": "Ferrochelatase",
+          "text": "在直接免疫螢光染色法中，可以見到 bullous pemphigoid 的典型表現為在 Basement membrane 出現 IgG 以及 C3 的連續型線狀螢光反應",
           "correct": false,
-          "explain": "Ferrochelatase 缺乏造成的是紅血球生成性原紫質症（Erythropoietic protoporphyria, EPP），兒童期日曬後立即產生劇痛燒灼感，而非手背大水疱。"
+          "explain": "正確敘述。BP 的典型 DIF 為基底膜帶線狀 IgG 及／或 C3 沉積。"
         },
         {
           "label": "(E)",
-          "text": "Aminotransferase",
-          "correct": false,
-          "explain": "與紫質症血基質代謝缺乏無關。"
+          "text": "可以利用直接免疫螢光染色檢查區分 pemphigus vulgaris 以及 drug induced pemphigus",
+          "correct": true,
+          "explain": "錯誤陳述（歷屆參考答案）。藥物誘發型天疱瘡的 DIF 同樣可呈表皮細胞間網狀 IgG 陽性，染色型態可與原發性 PV 或 PF 重疊，無法單靠 DIF 區分，必須比對詳細用藥史！"
         }
       ],
-      "takeaway": "連續考了八屆的酵素單選題：==PCT ＝ Uroporphyrinogen decarboxylase（UROD）缺乏==。"
+      "takeaway": "1. ==無法靠 DIF 區分原發 PV 與藥物誘發型天疱瘡==（須問藥史）；2. 釐清 ==Nikolsky sign（輕推旁側正常皮膚剝離）== vs ==Asboe-Hansen sign（直接按壓水疱擴大）==。"
     },
     {
-      "year": "115-75 / 108–111（舊老師供參）",
-      "stem": "Which type of xanthoma is more likely to associate with diabetes?",
+      "year": "115-6 / 113-69 / 112-38 / 111-31 / 110-64（舊老師供參）",
+      "stem": "下列有關 pemphigus 敘述何者有誤？",
       "options": [
         {
           "label": "(A)",
-          "text": "Eruptive xanthoma",
+          "text": "主要致病 Autoantibody 型態為 IgG1",
           "correct": true,
-          "explain": "正解！控制不佳的糖尿病導致胰島素缺乏、脂蛋白脂酶（LPL）活性下降，使血中三酸甘油酯急速飆升（常 > 1000 mg/dL），進而在臀部與四肢伸側突然爆出大量黃橘色小丘疹，即 ==Eruptive xanthoma（突發性黃瘤）==。"
+          "explain": "錯誤陳述（本題正解）。典型 IgG 型天疱瘡的主要致病自體抗體亞型最常見為「IgG4」（雖亦可見 IgG1，但非以 IgG1 為主；另 IgA 型天疱瘡則以 IgA 為主）。"
         },
         {
           "label": "(B)",
-          "text": "Tuberous xanthoma",
+          "text": "主要 target Ag 為 desmosome，包括 Desmoglein 1, desmoglein 3, desmocollin 等等",
           "correct": false,
-          "explain": "結節性黃瘤主要見於家族性異常脂蛋白血症（Type III hyperlipoproteinemia）或嚴重高膽固醇血症。"
+          "explain": "正確敘述。天疱瘡抗原位於細胞間橋粒（desmosome），主要包括 Dsg1、Dsg3 及 desmocollin。"
         },
         {
           "label": "(C)",
-          "text": "Tendinous xanthoma",
+          "text": "含有 sulfhydryl groups (-S-H) 藥物可能與 keratinocyte 的 cysteine 結合，改變原有的細胞鍵結，造成 biochemical acantholysis",
           "correct": false,
-          "explain": "肌腱黃瘤典型與家族性高膽固醇血症（Type IIa）相關，見於阿基里斯腱與伸肌腱。"
+          "explain": "正確敘述。Thiol 類藥物可直接干擾雙硫鍵造成生化性棘層鬆解。"
         },
         {
           "label": "(D)",
-          "text": "Planar xanthoma",
+          "text": "Thiols 類藥物可能誘發 proteolytic enzyme 作用例如 plasminogen activator，致使 keratinocyte 解離，出現 pemphigus 臨床水泡",
           "correct": false,
-          "explain": "扁平黃瘤最常與膽汁鬱積性肝病（PBC）或多發性骨髓瘤／單株球蛋白血症相關。"
+          "explain": "正確敘述。藥物亦可透過活化 plasminogen activator 等蛋白酶間接促成細胞解離。"
         },
         {
           "label": "(E)",
-          "text": "Xanthelasma",
+          "text": "其他可能造成 pemphigus 的原因包括 ultraviolet radiation, thermal burns, surgery 或是 emotional stress",
           "correct": false,
-          "explain": "眼瞼黃斑瘤半數病人血脂正常，其餘多為高膽固醇（LDL）相關，並非糖尿病最典型黃瘤。"
+          "explain": "正確敘述。紫外線、燒燙傷、手術與情緒壓力皆為文獻報告之天疱瘡誘發因子。"
         }
       ],
-      "takeaway": "==糖尿病 ＋ 高三酸甘油酯（> 1000 mg/dL）＋ 急性胰臟炎風險 ＝ Eruptive xanthoma（突發性黃瘤）==。"
+      "takeaway": "典型天疱瘡的致病 IgG 亞型以 ==IgG4== 為主（Fogo selvagem 的抗 Dsg1 交叉抗體亦為 IgG4）。"
     },
     {
-      "year": "113-3 / 108s–109（舊老師供參）",
-      "stem": "Which of the following is the common finding of porphyria cutanea tarda?（應選三項）",
+      "year": "115-7 / 114-47（舊老師供參）",
+      "stem": "Paraneoplastic pemphigus 敘述如下，何者為非？",
       "options": [
         {
           "label": "(A)",
-          "text": "Skin biopsy shows subepidermal blisters with eosinophils",
+          "text": "臨床表現多為難以治癒的口腔潰爛，伴隨症狀不一的皮膚紅疹。",
           "correct": false,
-          "explain": "有大量嗜酸性球的表皮下水疱常見於類天疱瘡（Bullous pemphigoid），非 PCT。"
+          "explain": "正確敘述。頑固疼痛性口炎與多型態皮疹是 PNP 最具提示性的臨床線索。"
         },
         {
           "label": "(B)",
-          "text": "Skin biopsy shows subepidermal blisters with neutrophils",
+          "text": "有 1/3 患者在皮膚表現時已有 occult malignancy，最常見者為 non-Hodgkin's lymphoma",
           "correct": false,
-          "explain": "有大量嗜中性球的表皮下水疱常見於泡疹樣皮膚炎（DH）或線狀 IgA 水疱病，非 PCT；PCT 切片幾乎無發炎細胞（cell-poor）。"
+          "explain": "正確敘述（依該題背景設定；整體最常見相關腫瘤確實為 NHL，另常見 CLL 與 Castleman disease）。"
         },
         {
           "label": "(C)",
-          "text": "Skin biopsy shows suprabasal blisters without inflammatory cells",
+          "text": "腫瘤 tumor burden 與發生皮膚疾病嚴重度並沒有直接相關性。",
           "correct": false,
-          "explain": "PCT 的裂隙位於表皮下（subepidermal / lamina lucida），而非表皮基底上（suprabasal，那是尋常型天疱瘡 PV）。"
+          "explain": "正確敘述。PNP 的皮膚嚴重度不可用來推估腫瘤大小或負荷。"
         },
         {
           "label": "(D)",
-          "text": "Skin biopsy shows subcorneal blister with few inflammatory cells",
-          "correct": false,
-          "explain": "角質層下水疱（subcorneal）常見於落葉型天疱瘡（PF）或膿疱病，非 PCT。"
-        },
-        {
-          "label": "(E)",
-          "text": "Skin biopsy shows PAS (+) hyaline material around vessel wall.",
+          "text": "病患血中可以偵測出多種 autoantibody，抗體之種類愈多代表臨床表現愈嚴重。",
           "correct": true,
-          "explain": "正解之一！PCT 皮膚切片真皮上層血管壁周圍與真皮表皮交界處可見 ==PAS 陽性（耐澱粉酶）均質透明物質（hyaline material）沉積==。"
-        },
-        {
-          "label": "(F)",
-          "text": "Decreased serum iron.",
-          "correct": false,
-          "explain": "剛好相反，PCT 患者常合併肝臟鐵負荷過重，故血清鐵是上升而非下降。"
-        },
-        {
-          "label": "(G)",
-          "text": "Increased serum iron.",
-          "correct": true,
-          "explain": "正解之一！約多數 PCT 患者伴隨==血清鐵（serum iron）與鐵蛋白（ferritin）升高==，這也是為何放血治療有效的原因。"
-        },
-        {
-          "label": "(H)",
-          "text": "Decreased ferritin level.",
-          "correct": false,
-          "explain": "PCT 患者的 ferritin 通常是上升或正常偏高，而非下降。"
-        },
-        {
-          "label": "(I)",
-          "text": "Green urine under Wood's lamp.",
-          "correct": false,
-          "explain": "尿液在 Wood's lamp 紫光照射下不會呈綠色，而是呈現粉紅／珊瑚紅螢光。"
-        },
-        {
-          "label": "(J)",
-          "text": "Dark red urine under Wood's lamp.",
-          "correct": false,
-          "explain": "依舊老師命題標準答案，Wood's lamp 下尿液表現被定義為「粉紅／珊瑚紅（pink-red / coral-red）螢光」而非單純肉眼暗紅（dark red）；故舊題庫正解未選 (J) 而選 E、G、K。"
-        },
-        {
-          "label": "(K)",
-          "text": "Contraceptive agent is one of the predisposing factors.",
-          "correct": true,
-          "explain": "正解之一！口服避孕藥（雌激素）、酒精、HCV 與鐵過載皆為 PCT 經典誘發因子。"
-        },
-        {
-          "label": "(L)",
-          "text": "Phlebotomy cannot be used to treat porphyria cutanea tarda.",
-          "correct": false,
-          "explain": "剛好相反，放血術（Phlebotomy）就是 PCT 最有效且標準的第一線療法。"
+          "explain": "錯誤陳述（本題正解）。PNP 雖可同時驗出 envoplakin、periplakin、desmoplakin、Dsg1/3 等多種抗體，但抗體種類多寡並不能用來判定臨床嚴重度。"
         }
       ],
-      "takeaway": "PCT 實驗室與病理三寶：==血管壁周圍 PAS 陽性透明物質、血清鐵／ferritin 升高、避孕藥與酒精誘發==（Wood's lamp 下尿呈粉紅／珊瑚紅螢光）。"
+      "takeaway": "PNP 兩大「無直接相關」：==皮膚嚴重度與腫瘤負荷無直接相關；抗體種類多寡與臨床嚴重度無直接相關==。"
     },
     {
-      "year": "112-49 / 111（舊老師供參）",
-      "stem": "Which of the following disease belongs to non-acute porphyria?",
+      "year": "115-9 / 114-49 / 113-72 / 112-41（舊老師供參）",
+      "stem": "有關 drug-induced pemphigus 的敘述何者錯誤？",
       "options": [
         {
           "label": "(A)",
-          "text": "Acute intermittent porphyria",
+          "text": "D-penicillamine, captopril, aspirin, non-steroidal anti-inflammatory drugs 為常見的致病藥物。",
           "correct": false,
-          "explain": "急性間歇性紫質症（AIP）屬於「急性肝性紫質症（acute porphyria）」，以腹痛與神經精神症狀發作為主，無皮膚水疱。"
+          "explain": "正確敘述。Thiol 類藥物（D-penicillamine、captopril）及部分非 thiol 藥物（如 NSAIDs、aspirin 等）皆曾報告誘發天疱瘡。"
         },
         {
           "label": "(B)",
-          "text": "Variegate porphyria",
-          "correct": false,
-          "explain": "混雜型紫質症（VP）同時可出現急性神經內臟發作與皮膚病變，分類上屬於「急性紫質症（acute porphyria）」。"
+          "text": "臨床與病理表現 pemphigus foliaceus 相似，但是免疫螢光反應則呈現陰性反應。",
+          "correct": true,
+          "explain": "錯誤陳述（本題正解）。藥物誘發型天疱瘡的 DIF 往往可呈陽性反應（細胞間網狀 IgG），與原發性 PF 或 PV 重疊，不能靠「DIF 必為陰性」來排除。"
         },
         {
           "label": "(C)",
-          "text": "Porphyria cutanea tarda",
-          "correct": true,
-          "explain": "正解！==PCT 屬於非急性／純皮膚型紫質症（non-acute / cutaneous porphyria）==，不會引起急性腹痛或急性神經危象。"
+          "text": "停藥後大多病灶會得到緩解。",
+          "correct": false,
+          "explain": "正確敘述。多數患者停用可疑藥物後會逐漸改善，但仍有部分病人病灶持續而需免疫治療。"
         },
         {
           "label": "(D)",
-          "text": "Aminolevulinic acid dehydratase deficiency porphyria",
+          "text": "Antibody 的 titer 高低和疾病的嚴重程度不一定有相關性。",
           "correct": false,
-          "explain": "ALAD 缺乏型紫質症（ADP / Doss porphyria）屬於極罕見的急性肝性紫質症。"
-        },
-        {
-          "label": "(E)",
-          "text": "Hereditary coproporphyria",
-          "correct": false,
-          "explain": "遺傳性糞紫質症（HCP）同樣屬於急性紫質症（acute porphyria）。"
+          "explain": "正確敘述。即使在原發性天疱瘡中，抗體效價與疾病活動度也未必在所有病人身上完全平行。"
         }
       ],
-      "takeaway": "急性紫質症只有四種（==AIP, VP, HCP, ADP==）；==PCT（與 EPP、CEP）屬於非急性／皮膚型紫質症==，不會急性腹痛。"
+      "takeaway": "藥物誘發型天疱瘡 ==DIF 可為陽性==，臨床病理多似 PF，停藥後大多緩解但少數會持續。"
     },
     {
-      "year": "109（舊老師供參）",
-      "stem": "Which kind of skin lesion occurs in both \"sun-exposed\" and \"sun-protected\" area in patients with porphyria cutanea tarda?",
+      "year": "115-10 / 114-50 / 113-73 / 112-42 / 111-35（舊老師供參）",
+      "stem": "以下那些因子可能誘發 pemphigus 發作？何者除外？",
       "options": [
         {
           "label": "(A)",
-          "text": "Blister",
+          "text": "過度曝曬日光",
           "correct": false,
-          "explain": "水疱主要發生於日光曝露處（如手背與前臂）。"
+          "explain": "屬於可能誘發因子。紫外線輻射（UV radiation）可能誘發或加重天疱瘡。"
         },
         {
           "label": "(B)",
-          "text": "Erosion",
+          "text": "病毒感染",
           "correct": false,
-          "explain": "皮膚脆弱與糜爛主要發生於日光曝露與摩擦處。"
+          "explain": "屬於可能誘發因子。病毒感染（如疱疹病毒等）曾被報告與天疱瘡惡化相關。"
         },
         {
           "label": "(C)",
-          "text": "Hyperpigmentation",
+          "text": "熬夜、情緒緊繃壓力大",
           "correct": false,
-          "explain": "色素沉澱主要見於臉部、頸部等日照區域。"
+          "explain": "屬於可能誘發因子。生理與情緒壓力（emotional stress）可能誘發疾病波動。"
         },
         {
           "label": "(D)",
-          "text": "Sclerodermoid change",
+          "text": "吃高鹽高脂食物",
           "correct": true,
-          "explain": "正解！==硬皮樣皮膚變化（Sclerodermoid change）==在 PCT 患者身上較為特殊，不論是否照射到陽光（日曬處或衣褲遮蔽之 sun-protected 軀幹部位）皆可能發生硬化性斑塊。"
+          "explain": "非典型誘發因子（本題正解）。高鹽高脂飲食缺乏作為天疱瘡典型誘發因子的醫學依據。"
+        }
+      ],
+      "takeaway": "天疱瘡常見誘發因子：Thiol 藥物、紫外線曝曬、燒燙傷／手術、病毒感染、情緒壓力；高鹽高脂飲食無關。"
+    },
+    {
+      "year": "114-46（舊老師供參）",
+      "stem": "下列有關 pemphigus 敘述何者有誤？",
+      "options": [
+        {
+          "label": "(A)",
+          "text": "主要 target Ag 為 desmosome，包括 BP180, BP230",
+          "correct": true,
+          "explain": "錯誤陳述（本題正解）。BP180 與 BP230 是「類天疱瘡（bullous pemphigoid）」位於半橋粒（hemidesmosome）的標的抗原；天疱瘡（pemphigus）的橋粒標的抗原為 Dsg1 與 Dsg3。"
+        },
+        {
+          "label": "(B)",
+          "text": "含有 sulfhydryl groups (-S-H) 藥物可能與 keratinocyte 的 cysteine 結合，改變原有的細胞鍵結，造成 biochemical acantholysis",
+          "correct": false,
+          "explain": "正確敘述。為 thiol 類藥物誘發天疱瘡之直接生化機轉。"
+        },
+        {
+          "label": "(C)",
+          "text": "Thiols 類藥物可能誘發 proteolytic enzyme 作用例如 plasminogen activator，致使 keratinocyte 解離，出現 pemphigus 臨床水泡。",
+          "correct": false,
+          "explain": "正確敘述。為藥物誘發蛋白酶活化進而棘層鬆解的機轉。"
+        },
+        {
+          "label": "(D)",
+          "text": "其他可能造成 pemphigus 的原因包括 ultraviolet radiation, thermal burns, surgery 或是 emotional stress",
+          "correct": false,
+          "explain": "正確敘述。上述物理創傷、紫外線與壓力均為可能誘發因子。"
+        }
+      ],
+      "takeaway": "==Pemphigus → 橋粒（Dsg1/Dsg3）==；==Pemphigoid → 半橋粒（BP180/BP230）==，切勿張冠李戴。"
+    },
+    {
+      "year": "113-70 / 112-39（舊老師供參）",
+      "stem": "Paraneoplastic pemphigus 敘述如下，何者為非？",
+      "options": [
+        {
+          "label": "(A)",
+          "text": "臨床表現多為難以治癒的口腔潰爛，伴隨症狀不一的皮膚紅疹。",
+          "correct": false,
+          "explain": "正確敘述。頑固口炎與多形態皮疹是 PNP 的核心臨床表現。"
+        },
+        {
+          "label": "(B)",
+          "text": "有 1/3 患者在皮膚表現時已有 occult malignancy，最常見者為 non-Hodgkin's lymphoma。",
+          "correct": false,
+          "explain": "正確敘述（依原題資料）。約 1/3 患者在發病時腫瘤尚未被診斷，NHL 為最常見相關腫瘤。"
+        },
+        {
+          "label": "(C)",
+          "text": "病患死亡率高達 90%。",
+          "correct": false,
+          "explain": "老師校訂提醒：早期文獻系列曾報告高達 75–90% 死亡率（常死於閉塞性細支氣管炎或感染），但實際死亡率因族群與追蹤時間而異，不宜視為固定比例。"
+        },
+        {
+          "label": "(D)",
+          "text": "病患血中可以偵測出多種 autoantibody，抗體之種類愈多代表臨床表現愈嚴重。",
+          "correct": true,
+          "explain": "錯誤陳述（本題正解）。PNP 抗體種類繁多（envoplakin、periplakin、desmoplakin、Dsg1/3 等），但抗體種類多寡與臨床嚴重度並無直接正相關。"
         },
         {
           "label": "(E)",
-          "text": "Hypopigmentation",
+          "text": "腫瘤 tumor burden 與發生皮膚疾病嚴重度並沒有直接相關性。",
           "correct": false,
-          "explain": "色素減退多繼發於日曬處水疱糜爛癒合後之疤痕。"
+          "explain": "正確敘述。皮膚病灶嚴重度不能用來反映潛在腫瘤的大小或分期。"
         }
       ],
-      "takeaway": "PCT 的水疱、糜爛與色素沉著都在日曬部位，唯有 ==Sclerodermoid change（硬皮樣變化）可同時出現在防曬遮蔽區與日曬區==。"
+      "takeaway": "PNP 死亡率高（須防閉塞性細支氣管炎與敗血症），但==抗體種類數目不代表臨床嚴重度==。"
+    },
+    {
+      "year": "112-43（舊老師供參）",
+      "stem": "以下有關 pemphigus foliaceus 敘述何者錯誤？",
+      "options": [
+        {
+          "label": "(A)",
+          "text": "皮膚表現主要出現頭、臉，前胸以及上半身軀幹為主。",
+          "correct": false,
+          "explain": "正確敘述。PF 好發於胸背、頭臉等皮脂分布較豐富的部位。"
+        },
+        {
+          "label": "(B)",
+          "text": "臨床症狀出現非常表淺易破的水泡，甚至是脫屑紅皮症狀。",
+          "correct": false,
+          "explain": "正確敘述。因裂隙在角質層下，常見表淺糜爛、cornflake 樣結痂，廣泛時可呈紅皮症（erythroderma）。"
+        },
+        {
+          "label": "(C)",
+          "text": "往往出現大面積紅皮脫屑症狀，需要大量類固醇或是免疫抑制劑治療才能得到良好控制。",
+          "correct": true,
+          "explain": "錯誤陳述（歷屆參考答案）。教師校訂補充：PF 裂隙表淺，多數局部或輕症患者外用或較低劑量治療即可改善，並非「往往」皆呈大面積紅皮症且皆須「大量」類固醇／免疫抑制劑；是否使用全身治療須依疾病範圍與活動度決定。"
+        },
+        {
+          "label": "(D)",
+          "text": "主要 target Ag 為 Desmoglein 1",
+          "correct": false,
+          "explain": "正確敘述。PF 幾乎專門針對 Dsg1。"
+        }
+      ],
+      "takeaway": "PF 雖然嚴重時可呈紅皮脫屑，但整體預後與用藥需求較 PV 溫和，治療強度依侵犯範圍與活動度個別化決定。"
+    },
+    {
+      "year": "111-34 / 109-75 / 108s-80（舊老師供參・多選題）",
+      "stem": "有關 drug-induced pemphigus 的敘述何者錯誤？（多選）",
+      "options": [
+        {
+          "label": "(A)",
+          "text": "Penicillamine, captopril, penicillin derivatives 為常見的致病藥物，停藥後大多病灶會得到緩解。",
+          "correct": false,
+          "explain": "正確敘述。上述藥物皆為常見誘因，多數患者停藥後病灶緩解。"
+        },
+        {
+          "label": "(B)",
+          "text": "病理表現和 pemphigus foliaceus or pemphigus vulgaris 基本上相同，而 eosinophil spongiosis 可能更明顯。",
+          "correct": false,
+          "explain": "正確敘述。病理表現可呈現與 PF 或 PV 相似之棘層鬆解，且常合併嗜酸性球海綿狀變化。"
+        },
+        {
+          "label": "(C)",
+          "text": "90% 的病人 DIF 呈現陽性反應。",
+          "correct": false,
+          "explain": "老師校訂提醒：原題設定此選項為正確（代表多數病人 DIF 陽性），但實際陽性率會受研究與收案族群影響，不宜死背固定為 90%。"
+        },
+        {
+          "label": "(D)",
+          "text": "Antibody 的 titer 通常很高，且和疾病的嚴重程度一定呈正相關。",
+          "correct": true,
+          "explain": "錯誤陳述（正解之一）。藥物誘發型天疱瘡的抗體效價未必很高，且與疾病嚴重程度不一定呈正相關。"
+        },
+        {
+          "label": "(E)",
+          "text": "臨床與病理表現與 pemphigus foliaceus 相似，但免疫螢光反應呈現陰性。",
+          "correct": true,
+          "explain": "錯誤陳述（正解之一）。免疫螢光（DIF）在藥物誘發型天疱瘡大多仍呈陽性反應，並非陰性。"
+        }
+      ],
+      "takeaway": "藥物誘發型天疱瘡：(1) ==DIF 多為陽性==（與選項 C 相呼應、故 E 必錯）；(2) ==抗體效價與病情不一定平行==（故 D 必錯）。"
+    },
+    {
+      "year": "111-32 / 109-73 / 108s-78（舊老師供參）",
+      "stem": "Paraneoplastic pemphigus 敘述如下，何者為非？",
+      "options": [
+        {
+          "label": "(A)",
+          "text": "臨床表現多為難以治癒的口腔潰爛，伴隨症狀不一的皮膚紅疹。",
+          "correct": false,
+          "explain": "正確敘述。頑固性口炎伴隨多型態皮疹是 PNP 典型特徵。"
+        },
+        {
+          "label": "(B)",
+          "text": "有 1/3 的患者在皮膚表現時已有 occult malignancy，主要為 non-Hodgkin's lymphoma。",
+          "correct": false,
+          "explain": "老師校訂提醒：部分病人以皮膚黏膜病灶為首發表現才找到隱匿腫瘤（常見 NHL、CLL、Castleman disease），但 1/3 比例會隨收案族群變動。"
+        },
+        {
+          "label": "(C)",
+          "text": "皮膚潰爛愈嚴重代表病患罹患之惡性腫瘤愈嚴重。",
+          "correct": true,
+          "explain": "錯誤陳述（本題正解）。皮膚與黏膜潰爛的嚴重程度並不能用來推估潛在腫瘤的大小或惡性度。"
+        },
+        {
+          "label": "(D)",
+          "text": "病患死亡率高達 90%。",
+          "correct": false,
+          "explain": "老師校訂提醒：高死亡率反映特定早期資料，實際死亡率依腫瘤類型、是否合併閉塞性細支氣管炎與追蹤時間而異。"
+        },
+        {
+          "label": "(E)",
+          "text": "病患血中可以偵測出多種自體抗體，而抗體之種類與多寡與臨床表現或嚴重程度並沒有直接關係。",
+          "correct": false,
+          "explain": "正確敘述。PNP 的抗體種類雖多（plakin 類＋Dsg 類），但不與嚴重度直接相關。"
+        }
+      ],
+      "takeaway": "反覆命題的核心概念：==皮膚潰爛嚴重度 ≠ 腫瘤嚴重度==。"
+    },
+    {
+      "year": "110-62（舊老師供參）",
+      "stem": "有關 pemphigus 和 bullous pemphigoid 的敘述，以下何者有誤？",
+      "options": [
+        {
+          "label": "(A)",
+          "text": "Pemphigus 水泡主要裂解位置在 lamina lucida，而 pemphigoid 水泡則出現在 suprabasal keratinocyte",
+          "correct": true,
+          "explain": "錯誤陳述（本題正解）。兩者完全顛倒！Pemphigus 水疱裂解在表皮內（PV 為 suprabasal keratinocyte、PF 為 subcorneal）；Pemphigoid 水疱則在表皮下基底膜帶（lamina lucida 附近）。"
+        },
+        {
+          "label": "(B)",
+          "text": "Pemphigoid 好發於大於 60 歲，或是患有腦中風或中樞神經病變之患者",
+          "correct": false,
+          "explain": "正確敘述。BP 好發於高齡族群，與腦中風、失智、巴金森氏症等中樞神經疾病有顯著流行病學關聯。"
+        },
+        {
+          "label": "(C)",
+          "text": "Pemphigoid 的自體抗體與 target Ag 結合後會活化 complement C5a，誘使 mast cell activation 以及下游的 polymorphous neutrophil chemotaxis，產生發炎反應，導致水泡產生。",
+          "correct": false,
+          "explain": "正確敘述。BP 致病機轉涉及抗體結合 BP180/BP230 後活化補體（C5a）並招募嗜酸性球與嗜中性球釋放蛋白酶分解基底膜。"
+        },
+        {
+          "label": "(D)",
+          "text": "兩者水泡病治療仍然主要以 systemic corticosteroids 或是其他 immunosuppressants 為主。",
+          "correct": false,
+          "explain": "老師校訂補充：依舊題脈絡屬實，但按 2026 現行治療準則，BP 若可行應以「強效外用類固醇」為主（另有 doxycycline 與 dupilumab）；中重度 PV 則首選「rituximab 合併短期類固醇」。"
+        }
+      ],
+      "takeaway": "牢記解剖位置：==Pemphigus 為表皮內（suprabasal / subcorneal）==；==Pemphigoid 為表皮下（lamina lucida / BMZ）==。"
+    },
+    {
+      "year": "109-70 / 108s-75（舊老師供參）",
+      "stem": "有關 pemphigus 和 bullous pemphigoid 的敘述，以下何者有誤？",
+      "options": [
+        {
+          "label": "(A)",
+          "text": "Pemphigus 水泡主要裂解位置在 suprabasal keratinocyte，而 pemphigoid 水泡則出現在 basement membrane",
+          "correct": false,
+          "explain": "正確敘述（以最常見之 PV 代表 pemphigus）。"
+        },
+        {
+          "label": "(B)",
+          "text": "Pemphigoid 好發大於 60 歲，或是患有腦中風或中樞神經病變之患者",
+          "correct": false,
+          "explain": "正確敘述。高齡與神經退化／中風病史是 BP 的重要風險特徵。"
+        },
+        {
+          "label": "(C)",
+          "text": "Pemphigus 為自體免疫水泡病，因此可能有較高風險伴隨其他自體免疫疾病",
+          "correct": false,
+          "explain": "正確敘述。自體免疫疾病之間存在遺傳與免疫易感共病現象。"
+        },
+        {
+          "label": "(D)",
+          "text": "Myasthenia gravis 或是 thymoma 可能半數發生在 pemphigoid 病患身上，而且這些疾病與 pemphigoid 兩者病程進展有高度相關性",
+          "correct": true,
+          "explain": "錯誤陳述（本題正解）。「約半數 BP 患者合併重症肌無力（MG）或胸腺瘤（thymoma）」完全缺乏臨床依據！胸腺瘤比較容易聯想到副腫瘤性天疱瘡（PNP）或偶見於天疱瘡。"
+        },
+        {
+          "label": "(E)",
+          "text": "兩者水泡病治療仍然主要以 systemic corticosteroids 或是其他 immunosuppressants 為主",
+          "correct": false,
+          "explain": "依舊題架構為正確陳述；現代指引則更強調 PV 首選 rituximab 合併短期類固醇、BP 可用強效外用類固醇或 dupilumab。"
+        }
+      ],
+      "takeaway": "BP 好發於「高齡＋中樞神經病變（中風、失智）」患者，==並非半數合併重症肌無力或胸腺瘤==。"
+    },
+    {
+      "year": "109-72 / 108s-77（舊老師供參）",
+      "stem": "有關 pemphigus 的敘述，以下何者有誤？",
+      "options": [
+        {
+          "label": "(A)",
+          "text": "Pemphigus 患者常在冬季或因工作壓力大，服用藥物或是病毒感染等等因素惡化",
+          "correct": false,
+          "explain": "正確敘述。壓力、藥物與感染皆可能使天疱瘡病情波動惡化。"
+        },
+        {
+          "label": "(B)",
+          "text": "含有 sulfhydryl groups (-S-H) 藥物會與 keratinocyte 的 cysteine 結合，改變原有的細胞鍵結，造成 biochemical acantholysis",
+          "correct": false,
+          "explain": "正確敘述。說明 thiol 類藥物的直接生化鍵結干擾機轉。"
+        },
+        {
+          "label": "(C)",
+          "text": "Thiols 類藥物也可能因為以上原因造成 keratinocyte 物理結構改變，使 desmoglein Ag 露出，產生 anti-desmoglein1 and 3 antibodies，出現 pemphigus 臨床水泡",
+          "correct": false,
+          "explain": "正確敘述。結構改變暴露隱蔽抗原（cryptic antigens），進而引發抗 Dsg 免疫反應。"
+        },
+        {
+          "label": "(D)",
+          "text": "Drug-induced pemphigus 患者的預後與一般 pemphigus 的患者無異",
+          "correct": true,
+          "explain": "錯誤陳述（本題正解）。藥物誘發型天疱瘡在停用致病藥物後多數患者病灶可改善或緩解（僅部分患者會持續而需專科治療），整體預後通常優於原發性天疱瘡，而非與一般天疱瘡完全無異。"
+        },
+        {
+          "label": "(E)",
+          "text": "其他可能造成 pemphigus 的原因包括 ultraviolet radiation, thermal burns, surgery 或是 emotional stress",
+          "correct": false,
+          "explain": "正確敘述。屬於常見物理／心理誘發因素。"
+        }
+      ],
+      "takeaway": "藥物誘發型天疱瘡多數在==停藥後改善緩解==，預後通常較原發性天疱瘡佳（但少數病人會轉為持續性病程）。"
     }
   ]
 };

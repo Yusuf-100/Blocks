@@ -88,10 +88,10 @@
     return out;
   }
 
-  const LOW_PRIORITY_RE = /(?:不考|不太考|沒講|未教|未講|未提|略過|跳過|快速帶過|飛快帶過|超速帶過|僅供參考|僅供參|供參[）)]|參考就好|看看就好|舊老師|舊師|前一位老師|舊課綱|115\s*以前|116\s*以前|了解大意|了解即可|非重點|列入不考|已劃掉不考|不會考)/;
+  const LOW_PRIORITY_RE = /(?:不考|不太考|沒講|未教|未講|未提|略過|跳過|快速帶過|飛快帶過|超速帶過|僅供參考|僅供參|供參[）)]|參考就好|看看就好|舊老師|舊師|前一位老師|舊課綱|115\s*以前|116\s*以前|了解大意|了解即可|非重點|列入不考|已劃掉不考|不會考|沒標任何重點|未標重點|沒畫重點)/;
   const MUST_KEEP_RE = /(?:必考|務必讀熟|連年照考|直接考出|必會)/;
-  const EXAM_PRIORITY_RE = /(?:考過|必考|上課重點|老師強調|老師親點|老師再三|星星頁|★|魔法|11[4-8]-\d+)/;
-  const HOT_EXAM_RE = /(?:11[3-8]|必考|考點|考過|正解|首選|禁忌|唯一|最常見|黃金|標準|星星|魔法|必背|秒殺|紅線|致命|絕不可|切記|橘字|橘色|黃底|黃字|紅字|花花綠綠|老師強調|親點|重點中的重點|2026\s*新增|今年新增)/;
+  const EXAM_PRIORITY_RE = /(?:考過|必考|上課重點|老師強調|老師親點|老師再三|星星頁|★|魔法|11[4-8]-\d+|螢光重點|螢光考點|老師螢光)/;
+  const HOT_EXAM_RE = /(?:11[3-8]|必考|考點|考過|正解|首選|禁忌|唯一|最常見|黃金|標準|星星|魔法|必背|秒殺|紅線|致命|絕不可|切記|橘字|橘色|黃底|黃字|紅字|花花綠綠|老師強調|親點|重點中的重點|2026\s*新增|今年新增|螢光重點|螢光考點|老師螢光)/;
 
   function isLowPriorityText(rawStr) {
     const s = stripMarkup(rawStr || "");
@@ -1221,8 +1221,8 @@
     });
 
     const categories = [
-      { id: 1, title: "類別一｜最不考古（先建立完整病理觀念與圖像辨識）", desc: "老師不願重複出舊題、今年大改 PPT、或考題著重圖片判讀與深廣知識量。依難度由難到易排序：01 → 06" },
-      { id: 2, title: "類別二｜相對考古（緊抓老師標示考點與選項微調）", desc: "歷年核心考點高度穩定，部分題幹與選項會改寫或加入新藥／新臨床細節。依難度由難到易排序：07 → 11" },
+      { id: 1, title: "類別一｜最不考古（先建立完整病理觀念與圖像辨識）", desc: "老師不願重複出舊題、今年大改 PPT、或考題著重圖片判讀與深廣知識量。依難度由難到易排序：01 → 05" },
+      { id: 2, title: "類別二｜相對考古（緊抓老師標示考點與選項微調）", desc: "歷年核心考點高度穩定，部分題幹與選項會改寫或加入新藥／新臨床細節。依難度由難到易排序：06 → 11" },
       { id: 3, title: "類別三｜完全考古／魔法題目（考前精準背誦穩拿全分）", desc: "授課老師明確依循歷屆題庫或花花綠綠重點重複命題，投資報酬率最高。依難度由難到易排序：12 → 14" }
     ];
 
@@ -1265,8 +1265,8 @@
         <div class="home-legend">
           <button type="button" class="tool-btn" onclick="scrollHomeToTop()" title="回到頁面最上方">回頂端</button>
           <button type="button" class="tool-btn ${state.courseIndexOpen ? "is-active" : ""}" id="btn-toggle-course-index" onclick="toggleCourseIndex()" title="展開／收回本區段課程索引">課程索引</button>
-          <span class="legend-item" onclick="scrollToCat(1)"><span class="legend-swatch" style="background:var(--cat1)"></span>類別一：最不考古 (6)</span>
-          <span class="legend-item" onclick="scrollToCat(2)"><span class="legend-swatch" style="background:var(--cat2)"></span>類別二：相對考古 (5)</span>
+          <span class="legend-item" onclick="scrollToCat(1)"><span class="legend-swatch" style="background:var(--cat1)"></span>類別一：最不考古 (5)</span>
+          <span class="legend-item" onclick="scrollToCat(2)"><span class="legend-swatch" style="background:var(--cat2)"></span>類別二：相對考古 (6)</span>
           <span class="legend-item" onclick="scrollToCat(3)"><span class="legend-swatch" style="background:var(--cat3)"></span>類別三：完全考古/魔法 (3)</span>
         </div>
       </div>

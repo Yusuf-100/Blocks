@@ -2401,16 +2401,6 @@ window.DERM_ABBR = {
       }
     },
     "02": {
-      "PG": {
-        "en": "Plakoglobin (γ-Catenin)",
-        "zh": "橋粒斑球蛋白（Desmosome 細胞內連接斑蛋白，連結 Dsg/Dsc 與角蛋白絲）"
-      },
-      "EM": {
-        "en": "Erythema Multiforme",
-        "zh": "多形性紅斑（臨床鑑別副腫瘤性天疱瘡 PNP 嚴重口腔唇部潰爛之重要對象）"
-      }
-    },
-    "03": {
       "AD": {
         "en": "Atopic Dermatitis",
         "zh": "異位性皮膚炎（與 IL-31 癢感激素及 IL-4/IL-13 相關，需與乾癬生物製劑標的區分）"
@@ -2428,7 +2418,7 @@ window.DERM_ABBR = {
         "zh": "扁平苔癬（4P/6P、Wickham 白色網狀條紋、Koebner 陽性；口腔與外陰病灶須防 SCC）"
       }
     },
-    "04": {
+    "03": {
       "PE": {
         "en": "Physical Examination",
         "zh": "理學檢查（依皮疹特性檢查指甲、口腔黏膜、淋巴結與關節）"
@@ -2442,7 +2432,7 @@ window.DERM_ABBR = {
         "zh": "遲發性皮膚紫質症（伍氏燈下尿液呈珊瑚粉／暗紅色螢光之考點）"
       }
     },
-    "05": {
+    "04": {
       "AD": {
         "en": "Atopic Dermatitis",
         "zh": "異位性皮膚炎（FLG 屏障缺損＋Th2 IL-4/IL-13/IL-31 軸；EASI 與階梯生物製劑／JAKi 治療）"
@@ -2456,7 +2446,7 @@ window.DERM_ABBR = {
         "zh": "對苯二胺（染髮劑與黑色暫時性彩繪刺青之經典過敏性接觸性皮膚炎 ACD 過敏原）"
       }
     },
-    "06": {
+    "05": {
       "DM": {
         "en": "Diabetes Mellitus / Dermatomyositis",
         "zh": "糖尿病（Topic 4 代謝表現如類脂漸進性壞死）／皮肌炎（Topic 5 結締組織表現如 Gottron 丘疹）"
@@ -2472,6 +2462,16 @@ window.DERM_ABBR = {
       "BP": {
         "en": "Bullous Pemphigoid",
         "zh": "類天疱瘡（須與糖尿病大疱病 Bullosis diabeticorum 及尿毒相關水疱鑑別）"
+      }
+    },
+    "06": {
+      "PG": {
+        "en": "Plakoglobin (γ-Catenin)",
+        "zh": "橋粒斑球蛋白（Desmosome 細胞內連接斑蛋白，連結 Dsg/Dsc 與角蛋白絲）"
+      },
+      "EM": {
+        "en": "Erythema Multiforme",
+        "zh": "多形性紅斑（臨床鑑別副腫瘤性天疱瘡 PNP 嚴重口腔唇部潰爛之重要對象）"
       }
     },
     "07": {

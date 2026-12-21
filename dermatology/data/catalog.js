@@ -13,18 +13,6 @@ window.DERM_CATALOG = [
   },
   {
     "id": "02",
-    "code": "20261119-2",
-    "title": "Autoimmune Bullous Diseases",
-    "short_title": "自體免疫水疱疾病（PV、PF、PNP、BP、DH、EBA、MMP、LAD）",
-    "teacher": "洪千惠",
-    "category": 1,
-    "cat_label": "類別一｜最不考古",
-    "difficulty": 5,
-    "recommended_years": "116–117（洪千惠老師親出）；108–115 舊老師題供機制參考",
-    "exam_trend": "2026 年投影片全面改版為 65 張，老師上課 95% 依投影片講稿授課，117 年起改出中文試題且今年續考中文。高頻考點鎖定：==水疱分離層次、標的抗原、DIF 與 Salt-split IIF 染色、H&E 與 DIF 切片取樣部位==，以及 2026 新增的 ==Ritux 3／PEMPHIX／ADEPT 臨床試驗數字== 與 ==Rituximab 前 B 肝篩檢、Dapsone 前 G6PD 篩檢==。"
-  },
-  {
-    "id": "03",
     "code": "20261117-2",
     "title": "Papulosquamous Diseases 丘疹鱗屑性皮膚病",
     "short_title": "丘疹鱗屑性皮膚病（乾癬／類乾癬／糠疹／扁平苔癬）",
@@ -36,7 +24,7 @@ window.DERM_CATALOG = [
     "exam_trend": "==李定達老師自 115 級起接手授課==，明確表示不想一再重複舊考古，==極度強調「看圖辨病」與五大疾病核心臨床特徵==；瑣碎病理機制與傳統治療大方向知道即可（==但乾癬生物製劑標靶 cytokine 必考==）。老師期末親點八大考點：==五大疾病典型圖片==、==Auspitz sign（乾癬專一）vs Koebner（非專一）==、乾癬五型與指甲（==Distal onycholysis==）／PsA 不對稱寡關節炎與共病、==生物製劑標靶（TNF-α／IL-12/23／IL-23／IL-17／IL-36R）==、類乾癬大/小斑塊轉 MF 風險、苔蘚樣糠疹 PLEVA vs PLC、玫瑰糠疹病毒與聖誕樹內圈皮屑、扁平苔癬 Wickham striae。!!＞60 個乾癬基因與個別藥名細節不考!!。"
   },
   {
-    "id": "04",
+    "id": "03",
     "code": "20261117-1",
     "title": "Overview: Examination & Description of Skin Lesions",
     "short_title": "皮膚科概論：結構功能、理學檢查、原/次發病灶與實驗室檢查",
@@ -48,7 +36,7 @@ window.DERM_CATALOG = [
     "exam_trend": "李定達老師自 116 級接手本堂課，強調「@@只唸考古會完@@」，近年考點高度集中於==表皮五層構造與障壁功能（Tight junction、角質層脂質）==、==原發性/次發性病灶之 1 cm 門檻與深層成分（Nodule vs Plaque）==，以及==實驗室檢查配對（KOH 刮屑、Tzanck smear、Wood's light、Dermoscopy）==；皮膚病灶專有名詞請務必==中英文雙語熟記==。"
   },
   {
-    "id": "05",
+    "id": "04",
     "code": "20261204-2",
     "category": 1,
     "cat_label": "類別一｜最不考古",
@@ -60,7 +48,7 @@ window.DERM_CATALOG = [
     "exam_trend": "何翊芯老師自 116 級起接手授課，明確指示出題以 ==2026 PPT 橘色重點（共筆粗體網底）==為主，且 118 級簡報重點與 117 級已有調整。近年必考：==濕疹三期與劑型選擇==、==ACD/ICD 與貼布試驗==、==各型濕疹典型表現（汗皰疹、錢幣狀、脂漏性、神經性、鬱滯性）==、==AD 屏障與 Th2 病生理==、==EASI 評分==與==生物製劑／JAK 抑制劑==。"
   },
   {
-    "id": "06",
+    "id": "05",
     "code": "20261204-1",
     "title": "常見內科疾病之皮膚表現 Systemic Diseases",
     "short_title": "心肺肝腎代謝、自體免疫結締組織與副腫瘤症候群",
@@ -70,6 +58,18 @@ window.DERM_CATALOG = [
     "difficulty": 3,
     "recommended_years": "117 為主（116 以前為舊老師命題，考點完全不同）",
     "exam_trend": "==何翊芯醫師自 117 級接手==，與 116 以前舊老師考點完全不同（!!116 以前舊考古僅供參考!!）。2026 年全面改版 AI 投影片並微調細節，老師明示不會出太難，==考點高度集中於 PPT 橘色字（共筆粗體網底）==，測驗臨床影像辨識與鑑別（==發紺中樞 vs 末梢、PAOD／ABI 與 Blue toe、Livedo reticularis vs racemosa、靜脈內踝 vs 動脈外側潰瘍、Calciphylaxis 急症、糖尿病黑棘皮／祈禱手／突發性黃瘤／NL、十大副腫瘤配對==）。!!原 Topic 05 自體免疫結締組織疾病因馬聖翔老師已於 L09 授課，何老師今年直接跳過未上!!。"
+  },
+  {
+    "id": "06",
+    "code": "20261119-2",
+    "title": "Autoimmune Bullous Diseases",
+    "short_title": "自體免疫水疱疾病（PV、PF、PNP、BP、DH、EBA、MMP、LAD）",
+    "teacher": "洪千惠",
+    "category": 2,
+    "cat_label": "類別二｜相對考古",
+    "difficulty": 4,
+    "recommended_years": "116–117（洪千惠老師親出，搭配新版老師螢光重點精準鎖定考點）；108–115 舊老師題供機制參考",
+    "exam_trend": "原列類別一（難度 5），因新版共筆已有==老師親標螢光重點版==、命題邊界清晰集中且 117 起續考中文（與洪千惠老師 L10 防曬課風格一致），調整至==類別二｜相對考古（難度 4★）==。核心考點鎖定：==棘層鬆解（表皮內）與 Nikolsky 須搭病理/DIF、Dsg1/3 表型（PF 不犯黏膜）、PV 鬆弛易破水疱與 suprabasal 墓碑排列、DIF 四病染色表與 H&E/DIF 切片方式、PNP 頑固口炎／多型態／閉塞性細支氣管炎／唇出血痂／envoplakin & periplakin、BP BP180/BP230／緊繃水疱／Salt-split roof vs floor／DPP-4i／BMZ 抗原表／PV vs BP 比較（尤重 H&E、DIF）、DH 伸側群聚劇癢／TG3／顆粒狀 IgA／嗜中性球／IgA anti-TG2 & 總 IgA==，並含==三種臨床情境==；另雖老師原說治療不考，但==螢光重點仍畫到 B 肝篩檢、Ritux 3、PEMPHIX、ADEPT 主數據與 Dapsone 安全監測==（建議背熟）。!!PF 整節老師沒標任何重點，其餘未畫重點藥名與子群列為灰體參考!!。"
   },
   {
     "id": "07",
