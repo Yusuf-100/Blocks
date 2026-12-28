@@ -13,6 +13,8 @@
       --border: #e2e8f0;
       --cardio: #e11d48;
       --cardio-soft: #fff1f2;
+      --pulm: #0284c7;
+      --pulm-soft: #f0f9ff;
       --neuro: #1d4ed8;
       --neuro-soft: #eff6ff;
       --psy: #d97706;
@@ -104,6 +106,7 @@
       transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
     a.block-card.cardio { border-top-color: var(--cardio); }
+    a.block-card.pulm { border-top-color: var(--pulm); }
     a.block-card.psy { border-top-color: var(--psy); }
     a.block-card.derm { border-top-color: var(--derm); }
     a.block-card:hover {
@@ -123,6 +126,10 @@
     a.block-card.cardio .block-tag {
       background: var(--cardio-soft);
       color: #be123c;
+    }
+    a.block-card.pulm .block-tag {
+      background: var(--pulm-soft);
+      color: #0369a1;
     }
     a.block-card.psy .block-tag {
       background: var(--psy-soft);
@@ -165,6 +172,7 @@
     }
     a.block-card .go-link { color: var(--neuro); }
     a.block-card.cardio .go-link { color: #be123c; }
+    a.block-card.pulm .go-link { color: var(--pulm); }
     a.block-card.psy .go-link { color: #b45309; }
     a.block-card.derm .go-link { color: var(--derm); }
   </style>
@@ -195,6 +203,20 @@
         <div class="foot">
           <span class="progress-pill" id="cardio-prog">已讀完 0 / 31 堂</span>
           <span class="go-link">進入循環學 →</span>
+        </div>
+      </a>
+
+      <a class="block-card pulm" href="./pulmonary/index.html">
+        <div>
+          <div class="block-tag">BLOCK 2 ｜ PULMONARY MEDICINE（共 22 堂）</div>
+          <h2>呼吸學 Pulmonary Medicine</h2>
+          <p class="desc">
+            包含呼吸學三大考古分類（18 堂）與放射治療學（1 堂）、核子醫學（1 堂）、影像診斷學（2 堂）依上課日期順序獨立收錄，含雙語縮寫懸浮查閱與完整考古題詳解。
+          </p>
+        </div>
+        <div class="foot">
+          <span class="progress-pill" id="pulm-prog">已讀完 0 / 22 堂</span>
+          <span class="go-link">進入呼吸學 →</span>
         </div>
       </a>
 
@@ -248,6 +270,11 @@
         var cMap = JSON.parse(localStorage.getItem("m4_cardio_mastered_v1") || "{}");
         var cDone = Object.values(cMap).filter(Boolean).length;
         document.getElementById("cardio-prog").textContent = "已讀完 " + cDone + " / 31 堂";
+      } catch (e) {}
+      try {
+        var puMap = JSON.parse(localStorage.getItem("m4_pulm_mastered_v1") || "{}");
+        var puDone = Object.values(puMap).filter(Boolean).length;
+        document.getElementById("pulm-prog").textContent = "已讀完 " + puDone + " / 22 堂";
       } catch (e) {}
       try {
         var nMap = JSON.parse(localStorage.getItem("m4_neuro_mastered_v1") || "{}");
