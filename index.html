@@ -11,6 +11,8 @@
       --text: #0f172a;
       --muted: #475569;
       --border: #e2e8f0;
+      --cardio: #e11d48;
+      --cardio-soft: #fff1f2;
       --neuro: #1d4ed8;
       --neuro-soft: #eff6ff;
       --psy: #d97706;
@@ -101,6 +103,7 @@
       box-shadow: var(--shadow);
       transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
+    a.block-card.cardio { border-top-color: var(--cardio); }
     a.block-card.psy { border-top-color: var(--psy); }
     a.block-card.derm { border-top-color: var(--derm); }
     a.block-card:hover {
@@ -116,6 +119,10 @@
       background: var(--neuro-soft);
       color: var(--neuro);
       margin-bottom: 10px;
+    }
+    a.block-card.cardio .block-tag {
+      background: var(--cardio-soft);
+      color: #be123c;
     }
     a.block-card.psy .block-tag {
       background: var(--psy-soft);
@@ -157,6 +164,7 @@
       font-weight: 700;
     }
     a.block-card .go-link { color: var(--neuro); }
+    a.block-card.cardio .go-link { color: #be123c; }
     a.block-card.psy .go-link { color: #b45309; }
     a.block-card.derm .go-link { color: var(--derm); }
   </style>
@@ -176,6 +184,20 @@
 
   <div class="wrap">
     <main class="grid">
+      <a class="block-card cardio" href="./cardio/index.html">
+        <div>
+          <div class="block-tag">BLOCK 1 ｜ CARDIOVASCULAR MEDICINE（共 31 堂）</div>
+          <h2>循環學 Cardiovascular Medicine</h2>
+          <p class="desc">
+            包含循環學三大考古分類（22 堂）與放射治療學（2 堂）、核子醫學（1 堂）、復健醫學（2 堂）、影像診斷學（4 堂）依上課日期順序獨立收錄，含雙語縮寫懸浮查閱與完整考古題詳解。
+          </p>
+        </div>
+        <div class="foot">
+          <span class="progress-pill" id="cardio-prog">已讀完 0 / 31 堂</span>
+          <span class="go-link">進入循環學 →</span>
+        </div>
+      </a>
+
       <a class="block-card" href="./neuro/index.html">
         <div>
           <div class="block-tag">BLOCK 6 ｜ NEUROLOGY（共 21 堂）</div>
@@ -222,6 +244,11 @@
 
   <script>
     (function () {
+      try {
+        var cMap = JSON.parse(localStorage.getItem("m4_cardio_mastered_v1") || "{}");
+        var cDone = Object.values(cMap).filter(Boolean).length;
+        document.getElementById("cardio-prog").textContent = "已讀完 " + cDone + " / 31 堂";
+      } catch (e) {}
       try {
         var nMap = JSON.parse(localStorage.getItem("m4_neuro_mastered_v1") || "{}");
         var nDone = Object.values(nMap).filter(Boolean).length;
