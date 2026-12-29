@@ -15,6 +15,8 @@
       --cardio-soft: #fff1f2;
       --pulm: #0284c7;
       --pulm-soft: #f0f9ff;
+      --endo: #7c3aed;
+      --endo-soft: #f5f3ff;
       --neuro: #1d4ed8;
       --neuro-soft: #eff6ff;
       --psy: #d97706;
@@ -107,6 +109,7 @@
     }
     a.block-card.cardio { border-top-color: var(--cardio); }
     a.block-card.pulm { border-top-color: var(--pulm); }
+    a.block-card.endo { border-top-color: var(--endo); }
     a.block-card.psy { border-top-color: var(--psy); }
     a.block-card.derm { border-top-color: var(--derm); }
     a.block-card:hover {
@@ -130,6 +133,10 @@
     a.block-card.pulm .block-tag {
       background: var(--pulm-soft);
       color: #0369a1;
+    }
+    a.block-card.endo .block-tag {
+      background: var(--endo-soft);
+      color: #6d28d9;
     }
     a.block-card.psy .block-tag {
       background: var(--psy-soft);
@@ -173,6 +180,7 @@
     a.block-card .go-link { color: var(--neuro); }
     a.block-card.cardio .go-link { color: #be123c; }
     a.block-card.pulm .go-link { color: var(--pulm); }
+    a.block-card.endo .go-link { color: var(--endo); }
     a.block-card.psy .go-link { color: #b45309; }
     a.block-card.derm .go-link { color: var(--derm); }
   </style>
@@ -217,6 +225,20 @@
         <div class="foot">
           <span class="progress-pill" id="pulm-prog">已讀完 0 / 22 堂</span>
           <span class="go-link">進入呼吸學 →</span>
+        </div>
+      </a>
+
+      <a class="block-card endo" href="./endocrinology/index.html">
+        <div>
+          <div class="block-tag">BLOCK 3 ｜ METABOLISM &amp; ENDOCRINOLOGY（共 18 堂）</div>
+          <h2>新陳代謝及內分泌學 Metabolism &amp; Endocrinology</h2>
+          <p class="desc">
+            包含新陳代謝及內分泌學三大考古分類（最不考古 9 堂／相對考古 4 堂／完全考古與魔法題目 2 堂）與核子醫學（1 堂）、影像診斷學（2 堂）依上課日期順序獨立收錄，含雙語縮寫懸浮查閱與完整考古題詳解。
+          </p>
+        </div>
+        <div class="foot">
+          <span class="progress-pill" id="endo-prog">已讀完 0 / 18 堂</span>
+          <span class="go-link">進入新陳代謝及內分泌學 →</span>
         </div>
       </a>
 
@@ -275,6 +297,11 @@
         var puMap = JSON.parse(localStorage.getItem("m4_pulm_mastered_v1") || "{}");
         var puDone = Object.values(puMap).filter(Boolean).length;
         document.getElementById("pulm-prog").textContent = "已讀完 " + puDone + " / 22 堂";
+      } catch (e) {}
+      try {
+        var enMap = JSON.parse(localStorage.getItem("m4_endo_mastered_v1") || "{}");
+        var enDone = Object.values(enMap).filter(Boolean).length;
+        document.getElementById("endo-prog").textContent = "已讀完 " + enDone + " / 18 堂";
       } catch (e) {}
       try {
         var nMap = JSON.parse(localStorage.getItem("m4_neuro_mastered_v1") || "{}");
