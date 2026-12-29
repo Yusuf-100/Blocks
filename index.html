@@ -17,6 +17,8 @@
       --pulm-soft: #f0f9ff;
       --endo: #7c3aed;
       --endo-soft: #f5f3ff;
+      --ent: #059669;
+      --ent-soft: #ecfdf5;
       --neuro: #1d4ed8;
       --neuro-soft: #eff6ff;
       --psy: #d97706;
@@ -110,6 +112,7 @@
     a.block-card.cardio { border-top-color: var(--cardio); }
     a.block-card.pulm { border-top-color: var(--pulm); }
     a.block-card.endo { border-top-color: var(--endo); }
+    a.block-card.ent { border-top-color: var(--ent); }
     a.block-card.psy { border-top-color: var(--psy); }
     a.block-card.derm { border-top-color: var(--derm); }
     a.block-card:hover {
@@ -137,6 +140,10 @@
     a.block-card.endo .block-tag {
       background: var(--endo-soft);
       color: #6d28d9;
+    }
+    a.block-card.ent .block-tag {
+      background: var(--ent-soft);
+      color: #047857;
     }
     a.block-card.psy .block-tag {
       background: var(--psy-soft);
@@ -181,6 +188,7 @@
     a.block-card.cardio .go-link { color: #be123c; }
     a.block-card.pulm .go-link { color: var(--pulm); }
     a.block-card.endo .go-link { color: var(--endo); }
+    a.block-card.ent .go-link { color: #047857; }
     a.block-card.psy .go-link { color: #b45309; }
     a.block-card.derm .go-link { color: var(--derm); }
   </style>
@@ -239,6 +247,20 @@
         <div class="foot">
           <span class="progress-pill" id="endo-prog">已讀完 0 / 18 堂</span>
           <span class="go-link">進入新陳代謝及內分泌學 →</span>
+        </div>
+      </a>
+
+      <a class="block-card ent" href="./otolaryngology/index.html">
+        <div>
+          <div class="block-tag">BLOCK 4 ｜ OTOLARYNGOLOGY（共 12 堂）</div>
+          <h2>耳鼻喉學 Otolaryngology</h2>
+          <p class="desc">
+            依今年授課重點與三大考古類別排序（最不考古 4 堂／相對考古 5 堂／完全考古與魔法題目 3 堂），收錄耳鼻喉解剖與內視鏡／耳鏡／聽力圖彩圖、雙語縮寫懸浮查閱與完整歷屆考古題詳解。
+          </p>
+        </div>
+        <div class="foot">
+          <span class="progress-pill" id="ent-prog">已讀完 0 / 12 堂</span>
+          <span class="go-link">進入耳鼻喉學 →</span>
         </div>
       </a>
 
@@ -302,6 +324,11 @@
         var enMap = JSON.parse(localStorage.getItem("m4_endo_mastered_v1") || "{}");
         var enDone = Object.values(enMap).filter(Boolean).length;
         document.getElementById("endo-prog").textContent = "已讀完 " + enDone + " / 18 堂";
+      } catch (e) {}
+      try {
+        var etMap = JSON.parse(localStorage.getItem("m4_ent_mastered_v1") || "{}");
+        var etDone = Object.values(etMap).filter(Boolean).length;
+        document.getElementById("ent-prog").textContent = "已讀完 " + etDone + " / 12 堂";
       } catch (e) {}
       try {
         var nMap = JSON.parse(localStorage.getItem("m4_neuro_mastered_v1") || "{}");
