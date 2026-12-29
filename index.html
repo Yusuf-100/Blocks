@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NYCU 大四上｜互動式醫學講義總入口</title>
+  <title>NYCU 大四｜互動式醫學講義總入口</title>
   <style>
     :root {
       --bg: #f8fafc;
@@ -11,22 +11,12 @@
       --text: #0f172a;
       --muted: #475569;
       --border: #e2e8f0;
-      --cardio: #e11d48;
-      --cardio-soft: #fff1f2;
-      --pulm: #0284c7;
-      --pulm-soft: #f0f9ff;
-      --endo: #7c3aed;
-      --endo-soft: #f5f3ff;
-      --ent: #059669;
-      --ent-soft: #ecfdf5;
-      --gi: #ea580c;
-      --gi-soft: #fff7ed;
-      --neuro: #1d4ed8;
-      --neuro-soft: #eff6ff;
-      --psy: #d97706;
-      --psy-soft: #fffbeb;
-      --derm: #0f766e;
-      --derm-soft: #f0fdfa;
+      --sem1: #1d4ed8;
+      --sem1-soft: #eff6ff;
+      --sem1-line: #bfdbfe;
+      --sem2: #0f766e;
+      --sem2-soft: #f0fdfa;
+      --sem2-line: #99f6e4;
       --radius: 14px;
       --shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
     }
@@ -83,21 +73,17 @@
       font-weight: 800;
       color: var(--text);
     }
-    .brand-sub {
-      font-size: 13px;
-      color: var(--muted);
-    }
     .wrap {
       max-width: 1220px;
       margin: 0 auto;
-      padding: 28px 20px 64px;
+      padding: 36px 20px 64px;
     }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-      gap: 18px;
+      gap: 20px;
     }
-    a.block-card {
+    a.sem-card {
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -105,83 +91,60 @@
       color: inherit;
       background: var(--surface);
       border: 1.5px solid var(--border);
-      border-top: 5px solid var(--neuro);
+      border-top: 5px solid var(--sem1);
       border-radius: var(--radius);
-      padding: 22px 24px;
+      padding: 24px 26px;
       box-shadow: var(--shadow);
       transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
-    a.block-card.cardio { border-top-color: var(--cardio); }
-    a.block-card.pulm { border-top-color: var(--pulm); }
-    a.block-card.endo { border-top-color: var(--endo); }
-    a.block-card.ent { border-top-color: var(--ent); }
-    a.block-card.gi { border-top-color: var(--gi); }
-    a.block-card.psy { border-top-color: var(--psy); }
-    a.block-card.derm { border-top-color: var(--derm); }
-    a.block-card:hover {
+    a.sem-card.sem2 {
+      border-top-color: var(--sem2);
+    }
+    a.sem-card:hover {
       transform: translateY(-3px);
       box-shadow: 0 10px 26px rgba(15, 23, 42, 0.10);
     }
-    .block-tag {
+    .sem-head-box {
+      background: var(--sem1-soft);
+      border: 1px solid var(--sem1-line);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 22px;
+    }
+    a.sem-card.sem2 .sem-head-box {
+      background: var(--sem2-soft);
+      border-color: var(--sem2-line);
+    }
+    .sem-pill {
       display: inline-block;
       font-size: 12.5px;
       font-weight: 800;
-      padding: 4px 10px;
-      border-radius: 8px;
-      background: var(--neuro-soft);
-      color: var(--neuro);
+      padding: 3px 10px;
+      border-radius: 7px;
+      background: #ffffff;
+      border: 1.5px solid var(--sem1-line);
+      color: var(--sem1);
       margin-bottom: 10px;
     }
-    a.block-card.cardio .block-tag {
-      background: var(--cardio-soft);
-      color: #be123c;
+    a.sem-card.sem2 .sem-pill {
+      border-color: var(--sem2-line);
+      color: var(--sem2);
     }
-    a.block-card.pulm .block-tag {
-      background: var(--pulm-soft);
-      color: #0369a1;
-    }
-    a.block-card.endo .block-tag {
-      background: var(--endo-soft);
-      color: #6d28d9;
-    }
-    a.block-card.ent .block-tag {
-      background: var(--ent-soft);
-      color: #047857;
-    }
-    a.block-card.gi .block-tag {
-      background: var(--gi-soft);
-      color: #c2410c;
-    }
-    a.block-card.psy .block-tag {
-      background: var(--psy-soft);
-      color: #b45309;
-    }
-    a.block-card.derm .block-tag {
-      background: var(--derm-soft);
-      color: var(--derm);
-    }
-    h2 {
-      margin: 2px 0 8px;
-      font-size: 21px;
+    .sem-title {
+      margin: 0;
+      font-size: 26px;
       font-weight: 800;
-      line-height: 1.35;
+      line-height: 1.3;
       color: var(--text);
-    }
-    .desc {
-      margin: 0 0 18px;
-      font-size: 14.5px;
-      color: var(--muted);
-      background: #f8fafc;
-      padding: 12px 14px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
     }
     .foot {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 12px;
       font-size: 14px;
       font-weight: 700;
+      flex-wrap: wrap;
     }
     .progress-pill {
       background: #e0f2fe;
@@ -191,14 +154,16 @@
       font-size: 13px;
       font-weight: 700;
     }
-    a.block-card .go-link { color: var(--neuro); }
-    a.block-card.cardio .go-link { color: #be123c; }
-    a.block-card.pulm .go-link { color: var(--pulm); }
-    a.block-card.endo .go-link { color: var(--endo); }
-    a.block-card.ent .go-link { color: #047857; }
-    a.block-card.gi .go-link { color: #c2410c; }
-    a.block-card.psy .go-link { color: #b45309; }
-    a.block-card.derm .go-link { color: var(--derm); }
+    .empty-pill {
+      background: #f1f5f9;
+      color: var(--muted);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    a.sem-card .go-link { color: var(--sem1); }
+    a.sem-card.sem2 .go-link { color: var(--sem2); }
   </style>
 </head>
 <body>
@@ -206,125 +171,32 @@
     <div class="topbar-inner">
       <div class="brand">
         <span class="brand-badge">M4 BLOCKS</span>
-        <div>
-          <h1 class="brand-title">陽明交大醫學系大四上｜互動式教學講義總入口</h1>
-          <div class="brand-sub">依今年授課重點 × 考古風向分類排序 × 雙語醫學縮寫懸浮查閱（各區段進度獨立儲存於瀏覽器本機）</div>
-        </div>
+        <h1 class="brand-title">陽明交大醫學系大四｜互動式教學講義總入口</h1>
       </div>
     </div>
   </header>
 
   <div class="wrap">
     <main class="grid">
-      <a class="block-card cardio" href="./cardio/index.html">
-        <div>
-          <div class="block-tag">BLOCK 1 ｜ CARDIOVASCULAR MEDICINE（共 31 堂）</div>
-          <h2>循環學 Cardiovascular Medicine</h2>
-          <p class="desc">
-            包含循環學三大考古分類（22 堂）與放射治療學（2 堂）、核子醫學（1 堂）、復健醫學（2 堂）、影像診斷學（4 堂）依上課日期順序獨立收錄，含雙語縮寫懸浮查閱與完整考古題詳解。
-          </p>
+      <a class="sem-card sem1" href="./m4-1.html">
+        <div class="sem-head-box">
+          <span class="sem-pill">M4 上學期</span>
+          <h2 class="sem-title">大四上</h2>
         </div>
         <div class="foot">
-          <span class="progress-pill" id="cardio-prog">已讀完 0 / 31 堂</span>
-          <span class="go-link">進入循環學 →</span>
+          <span class="progress-pill" id="m4-1-prog">共 8 個區段｜已讀完 0 / 164 堂</span>
+          <span class="go-link">進入大四上 →</span>
         </div>
       </a>
 
-      <a class="block-card pulm" href="./pulmonary/index.html">
-        <div>
-          <div class="block-tag">BLOCK 2 ｜ PULMONARY MEDICINE（共 22 堂）</div>
-          <h2>呼吸學 Pulmonary Medicine</h2>
-          <p class="desc">
-            包含呼吸學三大考古分類（18 堂）與放射治療學（1 堂）、核子醫學（1 堂）、影像診斷學（2 堂）依上課日期順序獨立收錄，含雙語縮寫懸浮查閱與完整考古題詳解。
-          </p>
+      <a class="sem-card sem2" href="./m4-2.html">
+        <div class="sem-head-box">
+          <span class="sem-pill">M4 下學期</span>
+          <h2 class="sem-title">大四下</h2>
         </div>
         <div class="foot">
-          <span class="progress-pill" id="pulm-prog">已讀完 0 / 22 堂</span>
-          <span class="go-link">進入呼吸學 →</span>
-        </div>
-      </a>
-
-      <a class="block-card endo" href="./endocrinology/index.html">
-        <div>
-          <div class="block-tag">BLOCK 3 ｜ METABOLISM &amp; ENDOCRINOLOGY（共 18 堂）</div>
-          <h2>新陳代謝及內分泌學 Metabolism &amp; Endocrinology</h2>
-          <p class="desc">
-            包含新陳代謝及內分泌學三大考古分類（最不考古 9 堂／相對考古 4 堂／完全考古與魔法題目 2 堂）與核子醫學（1 堂）、影像診斷學（2 堂）依上課日期順序獨立收錄，含雙語縮寫懸浮查閱與完整考古題詳解。
-          </p>
-        </div>
-        <div class="foot">
-          <span class="progress-pill" id="endo-prog">已讀完 0 / 18 堂</span>
-          <span class="go-link">進入新陳代謝及內分泌學 →</span>
-        </div>
-      </a>
-
-      <a class="block-card ent" href="./otolaryngology/index.html">
-        <div>
-          <div class="block-tag">BLOCK 4 ｜ OTOLARYNGOLOGY（共 12 堂）</div>
-          <h2>耳鼻喉學 Otolaryngology</h2>
-          <p class="desc">
-            依今年授課重點與三大考古類別排序（最不考古 4 堂／相對考古 5 堂／完全考古與魔法題目 3 堂），收錄耳鼻喉解剖與內視鏡／耳鏡／聽力圖彩圖、雙語縮寫懸浮查閱與完整歷屆考古題詳解。
-          </p>
-        </div>
-        <div class="foot">
-          <span class="progress-pill" id="ent-prog">已讀完 0 / 12 堂</span>
-          <span class="go-link">進入耳鼻喉學 →</span>
-        </div>
-      </a>
-
-      <a class="block-card gi" href="./gastroenterology/index.html">
-        <div>
-          <div class="block-tag">BLOCK 5 ｜ GASTROENTEROLOGY（共 22 堂）</div>
-          <h2>消化學 Gastroenterology</h2>
-          <p class="desc">
-            包含消化學三大考古分類（最不考古 3 堂／相對考古 8 堂／完全考古與魔法題目 5 堂）與放射治療學（1 堂）、影像診斷學（5 堂）依上課日期順序獨立收錄，含內視鏡／病理／影像圖譜、雙語縮寫懸浮查閱與完整考古題詳解。
-          </p>
-        </div>
-        <div class="foot">
-          <span class="progress-pill" id="gi-prog">已讀完 0 / 22 堂</span>
-          <span class="go-link">進入消化學 →</span>
-        </div>
-      </a>
-
-      <a class="block-card" href="./neuro/index.html">
-        <div>
-          <div class="block-tag">BLOCK 6 ｜ NEUROLOGY（共 21 堂）</div>
-          <h2>神經學 Neurology</h2>
-          <p class="desc">
-            依三大考古程度（相對不考古／相對考古／完全考古與魔法題目）與難易度排序；含教學簡報、完整講義筆記、互動式測驗及 540+ 神經學雙語縮寫字典。
-          </p>
-        </div>
-        <div class="foot">
-          <span class="progress-pill" id="neuro-prog">已學會 0 / 21 堂</span>
-          <span class="go-link">進入神經學 →</span>
-        </div>
-      </a>
-
-      <a class="block-card psy" href="./psychiatry/index.html">
-        <div>
-          <div class="block-tag">PSYCHIATRY &amp; PM&amp;R（共 24 堂）</div>
-          <h2>精神醫學與復健醫學</h2>
-          <p class="desc">
-            包含精神科學三大考古類別（20 堂）與獨立復健醫學類別（4 堂），含開頭兩頁考情導讀與學習安排、圖表與圖說專頁、選項下方獨立逐項詳解及頁面內跳轉搜尋。
-          </p>
-        </div>
-        <div class="foot">
-          <span class="progress-pill" id="psy-prog">已讀完 0 / 24 堂</span>
-          <span class="go-link">進入精神與復健醫學 →</span>
-        </div>
-      </a>
-
-      <a class="block-card derm" href="./dermatology/index.html">
-        <div>
-          <div class="block-tag">DERMATOLOGY（共 14 堂）</div>
-          <h2>皮膚科學 Dermatology</h2>
-          <p class="desc">
-            依今年授課內容與三大考古類別排序（最不考古 5 堂／相對考古 6 堂／完全考古 3 堂），含開頭兩頁考情導讀、臨床病灶彩圖與圖說專頁、年份由近到遠完整考古題與頁面內跳轉搜尋。
-          </p>
-        </div>
-        <div class="foot">
-          <span class="progress-pill" id="derm-prog">已讀完 0 / 14 堂</span>
-          <span class="go-link">進入皮膚科學 →</span>
+          <span class="empty-pill">目前尚未收錄區段</span>
+          <span class="go-link">進入大四下 →</span>
         </div>
       </a>
     </main>
@@ -332,46 +204,25 @@
 
   <script>
     (function () {
-      try {
-        var cMap = JSON.parse(localStorage.getItem("m4_cardio_mastered_v1") || "{}");
-        var cDone = Object.values(cMap).filter(Boolean).length;
-        document.getElementById("cardio-prog").textContent = "已讀完 " + cDone + " / 31 堂";
-      } catch (e) {}
-      try {
-        var puMap = JSON.parse(localStorage.getItem("m4_pulm_mastered_v1") || "{}");
-        var puDone = Object.values(puMap).filter(Boolean).length;
-        document.getElementById("pulm-prog").textContent = "已讀完 " + puDone + " / 22 堂";
-      } catch (e) {}
-      try {
-        var enMap = JSON.parse(localStorage.getItem("m4_endo_mastered_v1") || "{}");
-        var enDone = Object.values(enMap).filter(Boolean).length;
-        document.getElementById("endo-prog").textContent = "已讀完 " + enDone + " / 18 堂";
-      } catch (e) {}
-      try {
-        var etMap = JSON.parse(localStorage.getItem("m4_ent_mastered_v1") || "{}");
-        var etDone = Object.values(etMap).filter(Boolean).length;
-        document.getElementById("ent-prog").textContent = "已讀完 " + etDone + " / 12 堂";
-      } catch (e) {}
-      try {
-        var giMap = JSON.parse(localStorage.getItem("m4_gi_mastered_v1") || "{}");
-        var giDone = Object.values(giMap).filter(Boolean).length;
-        document.getElementById("gi-prog").textContent = "已讀完 " + giDone + " / 22 堂";
-      } catch (e) {}
-      try {
-        var nMap = JSON.parse(localStorage.getItem("m4_neuro_mastered_v1") || "{}");
-        var nDone = Object.values(nMap).filter(Boolean).length;
-        document.getElementById("neuro-prog").textContent = "已學會 " + nDone + " / 21 堂";
-      } catch (e) {}
-      try {
-        var pMap = JSON.parse(localStorage.getItem("m4_psy_mastered_v1") || "{}");
-        var pDone = Object.values(pMap).filter(Boolean).length;
-        document.getElementById("psy-prog").textContent = "已讀完 " + pDone + " / 24 堂";
-      } catch (e) {}
-      try {
-        var dMap = JSON.parse(localStorage.getItem("m4_derm_mastered_v1") || "{}");
-        var dDone = Object.values(dMap).filter(Boolean).length;
-        document.getElementById("derm-prog").textContent = "已讀完 " + dDone + " / 14 堂";
-      } catch (e) {}
+      var keys = [
+        "m4_cardio_mastered_v1",
+        "m4_pulm_mastered_v1",
+        "m4_endo_mastered_v1",
+        "m4_ent_mastered_v1",
+        "m4_gi_mastered_v1",
+        "m4_neuro_mastered_v1",
+        "m4_psy_mastered_v1",
+        "m4_derm_mastered_v1"
+      ];
+      var totalDone = 0;
+      for (var i = 0; i < keys.length; i++) {
+        try {
+          var map = JSON.parse(localStorage.getItem(keys[i]) || "{}");
+          totalDone += Object.values(map).filter(Boolean).length;
+        } catch (e) {}
+      }
+      var el = document.getElementById("m4-1-prog");
+      if (el) el.textContent = "共 8 個區段｜已讀完 " + totalDone + " / 164 堂";
 
       // Show topbar ONLY when at top or bottom of page; hide everywhere in between
       var ticking = false;

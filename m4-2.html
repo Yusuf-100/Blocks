@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NYCU 大四下｜互動式醫學講義總入口</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --sem2: #0f766e;
+      --sem2-soft: #f0fdfa;
+      --sem2-line: #99f6e4;
+      --radius: 14px;
+      --shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+    }
+    * { box-sizing: border-box; }
+    body, button, input, select, textarea {
+      font-family: "Microsoft JhengHei", "微軟正黑體", sans-serif;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 2px solid var(--border);
+      transition: transform 0.22s ease;
+      will-change: transform;
+    }
+    body.topbar-is-hidden .topbar {
+      transform: translateY(-100%);
+    }
+    .topbar-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-badge {
+      background: linear-gradient(135deg, #0f766e, #0284c7);
+      color: #fff;
+      font-weight: 800;
+      padding: 6px 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      letter-spacing: 0.5px;
+    }
+    .brand-title {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .tool-btn {
+      display: inline-block;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 7px 14px;
+      background: #fff;
+      color: var(--text);
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: background 0.12s, border-color 0.12s;
+    }
+    .tool-btn:hover {
+      background: #f1f5f9;
+      border-color: #94a3b8;
+    }
+    .wrap {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    .empty-card {
+      max-width: 640px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-top: 5px solid var(--sem2);
+      border-radius: var(--radius);
+      padding: 36px 28px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    .empty-tag {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 8px;
+      background: var(--sem2-soft);
+      border: 1px solid var(--sem2-line);
+      color: var(--sem2);
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+    .empty-card p {
+      margin: 0 0 22px;
+      font-size: 16px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">M4 下學期</span>
+        <h1 class="brand-title">陽明交大醫學系大四下｜區段入口</h1>
+      </div>
+      <a class="tool-btn" href="./index.html">← 切換學期</a>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <main class="empty-card">
+      <div class="empty-tag">大四下</div>
+      <p>大四下區段內容尚未收錄，下學期開始後將陸續新增於此處。</p>
+      <a class="tool-btn" href="./index.html">← 返回學期選擇</a>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      var ticking = false;
+      function updateTopbarVisibility() {
+        var curY = Math.max(0, window.scrollY || window.pageYOffset || 0);
+        var docEl = document.documentElement;
+        var scrollH = Math.max(docEl ? docEl.scrollHeight : 0, document.body ? document.body.scrollHeight : 0);
+        var viewH = window.innerHeight || (docEl ? docEl.clientHeight : 800);
+        var atTop = curY <= 36;
+        var atBottom = (curY + viewH) >= (scrollH - 64);
+        if (atTop || atBottom) {
+          document.body.classList.remove("topbar-is-hidden");
+        } else {
+          document.body.classList.add("topbar-is-hidden");
+        }
+        ticking = false;
+      }
+      function scheduleTopbarUpdate() {
+        if (!ticking) {
+          ticking = true;
+          if (typeof window.requestAnimationFrame === "function") {
+            window.requestAnimationFrame(updateTopbarVisibility);
+          } else {
+            updateTopbarVisibility();
+          }
+        }
+      }
+      window.addEventListener("scroll", scheduleTopbarUpdate, { passive: true });
+      window.addEventListener("resize", scheduleTopbarUpdate, { passive: true });
+      updateTopbarVisibility();
+    })();
+  </script>
+</body>
+</html>
