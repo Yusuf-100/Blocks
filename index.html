@@ -19,6 +19,8 @@
       --endo-soft: #f5f3ff;
       --ent: #059669;
       --ent-soft: #ecfdf5;
+      --gi: #ea580c;
+      --gi-soft: #fff7ed;
       --neuro: #1d4ed8;
       --neuro-soft: #eff6ff;
       --psy: #d97706;
@@ -113,6 +115,7 @@
     a.block-card.pulm { border-top-color: var(--pulm); }
     a.block-card.endo { border-top-color: var(--endo); }
     a.block-card.ent { border-top-color: var(--ent); }
+    a.block-card.gi { border-top-color: var(--gi); }
     a.block-card.psy { border-top-color: var(--psy); }
     a.block-card.derm { border-top-color: var(--derm); }
     a.block-card:hover {
@@ -144,6 +147,10 @@
     a.block-card.ent .block-tag {
       background: var(--ent-soft);
       color: #047857;
+    }
+    a.block-card.gi .block-tag {
+      background: var(--gi-soft);
+      color: #c2410c;
     }
     a.block-card.psy .block-tag {
       background: var(--psy-soft);
@@ -189,6 +196,7 @@
     a.block-card.pulm .go-link { color: var(--pulm); }
     a.block-card.endo .go-link { color: var(--endo); }
     a.block-card.ent .go-link { color: #047857; }
+    a.block-card.gi .go-link { color: #c2410c; }
     a.block-card.psy .go-link { color: #b45309; }
     a.block-card.derm .go-link { color: var(--derm); }
   </style>
@@ -264,6 +272,20 @@
         </div>
       </a>
 
+      <a class="block-card gi" href="./gastroenterology/index.html">
+        <div>
+          <div class="block-tag">BLOCK 5 ｜ GASTROENTEROLOGY（共 22 堂）</div>
+          <h2>消化學 Gastroenterology</h2>
+          <p class="desc">
+            包含消化學三大考古分類（最不考古 3 堂／相對考古 8 堂／完全考古與魔法題目 5 堂）與放射治療學（1 堂）、影像診斷學（5 堂）依上課日期順序獨立收錄，含內視鏡／病理／影像圖譜、雙語縮寫懸浮查閱與完整考古題詳解。
+          </p>
+        </div>
+        <div class="foot">
+          <span class="progress-pill" id="gi-prog">已讀完 0 / 22 堂</span>
+          <span class="go-link">進入消化學 →</span>
+        </div>
+      </a>
+
       <a class="block-card" href="./neuro/index.html">
         <div>
           <div class="block-tag">BLOCK 6 ｜ NEUROLOGY（共 21 堂）</div>
@@ -329,6 +351,11 @@
         var etMap = JSON.parse(localStorage.getItem("m4_ent_mastered_v1") || "{}");
         var etDone = Object.values(etMap).filter(Boolean).length;
         document.getElementById("ent-prog").textContent = "已讀完 " + etDone + " / 12 堂";
+      } catch (e) {}
+      try {
+        var giMap = JSON.parse(localStorage.getItem("m4_gi_mastered_v1") || "{}");
+        var giDone = Object.values(giMap).filter(Boolean).length;
+        document.getElementById("gi-prog").textContent = "已讀完 " + giDone + " / 22 堂";
       } catch (e) {}
       try {
         var nMap = JSON.parse(localStorage.getItem("m4_neuro_mastered_v1") || "{}");
