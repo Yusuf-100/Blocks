@@ -1,3 +1,4 @@
+window.CARDIO_LECTURES = window.CARDIO_LECTURES || {};
 window.CARDIO_LECTURES["23"] = {
   "meta": {
     "id": "23",
@@ -37,7 +38,7 @@ window.CARDIO_LECTURES["23"] = {
       ],
       "exam_focus": "本堂無共筆與歷屆考古題，但投影片紅字與底線標記明確鎖定核心：\n1. 劑量單位換算：=={{prof:1 Gy = 100 cGy = 100 rad}}==（Fx 指治療次數）。\n2. 分次與角色：腫瘤恢復較正常組織慢；放療為@@局部或區域性治療@@（如鼻咽癌首選）。\n3. 臨床流程與靶區：CT 模擬定位（模具＋劃線）、=={{prof:GTV / CTV / PTV}}== 定義（尤其 PTV 補償擺位誤差）、等待期 7–14 工作天。\n4. 技術與原理：LINAC（電子打金屬靶產生 X 光治深部、電子治淺部）、IMRT 6–8 角度＋MLC、SBRT 通常 ≤5 次、=={{prof:Bragg Peak}}==、重粒子生物效應約光子 3 倍、BNCT 用 {{prof:BPA/BSH}} 釋出短程密集 α 粒子、近接治療 ICRT／IVRT／Interstitial。",
       "skip_scope": "本堂資料夾無獨立共筆亦無歷屆考古題（故「考古題練習」分頁為空）。投影片中各國歷史人物生平細節（倫琴、居禮夫人）與醫院建築參觀照（Synchrotron 實景）僅作背景認識，建議將心力集中於原理、流程與各類技術比較。",
-      "study_route": "先讀 p.3–4 建立游離輻射、穿透力與 Gy/cGy 單位與分次原理 → p.5–6 掌握放療定位、搭配角色與臨床團隊五步驟（含 GTV/CTV/PTV） → p.7–10 依序看懂 EBRT（LINAC、2D/3D-CRT、IMRT、VMAT、SBRT、IGRT）的演進比較 → p.11–13 精讀粒子治療（質子 vs 重粒子）、BNCT 與近接治療 → 最後用 p.14 考前檢核表統整複習。"
+      "study_route": "先讀第 3–5 頁（p.3-5）掌握游離輻射穿透力、Gy 單位、DNA 損傷與分次原理 → 第 6–9 頁（p.6-9）釐清四大治療搭配、五人團隊、7–14 工作天流程與 GTV/CTV/PTV/OAR → 第 10–14 頁（p.10-14）對照 LINAC、五代技術演進（2D→3D→IMRT→VMAT→IGRT）與 SBRT → 第 15–18 頁（p.15-18）攻克質子布拉格尖峰、北榮重粒子中心、BNCT 與近接治療 → 第 19 頁（p.19）最終檢核。"
     },
     {
       "layout": "narrative_figure",
@@ -68,6 +69,30 @@ window.CARDIO_LECTURES["23"] = {
         "title": "臨床溝通小常識：為什麼醫師常說「做 200 cGy」而不是 2 Gy？",
         "body": "因為早期放療使用舊單位 rad，後來改用國際標準制 Gray（1 Gy = 100 rad），臨床醫師為了延續「每次 200 單位」的口語習慣並避免小數點出錯，最常改用 **cGy**（1 cGy 剛好等於 1 rad，每次標準分次即為 180–200 cGy）。"
       }
+    },
+    {
+      "layout": "figure_study",
+      "title": "放療臨床地位與游離輻射穿透特性",
+      "subtitle": "約半數癌症患者療程中會接受放射治療，與手術、全身藥物並列三大支柱",
+      "source_ref": "PPT p.4–8｜純簡報課程",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_23_fig_15.jpg",
+          "caption": "美國 NCI 統計：約半數（50%）癌症病患會在病程中接受放射治療，屬於精準的局部或區域性（淋巴區）治療。"
+        },
+        {
+          "image": "lec_23_fig_16.jpg",
+          "caption": "不同游離輻射穿透力對比：α 粒子一張紙即擋住；β/電子可穿透皮膚至數公分；X/γ 射線需鉛板阻擋；中子穿透力極強須以水或混凝土防護。"
+        }
+      ],
+      "prose": "放射治療使用「==游離輻射（ionizing radiation）==」（能從原子打出至少一個電子的高能射線）破壞腫瘤細胞 DNA。吸收劑量單位務必熟記：==1 Gy（格雷）＝ 1 J/kg ＝ 100 cGy ＝ 100 rad（舊制）==，治療次數則以 Fractions（Fx）表示。",
+      "bullets": [
+        {
+          "head": "人工 vs 自然游離輻射來源",
+          "body": "• **人工產生**：X 光（1895 侖琴發現，陰極射線撞靶產生）。\n• **自然界來源**：氡氣、北投石、鐳（居禮夫人）與環境背景輻射。"
+        }
+      ]
     },
     {
       "layout": "figure_study",
@@ -153,6 +178,30 @@ window.CARDIO_LECTURES["23"] = {
         "title": "搭配名詞記憶錨點",
         "body": "Neo-＝先做（術前縮瘤）；Ad-＝加做（術後掃尾）；Concurrent＝一起做（同步增敏）；Definitive＝自己做完（主力根治）。"
       }
+    },
+    {
+      "layout": "figure_study",
+      "title": "四大治療搭配模式與五人跨領域放療團隊",
+      "subtitle": "分清 Definitive、Neoadjuvant、Concurrent 與 Adjuvant，以及每步由誰把關",
+      "source_ref": "PPT p.12–14, 20–21｜純簡報課程",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_23_fig_17.jpg",
+          "caption": "放射治療四大臨床搭配時機：根治性單用（Definitive）、前導性縮瘤（Neoadjuvant）、同步併用化放療（Concurrent）與術後輔助清除殘灶（Adjuvant）。"
+        },
+        {
+          "image": "lec_23_fig_18.jpg",
+          "caption": "五人放療專業團隊：放射腫瘤醫師（評估／靶區）、醫學物理師（機器品管與運算）、劑量師（劑量設計）、護理師（衛教照護）與放射師（每日對位執行）。"
+        }
+      ],
+      "prose": "臨床溝通最常被病人問到的問題：「為什麼做完定位劃線後不能明天就開始照？」因為物理師與劑量師須進行精密的 3D 電腦劑量反算並排定機台空檔（計畫運算約 ==4–6 工作天==，從定位到通知開照平均須等待 ==7–14 工作天==）。實際開照後每週照射 ==5 天（週一至週五，六日休息）==，每次機台治療時間約 5–10 分鐘。",
+      "bullets": [
+        {
+          "head": "兩大治療目的",
+          "body": "• **治癒性（Curative）**：以根除腫瘤為目標（如早期鼻咽癌首選放療）。\n• **緩和／姑息性（Palliative）**：改善骨轉移疼痛、腦轉移壓迫、出血或氣道阻塞等急症。"
+        }
+      ]
     },
     {
       "layout": "pathway_steps",
@@ -268,6 +317,30 @@ window.CARDIO_LECTURES["23"] = {
       }
     },
     {
+      "layout": "figure_study",
+      "title": "遠距放療設備分類與五代技術演進時間軸",
+      "subtitle": "從 2D 方形鉛塊到 3D-CRT、IMRT、VMAT 弧形調控與粒子治療",
+      "source_ref": "PPT p.24–26｜純簡報課程",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_23_fig_19.jpg",
+          "caption": "遠距放射治療（EBRT）兩大射源：γ 射線（鈷-60、加馬刀 Gamma Knife）vs X 射線與電子射線（直線加速器 LINAC，當代最大宗）。"
+        },
+        {
+          "image": "lec_23_fig_20.jpg",
+          "caption": "EBRT 五代技術演進：第一代 2D-RT（1990 前）→ 第二代 3D-CRT（1990~）→ 第三代 IMRT（2000~，逆向計畫）→ 第四代 VMAT / 螺旋刀 → 第五代 IGRT 與粒子治療。"
+        }
+      ],
+      "prose": "五代演進背後的唯一核心精神就是「==順形提高腫瘤劑量、盡可能閃開周邊危及器官（OAR）==」。例如 **IMRT** 利用 6–8 個固定角度搭配多葉準直儀（MLC）進行逆向運算（inverse planning）；**VMAT（迅弧刀 Rapid Arc）** 則讓機架 360° 連續旋轉同步調變劑量率與葉片形狀，速度更快、劑量包覆更漂亮！",
+      "bullets": [
+        {
+          "head": "SBRT（高精度立體定位身體放療）特點",
+          "body": "單次高劑量、短療程（通常 ==≤ 5 次==），局部控制率高到在部分早癌（如不可開刀早期肺癌）可媲美手術；但限制為腫瘤不宜過大且須妥善處理呼吸移動。"
+        }
+      ]
+    },
+    {
       "layout": "comparison_table",
       "title": "遠距放療技術全比較：2D-RT → 3D-CRT → IMRT → VMAT → SBRT → IGRT",
       "subtitle": "臨床上病人常問「螺旋刀、迅弧刀、電腦刀、真光刀差在哪？」——一張表看穿行銷名詞背後的技術本質",
@@ -353,6 +426,30 @@ window.CARDIO_LECTURES["23"] = {
     },
     {
       "layout": "figure_study",
+      "title": "VMAT 弧形調控、IGRT 影像導引與台北榮總重粒子中心",
+      "subtitle": "每日治療前掃描校正器官位移，並一窺同步加速器重粒子設施",
+      "source_ref": "PPT p.30, 32, 35｜純簡報課程",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_23_fig_21.jpg",
+          "caption": "強度調控弧形治療（VMAT / Rapid Arc）：連續旋轉照射縮短每次治療時間，減少病人在治療床上微動誤差。"
+        },
+        {
+          "image": "lec_23_fig_22.jpg",
+          "caption": "影像導引放射治療（IGRT）：每次開照前即時拍攝 X 光或錐狀束 CT（CBCT），精準追蹤並校正因呼吸、腸胃脹氣引起的腫瘤位置位移。"
+        }
+      ],
+      "prose": "質子與重粒子（碳離子）的最大物理武器是 **Bragg Peak（布拉格尖峰）**：高速帶正電離子進入人體時入射表面劑量很低，直到快停下來抵達腫瘤深度那一瞬間才把絕大部分能量一口氣釋放，後面幾乎沒有劑量穿透出去！重粒子更比質子多出 **約 3 倍的相對生物效應（RBE）**，專門對付傳統光子打不死的抗輻射腫瘤。",
+      "bullets": [
+        {
+          "head": "台北榮總重粒子癌症治療中心（PPT p.35）",
+          "body": "由==同步加速器（Synchrotron）==將碳離子加速至接近光速的 70% 後導入治療室；同時北榮也與清華大學合作，利用水池式反應器中子源發展 ==BNCT（硼中子捕獲治療，藥物 BPA / BSH）==。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
       "title": "粒子放射治療：質子（Proton）vs 重粒子（Carbon Ion）",
       "subtitle": "利用帶正電粒子的 Bragg Peak（布拉格峰）物理優勢，加上碳離子高達光子 3 倍的生物殺傷力",
       "source_ref": "PPT p.33–36",
@@ -379,6 +476,26 @@ window.CARDIO_LECTURES["23"] = {
           "head": "{{prof:重粒子（Carbon ion）為何優於質子？}}",
           "body": "1. ==高相對生物效應（RBE）==：質子的 RBE 與光子相近（約 1.1），但=={{prof:重粒子的生物效應約為光子的 3 倍}}==！\n2. @@對傳統放療抗性或乏氧（hypoxic）腫瘤更有效@@：因直接造成難以修復的雙股密集 DNA 斷裂（Clustered DNA damage），較不受細胞週期（如抗性的 S 期）與缺氧環境影響。\n3. 療程可採更少次數的 ==Hypofractionation（大劑量少分次）==，並可抑制血管新生與轉移、具協同免疫效應。",
           "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "重粒子治療設施構造（Synchrotron 與治療室）",
+      "subtitle": "台灣代表性癌症精準醫療設施概覽，幫助建立臨床轉介概念",
+      "source_ref": "PPT p.35–36｜純簡報課程",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_23_fig_23.jpg",
+          "caption": "台北榮總重粒子中心空間配置：獨立建築、同步加速器環（Synchrotron）、大廳與多間旋轉／固定束治療室。"
+        }
+      ],
+      "prose": "最後整理碳離子（Carbon-ion）五大潛在生物優勢：對傳統抗輻射腫瘤有效、對缺氧腫瘤依然有效（低 OER）、可採短療程（hypofractionation）、使原本抗輻射的 S 期細胞增敏，並能降低血管新生與轉移傾向（亦常與免疫治療併用研究）。",
+      "bullets": [
+        {
+          "head": "體內近接治療（Brachytherapy）快速對照",
+          "body": "分為腔內（ICRT，如子宮頸癌）、陰道內（IVRT）、組織間插種（Interstitial，如乳癌/攝護腺）與低劑量率（LDR）。優點是放射源緊貼腫瘤，劑量隨距離平方急速衰減，保護周圍膀胱與直腸。"
         }
       ]
     },

@@ -1,3 +1,4 @@
+window.CARDIO_LECTURES = window.CARDIO_LECTURES || {};
 window.CARDIO_LECTURES["24"] = {
   "meta": {
     "id": "24",
@@ -37,7 +38,7 @@ window.CARDIO_LECTURES["24"] = {
       ],
       "exam_focus": "115–117 連續三屆幾乎 100% 鎖定三頁 Summary 與紅字星號：\n1. {{prof:X-ray vs γ-ray 差異在產生方式}}（LINAC 加速電子產生 X 光，Co-60/Ir-192 衰變產生 γ 射線）。\n2. 治療用 MV X-ray 主導作用：{{past:Compton effect}}。\n3. 深度分布：MV X-ray {{prof:Skin Sparing}}、電子治{{past:superficial target}}、質子/碳離子 {{past:Bragg Peak & SOBP}}、碳離子{{past:less lateral scattering}} 與 longitudinal straggling。\n4. 生物數字：{{past:DSBs}} 最重要；{{past:OER for X-ray = 2.5~3}}；{{past:RBE（proton 1.1、carbon 2–3）}}；LET {{past:100–200 keV/μm}} 達 RBE 高峰後因 {{past:overkill effect}} 下降；{{past:Late S 比 M/G2 抗輻射 2.5 倍}}。\n5. LQ model 與 4R：Late 組織 α/β 小（~3 Gy）但{{past:高分次敏感度}}；{{past:Repair 與 Repopulation}} 會減少對腫瘤殺傷效應，{{past:Redistribution 與 Reoxygenation}} 則增強殺傷。",
       "skip_scope": "1. Topic 4（LINAC 機台細節、Brachytherapy、CIRT 成本論文與 AB-BNCT 硬體構造）共筆註記「並非重點，趕時間可以跳過」。\n2. 舊老師時代（107–114）考過但現任胡老師「今年沒有教」之內容（如「約 7 Gy 殺死 1 log 細胞」、SF 2Gy 數值推算與 shoulder 寬窄、腫瘤體積倍增時間公式、Cyberknife 無 MLC、具體單一癌別如鼻咽/直腸/胃癌/GBM 適應症）已標記為「舊老師考點」或灰字供參，切勿當成主力死背。",
-      "study_route": "先看 p.3–5 掌握游離輻射來源、光子三大作用與四種射線深度曲線 → p.6–8 精讀 DNA 雙股斷裂與 LET、RBE、OER 三大核心曲線 → p.9–11 弄懂 LQ model（α/β）與 4R 細胞週期圖譜 → p.12–14 統整 Early/Late 組織分次敏感度、Hyperfractionation 圖譜與 Summary (3/3) 矩陣 → p.15 快速掃過放療設備與舊老師考點（低優先）→ p.16 用考前檢核表驗證，再到「考古題練習」優先刷完 117→115 年共 13 題現師題！"
+      "study_route": "先讀第 3–5 頁（p.3-5）釐清 X-ray vs γ-ray 產生差異與康普頓效應主導 → 第 6–7 頁（p.6-7）掌握深度劑量分布（光子/電子/質子/碳離子）與點陣掃描 → 第 8–13 頁（p.8-13）吃透 DNA DSB、直接 vs 間接作用、LET–RBE–OER 三角曲線（Overkill effect）與 LQ α/β → 第 14–20 頁（p.14-20）精讀 4R's、Late S 2.5 倍抗性與早／晚期組織總表 → 第 21 頁（p.21）低優先舊題參考、第 22 頁（p.22）總檢核＋48 題考古。"
     },
     {
       "layout": "narrative_figure",
@@ -68,6 +69,30 @@ window.CARDIO_LECTURES["24"] = {
         "title": "115-91 & 117-56/60 連續必考分辨",
         "body": "看到「LINAC accelerates electrons to generate γ-rays」或「Therapeutic X-rays are generated from decay of radioisotope」立刻判錯！正確配對：**原子軌域／LINAC → X-rays**；**原子核衰變（Co-60, Ir-192）→ γ-rays**。"
       }
+    },
+    {
+      "layout": "figure_study",
+      "title": "放療用游離輻射全景分類與電磁波頻譜",
+      "subtitle": "必背考點：X 光產生於原子核「外」、γ 射線來自原子核「內」衰變",
+      "source_ref": "PPT p.6–7, 13｜共筆 p.3–6",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_24_fig_15.jpg",
+          "caption": "放療游離輻射雙大類：電磁波（X-rays 由 LINAC 加速電子撞靶產生、γ-rays 來自 Co-60 / Ir-192 等核衰變）vs 粒子射線（電子、中子 BNCT、α 粒子、質子、碳重粒子）。"
+        },
+        {
+          "image": "lec_24_fig_16.jpg",
+          "caption": "電磁波譜與診斷／治療差異：診斷用 kV X 光（主為光電效應）；治療用 MV X 光（4–20 MV，主為康普頓效應 Compton effect）。"
+        }
+      ],
+      "prose": "歷屆國考幾乎年年換句話說考這兩句：**① X-rays vs γ-rays 差別不在波長或能量，而在「產生方式」**（X 光在原子核外電子撞靶，γ 射線在原子核內同位素衰變，如 Co-60）；**② 治療用高能 X 光（MV 等級）與人體作用的主導效應是 ==Compton effect（康普頓效應）==**，而不是低能量的光電效應！",
+      "bullets": [
+        {
+          "head": "LINAC（直線加速器）兩種模式（117-60 陷阱）",
+          "body": "LINAC 是先用高頻電磁波把**電子加速**，接著可選擇「直接射出電子束治淺部」或「撞擊金屬靶產生 **X 光**（**絕非 γ 射線**！）治深部」。"
+        }
+      ]
     },
     {
       "layout": "figure_study",
@@ -145,6 +170,30 @@ window.CARDIO_LECTURES["24"] = {
       ]
     },
     {
+      "layout": "figure_study",
+      "title": "碳離子 vs 質子物理優勢與點陣掃描（Raster Scanning）",
+      "subtitle": "碳離子更尖銳、側向散射更少，但後方多了微弱的「輕碎片尾巴（fragment tail）」",
+      "source_ref": "PPT p.11–13｜共筆 p.7–9",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_24_fig_17.jpg",
+          "caption": "Carbon vs Proton vs Helium 深度與側向分布：碳離子具有更少的縱向離散（less longitudinal straggling）與更少的側向散射（less lateral scattering），但尖峰後方有輕碎片核分裂尾跡（tail of light fragments）。"
+        },
+        {
+          "image": "lec_24_fig_18.jpg",
+          "caption": "GSI 碳離子點陣掃描（Raster scanning）實作愛因斯坦人像（線寬僅 1.7 mm FWHM），展現極高空間解析度與精準塗抹劑量能力。"
+        }
+      ],
+      "prose": "臨床選質子還是碳離子？除了物理上的 Bragg Peak 與 ==SOBP（展寬布拉格峰，覆蓋整個腫瘤厚度）== 外，**碳離子在物理面邊緣更銳利（側向散射小），但缺點是後方不是完全歸零而有碎片尾跡**；真正拉開差距的是下一節的放射生物效應（高 LET、高 RBE 2–3、低 OER）。",
+      "bullets": [
+        {
+          "head": "MV X-ray vs Electron 深度分布速記（116-54 / 117-56）",
+          "body": "• **MV X-ray**：具==皮膚保護效應（skin-sparing effect）==，適合深部腫瘤。\n• **Electron（電子束）**：穿透淺、後方驟降，==適合淺層腫瘤（如皮膚、淺淋巴結）==。"
+        }
+      ]
+    },
+    {
       "layout": "narrative_figure",
       "title": "DNA 損傷機轉：雙股斷裂（DSBs）與直接／間接作用",
       "subtitle": "為什麼 X 光、質子在缺氧腫瘤裡威力大打折扣？關鍵就在「自由基」與「氧氣固定傷害」",
@@ -179,6 +228,30 @@ window.CARDIO_LECTURES["24"] = {
         "title": "115–117 年連續考題提醒（別被質子騙了！）",
         "body": "治療用的「質子（Proton）」物理上雖有 Bragg Peak，但在生物分類上仍屬於 **低 LET 射線**（RBE 僅 1.1），因此它和光子、電子一樣以 **間接作用（Indirect effect）** 為主、**會受缺氧影響**！真正靠 **直接作用、較不受缺氧影響** 的是 **碳離子（Carbon ion）、中子、α 粒子**。"
       }
+    },
+    {
+      "layout": "figure_study",
+      "title": "DNA 單／雙股斷裂量化統計與 High vs Low LET 叢集傷害",
+      "subtitle": "每 1–2 Gy 約造成 40 個 DSB（最重要致死病灶），高 LET 傷害沿軌跡高度密集",
+      "source_ref": "PPT p.14, 17｜共筆 p.10–13",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_24_fig_19.jpg",
+          "caption": "1–2 Gy 照射單一細胞產生的事件量級：游離 ~100,000 次 → 鹼基傷害 > 1,000 → SSB ~1,000 → ==DSB ~40 個== → 細胞死亡 ~0.63 個（SF = 0.37）。"
+        },
+        {
+          "image": "lec_24_fig_20.jpg",
+          "caption": "Low LET（X 光，分散式傷害）vs High LET（重粒子，沿著粒子路徑形成難以修復的叢集 DNA 雙股斷裂 clustered DSBs，γH2AX foci 呈線狀排列）。"
+        }
+      ],
+      "prose": "務必把「直接 vs 間接作用」與「氧氣依賴」連成一條線：**Low LET（光子、電子、==質子==）**主要靠水分子產生自由基（HO•）去打 DNA → **間接作用（Indirect）** → ==高度依賴氧氣（OER 2.5–3）==；**High LET（碳離子、中子、α 粒子）**直接撞斷雙股 DNA → **直接作用（Direct）** → ==較不受缺氧影響（低 OER）==！",
+      "bullets": [
+        {
+          "head": "常考陷阱（117-59）",
+          "body": "「Direct effect is dominant for low LET radiation（photon, electron, **proton**）」→ **錯！** 質子的生物效應其實非常接近光子（RBE 僅 1.1），仍以間接作用與氧氣依賴為主！"
+        }
+      ]
     },
     {
       "layout": "figure_study",
@@ -217,6 +290,30 @@ window.CARDIO_LECTURES["24"] = {
           "head": "LET 與 RBE 的 {{past:Overkill Effect}}（100–200 keV/μm）",
           "body": "隨 LET 增加，RBE 先上升並在 =={{past:100–200 keV/μm}}== 達到高峰；超過此密度後，一顆粒子釋放的能量遠超過殺死一顆細胞所需（多餘能量浪費在已死的細胞裡），導致每單位劑量的殺傷效率反而下降，稱為 @@{{past:Overkill effect（過度殺傷效應）}}@@。",
           "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "LET–RBE–OER 三角曲線（Overkill Effect）與 LQ 模型",
+      "subtitle": "LET 並非越高 RBE 就無限飆升：100–200 keV/μm 達巔峰後因過度殺傷而下滑",
+      "source_ref": "PPT p.20, 23｜共筆 p.14–16",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_24_fig_21.jpg",
+          "caption": "LET 與 RBE/OER 關係曲線：隨 LET 上升，OER 一路下降（越不受缺氧影響）；RBE 先上升至 ==100–200 keV/μm== 達高峰，隨後因過度殺傷效應（overkill effect，能量浪費在同一顆已死細胞上）反而下降。"
+        },
+        {
+          "image": "lec_24_fig_22.jpg",
+          "caption": "LQ 模型（Linear-Quadratic）存活曲線與 α/β 矩陣：Late 組織與 Low LET 曲線較彎（α/β ≈ 3 Gy）；腫瘤／Early 組織與 High LET 曲線較直（α/β ≈ 10 Gy）。"
+        }
+      ],
+      "prose": "公式速記：==RBE ＝ D_reference ÷ D_test==（達相同終點所需參考劑量／測試劑量；光子與電子 = 1、==質子 = 1.1、碳離子 = 2–3==）；==OER ＝ D_hypoxic ÷ D_aerated==（X 光 = ==2.5–3==）。注意 117-57 考題就拿「X 光 OER = 1」當錯誤選項！",
+      "bullets": [
+        {
+          "head": "α/β 比值意義白話翻",
+          "body": "**α** 代表「一拳擊斃」的單次不可修復傷害（直線項）；**β** 代表「累積兩拳才死」的可修復傷害（二次彎曲項）。因此 ==Late 組織 α/β 小（~3 Gy）→ 曲線彎 → 分多次小劑量給它時間修復，對它保護最大==！"
         }
       ]
     },
@@ -291,6 +388,54 @@ window.CARDIO_LECTURES["24"] = {
         "title": "Summary (3/3) 考前秒殺口訣",
         "body": "對腫瘤而言，分次治療下：\n• **Repair & Repopulation → 降低放療對腫瘤的殺傷效應（需提高劑量補償）**\n• **Reoxygenation & Redistribution → 增強放療對腫瘤的殺傷效應（腫瘤增敏）**"
       }
+    },
+    {
+      "layout": "figure_study",
+      "title": "放射生物 4R's 深入圖解：Reoxygenation、Repopulation 與 Redistribution",
+      "subtitle": "前兩者保護正常組織或幫腫瘤回血（不利殺瘤），後兩者幫腫瘤變敏感（有利殺瘤）",
+      "source_ref": "PPT p.26–28｜共筆 p.17–19",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_24_fig_23.jpg",
+          "caption": "Reoxygenation（再氧化）：腫瘤半徑 > 100–180 μm 易出現缺氧區（對 X 光抗性高達 2.5–3 倍）；分次放療殺死外層好氧細胞後，氧氣重新擴散進入內層使殘餘腫瘤增敏。"
+        },
+        {
+          "image": "lec_24_fig_24.jpg",
+          "caption": "Repopulation（再族群化）：放療開始後 ==3–4 週==可能啟動「加速再族群化」，拉長總療程會降低腫瘤控制率，須盡量縮短總治療時間。"
+        }
+      ],
+      "prose": "4R's 是 114–117 年最核心的必考題組！把每個 R 對「腫瘤殺傷力」是加分還是減分背清楚：==Repair（修復）與 Repopulation（再族群化）== 會讓腫瘤比較難殺（需要更多總劑量）；==Reoxygenation（再氧化）與 Redistribution（再分布）== 則會讓腫瘤對放射線變得==更敏感（提高殺傷力）==。",
+      "bullets": [
+        {
+          "head": "注意 116-56 / 117-58 經典陷阱",
+          "body": "考題常寫「Redistribution and Reoxygenation **decrease** radiobiological effect to tumor」→ **錯！** 它們是 **increase（增加）** 放射殺傷效果！"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "細胞週期敏感度（Late S 最抗輻射）與早／晚期反應組織表",
+      "subtitle": "Late S 期抗輻射能力是 M/G2 期的 2.5 倍；記熟哪些器官屬急性 vs 晚期反應",
+      "source_ref": "PPT p.28, 32｜共筆 p.19–21",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_24_fig_25.jpg",
+          "caption": "細胞週期輻射敏感度曲線：==M 與 G2 期最敏感==，==Late S 期最抗輻射（抵抗力為 M/G2 的 2.5 倍）==，較長的早期 G1 亦偏抗性。"
+        },
+        {
+          "image": "lec_24_fig_26.jpg",
+          "caption": "PPT 原表（p.32）：急性反應組織（Gut、Skin、Bone Marrow、Mucosa，α/β ≈ 10 Gy）；晚期反應組織（Brain、Spinal Cord、Kidney、Lung、Bladder，α/β ≈ 1.7–4.9 Gy，平均 ~3 Gy）。"
+        }
+      ],
+      "prose": "理解早／晚相反應組織表就能秒答所有分次題：更新速度快的黏膜、皮膚與骨髓屬 **Acute-responding**（治療期間就出現副作用，低分次敏感度）；神經、腎臟、肺臟、膀胱幾乎不分裂，屬 **Late-responding**（療程結束數月到數年才出現纖維化或損傷，==高分次敏感度==）。因此採用小單次劑量、增加次數（超分割 Hyperfractionation），就能拉大腫瘤與晚期正常組織的治療比（therapeutic ratio）！",
+      "bullets": [
+        {
+          "head": "設備補充提醒",
+          "body": "課末介紹之 **LINAC、遠端後荷式近接治療（Remote afterload Ir-192，保護醫護人員免受輻射）、重粒子同步加速器（加速至 70% 光速）與 AB-BNCT** 已併入下一頁低優先補充區，供對照舊老師考題。"
+        }
+      ]
     },
     {
       "layout": "comparison_table",
@@ -473,10 +618,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "117-56",
       "stem": "Which of the following is incorrect?",
       "options": [
-        { "label": "(A)", "text": "Therapeutic X-rays are generated from decay of radioisotope", "correct": true, "explain": "錯誤敘述（本題應選）。治療用 X 光是透過直線加速器（LINAC）加速電子撞擊重金屬靶極在原子軌域外產生；由放射性同位素核衰變（如 Co-60）釋放的是 γ-rays。" },
-        { "label": "(B)", "text": "Electron: Suitable for superficial target", "correct": false, "explain": "正確敘述。電子穿透深度淺（約 6 cm 以內即驟降），適合表淺腫瘤。" },
-        { "label": "(C)", "text": "Charged particle (proton, carbon): Bragg Peak & spread-out Bragg peak (SOBP), spares more surrounding normal tissues", "correct": false, "explain": "正確敘述。帶電粒子利用 Bragg Peak 與 SOBP 可大幅減少周圍正常組織劑量。" },
-        { "label": "(D)", "text": "Carbon beams have less lateral scattering and longitudinal straggling than proton beams", "correct": false, "explain": "正確敘述。碳離子品質較重，較質子有更少側向散射與縱向離散。" }
+        {
+          "label": "(A)",
+          "text": "Therapeutic X-rays are generated from decay of radioisotope",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。治療用 X 光是透過直線加速器（LINAC）加速電子撞擊重金屬靶極在原子軌域外產生；由放射性同位素核衰變（如 Co-60）釋放的是 γ-rays。"
+        },
+        {
+          "label": "(B)",
+          "text": "Electron: Suitable for superficial target",
+          "correct": false,
+          "explain": "正確敘述。電子穿透深度淺（約 6 cm 以內即驟降），適合表淺腫瘤。"
+        },
+        {
+          "label": "(C)",
+          "text": "Charged particle (proton, carbon): Bragg Peak & spread-out Bragg peak (SOBP), spares more surrounding normal tissues",
+          "correct": false,
+          "explain": "正確敘述。帶電粒子利用 Bragg Peak 與 SOBP 可大幅減少周圍正常組織劑量。"
+        },
+        {
+          "label": "(D)",
+          "text": "Carbon beams have less lateral scattering and longitudinal straggling than proton beams",
+          "correct": false,
+          "explain": "正確敘述。碳離子品質較重，較質子有更少側向散射與縱向離散。"
+        }
       ],
       "takeaway": "X-ray 來自電子撞擊／軌域（LINAC），γ-ray 來自同位素核衰變（Co-60、Ir-192）。"
     },
@@ -484,10 +649,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "117-57",
       "stem": "Which of the following is incorrect?（本題釋疑後 A 與 D 皆為錯誤敘述、雙解）",
       "options": [
-        { "label": "(A)", "text": "Oxygen enhancement ratio (OER) for X-ray: 1", "correct": true, "explain": "錯誤敘述（正解之一）。低 LET 的 X 光高度依賴氧氣固定自由基傷害，其 OER 約為 2.5–3，而非 1。" },
-        { "label": "(B)", "text": "↑Linear energy transfer (LET) → ↓OER", "correct": false, "explain": "正確敘述。LET 越高越改採直接作用，較不受有無氧氣影響，故 OER 下降趨近 1。" },
-        { "label": "(C)", "text": "↑LET → ↑α/β ratio", "correct": false, "explain": "正確敘述。高 LET 射線主要造成單次擊中即致死（αD 為主），存活曲線近似直線，故 α/β 比值顯著上升。" },
-        { "label": "(D)", "text": "Direct effect is more oxygen-dependent than indirect effect", "correct": true, "explain": "錯誤敘述（正解之一）。間接作用（產生自由基）才高度依賴氧氣固定傷害；直接作用較不受氧氣濃度影響。" }
+        {
+          "label": "(A)",
+          "text": "Oxygen enhancement ratio (OER) for X-ray: 1",
+          "correct": true,
+          "explain": "錯誤敘述（正解之一）。低 LET 的 X 光高度依賴氧氣固定自由基傷害，其 OER 約為 2.5–3，而非 1。"
+        },
+        {
+          "label": "(B)",
+          "text": "↑Linear energy transfer (LET) → ↓OER",
+          "correct": false,
+          "explain": "正確敘述。LET 越高越改採直接作用，較不受有無氧氣影響，故 OER 下降趨近 1。"
+        },
+        {
+          "label": "(C)",
+          "text": "↑LET → ↑α/β ratio",
+          "correct": false,
+          "explain": "正確敘述。高 LET 射線主要造成單次擊中即致死（αD 為主），存活曲線近似直線，故 α/β 比值顯著上升。"
+        },
+        {
+          "label": "(D)",
+          "text": "Direct effect is more oxygen-dependent than indirect effect",
+          "correct": true,
+          "explain": "錯誤敘述（正解之一）。間接作用（產生自由基）才高度依賴氧氣固定傷害；直接作用較不受氧氣濃度影響。"
+        }
       ],
       "takeaway": "雙重核心：OER(X-ray) = 2.5–3；Indirect effect 才具 oxygen-dependent 特性。"
     },
@@ -495,10 +680,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "117-58",
       "stem": "Which of the following about fractionation and 4R's in radiobiology is correct?",
       "options": [
-        { "label": "(A)", "text": "Given the same total dose (D), ↑number of fraction (n) → ↑Effect", "correct": false, "explain": "錯誤。總劑量不變時增加分次次數（單次劑量下降），細胞獲得更多 Repair 時間，存活率上升、生物效應下降（↓Effect）。" },
-        { "label": "(B)", "text": "Tumors usually have higher fractionation sensitivity than late responding tissues", "correct": false, "explain": "錯誤。晚反應組織（α/β ~3 Gy）的分次敏感度高於腫瘤與早反應組織（α/β ~10 Gy）。" },
-        { "label": "(C)", "text": "\"Redistribution\" and \"Reoxygenation\" decrease radiobiological effect to tumor", "correct": false, "explain": "錯誤。Redistribution（進入 M/G2 敏感期）與 Reoxygenation（缺氧細胞再獲氧）都會增加放療對腫瘤的殺傷效應。" },
-        { "label": "(D)", "text": "Cells in late S phase are 2.5x radioresistant vs cells in M/G2 phase", "correct": true, "explain": "正確（本題應選）。細胞週期中以 G2/M 期最敏感，晚期 S 期最抗輻射，抵抗力約為 M/G2 期的 2.5 倍。" }
+        {
+          "label": "(A)",
+          "text": "Given the same total dose (D), ↑number of fraction (n) → ↑Effect",
+          "correct": false,
+          "explain": "錯誤。總劑量不變時增加分次次數（單次劑量下降），細胞獲得更多 Repair 時間，存活率上升、生物效應下降（↓Effect）。"
+        },
+        {
+          "label": "(B)",
+          "text": "Tumors usually have higher fractionation sensitivity than late responding tissues",
+          "correct": false,
+          "explain": "錯誤。晚反應組織（α/β ~3 Gy）的分次敏感度高於腫瘤與早反應組織（α/β ~10 Gy）。"
+        },
+        {
+          "label": "(C)",
+          "text": "\"Redistribution\" and \"Reoxygenation\" decrease radiobiological effect to tumor",
+          "correct": false,
+          "explain": "錯誤。Redistribution（進入 M/G2 敏感期）與 Reoxygenation（缺氧細胞再獲氧）都會增加放療對腫瘤的殺傷效應。"
+        },
+        {
+          "label": "(D)",
+          "text": "Cells in late S phase are 2.5x radioresistant vs cells in M/G2 phase",
+          "correct": true,
+          "explain": "正確（本題應選）。細胞週期中以 G2/M 期最敏感，晚期 S 期最抗輻射，抵抗力約為 M/G2 期的 2.5 倍。"
+        }
       ],
       "takeaway": "牢記 Summary (3/3) 兩句原話：Late S 抗性為 M/G2 的 2.5 倍；↑n → ↑Survival（↓Effect）。"
     },
@@ -506,10 +711,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "117-59",
       "stem": "Which of the following about DNA damage is incorrect?",
       "options": [
-        { "label": "(A)", "text": "Double strand breaks (DSBs) are the most important lesions for radiobiological effect", "correct": false, "explain": "正確敘述。DSBs 與細胞突變及死亡關聯性最強。" },
-        { "label": "(B)", "text": "Direct effect is less oxygen-dependent than indirect effect", "correct": false, "explain": "正確敘述。直接作用由射線直接破壞 DNA，較不依賴氧氣。" },
-        { "label": "(C)", "text": "Direct effect is dominant for low linear energy transfer (LET) radiation, e.g., photon, electron, proton", "correct": true, "explain": "錯誤敘述（本題應選）。光子、電子與治療用質子屬於低 LET 輻射，係以「間接作用（indirect effect，自由基）」為主；高 LET 射線（如碳離子）才以直接作用為主。" },
-        { "label": "(D)", "text": "Indirect effect is mediated by free radicals", "correct": false, "explain": "正確敘述。間接作用透過水分子游離產生的自由基（如 OH•）攻擊 DNA。" }
+        {
+          "label": "(A)",
+          "text": "Double strand breaks (DSBs) are the most important lesions for radiobiological effect",
+          "correct": false,
+          "explain": "正確敘述。DSBs 與細胞突變及死亡關聯性最強。"
+        },
+        {
+          "label": "(B)",
+          "text": "Direct effect is less oxygen-dependent than indirect effect",
+          "correct": false,
+          "explain": "正確敘述。直接作用由射線直接破壞 DNA，較不依賴氧氣。"
+        },
+        {
+          "label": "(C)",
+          "text": "Direct effect is dominant for low linear energy transfer (LET) radiation, e.g., photon, electron, proton",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。光子、電子與治療用質子屬於低 LET 輻射，係以「間接作用（indirect effect，自由基）」為主；高 LET 射線（如碳離子）才以直接作用為主。"
+        },
+        {
+          "label": "(D)",
+          "text": "Indirect effect is mediated by free radicals",
+          "correct": false,
+          "explain": "正確敘述。間接作用透過水分子游離產生的自由基（如 OH•）攻擊 DNA。"
+        }
       ],
       "takeaway": "光子、電子、質子皆屬低 LET，以 Indirect effect（自由基＋氧依賴）為主。"
     },
@@ -517,10 +742,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "117-60",
       "stem": "Which of the following is incorrect?",
       "options": [
-        { "label": "(A)", "text": "X-rays are generated outside a nucleus (atomic orbital)", "correct": false, "explain": "正確敘述。" },
-        { "label": "(B)", "text": "γ-rays are emitted from a nucleus (decay of radioisotope, e.g., Co60 )", "correct": false, "explain": "正確敘述。" },
-        { "label": "(C)", "text": "The dominant effect for therapeutic X-rays (MeV) is Compton effect", "correct": false, "explain": "正確敘述。MV 級治療用光子主要與物質發生康普頓效應。" },
-        { "label": "(D)", "text": "Linear accelerator (LINAC) accelerates electrons to generate γ-rays", "correct": true, "explain": "錯誤敘述（本題應選）。LINAC 加速電子撞擊金屬靶產生的是「X-rays」，不是 γ-rays！" }
+        {
+          "label": "(A)",
+          "text": "X-rays are generated outside a nucleus (atomic orbital)",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "γ-rays are emitted from a nucleus (decay of radioisotope, e.g., Co60 )",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(C)",
+          "text": "The dominant effect for therapeutic X-rays (MeV) is Compton effect",
+          "correct": false,
+          "explain": "正確敘述。MV 級治療用光子主要與物質發生康普頓效應。"
+        },
+        {
+          "label": "(D)",
+          "text": "Linear accelerator (LINAC) accelerates electrons to generate γ-rays",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。LINAC 加速電子撞擊金屬靶產生的是「X-rays」，不是 γ-rays！"
+        }
       ],
       "takeaway": "LINAC 產生治療用 X-rays（4–20 MV），γ-rays 則由 Co-60 或 Ir-192 等同位素衰變產生。"
     },
@@ -528,10 +773,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "116-54",
       "stem": "Which of the following is incorrect?",
       "options": [
-        { "label": "(A)", "text": "Electron: Suitable for deep target", "correct": true, "explain": "錯誤敘述（本題應選）。電子束穿透深度淺（約 6 cm 以內），僅適合「淺層目標（superficial target）」，深部腫瘤須用高能 X 光或帶電粒子。" },
-        { "label": "(B)", "text": "MV X-ray: Skin Sparing Effect", "correct": false, "explain": "正確敘述。MV X 光在皮下 2–3 cm 才達 100% 劑量，能保護表皮。" },
-        { "label": "(C)", "text": "Charged particle (proton, carbon): Bragg Peak & spread-out Bragg peak (SOBP), spares more surrounding normal tissues", "correct": false, "explain": "正確敘述。" },
-        { "label": "(D)", "text": "Carbon beams have less lateral scattering than proton beams", "correct": false, "explain": "正確敘述。" }
+        {
+          "label": "(A)",
+          "text": "Electron: Suitable for deep target",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。電子束穿透深度淺（約 6 cm 以內），僅適合「淺層目標（superficial target）」，深部腫瘤須用高能 X 光或帶電粒子。"
+        },
+        {
+          "label": "(B)",
+          "text": "MV X-ray: Skin Sparing Effect",
+          "correct": false,
+          "explain": "正確敘述。MV X 光在皮下 2–3 cm 才達 100% 劑量，能保護表皮。"
+        },
+        {
+          "label": "(C)",
+          "text": "Charged particle (proton, carbon): Bragg Peak & spread-out Bragg peak (SOBP), spares more surrounding normal tissues",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(D)",
+          "text": "Carbon beams have less lateral scattering than proton beams",
+          "correct": false,
+          "explain": "正確敘述。"
+        }
       ],
       "takeaway": "電子治淺層（superficial），MV X-ray 具皮膚保護效應，質子與碳離子靠 Bragg Peak 治深部。"
     },
@@ -539,10 +804,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "116-55",
       "stem": "Which of the following about DNA damage is incorrect?",
       "options": [
-        { "label": "(A)", "text": "Double strand breaks (DSBs) are the most important lesions for radiobiological effect", "correct": false, "explain": "正確敘述。" },
-        { "label": "(B)", "text": "Direct effect is less oxygen-dependent than indirect effect.", "correct": false, "explain": "正確敘述。" },
-        { "label": "(C)", "text": "Late responding tissues have high fractionation sensitivity and large alpha/beta ratio.", "correct": true, "explain": "錯誤敘述（本題應選）。晚反應組織確實具有高分次敏感度（high fractionation sensitivity），但其 α/β 比值「較小」（約 3 Gy），而非 large！" },
-        { "label": "(D)", "text": "High LET radiation is typically associated with a large alpha/beta ratio.", "correct": false, "explain": "正確敘述。高 LET 存活曲線近似直線，α/β 值大。" }
+        {
+          "label": "(A)",
+          "text": "Double strand breaks (DSBs) are the most important lesions for radiobiological effect",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "Direct effect is less oxygen-dependent than indirect effect.",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(C)",
+          "text": "Late responding tissues have high fractionation sensitivity and large alpha/beta ratio.",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。晚反應組織確實具有高分次敏感度（high fractionation sensitivity），但其 α/β 比值「較小」（約 3 Gy），而非 large！"
+        },
+        {
+          "label": "(D)",
+          "text": "High LET radiation is typically associated with a large alpha/beta ratio.",
+          "correct": false,
+          "explain": "正確敘述。高 LET 存活曲線近似直線，α/β 值大。"
+        }
       ],
       "takeaway": "Late tissue＝小 α/β（~3 Gy）＋高分次敏感度；高 LET 射線則使各組織皆呈大 α/β。"
     },
@@ -550,10 +835,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "116-56",
       "stem": "Which of the following about fractionation and 4 R's in radiobiology is incorrect?",
       "options": [
-        { "label": "(A)", "text": "Given the same total dose (D), ↓number of fraction (n) → ↓cell survival", "correct": false, "explain": "正確敘述。減少分次次數（單次劑量變大），細胞來不及修復，存活率確實下降。" },
-        { "label": "(B)", "text": "Cells in late S phase are 2.5x radioresistant vs cells in M/G2 phase", "correct": false, "explain": "正確敘述。" },
-        { "label": "(C)", "text": "\"Redistribution\" and \"Reoxygenation\" reduce radiobiological effect to tumor.", "correct": true, "explain": "錯誤敘述（本題應選）。Redistribution 與 Reoxygenation 皆會「增加（increase）」放療對腫瘤的殺傷效應；會「減少（reduce）」效應的是 Repair 與 Repopulation。" },
-        { "label": "(D)", "text": "Tumors usually have lower fractionation sensitivity than late responding tissues", "correct": false, "explain": "正確敘述。" }
+        {
+          "label": "(A)",
+          "text": "Given the same total dose (D), ↓number of fraction (n) → ↓cell survival",
+          "correct": false,
+          "explain": "正確敘述。減少分次次數（單次劑量變大），細胞來不及修復，存活率確實下降。"
+        },
+        {
+          "label": "(B)",
+          "text": "Cells in late S phase are 2.5x radioresistant vs cells in M/G2 phase",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(C)",
+          "text": "\"Redistribution\" and \"Reoxygenation\" reduce radiobiological effect to tumor.",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。Redistribution 與 Reoxygenation 皆會「增加（increase）」放療對腫瘤的殺傷效應；會「減少（reduce）」效應的是 Repair 與 Repopulation。"
+        },
+        {
+          "label": "(D)",
+          "text": "Tumors usually have lower fractionation sensitivity than late responding tissues",
+          "correct": false,
+          "explain": "正確敘述。"
+        }
       ],
       "takeaway": "4R 兩組對立：Repair & Repopulation 降低腫瘤殺傷；Redistribution & Reoxygenation 增加腫瘤殺傷。"
     },
@@ -561,10 +866,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "115-91",
       "stem": "Which of the following is incorrect?",
       "options": [
-        { "label": "(A)", "text": "X-rays are generated outside a nucleus (atomic orbital)", "correct": false, "explain": "正確敘述。" },
-        { "label": "(B)", "text": "γ-rays are emitted from a nucleus (decay of radioisotope, e.g., Co60)", "correct": false, "explain": "正確敘述。" },
-        { "label": "(C)", "text": "The dominant effect for therapeutic X-rays (MeV) is photoelectric effect.", "correct": true, "explain": "錯誤敘述（本題應選）。MeV 治療用 X 光在人體軟組織內最主要的作用是「康普頓效應（Compton effect）」，光電效應則主要發生於較低能量的診斷 kV 級 X 光。" },
-        { "label": "(D)", "text": "Linear accelerator (LINAC) accelerates electrons to generate X-rays", "correct": false, "explain": "正確敘述。" }
+        {
+          "label": "(A)",
+          "text": "X-rays are generated outside a nucleus (atomic orbital)",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "γ-rays are emitted from a nucleus (decay of radioisotope, e.g., Co60)",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(C)",
+          "text": "The dominant effect for therapeutic X-rays (MeV) is photoelectric effect.",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。MeV 治療用 X 光在人體軟組織內最主要的作用是「康普頓效應（Compton effect）」，光電效應則主要發生於較低能量的診斷 kV 級 X 光。"
+        },
+        {
+          "label": "(D)",
+          "text": "Linear accelerator (LINAC) accelerates electrons to generate X-rays",
+          "correct": false,
+          "explain": "正確敘述。"
+        }
       ],
       "takeaway": "治療用 MV 光子主導作用為 Compton effect（診斷 kV 才重 Photoelectric effect）。"
     },
@@ -572,10 +897,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "115-92",
       "stem": "Which of the following is incorrect?",
       "options": [
-        { "label": "(A)", "text": "Electron: Suitable for superficial target", "correct": false, "explain": "正確敘述。" },
-        { "label": "(B)", "text": "MV X-ray: Skin Sparing effect", "correct": false, "explain": "正確敘述。" },
-        { "label": "(C)", "text": "Charged particle (proton, carbon): Bragg Peak & spread-out Bragg peak (SOBP), spares more surrounding normal tissues", "correct": false, "explain": "正確敘述。" },
-        { "label": "(D)", "text": "Carbon beams have more lateral scattering than proton beams", "correct": true, "explain": "錯誤敘述（本題應選）。碳離子質量是質子的 12 倍，因此側向散射比質子「更少（less lateral scattering）」，且縱向能量離散也更少。" }
+        {
+          "label": "(A)",
+          "text": "Electron: Suitable for superficial target",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "MV X-ray: Skin Sparing effect",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(C)",
+          "text": "Charged particle (proton, carbon): Bragg Peak & spread-out Bragg peak (SOBP), spares more surrounding normal tissues",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(D)",
+          "text": "Carbon beams have more lateral scattering than proton beams",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。碳離子質量是質子的 12 倍，因此側向散射比質子「更少（less lateral scattering）」，且縱向能量離散也更少。"
+        }
       ],
       "takeaway": "Carbon vs Proton：Carbon 具更少 lateral scattering 與 longitudinal straggling，但後方有 tail of light fragments。"
     },
@@ -583,10 +928,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "115-93",
       "stem": "Which of the following about DNA damage is incorrect?",
       "options": [
-        { "label": "(A)", "text": "Double strand breaks (DSBs) are the most important lesions for radiobiological effect", "correct": false, "explain": "正確敘述。" },
-        { "label": "(B)", "text": "Direct effect is more oxygen-dependent than indirect effect.", "correct": true, "explain": "錯誤敘述（本題應選）。間接作用須透過氧氣穩定水分子游離出的自由基，因此是「間接作用」比直接作用更依賴氧氣。" },
-        { "label": "(C)", "text": "Indirect effect is dominant for low linear energy transfer (LET) radiation, e.g. photon, electron, proton.", "correct": false, "explain": "正確敘述。" },
-        { "label": "(D)", "text": "Indirect effect is mediated by free radicals.", "correct": false, "explain": "正確敘述。" }
+        {
+          "label": "(A)",
+          "text": "Double strand breaks (DSBs) are the most important lesions for radiobiological effect",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "Direct effect is more oxygen-dependent than indirect effect.",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。間接作用須透過氧氣穩定水分子游離出的自由基，因此是「間接作用」比直接作用更依賴氧氣。"
+        },
+        {
+          "label": "(C)",
+          "text": "Indirect effect is dominant for low linear energy transfer (LET) radiation, e.g. photon, electron, proton.",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(D)",
+          "text": "Indirect effect is mediated by free radicals.",
+          "correct": false,
+          "explain": "正確敘述。"
+        }
       ],
       "takeaway": "Indirect effect（自由基媒介）才高度 oxygen-dependent；Direct effect 相對不受氧氣影響。"
     },
@@ -594,10 +959,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "115-94",
       "stem": "Which of the following is correct?（註：原題釋疑後改為 D）",
       "options": [
-        { "label": "(A)", "text": "Oxygen enhancement ratio (OER) for X-ray: 0.5", "correct": false, "explain": "錯誤。X 光之 OER 約為 2.5–3（缺氧下需 2.5–3 倍劑量）。" },
-        { "label": "(B)", "text": "↑Linear energy transfer (LET) → ↑OER", "correct": false, "explain": "錯誤。LET 越高越改為直接作用、越不怕缺氧，故 OER 下降（↑LET → ↓OER）。" },
-        { "label": "(C)", "text": "Relative Biological Effectiveness (RBE) for therapeutic proton: 2-3 (vs photon)", "correct": false, "explain": "錯誤。質子的 RBE 約為 1.1；RBE 為 2–3 的是「碳離子（Carbon ion）」。" },
-        { "label": "(D)", "text": "↑LET → ↑RBE, peak at 100-200 keV/μm, then ↓ due to overkill effect", "correct": true, "explain": "正確（本題應選）。當 LET 超過 100–200 keV/μm 後，單一射線沉積過多能量在已死細胞上造成浪費（overkill effect），RBE 反而下降。" }
+        {
+          "label": "(A)",
+          "text": "Oxygen enhancement ratio (OER) for X-ray: 0.5",
+          "correct": false,
+          "explain": "錯誤。X 光之 OER 約為 2.5–3（缺氧下需 2.5–3 倍劑量）。"
+        },
+        {
+          "label": "(B)",
+          "text": "↑Linear energy transfer (LET) → ↑OER",
+          "correct": false,
+          "explain": "錯誤。LET 越高越改為直接作用、越不怕缺氧，故 OER 下降（↑LET → ↓OER）。"
+        },
+        {
+          "label": "(C)",
+          "text": "Relative Biological Effectiveness (RBE) for therapeutic proton: 2-3 (vs photon)",
+          "correct": false,
+          "explain": "錯誤。質子的 RBE 約為 1.1；RBE 為 2–3 的是「碳離子（Carbon ion）」。"
+        },
+        {
+          "label": "(D)",
+          "text": "↑LET → ↑RBE, peak at 100-200 keV/μm, then ↓ due to overkill effect",
+          "correct": true,
+          "explain": "正確（本題應選）。當 LET 超過 100–200 keV/μm 後，單一射線沉積過多能量在已死細胞上造成浪費（overkill effect），RBE 反而下降。"
+        }
       ],
       "takeaway": "RBE(proton)=1.1、RBE(carbon)=2–3、OER(X-ray)=2.5–3；LET 100–200 keV/μm 為 RBE 高峰。"
     },
@@ -605,10 +990,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "115-95",
       "stem": "Which of the following about fractionation and 4 R's in radiobiology is incorrect?",
       "options": [
-        { "label": "(A)", "text": "Given the same total dose (D), ↓number of fraction (n) → ↑cell survival", "correct": true, "explain": "錯誤敘述（本題應選）。相同總劑量下若「減少」分次次數 n（代表單次劑量 d 變大），正常與腫瘤組織來不及修復，細胞存活率應「下降（↓ cell survival）」。反之 ↑n 才 ↑survival。" },
-        { "label": "(B)", "text": "Cells in late S phase are 2.5x radioresistant vs cells in M/G2 phase", "correct": false, "explain": "正確敘述。" },
-        { "label": "(C)", "text": "\"Repair\" and \"Repopulation\" reduce radiobiological effect to tumor.", "correct": false, "explain": "正確敘述。" },
-        { "label": "(D)", "text": "Tumors usually have lower fractionation sensitivity than late responding tissues", "correct": false, "explain": "正確敘述。" }
+        {
+          "label": "(A)",
+          "text": "Given the same total dose (D), ↓number of fraction (n) → ↑cell survival",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。相同總劑量下若「減少」分次次數 n（代表單次劑量 d 變大），正常與腫瘤組織來不及修復，細胞存活率應「下降（↓ cell survival）」。反之 ↑n 才 ↑survival。"
+        },
+        {
+          "label": "(B)",
+          "text": "Cells in late S phase are 2.5x radioresistant vs cells in M/G2 phase",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(C)",
+          "text": "\"Repair\" and \"Repopulation\" reduce radiobiological effect to tumor.",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(D)",
+          "text": "Tumors usually have lower fractionation sensitivity than late responding tissues",
+          "correct": false,
+          "explain": "正確敘述。"
+        }
       ],
       "takeaway": "同一公式反覆考：總劑量 D 固定時，↑n（↓d）→ ↑細胞存活率（↓殺傷效應）。"
     },
@@ -616,10 +1021,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "114-91（舊老師）",
       "stem": "輻射生物學有所謂的 4R's，腫瘤具有下列哪些 R 會使放射治療照射劑量需要增加？",
       "options": [
-        { "label": "(A)", "text": "再氧化 (reoxygenation)、修復 (repair)", "correct": false, "explain": "再氧化會使缺氧腫瘤恢復敏感，有助殺死腫瘤，不需要增加劑量。" },
-        { "label": "(B)", "text": "修復 (repair)、再分布 (reassortment/redistribution)", "correct": false, "explain": "再分布讓腫瘤進到敏感的 G2/M 期，有助治療。" },
-        { "label": "(C)", "text": "再氧化 (reoxygenation)、細胞群落生長 (repopulation)", "correct": false, "explain": "再氧化有益治療。" },
-        { "label": "(D)", "text": "修復 (repair)、細胞群落生長 (repopulation)", "correct": true, "explain": "正確。Repair 讓受損腫瘤修復、Repopulation 讓殘存腫瘤分裂增殖，兩者皆抵銷放療效果，導致需要更高照射劑量。" }
+        {
+          "label": "(A)",
+          "text": "再氧化 (reoxygenation)、修復 (repair)",
+          "correct": false,
+          "explain": "再氧化會使缺氧腫瘤恢復敏感，有助殺死腫瘤，不需要增加劑量。"
+        },
+        {
+          "label": "(B)",
+          "text": "修復 (repair)、再分布 (reassortment/redistribution)",
+          "correct": false,
+          "explain": "再分布讓腫瘤進到敏感的 G2/M 期，有助治療。"
+        },
+        {
+          "label": "(C)",
+          "text": "再氧化 (reoxygenation)、細胞群落生長 (repopulation)",
+          "correct": false,
+          "explain": "再氧化有益治療。"
+        },
+        {
+          "label": "(D)",
+          "text": "修復 (repair)、細胞群落生長 (repopulation)",
+          "correct": true,
+          "explain": "正確。Repair 讓受損腫瘤修復、Repopulation 讓殘存腫瘤分裂增殖，兩者皆抵銷放療效果，導致需要更高照射劑量。"
+        }
       ],
       "takeaway": "舊老師觀念與胡老師一致：Repair + Repopulation 削弱治療效應，需提高總劑量。"
     },
@@ -627,10 +1052,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "114-92（舊老師）",
       "stem": "Cell cycle 中不同的細胞週期 (phase)，對於放射治療的敏感度也不同，一般來說，在細胞週期中對於放射治療最敏感的是哪個週期？",
       "options": [
-        { "label": "(A)", "text": "G1/S", "correct": false, "explain": "S 期（尤重 Late S）對輻射最具抵抗力。" },
-        { "label": "(B)", "text": "G2/S", "correct": false, "explain": "包含抗性的 S 期。" },
-        { "label": "(C)", "text": "G1/M", "correct": false, "explain": "G1 較 M 期不敏感（尤重較長 G1 的早期）。" },
-        { "label": "(D)", "text": "G2/M", "correct": true, "explain": "正確。細胞在準備與進行有絲分裂的 G2/M 期對放射線最敏感，Late S 期抗性為其 2.5 倍。" }
+        {
+          "label": "(A)",
+          "text": "G1/S",
+          "correct": false,
+          "explain": "S 期（尤重 Late S）對輻射最具抵抗力。"
+        },
+        {
+          "label": "(B)",
+          "text": "G2/S",
+          "correct": false,
+          "explain": "包含抗性的 S 期。"
+        },
+        {
+          "label": "(C)",
+          "text": "G1/M",
+          "correct": false,
+          "explain": "G1 較 M 期不敏感（尤重較長 G1 的早期）。"
+        },
+        {
+          "label": "(D)",
+          "text": "G2/M",
+          "correct": true,
+          "explain": "正確。細胞在準備與進行有絲分裂的 G2/M 期對放射線最敏感，Late S 期抗性為其 2.5 倍。"
+        }
       ],
       "takeaway": "最敏感：G2/M 期；最抗輻射：Late S 期。"
     },
@@ -640,10 +1085,30 @@ window.CARDIO_LECTURES["24"] = {
       "explain_image": "lec_24_fig_2.jpg",
       "explain_caption": "光子與物質三種交互作用機轉圖：Compton effect（康普頓效應）碰撞外層電子產生反衝自由電子與偏轉之散射光子。",
       "options": [
-        { "label": "(A)", "text": "光電效應 (photoelectric effect)", "correct": false, "explain": "光電效應光子會完全被內層電子吸收消失，不會產生散射光子。" },
-        { "label": "(B)", "text": "康普頓效應 (Compton effect)", "correct": true, "explain": "正確。光子將部分能量給外層自由電子後，自己變成波長變長、方向偏轉的散射光子。" },
-        { "label": "(C)", "text": "成對效應 (Pair production)", "correct": false, "explain": "能量 >1.02 MeV 時與原子核作用產生正負電子對。" },
-        { "label": "(D)", "text": "光子偏轉效應", "correct": false, "explain": "無此專有名詞。" }
+        {
+          "label": "(A)",
+          "text": "光電效應 (photoelectric effect)",
+          "correct": false,
+          "explain": "光電效應光子會完全被內層電子吸收消失，不會產生散射光子。"
+        },
+        {
+          "label": "(B)",
+          "text": "康普頓效應 (Compton effect)",
+          "correct": true,
+          "explain": "正確。光子將部分能量給外層自由電子後，自己變成波長變長、方向偏轉的散射光子。"
+        },
+        {
+          "label": "(C)",
+          "text": "成對效應 (Pair production)",
+          "correct": false,
+          "explain": "能量 >1.02 MeV 時與原子核作用產生正負電子對。"
+        },
+        {
+          "label": "(D)",
+          "text": "光子偏轉效應",
+          "correct": false,
+          "explain": "無此專有名詞。"
+        }
       ],
       "takeaway": "出現「自由電子＋波長變長之散射光子」即為 Compton effect。"
     },
@@ -651,10 +1116,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "114-94（舊老師）",
       "stem": "關於光子治療 (X-rays)、質子治療 (proton therapy) 與碳離子治療的比較，下列何者為非？",
       "options": [
-        { "label": "(A)", "text": "質子治療與碳離子治療在物理特性上皆有所謂的布拉格峰 (Bragg Peak)", "correct": false, "explain": "正確敘述。" },
-        { "label": "(B)", "text": "在相對輻射生物效應方面，碳離子治療 > 質子治療 ≈ 光子治療", "correct": false, "explain": "正確敘述（Carbon RBE 2–3 > Proton 1.1 ≈ Photon 1）。" },
-        { "label": "(C)", "text": "在氧增強比 (oxygen enhancement ratio，OER) 方面，質子治療 ≈ 光子治療 > 碳離子治療", "correct": false, "explain": "正確敘述（質子與光子皆低 LET，高 OER；碳離子為高 LET，低 OER）。" },
-        { "label": "(D)", "text": "與質子治療比較，碳離子治療屬於高 OER (oxygen enhancement ratio)，所以比較不會受到治療標的是否含氧或缺氧的影響", "correct": true, "explain": "錯誤敘述（本題應選）。碳離子為高 LET 射線，屬於「低 OER（約趨近 1）」，因此較不受腫瘤缺氧影響。" }
+        {
+          "label": "(A)",
+          "text": "質子治療與碳離子治療在物理特性上皆有所謂的布拉格峰 (Bragg Peak)",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "在相對輻射生物效應方面，碳離子治療 > 質子治療 ≈ 光子治療",
+          "correct": false,
+          "explain": "正確敘述（Carbon RBE 2–3 > Proton 1.1 ≈ Photon 1）。"
+        },
+        {
+          "label": "(C)",
+          "text": "在氧增強比 (oxygen enhancement ratio，OER) 方面，質子治療 ≈ 光子治療 > 碳離子治療",
+          "correct": false,
+          "explain": "正確敘述（質子與光子皆低 LET，高 OER；碳離子為高 LET，低 OER）。"
+        },
+        {
+          "label": "(D)",
+          "text": "與質子治療比較，碳離子治療屬於高 OER (oxygen enhancement ratio)，所以比較不會受到治療標的是否含氧或缺氧的影響",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。碳離子為高 LET 射線，屬於「低 OER（約趨近 1）」，因此較不受腫瘤缺氧影響。"
+        }
       ],
       "takeaway": "碳離子治療為高 LET、高 RBE（2–3）、低 OER。"
     },
@@ -662,10 +1147,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "114-95（舊老師）",
       "stem": "游離輻射 (ionizing radiation) 對於 DNA 造成的傷害方式，可分成直接作用 (direct action) 與間接作用 (indirect action)，下列描述何者為非？",
       "options": [
-        { "label": "(A)", "text": "X 光射線或加馬射線 (gamma-ray) 大部分是透過直接作用來造成 DNA 的破壞", "correct": true, "explain": "錯誤敘述（本題應選）。X 光與 γ 射線屬低 LET 射線，主要透過水分子游離產生自由基的「間接作用（indirect action）」破壞 DNA。" },
-        { "label": "(B)", "text": "間接作用是放射線與水或其他分子作用產生自由基 (free radicals)，藉由自由基來打斷 DNA 鏈造成傷害", "correct": false, "explain": "正確敘述。" },
-        { "label": "(C)", "text": "在高線性能量轉移 (linear energy transfer，LET) 的放射線比較常見藉由直接作用造成 DNA 傷害", "correct": false, "explain": "正確敘述。" },
-        { "label": "(D)", "text": "粒子射線，例如中子或是碳離子 (重粒子)，可以直接作用在 DNA 上對 DNA 鏈造成破壞", "correct": false, "explain": "正確敘述。" }
+        {
+          "label": "(A)",
+          "text": "X 光射線或加馬射線 (gamma-ray) 大部分是透過直接作用來造成 DNA 的破壞",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。X 光與 γ 射線屬低 LET 射線，主要透過水分子游離產生自由基的「間接作用（indirect action）」破壞 DNA。"
+        },
+        {
+          "label": "(B)",
+          "text": "間接作用是放射線與水或其他分子作用產生自由基 (free radicals)，藉由自由基來打斷 DNA 鏈造成傷害",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(C)",
+          "text": "在高線性能量轉移 (linear energy transfer，LET) 的放射線比較常見藉由直接作用造成 DNA 傷害",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(D)",
+          "text": "粒子射線，例如中子或是碳離子 (重粒子)，可以直接作用在 DNA 上對 DNA 鏈造成破壞",
+          "correct": false,
+          "explain": "正確敘述。"
+        }
       ],
       "takeaway": "X 光／γ 射線主導方式為間接作用，而非直接作用。"
     },
@@ -673,10 +1178,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "113-91（舊老師）",
       "stem": "關於輻射生物學的 4R's，不包括下列哪一項？（112-86 同題）",
       "options": [
-        { "label": "(A)", "text": "再氧化 (reoxygenation)", "correct": false, "explain": "屬於 4R's。" },
-        { "label": "(B)", "text": "輻射敏感度 (radiosensitivity)", "correct": true, "explain": "正確（本題應選）。4R's 為 Repair、Reoxygenation、Repopulation、Redistribution (Reassortment)，不包括 radiosensitivity（註：6R 才會納入 intrinsic radiosensitivity）。" },
-        { "label": "(C)", "text": "修復 (repair)", "correct": false, "explain": "屬於 4R's。" },
-        { "label": "(D)", "text": "再分布 (reassortment / redistribution)", "correct": false, "explain": "屬於 4R's。" }
+        {
+          "label": "(A)",
+          "text": "再氧化 (reoxygenation)",
+          "correct": false,
+          "explain": "屬於 4R's。"
+        },
+        {
+          "label": "(B)",
+          "text": "輻射敏感度 (radiosensitivity)",
+          "correct": true,
+          "explain": "正確（本題應選）。4R's 為 Repair、Reoxygenation、Repopulation、Redistribution (Reassortment)，不包括 radiosensitivity（註：6R 才會納入 intrinsic radiosensitivity）。"
+        },
+        {
+          "label": "(C)",
+          "text": "修復 (repair)",
+          "correct": false,
+          "explain": "屬於 4R's。"
+        },
+        {
+          "label": "(D)",
+          "text": "再分布 (reassortment / redistribution)",
+          "correct": false,
+          "explain": "屬於 4R's。"
+        }
       ],
       "takeaway": "經典 4R's：Repair、Reoxygenation、Repopulation、Redistribution。"
     },
@@ -684,10 +1209,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "113-92（舊老師）",
       "stem": "不同的細胞週期對於放射治療的敏感度也不同，請問細胞週期中對於放射治療最敏感的是哪個週期？（112-87 同題）",
       "options": [
-        { "label": "(A)", "text": "G1/S", "correct": false, "explain": "S 期抗輻射。" },
-        { "label": "(B)", "text": "G2/S", "correct": false, "explain": "S 期抗輻射。" },
-        { "label": "(C)", "text": "G1/M", "correct": false, "explain": "G1 較不敏感。" },
-        { "label": "(D)", "text": "G2/M", "correct": true, "explain": "正確。G2/M 期最敏感，Late S 期最抗輻射。" }
+        {
+          "label": "(A)",
+          "text": "G1/S",
+          "correct": false,
+          "explain": "S 期抗輻射。"
+        },
+        {
+          "label": "(B)",
+          "text": "G2/S",
+          "correct": false,
+          "explain": "S 期抗輻射。"
+        },
+        {
+          "label": "(C)",
+          "text": "G1/M",
+          "correct": false,
+          "explain": "G1 較不敏感。"
+        },
+        {
+          "label": "(D)",
+          "text": "G2/M",
+          "correct": true,
+          "explain": "正確。G2/M 期最敏感，Late S 期最抗輻射。"
+        }
       ],
       "takeaway": "G2/M 最敏感，Late S 最抵抗。"
     },
@@ -695,10 +1240,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "113-93（舊老師）",
       "stem": "一般來說可以將人體組織分成對放射線的急性反應組織與慢性反應組織。下面哪一項不屬於急性反應組織？",
       "options": [
-        { "label": "(A)", "text": "口腔黏膜", "correct": false, "explain": "口腔與腸胃道黏膜為急性（早）反應組織。" },
-        { "label": "(B)", "text": "皮膚", "correct": false, "explain": "皮膚為急性反應組織。" },
-        { "label": "(C)", "text": "骨髓", "correct": false, "explain": "骨髓為急性反應組織。" },
-        { "label": "(D)", "text": "大腦組織", "correct": true, "explain": "正確（本題應選）。大腦、脊髓神經、腎、肺、膀胱屬於晚（慢）反應組織（112-90 選項 (D) 為「脊髓神經」）。" }
+        {
+          "label": "(A)",
+          "text": "口腔黏膜",
+          "correct": false,
+          "explain": "口腔與腸胃道黏膜為急性（早）反應組織。"
+        },
+        {
+          "label": "(B)",
+          "text": "皮膚",
+          "correct": false,
+          "explain": "皮膚為急性反應組織。"
+        },
+        {
+          "label": "(C)",
+          "text": "骨髓",
+          "correct": false,
+          "explain": "骨髓為急性反應組織。"
+        },
+        {
+          "label": "(D)",
+          "text": "大腦組織",
+          "correct": true,
+          "explain": "正確（本題應選）。大腦、脊髓神經、腎、肺、膀胱屬於晚（慢）反應組織（112-90 選項 (D) 為「脊髓神經」）。"
+        }
       ],
       "takeaway": "急性組織：Gut、Skin、Bone Marrow、Mucosa；慢性組織：Brain、Spinal Cord、Kidney、Lung、Bladder。"
     },
@@ -706,10 +1271,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "113-94（舊老師）",
       "stem": "關於光子治療 (X-rays)、質子治療 (proton therapy)、與碳離子治療 (重粒子治療，carbon ion therapy) 的比較，下列何者為非？",
       "options": [
-        { "label": "(A)", "text": "質子治療與碳粒子治療在物理特性上皆有所謂的布拉格峰 (Bragg Peak)。", "correct": false, "explain": "正確敘述。" },
-        { "label": "(B)", "text": "在輻射生物效應方面，以碳離子治療的產生的生物效應最大。", "correct": false, "explain": "正確敘述（RBE 2–3）。" },
-        { "label": "(C)", "text": "與質子治療比較，碳離子治療屬於高 OER (oxygen enhancement ratio) 與低 LET (linear energy transfer)。所以比較不會受到治療標的是否含氧或缺氧的影響", "correct": true, "explain": "錯誤敘述（本題應選）。碳離子應為「低 OER」與「高 LET」，因此較不受缺氧影響。" },
-        { "label": "(D)", "text": "粒子治療雖然有優於光子治療的物理劑量分布特性 (布拉格峰)，然而粒子治療是否優於光子治療的治療效果，仍有待更多臨床研究來證實", "correct": false, "explain": "正確敘述。" }
+        {
+          "label": "(A)",
+          "text": "質子治療與碳粒子治療在物理特性上皆有所謂的布拉格峰 (Bragg Peak)。",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "在輻射生物效應方面，以碳離子治療的產生的生物效應最大。",
+          "correct": false,
+          "explain": "正確敘述（RBE 2–3）。"
+        },
+        {
+          "label": "(C)",
+          "text": "與質子治療比較，碳離子治療屬於高 OER (oxygen enhancement ratio) 與低 LET (linear energy transfer)。所以比較不會受到治療標的是否含氧或缺氧的影響",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。碳離子應為「低 OER」與「高 LET」，因此較不受缺氧影響。"
+        },
+        {
+          "label": "(D)",
+          "text": "粒子治療雖然有優於光子治療的物理劑量分布特性 (布拉格峰)，然而粒子治療是否優於光子治療的治療效果，仍有待更多臨床研究來證實",
+          "correct": false,
+          "explain": "正確敘述。"
+        }
       ],
       "takeaway": "碳離子為高 LET、低 OER。"
     },
@@ -717,10 +1302,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "113-95（舊老師）",
       "stem": "游離輻射 (ionizing radiation) 對於 DNA 造成的傷害方式，可分成直接作用 (direct action) 與間接作用 (indirection action)，下列描述何者為非？",
       "options": [
-        { "label": "(A)", "text": "X 光射線或加馬 (gamma ray) 大部分是透過直接作用來造成 DNA 的破壞", "correct": true, "explain": "錯誤敘述（本題應選）。X 光與 γ 射線屬低 LET 射線，大部分透過產生自由基的「間接作用」破壞 DNA。" },
-        { "label": "(B)", "text": "間接作用是放射線與水或其他分子作用產生自由基 (free radicals)，藉由自由基來打斷 DNA 鍵造成傷害", "correct": false, "explain": "正確敘述。" },
-        { "label": "(C)", "text": "在高線性能量轉移 (linear energy transfer，LET) 的放射線比較常見藉由直接作用造成 DNA 傷害", "correct": false, "explain": "正確敘述。" },
-        { "label": "(D)", "text": "直接作用是放射線將分子或原子游離後所產生的電子，直接作用在 DNA 上對 DNA 鍵造成破壞", "correct": false, "explain": "正確敘述。" }
+        {
+          "label": "(A)",
+          "text": "X 光射線或加馬 (gamma ray) 大部分是透過直接作用來造成 DNA 的破壞",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。X 光與 γ 射線屬低 LET 射線，大部分透過產生自由基的「間接作用」破壞 DNA。"
+        },
+        {
+          "label": "(B)",
+          "text": "間接作用是放射線與水或其他分子作用產生自由基 (free radicals)，藉由自由基來打斷 DNA 鍵造成傷害",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(C)",
+          "text": "在高線性能量轉移 (linear energy transfer，LET) 的放射線比較常見藉由直接作用造成 DNA 傷害",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(D)",
+          "text": "直接作用是放射線將分子或原子游離後所產生的電子，直接作用在 DNA 上對 DNA 鍵造成破壞",
+          "correct": false,
+          "explain": "正確敘述。"
+        }
       ],
       "takeaway": "X-ray/γ-ray 主要靠間接作用；高 LET 粒子才靠直接作用。"
     },
@@ -728,10 +1333,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "112-88（舊老師）",
       "stem": "早年放射治療為了符合照射區域的形狀必須使用鉛塊來改變照野形狀，而多葉準直儀 (multileaf collimator) 的發明減少了鉛塊製作的麻煩也將傳統二度空間放射治療推展到三度空間順行放射治療技術。下列哪一種現代放射治療設備沒有多葉準直儀？",
       "options": [
-        { "label": "(A)", "text": "直線加速器 (Linear accelerator)", "correct": false, "explain": "直線加速器具備多葉準直儀（MLC）。" },
-        { "label": "(B)", "text": "螺旋刀 (Tomotherapy)", "correct": false, "explain": "螺旋刀具備二元多葉準直儀。" },
-        { "label": "(C)", "text": "電腦刀 (Cyberknife)", "correct": true, "explain": "正確（本題應選）。電腦刀安裝於機械手臂上，靠多角度移動與不同口徑圓形準直筒（cone）組合照野，早期無傳統多葉準直儀（共筆註記胡老師未特別考此設備細節）。" },
-        { "label": "(D)", "text": "諾力刀 (Novalis)", "correct": false, "explain": "諾力刀具微多葉準直儀（mMLC）。" }
+        {
+          "label": "(A)",
+          "text": "直線加速器 (Linear accelerator)",
+          "correct": false,
+          "explain": "直線加速器具備多葉準直儀（MLC）。"
+        },
+        {
+          "label": "(B)",
+          "text": "螺旋刀 (Tomotherapy)",
+          "correct": false,
+          "explain": "螺旋刀具備二元多葉準直儀。"
+        },
+        {
+          "label": "(C)",
+          "text": "電腦刀 (Cyberknife)",
+          "correct": true,
+          "explain": "正確（本題應選）。電腦刀安裝於機械手臂上，靠多角度移動與不同口徑圓形準直筒（cone）組合照野，早期無傳統多葉準直儀（共筆註記胡老師未特別考此設備細節）。"
+        },
+        {
+          "label": "(D)",
+          "text": "諾力刀 (Novalis)",
+          "correct": false,
+          "explain": "諾力刀具微多葉準直儀（mMLC）。"
+        }
       ],
       "takeaway": "舊老師設備題：Cyberknife 靠機械手臂多角度圓形照野組合（無傳統 MLC）。"
     },
@@ -739,10 +1364,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "112-89（舊老師）",
       "stem": "關於光子治療 (X-rays)、質子治療 (proton therapy)、與碳離子治療 (重粒子治療，carbon ion therapy) 的比較，下列何者為非？",
       "options": [
-        { "label": "(A)", "text": "質子治療與碳粒子治療在物理特性上皆有所謂的布拉格峰 (Bragg Peak)。", "correct": false, "explain": "正確敘述。" },
-        { "label": "(B)", "text": "在輻射生物效應方面，以碳離子治療的產生的生物效應最大。", "correct": false, "explain": "正確敘述。" },
-        { "label": "(C)", "text": "光子治療的效果容易受到治療標的含氧或缺氧的影響，而質子治療與碳離子治療則比較不會受到治療標的是否含氧或缺氧的影響。", "correct": true, "explain": "錯誤敘述（本題應選）。質子治療雖然有物理上的 Bragg Peak，但生物學上仍屬低 LET 射線，依然靠間接自由基作用，故「與光子一樣會受含氧／缺氧影響」；只有高 LET 的碳離子較不受缺氧影響。" },
-        { "label": "(D)", "text": "粒子治療，雖然有優於光子治療的物理劑量分布特性 (布拉格峰)，使腫瘤治療標的劑量更精準，然而目前並沒有足夠的臨床證據來支持粒子治療比光子治療有更好的治療效果，能增加病人的存活率。", "correct": false, "explain": "正確敘述。" }
+        {
+          "label": "(A)",
+          "text": "質子治療與碳粒子治療在物理特性上皆有所謂的布拉格峰 (Bragg Peak)。",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "在輻射生物效應方面，以碳離子治療的產生的生物效應最大。",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(C)",
+          "text": "光子治療的效果容易受到治療標的含氧或缺氧的影響，而質子治療與碳離子治療則比較不會受到治療標的是否含氧或缺氧的影響。",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。質子治療雖然有物理上的 Bragg Peak，但生物學上仍屬低 LET 射線，依然靠間接自由基作用，故「與光子一樣會受含氧／缺氧影響」；只有高 LET 的碳離子較不受缺氧影響。"
+        },
+        {
+          "label": "(D)",
+          "text": "粒子治療，雖然有優於光子治療的物理劑量分布特性 (布拉格峰)，使腫瘤治療標的劑量更精準，然而目前並沒有足夠的臨床證據來支持粒子治療比光子治療有更好的治療效果，能增加病人的存活率。",
+          "correct": false,
+          "explain": "正確敘述。"
+        }
       ],
       "takeaway": "質子生物特性（低 LET、RBE 1.1、間接作用、受氧氣影響）與光子相似；碳離子才不受缺氧影響。"
     },
@@ -750,10 +1395,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "112-90（舊老師）",
       "stem": "不同人體組織對於放射治療的反應也不同，與組織本身對於放射線的敏感度有關。一般來說可以將組織分成對放射線的急性反應組織與慢性反應組織。下面哪一項不屬於急性反應組織？",
       "options": [
-        { "label": "(A)", "text": "消化道黏膜", "correct": false, "explain": "消化道黏膜為急性反應組織。" },
-        { "label": "(B)", "text": "皮膚", "correct": false, "explain": "皮膚為急性反應組織。" },
-        { "label": "(C)", "text": "骨髓", "correct": false, "explain": "骨髓為急性反應組織。" },
-        { "label": "(D)", "text": "脊髓神經", "correct": true, "explain": "正確（本題應選）。脊髓神經屬於慢性（晚反應）組織。" }
+        {
+          "label": "(A)",
+          "text": "消化道黏膜",
+          "correct": false,
+          "explain": "消化道黏膜為急性反應組織。"
+        },
+        {
+          "label": "(B)",
+          "text": "皮膚",
+          "correct": false,
+          "explain": "皮膚為急性反應組織。"
+        },
+        {
+          "label": "(C)",
+          "text": "骨髓",
+          "correct": false,
+          "explain": "骨髓為急性反應組織。"
+        },
+        {
+          "label": "(D)",
+          "text": "脊髓神經",
+          "correct": true,
+          "explain": "正確（本題應選）。脊髓神經屬於慢性（晚反應）組織。"
+        }
       ],
       "takeaway": "脊髓神經、大腦、腎、肺、膀胱為慢性（晚反應）組織。"
     },
@@ -761,10 +1426,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "111-81（舊老師）",
       "stem": "Which of the following statement about radiotherapy fractionation is NOT true?",
       "options": [
-        { "label": "(A)", "text": "Radiosurgery usually use fraction number less than 5.", "correct": false, "explain": "正確敘述（SRS/SBRT 通常少於 5 次）。" },
-        { "label": "(B)", "text": "The purpose of increased fractionation do not include to increase the therapeutic index.", "correct": true, "explain": "錯誤敘述（原題正解 B/C 視版本，共筆簡答表列 C，另註 111-81 與晚反應組織對分次敏感度觀念）：增加分次的核心目的正是利用正常組織修復較佳來「提高治療指數（therapeutic index）」，(B) 說不包含提高治療指數顯然為非；同時注意晚反應組織對較大單次劑量更敏感、在總劑量固定下給較低單次劑量（較多分次）可保護之。" },
-        { "label": "(C)", "text": "Late reacting tissues are more sensitive to lower radiation dose.", "correct": true, "explain": "共筆簡答選 C（註：在分次曲線中 Late tissue 對單次劑量大小變化敏感度高，但低劑量下其存活曲線有明顯彎曲肩部、對單次低劑量其實相對「耐受／較不敏感」而能快速修復，高單次劑量才傷害劇增；另 (B) 敘述亦不正確）。" },
-        { "label": "(D)", "text": "Late reacting tissues are something like nerve, bone and muscle, etc.", "correct": false, "explain": "正確敘述（神經、骨、肌肉等更新緩慢組織屬晚反應組織）。" }
+        {
+          "label": "(A)",
+          "text": "Radiosurgery usually use fraction number less than 5.",
+          "correct": false,
+          "explain": "正確敘述（SRS/SBRT 通常少於 5 次）。"
+        },
+        {
+          "label": "(B)",
+          "text": "The purpose of increased fractionation do not include to increase the therapeutic index.",
+          "correct": true,
+          "explain": "錯誤敘述（原題正解 B/C 視版本，共筆簡答表列 C，另註 111-81 與晚反應組織對分次敏感度觀念）：增加分次的核心目的正是利用正常組織修復較佳來「提高治療指數（therapeutic index）」，(B) 說不包含提高治療指數顯然為非；同時注意晚反應組織對較大單次劑量更敏感、在總劑量固定下給較低單次劑量（較多分次）可保護之。"
+        },
+        {
+          "label": "(C)",
+          "text": "Late reacting tissues are more sensitive to lower radiation dose.",
+          "correct": true,
+          "explain": "共筆簡答選 C（註：在分次曲線中 Late tissue 對單次劑量大小變化敏感度高，但低劑量下其存活曲線有明顯彎曲肩部、對單次低劑量其實相對「耐受／較不敏感」而能快速修復，高單次劑量才傷害劇增；另 (B) 敘述亦不正確）。"
+        },
+        {
+          "label": "(D)",
+          "text": "Late reacting tissues are something like nerve, bone and muscle, etc.",
+          "correct": false,
+          "explain": "正確敘述（神經、骨、肌肉等更新緩慢組織屬晚反應組織）。"
+        }
       ],
       "takeaway": "分次治療的目的在於提升 therapeutic index，保護分次敏感度高的晚反應組織。"
     },
@@ -772,11 +1457,36 @@ window.CARDIO_LECTURES["24"] = {
       "year": "110（舊老師）",
       "stem": "In external beam irradiation to treat a tumor, it is rarely to push a dose up to 100Gy in 50 fractions because:",
       "options": [
-        { "label": "(A)", "text": "Induction of tumor cell resistance through mutation.", "correct": false, "explain": "非主要限制原因。" },
-        { "label": "(B)", "text": "High probability of induction of secondary malignance.", "correct": false, "explain": "次發惡性腫瘤為長期風險，早期考古偶有爭議，近年共筆標準答案為 (E)。" },
-        { "label": "(C)", "text": "Too long treatment time and cost of treatment is high.", "correct": false, "explain": "非最核心劑量學上限原因。" },
-        { "label": "(D)", "text": "Unacceptable tumor control probability", "correct": false, "explain": "高劑量會提高而非降低腫瘤控制率。" },
-        { "label": "(E)", "text": "Normal tissue cannot tolerate such high dose", "correct": true, "explain": "正確（近年共筆標準答案）。正常組織（OAR）無法耐受如此高的累積劑量，否則將發生不可逆嚴重併發症。" }
+        {
+          "label": "(A)",
+          "text": "Induction of tumor cell resistance through mutation.",
+          "correct": false,
+          "explain": "非主要限制原因。"
+        },
+        {
+          "label": "(B)",
+          "text": "High probability of induction of secondary malignance.",
+          "correct": false,
+          "explain": "次發惡性腫瘤為長期風險，早期考古偶有爭議，近年共筆標準答案為 (E)。"
+        },
+        {
+          "label": "(C)",
+          "text": "Too long treatment time and cost of treatment is high.",
+          "correct": false,
+          "explain": "非最核心劑量學上限原因。"
+        },
+        {
+          "label": "(D)",
+          "text": "Unacceptable tumor control probability",
+          "correct": false,
+          "explain": "高劑量會提高而非降低腫瘤控制率。"
+        },
+        {
+          "label": "(E)",
+          "text": "Normal tissue cannot tolerate such high dose",
+          "correct": true,
+          "explain": "正確（近年共筆標準答案）。正常組織（OAR）無法耐受如此高的累積劑量，否則將發生不可逆嚴重併發症。"
+        }
       ],
       "takeaway": "放療處方劑量的真正天花板是「周圍正常組織耐受極限」。"
     },
@@ -784,10 +1494,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "108-31（舊老師）",
       "stem": "Which of the following statement contribute the least role of radiotherapy?",
       "options": [
-        { "label": "(A)", "text": "Radiotherapy can often be the primary treatment for esophageal cancer", "correct": false, "explain": "食道癌常以同步放化療（CCRT）作為主要治療。" },
-        { "label": "(B)", "text": "Radiotherapy definitely can be the primary treatment for NPC", "correct": false, "explain": "鼻咽癌對放療極敏感，以放療為主力。" },
-        { "label": "(C)", "text": "Radiotherapy can often be the primary treatment for stomach cancer", "correct": true, "explain": "正確（本題應選）。胃癌第一首選為外科手術切除，放療貢獻角色最少（107-31 同類題考選項 (C) rectal cancer）。" },
-        { "label": "(D)", "text": "Stereotactic ablative radiotherapy can be the primary treatment for early stage lung cancer", "correct": false, "explain": "立體定位消融放療（SABR/SBRT）可作為早期肺癌主要替代療法。" }
+        {
+          "label": "(A)",
+          "text": "Radiotherapy can often be the primary treatment for esophageal cancer",
+          "correct": false,
+          "explain": "食道癌常以同步放化療（CCRT）作為主要治療。"
+        },
+        {
+          "label": "(B)",
+          "text": "Radiotherapy definitely can be the primary treatment for NPC",
+          "correct": false,
+          "explain": "鼻咽癌對放療極敏感，以放療為主力。"
+        },
+        {
+          "label": "(C)",
+          "text": "Radiotherapy can often be the primary treatment for stomach cancer",
+          "correct": true,
+          "explain": "正確（本題應選）。胃癌第一首選為外科手術切除，放療貢獻角色最少（107-31 同類題考選項 (C) rectal cancer）。"
+        },
+        {
+          "label": "(D)",
+          "text": "Stereotactic ablative radiotherapy can be the primary treatment for early stage lung cancer",
+          "correct": false,
+          "explain": "立體定位消融放療（SABR/SBRT）可作為早期肺癌主要替代療法。"
+        }
       ],
       "takeaway": "舊老師考題：鼻咽癌、食道癌、早期肺癌（SABR）放療角色重；胃癌與直腸癌以外科手術為主。"
     },
@@ -795,10 +1525,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "108-34（舊老師）",
       "stem": "Which of the following statement about treatment machine is NOT correct?",
       "options": [
-        { "label": "(A)", "text": "Cyberknife has no intensity modulated function; however, it can improve its dose distribution by combination of different round shape field size through many angles.", "correct": false, "explain": "正確敘述（電腦刀以機械手臂多角度搭配圓形照野）。" },
-        { "label": "(B)", "text": "Linac can improve its dose distribution by intensity modulation and many treatment angles by Arc therapy.", "correct": false, "explain": "正確敘述（VMAT 弧形調控）。" },
-        { "label": "(C)", "text": "Tomotherapy is a kind of IMRT machine capable of Arc therapy and image-guided.", "correct": false, "explain": "正確敘述（螺旋刀結合 IMRT、旋轉照射與 MVCT 影像導引）。" },
-        { "label": "(D)", "text": "Proton machine is very expensive but superior to Linac in most clinical results.", "correct": true, "explain": "錯誤敘述（本題應選）。質子治療雖物理劑量分布佳且造價昂貴，但目前在大多數癌症上尚無足夠臨床證據顯示療效全面優於 LINAC。" }
+        {
+          "label": "(A)",
+          "text": "Cyberknife has no intensity modulated function; however, it can improve its dose distribution by combination of different round shape field size through many angles.",
+          "correct": false,
+          "explain": "正確敘述（電腦刀以機械手臂多角度搭配圓形照野）。"
+        },
+        {
+          "label": "(B)",
+          "text": "Linac can improve its dose distribution by intensity modulation and many treatment angles by Arc therapy.",
+          "correct": false,
+          "explain": "正確敘述（VMAT 弧形調控）。"
+        },
+        {
+          "label": "(C)",
+          "text": "Tomotherapy is a kind of IMRT machine capable of Arc therapy and image-guided.",
+          "correct": false,
+          "explain": "正確敘述（螺旋刀結合 IMRT、旋轉照射與 MVCT 影像導引）。"
+        },
+        {
+          "label": "(D)",
+          "text": "Proton machine is very expensive but superior to Linac in most clinical results.",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。質子治療雖物理劑量分布佳且造價昂貴，但目前在大多數癌症上尚無足夠臨床證據顯示療效全面優於 LINAC。"
+        }
       ],
       "takeaway": "粒子／質子設備造價極高且具物理優勢，但多數癌別的臨床存活優越性仍在累積證據中。"
     },
@@ -806,10 +1556,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "107-30 / 108s（舊老師）",
       "stem": "Which principles of increasing radiation efficacy is WRONG?",
       "options": [
-        { "label": "(A)", "text": "Add chemotherapy.", "correct": false, "explain": "化療可放射增敏並抑制修復。" },
-        { "label": "(B)", "text": "Add cell cycle check-point inhibitor.", "correct": false, "explain": "抑制細胞週期檢查點可減少細胞修復時間，增進放療殺傷。" },
-        { "label": "(C)", "text": "Add hyperthermia.", "correct": false, "explain": "熱療（hyperthermia）可協同提高放療效果（對缺氧或 S 期細胞尤有效）。" },
-        { "label": "(D)", "text": "Increase inflammation.", "correct": true, "explain": "錯誤敘述（本題應選）。單純增加組織發炎反應無助於提升放療腫瘤控制效率，反而增加正常組織損傷。" }
+        {
+          "label": "(A)",
+          "text": "Add chemotherapy.",
+          "correct": false,
+          "explain": "化療可放射增敏並抑制修復。"
+        },
+        {
+          "label": "(B)",
+          "text": "Add cell cycle check-point inhibitor.",
+          "correct": false,
+          "explain": "抑制細胞週期檢查點可減少細胞修復時間，增進放療殺傷。"
+        },
+        {
+          "label": "(C)",
+          "text": "Add hyperthermia.",
+          "correct": false,
+          "explain": "熱療（hyperthermia）可協同提高放療效果（對缺氧或 S 期細胞尤有效）。"
+        },
+        {
+          "label": "(D)",
+          "text": "Increase inflammation.",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。單純增加組織發炎反應無助於提升放療腫瘤控制效率，反而增加正常組織損傷。"
+        }
       ],
       "takeaway": "提升放療效能：化療、降低修復能力（check-point inhibitor）、熱療（hyperthermia），不包括增加發炎。"
     },
@@ -817,10 +1587,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "107-31（舊老師）",
       "stem": "Which of the following statement contribute the least role of radiotherapy?",
       "options": [
-        { "label": "(A)", "text": "Radiotherapy can be the primary treatment for esophageal cancer.", "correct": false, "explain": "食道癌放化療為重要主力。" },
-        { "label": "(B)", "text": "Radiotherapy definitely can be the primary treatment for NPC.", "correct": false, "explain": "鼻咽癌以放療為核心。" },
-        { "label": "(C)", "text": "Radiotherapy often can be the primary treatment for rectal cancer.", "correct": true, "explain": "正確（本題應選）。直腸癌主要以手術切除為主（放療常為術前輔助而非單獨主治療）。" },
-        { "label": "(D)", "text": "Stereotactic ablative radiotherapy can be the primary treatment for early stage lung cancer.", "correct": false, "explain": "SABR 可用於不適合手術之早期肺癌。" }
+        {
+          "label": "(A)",
+          "text": "Radiotherapy can be the primary treatment for esophageal cancer.",
+          "correct": false,
+          "explain": "食道癌放化療為重要主力。"
+        },
+        {
+          "label": "(B)",
+          "text": "Radiotherapy definitely can be the primary treatment for NPC.",
+          "correct": false,
+          "explain": "鼻咽癌以放療為核心。"
+        },
+        {
+          "label": "(C)",
+          "text": "Radiotherapy often can be the primary treatment for rectal cancer.",
+          "correct": true,
+          "explain": "正確（本題應選）。直腸癌主要以手術切除為主（放療常為術前輔助而非單獨主治療）。"
+        },
+        {
+          "label": "(D)",
+          "text": "Stereotactic ablative radiotherapy can be the primary treatment for early stage lung cancer.",
+          "correct": false,
+          "explain": "SABR 可用於不適合手術之早期肺癌。"
+        }
       ],
       "takeaway": "舊老師題：直腸癌與胃癌首要主力仍為手術切除。"
     },
@@ -828,11 +1618,36 @@ window.CARDIO_LECTURES["24"] = {
       "year": "107-32 / 108-32（舊老師）",
       "stem": "According to alpha and beta model of radiobiology, which of the following is NOT true?",
       "options": [
-        { "label": "(A)", "text": "It is coming from survival curve analysis.", "correct": false, "explain": "正確敘述（源自細胞存活曲線擬合，而非分子生物學研究）。" },
-        { "label": "(B)", "text": "High alpha low beta represents higher high-dose killing efficacy.", "correct": true, "explain": "錯誤敘述（本題應選）。High α、low β 代表 α/β 比值高（曲線偏直），對「低劑量（low-dose）」較敏感，而非代表高單次劑量殺傷效率較高（高 β 才在劑量高時呈二次方急遽下降）。" },
-        { "label": "(C)", "text": "The dose at which the two components (linear and quadratic killing) of cell killing are equal is the alpha/beta ratio.", "correct": false, "explain": "正確敘述（αD = βD² 解出 D = α/β）。" },
-        { "label": "(D)", "text": "Late reacting tissue has a lower alpha/beta ratio (between 1-5Gy)", "correct": false, "explain": "正確敘述（晚反應組織約 3 Gy）。" },
-        { "label": "(E)", "text": "The severity of late effects increased more rapidly with increased dose per fraction.", "correct": false, "explain": "正確敘述（晚反應組織分次敏感度高，調高單次劑量傷害劇增）。" }
+        {
+          "label": "(A)",
+          "text": "It is coming from survival curve analysis.",
+          "correct": false,
+          "explain": "正確敘述（源自細胞存活曲線擬合，而非分子生物學研究）。"
+        },
+        {
+          "label": "(B)",
+          "text": "High alpha low beta represents higher high-dose killing efficacy.",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。High α、low β 代表 α/β 比值高（曲線偏直），對「低劑量（low-dose）」較敏感，而非代表高單次劑量殺傷效率較高（高 β 才在劑量高時呈二次方急遽下降）。"
+        },
+        {
+          "label": "(C)",
+          "text": "The dose at which the two components (linear and quadratic killing) of cell killing are equal is the alpha/beta ratio.",
+          "correct": false,
+          "explain": "正確敘述（αD = βD² 解出 D = α/β）。"
+        },
+        {
+          "label": "(D)",
+          "text": "Late reacting tissue has a lower alpha/beta ratio (between 1-5Gy)",
+          "correct": false,
+          "explain": "正確敘述（晚反應組織約 3 Gy）。"
+        },
+        {
+          "label": "(E)",
+          "text": "The severity of late effects increased more rapidly with increased dose per fraction.",
+          "correct": false,
+          "explain": "正確敘述（晚反應組織分次敏感度高，調高單次劑量傷害劇增）。"
+        }
       ],
       "takeaway": "α/β 幾何意義即「線性致死 αD 等於二次方致死 βD² 時的劑量 D」；晚反應組織 α/β 低（1–5 Gy）。"
     },
@@ -840,10 +1655,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "歷屆無標年份（舊老師）",
       "stem": "In general, how many Gy of RT can roughly kill one log of cancer cells?（共筆註：今年沒有教）",
       "options": [
-        { "label": "(A)", "text": "4 Gy", "correct": false, "explain": "劑量不足。" },
-        { "label": "(B)", "text": "5 Gy", "correct": false, "explain": "劑量不足。" },
-        { "label": "(C)", "text": "7 Gy", "correct": true, "explain": "舊題正解（約 7 Gy 可殺死 1 log 的腫瘤細胞；胡老師今年未教此估算值）。" },
-        { "label": "(D)", "text": "10 Gy", "correct": false, "explain": "過高。" }
+        {
+          "label": "(A)",
+          "text": "4 Gy",
+          "correct": false,
+          "explain": "劑量不足。"
+        },
+        {
+          "label": "(B)",
+          "text": "5 Gy",
+          "correct": false,
+          "explain": "劑量不足。"
+        },
+        {
+          "label": "(C)",
+          "text": "7 Gy",
+          "correct": true,
+          "explain": "舊題正解（約 7 Gy 可殺死 1 log 的腫瘤細胞；胡老師今年未教此估算值）。"
+        },
+        {
+          "label": "(D)",
+          "text": "10 Gy",
+          "correct": false,
+          "explain": "過高。"
+        }
       ],
       "takeaway": "舊老師冷門記憶題：約 7 Gy 殺 1 log 細胞（今年未教）。"
     },
@@ -851,10 +1686,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "歷屆無標年份（舊老師）",
       "stem": "If a cell A survival fraction (SF) of 2Gy is 0.5, another cell B SF of 2Gy is 0.4. Which of the following statement is correct?（共筆註：今年沒有教）",
       "options": [
-        { "label": "(A)", "text": "Cell A is more sensitive to B to radiation.", "correct": false, "explain": "錯誤。A 存活 0.5 高於 B 存活 0.4，表示 A 較耐受（resistant）、B 較敏感。" },
-        { "label": "(B)", "text": "Theoretically, 30 fractions may kill more cells A than B.", "correct": false, "explain": "錯誤。每次 B 死較多（只剩 0.4），30 次後 B 死得比 A 更多。" },
-        { "label": "(C)", "text": "Cell B has higher α value, smaller shoulder.", "correct": true, "explain": "舊題正解。B 的存活分率較低，代表受單次不可修復傷害（α 值）較高、曲線肩部（shoulder）較窄、較具放射敏感性。" },
-        { "label": "(D)", "text": "Higher total dose than 50Gy has no benefit to tumor control to A or B tumor.", "correct": false, "explain": "錯誤。提高總劑量可持續降低存活分率。" }
+        {
+          "label": "(A)",
+          "text": "Cell A is more sensitive to B to radiation.",
+          "correct": false,
+          "explain": "錯誤。A 存活 0.5 高於 B 存活 0.4，表示 A 較耐受（resistant）、B 較敏感。"
+        },
+        {
+          "label": "(B)",
+          "text": "Theoretically, 30 fractions may kill more cells A than B.",
+          "correct": false,
+          "explain": "錯誤。每次 B 死較多（只剩 0.4），30 次後 B 死得比 A 更多。"
+        },
+        {
+          "label": "(C)",
+          "text": "Cell B has higher α value, smaller shoulder.",
+          "correct": true,
+          "explain": "舊題正解。B 的存活分率較低，代表受單次不可修復傷害（α 值）較高、曲線肩部（shoulder）較窄、較具放射敏感性。"
+        },
+        {
+          "label": "(D)",
+          "text": "Higher total dose than 50Gy has no benefit to tumor control to A or B tumor.",
+          "correct": false,
+          "explain": "錯誤。提高總劑量可持續降低存活分率。"
+        }
       ],
       "takeaway": "舊老師題：SF2 越低（0.4 < 0.5）＝越敏感、α 值越高、肩部越窄。"
     },
@@ -862,10 +1717,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "歷屆無標年份（舊老師）",
       "stem": "Which of the following statement about the role of radiotherapy may NOT be true?",
       "options": [
-        { "label": "(A)", "text": "Radiotherapy can be the primary treatment for nasopharyngeal cancer.", "correct": false, "explain": "正確（鼻咽癌主力為放療）。" },
-        { "label": "(B)", "text": "Radiotherapy can be used in tumor directed immunotherapy.", "correct": false, "explain": "正確（放療可誘發免疫協同效應）。" },
-        { "label": "(C)", "text": "Stereotactic ablative radiotherapy can be the primary treatment for early lung cancer.", "correct": false, "explain": "正確。" },
-        { "label": "(D)", "text": "Radiotherapy has no role in pre-operative therapy.", "correct": true, "explain": "錯誤敘述（本題應選）。放療常做為術前前導性治療（neoadjuvant / pre-operative RT）縮小腫瘤。" }
+        {
+          "label": "(A)",
+          "text": "Radiotherapy can be the primary treatment for nasopharyngeal cancer.",
+          "correct": false,
+          "explain": "正確（鼻咽癌主力為放療）。"
+        },
+        {
+          "label": "(B)",
+          "text": "Radiotherapy can be used in tumor directed immunotherapy.",
+          "correct": false,
+          "explain": "正確（放療可誘發免疫協同效應）。"
+        },
+        {
+          "label": "(C)",
+          "text": "Stereotactic ablative radiotherapy can be the primary treatment for early lung cancer.",
+          "correct": false,
+          "explain": "正確。"
+        },
+        {
+          "label": "(D)",
+          "text": "Radiotherapy has no role in pre-operative therapy.",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。放療常做為術前前導性治療（neoadjuvant / pre-operative RT）縮小腫瘤。"
+        }
       ],
       "takeaway": "放療具備術前前導（neoadjuvant）、同步與術後輔助等多重角色。"
     },
@@ -873,10 +1748,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "歷屆無標年份（舊老師）",
       "stem": "Which of the below is wrong for curative radiotherapy?",
       "options": [
-        { "label": "(A)", "text": "Definitive radiotherapy is for patients in relative good general condition, with limited tumors, and a reasonable chance of cure", "correct": false, "explain": "正確敘述。" },
-        { "label": "(B)", "text": "The dose will be high, and some side-effects are inevitable.", "correct": false, "explain": "正確敘述（根治性劑量高）。" },
-        { "label": "(C)", "text": "The radiotherapy might be an adjuvant therapy in multiple modality treatment.", "correct": false, "explain": "正確敘述。" },
-        { "label": "(D)", "text": "Life quality is the main purpose of curative radiotherapy.", "correct": true, "explain": "錯誤敘述（本題應選）。治癒性放療（curative RT）的主要目標是提高存活率與根除腫瘤；以提升生活品質（life quality）與緩解症狀為主的是「姑息性放療（palliative RT）」。" }
+        {
+          "label": "(A)",
+          "text": "Definitive radiotherapy is for patients in relative good general condition, with limited tumors, and a reasonable chance of cure",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "The dose will be high, and some side-effects are inevitable.",
+          "correct": false,
+          "explain": "正確敘述（根治性劑量高）。"
+        },
+        {
+          "label": "(C)",
+          "text": "The radiotherapy might be an adjuvant therapy in multiple modality treatment.",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(D)",
+          "text": "Life quality is the main purpose of curative radiotherapy.",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。治癒性放療（curative RT）的主要目標是提高存活率與根除腫瘤；以提升生活品質（life quality）與緩解症狀為主的是「姑息性放療（palliative RT）」。"
+        }
       ],
       "takeaway": "Curative＝根治與存活率；Palliative＝緩解症狀與生活品質。"
     },
@@ -884,10 +1779,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "歷屆無標年份（舊老師）",
       "stem": "Which principle of increasing radiation efficacy is wrong?",
       "options": [
-        { "label": "(A)", "text": "Add chemotherapy", "correct": false, "explain": "可增效。" },
-        { "label": "(B)", "text": "Decrease repair ability", "correct": false, "explain": "降低修復能力可提升殺傷力。" },
-        { "label": "(C)", "text": "Hyperthermia", "correct": false, "explain": "熱療可增效。" },
-        { "label": "(D)", "text": "Increase inflammation", "correct": true, "explain": "錯誤敘述（本題應選）。" }
+        {
+          "label": "(A)",
+          "text": "Add chemotherapy",
+          "correct": false,
+          "explain": "可增效。"
+        },
+        {
+          "label": "(B)",
+          "text": "Decrease repair ability",
+          "correct": false,
+          "explain": "降低修復能力可提升殺傷力。"
+        },
+        {
+          "label": "(C)",
+          "text": "Hyperthermia",
+          "correct": false,
+          "explain": "熱療可增效。"
+        },
+        {
+          "label": "(D)",
+          "text": "Increase inflammation",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。"
+        }
       ],
       "takeaway": "增加發炎無法提高放療療效。"
     },
@@ -895,10 +1810,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "歷屆無標年份（舊老師）",
       "stem": "What is the target of radiotherapy?",
       "options": [
-        { "label": "(A)", "text": "Cell membrane", "correct": false, "explain": "非主要目標。" },
-        { "label": "(B)", "text": "Mitochondria", "correct": false, "explain": "非主要目標。" },
-        { "label": "(C)", "text": "DNA", "correct": true, "explain": "正確。DNA 是放射治療最主要的生物作用標的。" },
-        { "label": "(D)", "text": "Nucleolus", "correct": false, "explain": "非主要目標。" }
+        {
+          "label": "(A)",
+          "text": "Cell membrane",
+          "correct": false,
+          "explain": "非主要目標。"
+        },
+        {
+          "label": "(B)",
+          "text": "Mitochondria",
+          "correct": false,
+          "explain": "非主要目標。"
+        },
+        {
+          "label": "(C)",
+          "text": "DNA",
+          "correct": true,
+          "explain": "正確。DNA 是放射治療最主要的生物作用標的。"
+        },
+        {
+          "label": "(D)",
+          "text": "Nucleolus",
+          "correct": false,
+          "explain": "非主要目標。"
+        }
       ],
       "takeaway": "DNA（尤重雙股斷裂 DSBs）為放射治療主要標靶。"
     },
@@ -906,10 +1841,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "歷屆無標年份（舊老師）",
       "stem": "A 55 y/o man had glioblastoma multiforme s/p near total removal and received post-op RT (60 Gy / 30 Fx). Which of the following is not correct?",
       "options": [
-        { "label": "(A)", "text": "Using IMRT technique is better than conventional bilateral opposing treatment technique.", "correct": false, "explain": "正確。IMRT 順形度佳且更保護正常腦組織。" },
-        { "label": "(B)", "text": "Brain tissue is late responding tissue and has large α/β ratio", "correct": true, "explain": "錯誤敘述（本題應選）。腦組織屬晚反應組織（late responding tissue），α/β 比值「較小（約 3 Gy）」，而非 large。" },
-        { "label": "(C)", "text": "Late effect of brain tissue is more sensitive to change of fraction size", "correct": false, "explain": "正確。晚反應組織對單次劑量變化更敏感。" },
-        { "label": "(D)", "text": "Hypoxic tumor is more resistant to radiation", "correct": false, "explain": "正確。缺氧腫瘤對 X 光抗性高達 2.5–3 倍。" }
+        {
+          "label": "(A)",
+          "text": "Using IMRT technique is better than conventional bilateral opposing treatment technique.",
+          "correct": false,
+          "explain": "正確。IMRT 順形度佳且更保護正常腦組織。"
+        },
+        {
+          "label": "(B)",
+          "text": "Brain tissue is late responding tissue and has large α/β ratio",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。腦組織屬晚反應組織（late responding tissue），α/β 比值「較小（約 3 Gy）」，而非 large。"
+        },
+        {
+          "label": "(C)",
+          "text": "Late effect of brain tissue is more sensitive to change of fraction size",
+          "correct": false,
+          "explain": "正確。晚反應組織對單次劑量變化更敏感。"
+        },
+        {
+          "label": "(D)",
+          "text": "Hypoxic tumor is more resistant to radiation",
+          "correct": false,
+          "explain": "正確。缺氧腫瘤對 X 光抗性高達 2.5–3 倍。"
+        }
       ],
       "takeaway": "腦與脊髓為晚反應組織：α/β 小、對單次劑量大小變化高度敏感。"
     },
@@ -917,10 +1872,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "歷屆無標年份（舊老師）",
       "stem": "Which is the correct answer for the following two statements? (a) If cell cycle is around 2 days, growth fraction around 40%, volume doubling time should be around 5 days. (b) If prostate cancer cell α/β=10Gy, then 600cGy x5fx would be superior to 200cGy x32fx in control rate（共筆註：今年沒有教，兩述皆有爭議）",
       "options": [
-        { "label": "(A)", "text": "Yes/Yes", "correct": false, "explain": "共筆註記兩描述均有問題。" },
-        { "label": "(B)", "text": "Yes/No", "correct": false, "explain": "腫瘤實際因高達九成細胞死亡流失，體積倍增時間常近兩個月而非 5 天。" },
-        { "label": "(C)", "text": "No/Yes", "correct": false, "explain": "若 α/β=10 Gy（大 α/β），總生物劑量較高的常規分次 200 cGy×32Fx（64 Gy）控制率較佳（且真實攝護腺癌 α/β 其實低至 ~1.5 Gy）。" },
-        { "label": "(D)", "text": "No/No", "correct": true, "explain": "舊題簡答為 D（No/No）。(a) 忽略了腫瘤高達約 90% 的細胞流失率，實際體積倍增時間約需兩個月；(b) 若假設 α/β = 10 Gy，600 cGy×5Fx 的 BED 僅 48 Gy10，不如 200 cGy×32Fx 的 76.8 Gy10。" }
+        {
+          "label": "(A)",
+          "text": "Yes/Yes",
+          "correct": false,
+          "explain": "共筆註記兩描述均有問題。"
+        },
+        {
+          "label": "(B)",
+          "text": "Yes/No",
+          "correct": false,
+          "explain": "腫瘤實際因高達九成細胞死亡流失，體積倍增時間常近兩個月而非 5 天。"
+        },
+        {
+          "label": "(C)",
+          "text": "No/Yes",
+          "correct": false,
+          "explain": "若 α/β=10 Gy（大 α/β），總生物劑量較高的常規分次 200 cGy×32Fx（64 Gy）控制率較佳（且真實攝護腺癌 α/β 其實低至 ~1.5 Gy）。"
+        },
+        {
+          "label": "(D)",
+          "text": "No/No",
+          "correct": true,
+          "explain": "舊題簡答為 D（No/No）。(a) 忽略了腫瘤高達約 90% 的細胞流失率，實際體積倍增時間約需兩個月；(b) 若假設 α/β = 10 Gy，600 cGy×5Fx 的 BED 僅 48 Gy10，不如 200 cGy×32Fx 的 76.8 Gy10。"
+        }
       ],
       "takeaway": "舊老師計算冷門題（今年未教），了解腫瘤高細胞流失率與 α/β 意義即可。"
     },
@@ -928,10 +1903,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "歷屆無標年份（舊老師）",
       "stem": "Which of the below is wrong for biology basis of radiotherapy?",
       "options": [
-        { "label": "(A)", "text": "A large body of evidence supports double-stranded breaks of nuclear DNA as the most important cellular effect of radiation.", "correct": false, "explain": "正確敘述。" },
-        { "label": "(B)", "text": "The radiation damage by indirectly ionizing via free-radical intermediaries formed from the radiolysis of cellular water.", "correct": false, "explain": "正確敘述。" },
-        { "label": "(C)", "text": "The main reason of radiation cause cell death is because the DNA breakage leads to irreversible loss of the cellular reproductive integrity", "correct": false, "explain": "正確敘述（喪失繁殖完整性）。" },
-        { "label": "(D)", "text": "Radiation damage is most commonly by direct ionizing of DNA", "correct": true, "explain": "錯誤敘述（本題應選）。臨床最常用的光子／低 LET 射線主要靠「間接游離（indirect ionizing）」產生自由基破壞 DNA。" }
+        {
+          "label": "(A)",
+          "text": "A large body of evidence supports double-stranded breaks of nuclear DNA as the most important cellular effect of radiation.",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "The radiation damage by indirectly ionizing via free-radical intermediaries formed from the radiolysis of cellular water.",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(C)",
+          "text": "The main reason of radiation cause cell death is because the DNA breakage leads to irreversible loss of the cellular reproductive integrity",
+          "correct": false,
+          "explain": "正確敘述（喪失繁殖完整性）。"
+        },
+        {
+          "label": "(D)",
+          "text": "Radiation damage is most commonly by direct ionizing of DNA",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。臨床最常用的光子／低 LET 射線主要靠「間接游離（indirect ionizing）」產生自由基破壞 DNA。"
+        }
       ],
       "takeaway": "臨床多數放療傷害源自水分子輻解產生自由基之間接作用。"
     },
@@ -939,10 +1934,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "歷屆無標年份（舊老師）",
       "stem": "According to alpha and beta model of radiobiology, which of the following is true?",
       "options": [
-        { "label": "(A)", "text": "The alpha and beta comes from molecular biology study.", "correct": false, "explain": "錯誤，來自細胞存活曲線數學擬合。" },
-        { "label": "(B)", "text": "Large alpha means the cells are insensitive to radiation", "correct": false, "explain": "錯誤，大 α 代表低劑量就很容易被單擊致死（較敏感）。" },
-        { "label": "(C)", "text": "Neutron beam has a low alpha/beta ratio (between 1~1.5 Gy)", "correct": false, "explain": "錯誤，高 LET 的中子射線 α/β 比值「非常大」（曲線呈直線）。" },
-        { "label": "(D)", "text": "The severity of late effect increased more rapidly with increased dose per fraction", "correct": true, "explain": "正確（本題應選）。晚反應組織 α/β 小，當單次分次劑量增加時，晚期副作用嚴重度會急遽上升。" }
+        {
+          "label": "(A)",
+          "text": "The alpha and beta comes from molecular biology study.",
+          "correct": false,
+          "explain": "錯誤，來自細胞存活曲線數學擬合。"
+        },
+        {
+          "label": "(B)",
+          "text": "Large alpha means the cells are insensitive to radiation",
+          "correct": false,
+          "explain": "錯誤，大 α 代表低劑量就很容易被單擊致死（較敏感）。"
+        },
+        {
+          "label": "(C)",
+          "text": "Neutron beam has a low alpha/beta ratio (between 1~1.5 Gy)",
+          "correct": false,
+          "explain": "錯誤，高 LET 的中子射線 α/β 比值「非常大」（曲線呈直線）。"
+        },
+        {
+          "label": "(D)",
+          "text": "The severity of late effect increased more rapidly with increased dose per fraction",
+          "correct": true,
+          "explain": "正確（本題應選）。晚反應組織 α/β 小，當單次分次劑量增加時，晚期副作用嚴重度會急遽上升。"
+        }
       ],
       "takeaway": "晚反應組織最怕「單次劑量過大（large dose per fraction）」。"
     },
@@ -950,11 +1965,36 @@ window.CARDIO_LECTURES["24"] = {
       "year": "歷屆無標年份（舊老師）",
       "stem": "Concerning IMRT, which of the following is not true?",
       "options": [
-        { "label": "(A)", "text": "IMRT needs multi-leaf collimator.", "correct": false, "explain": "正確（MLC 調控強度）。" },
-        { "label": "(B)", "text": "A reversed planning system should be used", "correct": false, "explain": "正確（逆向治療計畫 inverse planning）。" },
-        { "label": "(C)", "text": "CT simulation should be used for dose calculation.", "correct": false, "explain": "正確（需 CT 電子密度計算劑量）。" },
-        { "label": "(D)", "text": "Image fusion is useful for target delineation.", "correct": false, "explain": "正確（融合 MRI/PET 有助精確描繪靶區）。" },
-        { "label": "(E)", "text": "All IMRT device has an auto targeting system.", "correct": true, "explain": "錯誤敘述（本題應選）。靶區描繪與計畫制定仍須由放射腫瘤科醫師與物理師人工確認，並非所有 IMRT 設備都有自動鎖定系統。" }
+        {
+          "label": "(A)",
+          "text": "IMRT needs multi-leaf collimator.",
+          "correct": false,
+          "explain": "正確（MLC 調控強度）。"
+        },
+        {
+          "label": "(B)",
+          "text": "A reversed planning system should be used",
+          "correct": false,
+          "explain": "正確（逆向治療計畫 inverse planning）。"
+        },
+        {
+          "label": "(C)",
+          "text": "CT simulation should be used for dose calculation.",
+          "correct": false,
+          "explain": "正確（需 CT 電子密度計算劑量）。"
+        },
+        {
+          "label": "(D)",
+          "text": "Image fusion is useful for target delineation.",
+          "correct": false,
+          "explain": "正確（融合 MRI/PET 有助精確描繪靶區）。"
+        },
+        {
+          "label": "(E)",
+          "text": "All IMRT device has an auto targeting system.",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。靶區描繪與計畫制定仍須由放射腫瘤科醫師與物理師人工確認，並非所有 IMRT 設備都有自動鎖定系統。"
+        }
       ],
       "takeaway": "IMRT＝MLC＋Inverse planning＋CT 模擬定位，仍需人工靶區描繪。"
     },
@@ -962,10 +2002,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "歷屆無標年份（舊老師）",
       "stem": "The role of radiotherapy in cancer treatment, which of below is NOT correct?",
       "options": [
-        { "label": "(A)", "text": "A local regional cancer treatment", "correct": false, "explain": "正確。" },
-        { "label": "(B)", "text": "Neoadjuvant treatment before surgical treatment for tumor down stage.", "correct": false, "explain": "正確。" },
-        { "label": "(C)", "text": "Palliative Treatment for localized prostate cancer.", "correct": true, "explain": "錯誤敘述（本題應選）。侷限性（localized）攝護腺癌屬於可根治期別，放療在其中扮演「治癒性主要治療（definitive/primary treatment）」，而非僅作姑息治療。" },
-        { "label": "(D)", "text": "All of above", "correct": false, "explain": "非全錯。" }
+        {
+          "label": "(A)",
+          "text": "A local regional cancer treatment",
+          "correct": false,
+          "explain": "正確。"
+        },
+        {
+          "label": "(B)",
+          "text": "Neoadjuvant treatment before surgical treatment for tumor down stage.",
+          "correct": false,
+          "explain": "正確。"
+        },
+        {
+          "label": "(C)",
+          "text": "Palliative Treatment for localized prostate cancer.",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。侷限性（localized）攝護腺癌屬於可根治期別，放療在其中扮演「治癒性主要治療（definitive/primary treatment）」，而非僅作姑息治療。"
+        },
+        {
+          "label": "(D)",
+          "text": "All of above",
+          "correct": false,
+          "explain": "非全錯。"
+        }
       ],
       "takeaway": "Localized prostate cancer 可用放療進行根治（curative/primary），非 palliative。"
     },
@@ -973,10 +2033,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "歷屆無標年份（舊老師）",
       "stem": "According to a lung cancer patient with brain metastases, which of below is Wrong?",
       "options": [
-        { "label": "(A)", "text": "Chemotherapy, target therapy or immunotherapy is first indicated for his(her) metastatic disease.", "correct": false, "explain": "正確，轉移性全身疾病以系統性藥物治療為主。" },
-        { "label": "(B)", "text": "There is no role of radiotherapy in this patient for his(her) systematic disease.", "correct": true, "explain": "錯誤敘述（本題應選，注意與 C 選項邏輯衝突）。針對腦轉移病灶，全腦放療或立體定位放射手術（SRS）皆是緩解神經症狀與控制局部腫瘤的重要角色。" },
-        { "label": "(C)", "text": "Radiotherapy to brain might be considered for palliative purpose.", "correct": false, "explain": "正確。" },
-        { "label": "(D)", "text": "Surgical removal might be considered for oligometastatic brain lesion.", "correct": false, "explain": "正確，少數寡轉移病灶可考慮手術切除。" }
+        {
+          "label": "(A)",
+          "text": "Chemotherapy, target therapy or immunotherapy is first indicated for his(her) metastatic disease.",
+          "correct": false,
+          "explain": "正確，轉移性全身疾病以系統性藥物治療為主。"
+        },
+        {
+          "label": "(B)",
+          "text": "There is no role of radiotherapy in this patient for his(her) systematic disease.",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選，注意與 C 選項邏輯衝突）。針對腦轉移病灶，全腦放療或立體定位放射手術（SRS）皆是緩解神經症狀與控制局部腫瘤的重要角色。"
+        },
+        {
+          "label": "(C)",
+          "text": "Radiotherapy to brain might be considered for palliative purpose.",
+          "correct": false,
+          "explain": "正確。"
+        },
+        {
+          "label": "(D)",
+          "text": "Surgical removal might be considered for oligometastatic brain lesion.",
+          "correct": false,
+          "explain": "正確，少數寡轉移病灶可考慮手術切除。"
+        }
       ],
       "takeaway": "腦轉移仍可使用放療（WBRT/SRS）進行局部控制與症狀緩解。"
     },
@@ -984,10 +2064,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "歷屆無標年份（舊老師）",
       "stem": "If a cell A survival fraction, SF of 2Gy is 0.5, another cell B SF of 2Gy is 0.4. Which of the following statements is correct?",
       "options": [
-        { "label": "(A)", "text": "Cell A is more sensitive to B to radiation.", "correct": false, "explain": "錯誤，A 存活率較高，抵抗力較強。" },
-        { "label": "(B)", "text": "Both cell lines have the same radiosensitivity.", "correct": false, "explain": "錯誤。" },
-        { "label": "(C)", "text": "Cell A is more resistant to B to radiation.", "correct": true, "explain": "正確（本題應選）。2 Gy 照射後細胞 A 存活 50% 高於細胞 B 的 40%，代表細胞 A 對輻射的抵抗力較強（more resistant）。" },
-        { "label": "(D)", "text": "Higher total dose has no benefit to cells with different SF 2Gy.", "correct": false, "explain": "錯誤。" }
+        {
+          "label": "(A)",
+          "text": "Cell A is more sensitive to B to radiation.",
+          "correct": false,
+          "explain": "錯誤，A 存活率較高，抵抗力較強。"
+        },
+        {
+          "label": "(B)",
+          "text": "Both cell lines have the same radiosensitivity.",
+          "correct": false,
+          "explain": "錯誤。"
+        },
+        {
+          "label": "(C)",
+          "text": "Cell A is more resistant to B to radiation.",
+          "correct": true,
+          "explain": "正確（本題應選）。2 Gy 照射後細胞 A 存活 50% 高於細胞 B 的 40%，代表細胞 A 對輻射的抵抗力較強（more resistant）。"
+        },
+        {
+          "label": "(D)",
+          "text": "Higher total dose has no benefit to cells with different SF 2Gy.",
+          "correct": false,
+          "explain": "錯誤。"
+        }
       ],
       "takeaway": "SF2 越大 → 存活越多 → 對輻射越 resistant。"
     },
@@ -995,10 +2095,30 @@ window.CARDIO_LECTURES["24"] = {
       "year": "歷屆無標年份（舊老師）",
       "stem": "Which of the following diseases cannot be treated by radiotherapy (RT) alone?（共筆註：今年沒有提到癌症種類）",
       "options": [
-        { "label": "(A)", "text": "T1N0 squamous cell carcinoma of lung.", "correct": false, "explain": "早期肺癌可用 SBRT 單獨根治。" },
-        { "label": "(B)", "text": "Meningioma.", "correct": false, "explain": "腦膜瘤可用放射手術單獨控制。" },
-        { "label": "(C)", "text": "Post operation low grade sarcoma with narrow margin.", "correct": false, "explain": "此情境可採術後輔助放療控制。" },
-        { "label": "(D)", "text": "Glioblastoma s/p surgery.", "correct": true, "explain": "正確（本題應選）。膠質母細胞瘤（GBM）高度侵襲且常合併基因突變，術後必須採同步放化療（RT + TMZ 化療），不能僅靠放療單一處理。" }
+        {
+          "label": "(A)",
+          "text": "T1N0 squamous cell carcinoma of lung.",
+          "correct": false,
+          "explain": "早期肺癌可用 SBRT 單獨根治。"
+        },
+        {
+          "label": "(B)",
+          "text": "Meningioma.",
+          "correct": false,
+          "explain": "腦膜瘤可用放射手術單獨控制。"
+        },
+        {
+          "label": "(C)",
+          "text": "Post operation low grade sarcoma with narrow margin.",
+          "correct": false,
+          "explain": "此情境可採術後輔助放療控制。"
+        },
+        {
+          "label": "(D)",
+          "text": "Glioblastoma s/p surgery.",
+          "correct": true,
+          "explain": "正確（本題應選）。膠質母細胞瘤（GBM）高度侵襲且常合併基因突變，術後必須採同步放化療（RT + TMZ 化療），不能僅靠放療單一處理。"
+        }
       ],
       "takeaway": "舊老師題：GBM 術後必須合併化療（CCRT），不可僅靠放療單獨治療。"
     }

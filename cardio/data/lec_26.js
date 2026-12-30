@@ -1,3 +1,4 @@
+window.CARDIO_LECTURES = window.CARDIO_LECTURES || {};
 window.CARDIO_LECTURES["26"] = {
   "meta": {
     "id": "26",
@@ -37,7 +38,7 @@ window.CARDIO_LECTURES["26"] = {
       ],
       "exam_focus": "本堂無共筆與歷屆考古題，但投影片紅字、黃底與底線重點十分明確：\n1. 定義：復健為=={{prof:第三醫學}}==，目標為=={{prof:防止失能}}==；NCV/EMG 只是診斷而非復健全部。\n2. 團隊重點：PT 採 =={{prof:3M}}==（運動、徒手、儀器）；ST 處理吞嚥障礙最關注 ==Oral & Pharyngeal stages==，用 =={{prof:Video-esophagogram}}== 偵測 =={{prof:silent aspiration}}==。\n3. 量表數字：=={{prof:Barthel index}}==（10 項、0–100 分，2025/8 起 80 歲以上與 70–79 歲癌症 II 期以上免評外籍看護）；=={{prof:FIM}}==（6 範疇 18 項、每項 1–7 分、滿分 126，注意中風天花板效應）；WeeFIM 適用 6 個月–7 歲。\n4. ICF 與無障礙：ICF 兩分部（機能失能 vs 情境因素）；高低差 ==≤ 0.5 cm==、0.5–3 cm 做 1/2 斜角、>3 cm 設坡道；輪椅淨空間 ==75×120 cm==、迴轉直徑 ==≥ 150 cm==。",
       "skip_scope": "本堂資料夾無獨立共筆亦無歷屆考古題（故「考古題練習」分頁為空）。投影片中北榮職災職能復健中心之歷年計畫年度細節（96–112 年度沿革）與初篩表單 QR code 僅作機構服務背景認識即可。",
-      "study_route": "先讀 p.3 掌握復健醫學定義、照護層次與高齡肌少症 → p.4–6 依序分清完整復健團隊（PT 3M、OT、ST 吞嚥、心理/職復/義肢/社工） → p.7 記熟功能評估量表（Barthel、IADL、FIM/WeeFIM） → p.8–9 理解 ICF 兩分部、無障礙尺寸法規、通用設計七原則與復健新科技 → 最後用 p.10 考前檢核表統整複習。"
+      "study_route": "先讀第 3–5 頁（p.3-5）掌握第三醫學定義、持續照護架構、12 人團隊與台灣超高齡／肌少症生理 → 第 6–9 頁（p.6-9）分清 PT（3M）、OT、ST 與 VFSS 無聲吸入攝影 → 第 10–12 頁（p.10-12）熟悉心理／職重團隊、Barthel（含 2025 免評新規）、IADL 與 FIM（滿分 126） → 第 13–14 頁（p.13-14）ICF 架構、無障礙法規尺寸、通用設計與先進科技 → 第 15 頁（p.15）最終檢核。"
     },
     {
       "layout": "narrative_figure",
@@ -58,6 +59,54 @@ window.CARDIO_LECTURES["26"] = {
           "head": "正常老化與肌少症（Sarcopenia）的生理變化",
           "body": "25 歲起每年流失 0.5–1% 肌肉，以@@{{prof:下肢近端}}@@最明顯、脂肪比例增加：\n1. 肌細胞數與肌肉蛋白減少，且以 =={{prof:Type II fast fiber}}（快縮肌纖維）==減少為主。\n2. @@{{prof:Alpha 運動神經元}}@@數量減少。\n3. 肌少症（sarcopenia）主要發生於 **50 歲以後**，而@@規律運動可以逆轉這樣的衰退@@。",
           "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "持續性照護架構與完整 12 人復健醫學團隊",
+      "subtitle": "預防為第一醫學、臨床治療為第二醫學，復健（防止失能）則是第三醫學",
+      "source_ref": "PPT p.2–4｜純簡報課程",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_26_fig_8.jpg",
+          "caption": "持續性照護架構（Continuum of care）：從加護病房、一般急性病房、復健病房、急性後照護（PAC）一路延伸至門診、居家、機構與安寧照護。"
+        },
+        {
+          "image": "lec_26_fig_9.jpg",
+          "caption": "完整復健團隊成員：復健科醫師、護理師、PT、OT、ST、社工師、職業鑑定師、心理治療師、輔具／義肢製作師與個管師。"
+        }
+      ],
+      "prose": "復健醫學（PRM / PM&R）依患者的復健潛能與進步狀況分為四個層次：**全面性積極復健、中度復健、長期中度復健與維持性復健**。此外，神經電學診斷（==NCV/EMG==）雖為復健科重要工具，但僅屬診斷的一環而非全部。",
+      "bullets": [
+        {
+          "head": "跨年齡常見復健族群",
+          "body": "• **新生兒／幼兒**：腦性麻痺、發展遲緩、自閉症。\n• **青壯年**：運動傷害、肌筋膜痛、脊髓損傷、外傷腦傷。\n• **中老年**：腦中風、巴金森、退化關節炎、COPD、心肌梗塞。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "台灣超高齡社會速度與肌少症（Sarcopenia）生理變化",
+      "subtitle": "台灣只花 7 年從高齡邁入超高齡（法國 154 年、日本 11 年）；運動可逆轉衰退",
+      "source_ref": "PPT p.5–6｜純簡報課程",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_26_fig_10.jpg",
+          "caption": "台灣人口老化里程碑：1993 高齡化（7%）、2018 高齡（14%）、2025 年底超高齡（20.06%）；下為復健四大次專科（心肺、骨科、一般、神經）。"
+        },
+        {
+          "image": "lec_26_fig_11.jpg",
+          "caption": "正常老化與肌少症：25 歲後每年流失 0.5–1% 肌肉（下肢近端最明顯），主因 ==Type II fast fiber（快縮肌）== 與 α 運動神經元減少，主要在 50 歲後顯著。"
+        }
+      ],
+      "prose": "理解肌肉老化的生理機制是老年復健的基礎：肌肉減少症（sarcopenia）會直接拉高跌倒、骨折與失能風險，但高齡者並非「越休息越好」，透過適當阻力與負重運動仍能有效刺激肌蛋白合成並逆轉部分衰退！",
+      "bullets": [
+        {
+          "head": "高齡社會門檻定義",
+          "body": "65 歲以上人口比例：**高齡化 ≥ 7%**、**高齡 ≥ 14%**、**超高齡 ≥ 20%**。"
         }
       ]
     },
@@ -92,6 +141,30 @@ window.CARDIO_LECTURES["26"] = {
       ]
     },
     {
+      "layout": "figure_study",
+      "title": "物理治療「能力回復」運動與職能／語言治療實務",
+      "subtitle": "PT 靠 3M（Movement / Manual / Modality）；OT 追求最大生活獨立性",
+      "source_ref": "PPT p.8–9｜純簡報課程",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_26_fig_12.jpg",
+          "caption": "能力回復運動復健：低阻力、低負荷砝碼、定向穩定節奏反覆訓練，可改善高齡者駝背步態與下肢功能。"
+        },
+        {
+          "image": "lec_26_fig_13.jpg",
+          "caption": "職能治療（OT：生理／生活訓練／感覺統合／輔具副木）與語言治療（ST：構音、嗓音、語暢、語言理解表達、吞嚥障礙與 AAC 溝通板）。"
+        }
+      ],
+      "prose": "很多醫學生會搞混 PT 與 OT：簡單記法是 **PT（物理治療）專注「身體動作、肌力、關節活動與物理因子（光電水冷熱力）」**；**OT（職能治療）專注「讓病人把動作轉化為有意義的日常生活與工作（穿衣、吃飯、寫字、做副木、環境輔具評估）」**。",
+      "bullets": [
+        {
+          "head": "吞嚥治療與無聲吸入（Silent Aspiration）",
+          "body": "中風、巴金森或頭頸癌放療後患者可能出現異物掉進氣管卻沒有咳嗽反射的「無聲吸入」，臨床須透過 ==VFSS / Video-esophagogram（錄影吞嚥螢光攝影）== 精準評估口腔與咽部階段。"
+        }
+      ]
+    },
+    {
       "layout": "narrative_figure",
       "title": "職能治療（OT）與語言／吞嚥治療（ST）",
       "subtitle": "OT 幫病人恢復穿衣、吃飯與生活獨立；ST 則用食道造影抓出沒咳嗽卻嗆入氣管的「靜默吸入」",
@@ -117,6 +190,30 @@ window.CARDIO_LECTURES["26"] = {
           "head": "吞嚥障礙病因與 {{prof:Silent Aspiration}} 偵測",
           "body": "常見病因包含神經性（中風、腦傷、帕金森氏症、腦麻）、肌肉病變（DMD）、頭頸癌術後／放療後與結構異常。復健特別關注@@口腔期與咽部期@@，並安排 =={{prof:Video-esophagogram}}==（電視螢光吞嚥／食道造影）來揪出沒有咳嗽嗆咳保護反射的 =={{prof:silent aspiration}}==。",
           "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "Video-esophagogram 吞嚥檢查與復健功能量表總地圖",
+      "subtitle": "復健科最大特色：不只看疾病診斷，更用客觀量表量化「功能與獨立程度」",
+      "source_ref": "PPT p.10, 15｜純簡報課程",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_26_fig_14.jpg",
+          "caption": "吞嚥攝影（Video-esophagogram）：針對口腔期、咽部期與食道期評估食物殘留與無聲吸入（silent aspiration），作為調整食物質地與安全進食的依據。"
+        },
+        {
+          "image": "lec_26_fig_15.jpg",
+          "caption": "復健常用功能評估量表總覽：MRS、巴氏量表（Barthel）、Lawton-Brody IADL、FIM（18 項滿分 126）、FOIS 進食量表、MNA 營養與 EQ-5D 生活品質。"
+        }
+      ],
+      "prose": "台灣長照與復健政策近年有重大更新：**巴氏量表（Barthel Index，10 類 0–100 分）** 雖仍是長照等級、PAC 收結案與療效評估核心工具，但依《就業服務法》修法，自 ==2025 年 8 月起，80 歲以上或 70–79 歲癌症 II 期以上長者免評巴氏量表== 即可申請外籍看護！",
+      "bullets": [
+        {
+          "head": "針對特定功能的專用量表（PPT p.16）",
+          "body": "平衡：Berg Balance Test / Tinetti；步行速度：Usual Gait Speed；心肺耐力：6MWT；中風動作：Fugl-Meyer (FMA)；認知：MMSE；失語症：CCAT。"
         }
       ]
     },
@@ -169,6 +266,30 @@ window.CARDIO_LECTURES["26"] = {
           "head": "{{prof:FIM（功能獨立量表）}} & WeeFIM — 6 範疇 18 項・滿分 126",
           "body": "1. @@成人 FIM@@：評估@@自我照顧、大小便控制、移動能力、行動、溝通、社會認知@@六大範疇，共 ==18 個項目==，每項 @@1–7 分@@（1＝完全需人協助，7＝完全獨立），滿分 ==126 分（7×18）==。缺點為敏感度有限，在輕症中風族群具明顯@@天花板效應（ceiling effect）@@。\n2. @@兒童 WeeFIM@@：由 FIM 衍生，適用 @@6 個月至 7 歲@@孩童（同樣 6 範疇 18 項 1–7 分）。另有整體狀態 MRS、吞嚥 FOIS、營養 MNA、生活品質 EQ-5D、平衡 Berg/Tinetti、心肺 6MWT、動作 FMA、認知 MMSE 與語言 CCAT。",
           "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "巴氏量表（Barthel Index）與功能獨立量表（FIM）結構",
+      "subtitle": "基本生活看 Barthel，複雜社會生活看 IADL，住院整合評分看 FIM（滿分 126）",
+      "source_ref": "PPT p.17, 19｜純簡報課程",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_26_fig_16.jpg",
+          "caption": "巴氏量表（Barthel index）：10 項（8 項自我照顧＋2 項行動能力），總分 0–100 分，分數越高代表越獨立。"
+        },
+        {
+          "image": "lec_26_fig_17.jpg",
+          "caption": "FIM 功能獨立量表：六大範疇共 ==18 項==，每項 1（完全依賴）至 7 分（完全獨立），滿分 ==126 分==（另有 6 個月–7 歲兒童版 WeeFIM，同樣 18 項）。"
+        }
+      ],
+      "prose": "除了量表之外，台灣自 2007 年 7 月起改採 WHO 的 ==ICF（國際健康功能與身心障礙分類）== 取代單純疾病診斷，結合兩大分部：① **機能與失能**（身體功能／結構＋活動與參與）；② **情境因素**（環境＋個人因素），從生物—心理—社會全人角度定義失能。",
+      "bullets": [
+        {
+          "head": "無障礙法規必記尺寸（PPT p.22）",
+          "body": "• 高低差 ≤ 0.5 cm 直接通行；0.5–3 cm 作 1/2 斜角；> 3 cm 須設坡道／升降台。\n• 輪椅靜止淨空間 ==75 × 120 cm==；廁所迴轉直徑 ==≥ 150 cm==。"
         }
       ]
     },

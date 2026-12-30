@@ -88,6 +88,10 @@ window.CARDIO_ABBR = {
       "en": "Movement, Manual, Modality",
       "zh": "物理治療三大核心介入（運動治療、徒手治療、儀器治療）"
     },
+    "3VD": {
+      "en": "Three-Vessel Disease",
+      "zh": "三支冠狀動脈疾病（傳統相對灌注 SPECT 易出現 balanced ischemia 偽陰性）"
+    },
     "4He": {
       "en": "Helium-4 Nucleus (Alpha Particle)",
       "zh": "氦-4 原子核／α 粒子"
@@ -107,6 +111,10 @@ window.CARDIO_ABBR = {
     "5H": {
       "en": "Hypovolemia, Hypoxia, Hydrogen ion (Acidosis), Hypo-/Hyperkalemia, Hypothermia",
       "zh": "急救可逆性病因 5H（低血容、缺氧、酸中毒、高低血鉀、低體溫）"
+    },
+    "5H5T": {
+      "en": "5 H's and 5 T's (Reversible Causes of Cardiac Arrest)",
+      "zh": "心跳停止十大可逆病因（低血容/缺氧/低溫/高血鉀/酸中毒；張力氣胸/肺栓塞/心包填塞/AMI/中毒）"
     },
     "5T": {
       "en": "Tension pneumothorax, Tamponade, Toxins, Thrombosis (pulmonary/coronary)",
@@ -612,6 +620,10 @@ window.CARDIO_ABBR = {
       "en": "Arterial Oxygen Content",
       "zh": "動脈血氧含量"
     },
+    "CASP": {
+      "en": "Critical Appraisal Skills Programme",
+      "zh": "批判性文獻評讀技能計畫（常用評讀檢核表）"
+    },
     "CAST": {
       "en": "Cardiac Arrhythmia Suppression Trial",
       "zh": "心律不整抑制臨床試驗（證明 Class IC 藥物反而提高 MI 後死亡率）"
@@ -664,9 +676,17 @@ window.CARDIO_ABBR = {
       "en": "Catheter-Directed Thrombolysis",
       "zh": "經導管直接血栓溶解治療"
     },
+    "CEBM": {
+      "en": "Centre for Evidence-Based Medicine",
+      "zh": "牛津實證醫學中心（OCEBM 證據等級與評讀工具）"
+    },
     "CFG": {
       "en": "Corrigan pulse, Friction rub, Gallop / Tamponade distractors",
       "zh": "非 IE 特異徵象之考古題干擾縮寫"
+    },
+    "CFR": {
+      "en": "Coronary Flow Reserve",
+      "zh": "冠狀動脈血流儲備（壓力相 MBF ÷ 靜息相 MBF，破解 balanced ischemia）"
     },
     "cGy": {
       "en": "Centigray",
@@ -1076,6 +1096,10 @@ window.CARDIO_ABBR = {
       "en": "Tc-99m 3,3-Diphosphono-1,2-Propanodicarboxylic Acid",
       "zh": "鎝-99m DPD 骨掃描示蹤劑（歐洲常用於診斷 ATTR 心肌類澱粉沉積）"
     },
+    "DRE": {
+      "en": "Digital Rectal Examination",
+      "zh": "直腸／肛門指診（建議左側躺、必要時雙層手套與同性護理師陪同）"
+    },
     "DRI": {
       "en": "Direct Renin Inhibitor",
       "zh": "直接腎素抑制劑（如 Aliskiren）"
@@ -1380,6 +1404,14 @@ window.CARDIO_ABBR = {
       "en": "First-Pass Radionuclide Angiography",
       "zh": "首次通過法核醫心室造影（使用 Tc-99m 血池劑，打藥當下快收 40 秒）"
     },
+    "FWHM": {
+      "en": "Full Width at Half Maximum",
+      "zh": "半高全寬（衡量射束或影像空間解析度指標）"
+    },
+    "Fx": {
+      "en": "Fractions",
+      "zh": "放射治療分次次數（總劑量 D = n × d）"
+    },
     "GBM": {
       "en": "Glioblastoma Multiforme",
       "zh": "多形性膠質母細胞瘤（需手術搭配 CCRT + TMZ）"
@@ -1443,6 +1475,10 @@ window.CARDIO_ABBR = {
     "HAS-BLED": {
       "en": "Hypertension, Abnormal renal/liver function, Stroke, Bleeding, Labile INR, Elderly, Drugs/alcohol",
       "zh": "心房顫動抗凝血劑出血風險評分（D 為 Drugs/alcohol）"
+    },
+    "hATTR": {
+      "en": "Hereditary Transthyretin Amyloidosis",
+      "zh": "遺傳型轉甲狀腺素蛋白類澱粉沉積症（體染色體顯性 TTR 突變）"
     },
     "HBPM": {
       "en": "Home Blood Pressure Monitoring",
@@ -1660,6 +1696,10 @@ window.CARDIO_ABBR = {
       "en": "Image-Guided Radiation Therapy",
       "zh": "影像導引放射治療（治療前即時拍攝 CBCT 校準靶區）"
     },
+    "IHCA": {
+      "en": "In-Hospital Cardiac Arrest",
+      "zh": "院內心跳停止"
+    },
     "IHD": {
       "en": "Ischemic Heart Disease",
       "zh": "缺血性心臟病"
@@ -1787,6 +1827,10 @@ window.CARDIO_ABBR = {
     "JACC": {
       "en": "Journal of the American College of Cardiology",
       "zh": "美國心臟病學會雜誌"
+    },
+    "JBI": {
+      "en": "Joanna Briggs Institute",
+      "zh": "喬安娜布里格斯實證機構（提供各類研究設計批判評讀清單）"
     },
     "JNC": {
       "en": "Joint National Committee",
@@ -2268,6 +2312,10 @@ window.CARDIO_ABBR = {
       "en": "NASPE/BPEG Generic Pacemaker Code",
       "zh": "心律調節器通用五碼（常考前四碼：刺激腔、感測腔、反應、速率調控）"
     },
+    "NCI": {
+      "en": "National Cancer Institute",
+      "zh": "美國國家癌症研究所"
+    },
     "NCRP": {
       "en": "National Council on Radiation Protection and Measurements",
       "zh": "美國國家輻射防護與度量委員會"
@@ -2420,6 +2468,10 @@ window.CARDIO_ABBR = {
       "en": "Office Blood Pressure Measurement",
       "zh": "診間血壓量測"
     },
+    "OCEBM": {
+      "en": "Oxford Centre for Evidence-Based Medicine",
+      "zh": "牛津實證醫學中心（依 4Q 問題類型劃分證據等級）"
+    },
     "OCT": {
       "en": "Optical Coherence Tomography",
       "zh": "血管內光學同調斷層掃描（超高解析度辨識斑塊纖維帽）"
@@ -2431,6 +2483,10 @@ window.CARDIO_ABBR = {
     "OH": {
       "en": "Orthostatic Hypotension",
       "zh": "姿態性低血壓（站立 3 分鐘內 SBP↓ ≥20 或 DBP↓ ≥10 mmHg）"
+    },
+    "OHCA": {
+      "en": "Out-of-Hospital Cardiac Arrest",
+      "zh": "到院前心跳停止（超過六成源於急性冠心病）"
     },
     "oHCM": {
       "en": "Obstructive Hypertrophic Cardiomyopathy",
@@ -2672,6 +2728,10 @@ window.CARDIO_ABBR = {
       "en": "Physical Medicine",
       "zh": "物理醫學（早期復健科稱 PM&R）"
     },
+    "PM&R": {
+      "en": "Physical Medicine and Rehabilitation",
+      "zh": "物理醫學與復健（復健科舊稱）"
+    },
     "PMBC": {
       "en": "Percutaneous Mitral Balloon Commissurotomy",
       "zh": "經皮二尖瓣氣球擴張術（Wilkins score ≤8 適用）"
@@ -2739,6 +2799,10 @@ window.CARDIO_ABBR = {
     "PREVENT-CVD": {
       "en": "PREVENT Cardiovascular Disease Risk Score",
       "zh": "PREVENT 心血管疾病風險分數（≥7.5% 為 Stage 1 高血壓啟藥門檻）"
+    },
+    "PRM": {
+      "en": "Physical and Rehabilitation Medicine",
+      "zh": "物理與復健醫學（第三醫學，防止失能）"
     },
     "PROM": {
       "en": "Passive Range of Motion",
@@ -2940,6 +3004,10 @@ window.CARDIO_ABBR = {
       "en": "Right Leg (ECG Ground Electrode)",
       "zh": "心電圖右下肢接地電極貼片（不參與導程量測）"
     },
+    "RoB": {
+      "en": "Risk of Bias Tool (RoB 2)",
+      "zh": "Cochrane 隨機對照試驗偏差風險評估工具（5 個 domain）"
+    },
     "ROBINS-I": {
       "en": "Risk Of Bias In Non-randomized Studies - of Interventions",
       "zh": "非隨機介入性研究偏差風險評估工具"
@@ -3092,6 +3160,10 @@ window.CARDIO_ABBR = {
       "en": "Systolic-Diastolic Hypertension",
       "zh": "收縮舒張混合型高血壓"
     },
+    "SDM": {
+      "en": "Shared Decision Making",
+      "zh": "醫病共享決策（結合最佳證據、臨床專業與病人價值）"
+    },
     "SF": {
       "en": "Surviving Fraction",
       "zh": "放射照射後細胞存活分率"
@@ -3199,6 +3271,10 @@ window.CARDIO_ABBR = {
     "SRS": {
       "en": "Stereotactic Radiosurgery",
       "zh": "立體定位放射手術（單次／極少次高劑量精準照射腦病灶）"
+    },
+    "SSB": {
+      "en": "Single-Strand Break",
+      "zh": "DNA 單股斷裂（1–2 Gy 約 1,000 個／細胞，較易修復）"
     },
     "SSc": {
       "en": "Systemic Sclerosis (Scleroderma)",
@@ -3548,6 +3624,10 @@ window.CARDIO_ABBR = {
       "en": "Ventricular Fibrillation",
       "zh": "心室顫動（無可辨識 QRS 波之致命性心律不整，須立即電擊）"
     },
+    "VFSS": {
+      "en": "Videofluoroscopic Swallow Study",
+      "zh": "錄影吞嚥螢光攝影檢查（偵測無聲吸入 silent aspiration）"
+    },
     "VHD": {
       "en": "Valvular Heart Disease",
       "zh": "瓣膜性心臟病"
@@ -3571,6 +3651,10 @@ window.CARDIO_ABBR = {
     "VO2peak": {
       "en": "Peak Oxygen Uptake",
       "zh": "峰值攝氧量（臨床受試者實際達到之最高攝氧量）"
+    },
+    "VO2R": {
+      "en": "Oxygen Uptake Reserve",
+      "zh": "攝氧量儲備（VO₂max − VO₂rest，與 HRR 儲備法相對應）"
     },
     "VO₂": {
       "en": "Oxygen Uptake (Consumption)",
@@ -3652,6 +3736,10 @@ window.CARDIO_ABBR = {
       "en": "Whole-Brain Radiation Therapy",
       "zh": "全腦放射治療"
     },
+    "WeeFIM": {
+      "en": "Functional Independence Measure for Children",
+      "zh": "兒童功能獨立量表（適用 6 個月至 7 歲，共 18 項每項 1–7 分）"
+    },
     "WHO": {
       "en": "World Health Organization",
       "zh": "世界衛生組織"
@@ -3671,6 +3759,10 @@ window.CARDIO_ABBR = {
     "WSPH": {
       "en": "World Symposium on Pulmonary Hypertension",
       "zh": "世界肺高壓研討會（2024 最新診療共識）"
+    },
+    "wtATTR": {
+      "en": "Wild-Type Transthyretin Amyloidosis",
+      "zh": "野生型轉甲狀腺素蛋白類澱粉沉積症（好發 > 60 歲長者與 HFpEF）"
     },
     "WU": {
       "en": "Wood Unit",

@@ -1,3 +1,4 @@
+window.CARDIO_LECTURES = window.CARDIO_LECTURES || {};
 window.CARDIO_LECTURES["27"] = {
   "meta": {
     "id": "27",
@@ -37,7 +38,7 @@ window.CARDIO_LECTURES["27"] = {
       ],
       "exam_focus": "115–117 年劉鼎浩醫師連年必考五大核心（117 幾乎照搬 116）：\n1. CR 好處：MI 復發 ↓31%、5 年死亡 ↓28–46%、=={{past:心肌需氧量下降}}==（非上升！）。\n2. {{past:CPET 適應症}}：換心術前、導管術後復健前、COPD、原因不明喘等；=={{past:急性主動脈剝離}}==、2 天內 AMI 為絕對禁忌。\n3. CPET 禁忌與終止：黃底標註包含 2 天內 AMI、嚴重主動脈狹窄、休息血壓 >200/110、ST 上升 >1 mm、SBP 掉 >10 mmHg 伴缺血、Sustained VT、SpO₂ ≤80%。\n4. =={{past:FITT-VP model}}==：Frequency（中等 ≥5 天／150 分；高強度 ≥3 天／75 分）、Intensity（{{past:HR method}}、{{past:HRR}}、VO₂R、METs、{{prof:Borg RPE}}）、Training Time（中 30–60 分、高 20–60 分）、Training Type、Volume（≥500–1000 MET-min/wk）、Progression。\n5. {{past:運動訓練終止準則}}：==SBP > 240== 或 DBP > 110 或 SBP 掉 > 20、異常心率（過快／不升／下降）、胸痛／頭暈／冷汗／跛行、2°/3° AVB／BBB／急性 ST 變化。",
       "skip_scope": "1. 投影片中 Nine-panel plot 詳細九宮格個別圖形與 VT₁/VT₂ 氣體斜率推導過程，老師於課堂表示「參考即可／沒講那麼細」，了解三齒輪與 Zone 1–3 概念即可。\n2. 109–114 舊老師時代考過但劉老師今年沒講的內容（ABC 處方中的 Chest care 姿勢引流、RPP = HR×SBP、周邊肌群攝氧改善、舊版五要素 Mode/Duration/Precaution）已歸類於「舊老師考點」並降級標示。",
-      "study_route": "先看 p.3 掌握 CR 實證等級、益處與適應／禁忌對照表 → p.4–5 釐清 CPET 三大適應症、Wasserman 三齒輪與絕對／相對禁忌及終止表 → p.6–8 看懂 CPET 測試模式（Bruce vs Naughton）、日常活動 METs、九宮格與實地替代測試 → p.9–11 精讀 CR 四期、FITT-VP 架構、HR/HRR/RPE 計算與訓練終止／特殊族群 → p.12 快速核對 109–114 舊老師考點 → 最後用 p.13 考前檢核表驗收並刷完 26 題考古！"
+      "study_route": "先讀第 3–4 頁（p.3-4）掌握 Class I/IIa 實證效益與不適合復健急重症 → 第 5–9 頁（p.5-9）精讀 Wasserman 三齒輪、CPET 絕對／相對禁忌、Treadmill vs Cycle、Bruce vs Naughton 與日常 METs → 第 10–12 頁（p.10-12）九宮格判讀、VT₁/VT₂ 區間與實地替代測試 → 第 13–16 頁（p.13-16）四期分期、FITT-VP、HRR/Borg/Talk test、HIIT 與四大類型原表 → 第 17–18 頁（p.17-18）Phase I 住院與特殊族群紅線／舊考點 → 第 19 頁（p.19）總檢核＋26 題考古。"
     },
     {
       "layout": "comparison_table",
@@ -73,6 +74,30 @@ window.CARDIO_LECTURES["27"] = {
       ]
     },
     {
+      "layout": "figure_study",
+      "title": "心肺復健指引實證等級（Class I / IIa）與量化效益",
+      "subtitle": "冠脈血運重建後為 Class I-A，可降 31% 再發心梗與 28–46% 五年死亡率！",
+      "source_ref": "PPT p.3–6｜共筆 p.3–5",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_27_fig_11.jpg",
+          "caption": "心肺復健國際指引建議等級：冠狀動脈血運重建術後（PCI / CABG）為 ==Class I（LOE A）==；心衰竭患者為 ==Class IIa（LOE B-NR）==。"
+        },
+        {
+          "image": "lec_27_fig_12.jpg",
+          "caption": "量化健康效益：非致命再發心梗下降 ==31%==、5 年死亡率下降 ==28–46%==，同步改善有氧耐力、血脂血壓、憂鬱與焦慮。"
+        }
+      ],
+      "prose": "心肺復健絕對不是「叫病人去公園散步就好」，而是跨團隊的個人化安全處方。同時務必辨識**不適合進行復健（禁忌）的急重症對象**：不穩定心絞痛、急性失代償心衰竭、複雜心室心律不整、==重度肺高壓（RVSP > 60 mmHg）==、心腔內血栓、近期血栓靜脈炎或 PE、嚴重阻塞心肌病變、重度有症狀 AS 及未控制感染。",
+      "bullets": [
+        {
+          "head": "初始評估五面向",
+          "body": "內外科病史、心血管檢查（ECG/CAG/stress test）、危險因子、目前用藥（尤 β-blocker）與心肺／肌肉骨骼理學檢查。"
+        }
+      ]
+    },
+    {
       "layout": "narrative_figure",
       "title": "心肺運動功能檢查（CPET）：三大適應症與 Wasserman 三齒輪",
       "subtitle": "呼吸測試（胸腔科）＋運動心電圖（心臟科）＝ CPET——用一個檢查同時抓出哪個齒輪卡住",
@@ -94,6 +119,30 @@ window.CARDIO_LECTURES["27"] = {
         {
           "head": "最大運動測試與 1 MET 核心定義",
           "body": "以漸進負荷運動測試測得運動時間與峰值負荷，推算峰值代謝當量（METs），並以開放式迴路間接熱量測定確定 VO₂max：\n• =={{past:1 MET = 3.5 mL O₂ / kg / min}}==（靜坐時每公斤體重每分鐘耗氧量，約 1 kcal/kg/hr；!!計算氧消耗絕對別忘了除以/乘以體重 kg！!!）。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "Wasserman 三齒輪模型與 CPET 絕對禁忌症（ACSM）",
+      "subtitle": "從肌肉粒線體 → 循環幫浦 → 肺泡換氣，一次定位運動耐力受限在哪一環",
+      "source_ref": "PPT p.14, 18–19｜共筆 p.7–9",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_27_fig_13.jpg",
+          "caption": "Wasserman 三齒輪耦合：周邊肌肉代謝（產生 CO₂ 消耗 O₂）↔ 心臟與血液循環 ↔ 肺臟換氣。任何一顆齒輪生鏽都會在 CPET 呈現獨特異常模式。"
+        },
+        {
+          "image": "lec_27_fig_14.jpg",
+          "caption": "ACSM 最大運動測試絕對禁忌症：==2 天內急性心梗==、高風險不穩定心絞痛、失控心律不整、活動性心內膜炎、有症狀重度 AS、失代償心衰、急性 PE／心肌心包炎、急性主動脈剝離。"
+        }
+      ],
+      "prose": "相對禁忌症（評估利益大於風險方可執行）包含：已知左主幹狹窄、中度狹窄瓣膜病、心率失控的快速心律不整、高度房室阻斷、近期中風/TIA，以及==休息血壓 > 200/110 mmHg==。記住運動測試最標準的目標時間是 ==8–12 分鐘== 達到最大負荷。",
+      "bullets": [
+        {
+          "head": "Treadmill vs Cycle Ergometer 差異",
+          "body": "美國愛用跑步機（treadmill），歐洲愛用功率腳踏車（cycle ergometer）；因腳踏車動員肌群較少且容易局部腿痠，**測出的 VO₂peak 會比跑步機低 ==5–20%（通常抓 10%）==**，因此追蹤前後須使用==同一種機器==！"
         }
       ]
     },
@@ -150,6 +199,30 @@ window.CARDIO_LECTURES["27"] = {
     },
     {
       "layout": "figure_study",
+      "title": "Bruce vs Naughton 測試協定與日常活動 METs 返工對照",
+      "subtitle": "1 MET = 3.5 mL O₂/kg/min；住院或心肺差者不適合第一階就 5 METs 的 Bruce",
+      "source_ref": "PPT p.22–23｜共筆 p.10–12",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_27_fig_15.jpg",
+          "caption": "Bruce Protocol（美國常用，但第一階即 ~5 METs、每階大跳 ~3 METs，只適合健康人，扶手會高估能力）vs Modified Bruce / Naughton（每階平緩增加，適合心肺疾病與住院患者）。"
+        },
+        {
+          "image": "lec_27_fig_16.jpg",
+          "caption": "日常活動 METs 參考表：靜坐 1、辦公室 1.5–2、慢走 2.5、開車 2–3、快走 3.5–4、爬一層樓梯 4–5、==性行為 3–5==、慢跑 8。原則：無缺血達 ==≥ 5 METs== 可恢復多數靜態工作與性生活；長期 8h 工作負荷不應超過尖峰 METs 的 40–50%。"
+        }
+      ],
+      "prose": "這張 METs 表在臨床衛教超實用！例如無併發症 MI 出院後：開車約 1–4 週、性行為約 1–2 週（若無症狀達 ≥ 3–5 METs）、坐辦公室約 2 週、重勞力工作則須 4–6 週且通過運動測試評估。若倉庫工人（工作需 6–8 METs）出院測試只達 7 METs，就應先做 8–12 週門診復健把上限拉高至 ≥ 10 METs 再回重體力崗位。",
+      "bullets": [
+        {
+          "head": "常見測試終止指標",
+          "body": "• **絕對終止**：ST 上升 > 1 mm（無 Q 波區）、收縮壓不升反降 > 10 mmHg 併其他缺血徵象、中重度心絞痛、中樞神經症狀（頭暈共濟失調）、低灌流徵象、持續 VT。\n• **相對終止**：ST 水平或下斜壓低 > 2 mm、血壓 > 250/115 mmHg。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
       "title": "CPET 九宮格（Nine-Panel Plot）與通氣閾值（VT₁ / VT₂）訓練區間",
       "subtitle": "從無氧閾值 VT₁ 與呼吸代償點 VT₂ 切出運動手錶的 Zone 1、Zone 2 與 Zone 3",
       "source_ref": "PPT p.26–31｜共筆 p.9–10",
@@ -174,6 +247,30 @@ window.CARDIO_LECTURES["27"] = {
         {
           "head": "{{prof:依據通氣閾值劃分之三大訓練區間}}",
           "body": "1. @@Zone 1（< VT₁）@@：輕至中度、可長時間安全進行，適合@@早期心肺復健與減重@@。\n2. ==Zone 2（VT₁ ~ VT₂）==：中至高強度、可有效提升 VO₂max，是==穩定心衰竭與心臟術後心肺復健的主力區間==。\n3. @@Zone 3（> VT₂）@@：劇烈無氧爆發，僅用於進階運動員與短跑間歇訓練（SIT）。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "CPET 九宮格異常判讀與通氣閾值訓練區間（VT₁ / VT₂）",
+      "subtitle": "利用 VT₁（無氧閾值）與 VT₂（呼吸代償點）劃分安全且有效的 Zone 1–3",
+      "source_ref": "PPT p.28–30｜共筆 p.13–15",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_27_fig_17.jpg",
+          "caption": "Wasserman 九宮格受限對應：心血管受限看 ==Panel 2、3、5==；通氣受限看 ==Panel 1、3、7、9==；V/Q 失調看 ==Panel 3、4、6、9==；代謝異常看 Panel 3、8。"
+        },
+        {
+          "image": "lec_27_fig_18.jpg",
+          "caption": "通氣閾值三大訓練區間：Zone 1（< VT₁，輕中度，早期復健最安全）→ Zone 2（VT₁–VT₂，中高強度，拉升 VO₂max）→ Zone 3（> VT₂，無氧短衝，進階運動員）。"
+        }
+      ],
+      "prose": "白話分清兩個閾值：**VT₁（AT，無氧閾值）**是乳酸開始堆積、通氣量增加速度開始超過耗氧量的點（PETO₂ 開始上升）；**VT₂（RCP，呼吸代償點）**則是酸中毒加劇、換氣暴衝到超過產生 CO₂ 速度的點（VE/VCO₂ 上升、==PETCO₂ 開始驟降==）。",
+      "bullets": [
+        {
+          "head": "沒有氣體分析時的實地測試（Field Tests，PPT p.32）",
+          "body": "• **6MWT（6 分鐘步行）**：自定速次最大；MCID ≈ 30 m；< 300–350 m 在 HF/COPD 預後差。\n• **ISWT（漸進折返跑走）**：外定速接近最大；MCID ≈ 48 m。\n• **1-min STS（1 分鐘起坐）**：46 cm 椅子；MCID ≈ 3 次；< 20 次與 COPD 死亡率上升相關。"
         }
       ]
     },
@@ -224,6 +321,30 @@ window.CARDIO_LECTURES["27"] = {
     },
     {
       "layout": "figure_study",
+      "title": "心臟復健四大分期與運動強度計算（HRR / VO₂R / METs）",
+      "subtitle": "從住院 Phase I 到終生預防 Phase IV；記熟 Karvonen 心率儲備公式",
+      "source_ref": "PPT p.34, 39–40｜共筆 p.16–19",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_27_fig_19.jpg",
+          "caption": "心肺復健四期：Phase I 急性住院期 → Phase II 早期門診期（出院後 6–12 週，關鍵監測期）→ Phase III 訓練維持期（大型團體漸進）→ Phase IV 長期疾病預防計畫。"
+        },
+        {
+          "image": "lec_27_fig_20.jpg",
+          "caption": "五大強度計算法：首推儲備法（HRR Karvonen 公式：[(HRmax−HRrest) × %] + HRrest，與 VO₂R 平行），搭配直接 HR%、VO₂% 與 METs 法。"
+        }
+      ],
+      "prose": "遇到**吃 β-blocker、心房顫動或心臟移植（去神經心臟）**的患者，絕不可套用「220 − 年齡」預測最大心跳！例如 65 歲吃 bisoprolol 患者真正 HRmax 可能只有 ~120 bpm，套公式算出的目標區間會讓病人操到極限甚至危險。此時改用：① **服藥下實測的 HRR**、② **Borg RPE 量表**（6–20 分制中度 12–13、重度 14–17；0–10 分制中度 5–6）、③ **說話測試（Talk test）** 或 ④ **休息心率 + 20–30 bpm（僅住院初期）**！",
+      "bullets": [
+        {
+          "head": "FITT-VP 總量與漸進原則",
+          "body": "每週累積 ==500–1,000 MET-min/week==（中強度 150–300 分/週或高強度 75–150 分/週，2 分鐘中強度＝1 分鐘高強度）；每次包含 5–10 分動態暖身 → 20–60 分主訓練 → 5–10 分靜態緩和。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
       "title": "運動強度（Intensity）核心計算：HRR、HR、VO₂R、METs 與 Borg RPE",
       "subtitle": "必考計算題秒殺公式！以及當病人吃 β-blocker 壓低心跳時，改用哪四種安全替代法？",
       "source_ref": "PPT p.38–42｜共筆 p.12–14, 18",
@@ -250,6 +371,30 @@ window.CARDIO_LECTURES["27"] = {
           "head": "{{prof:當心跳不可靠時（如服用 β-blocker、心律不整）}} 四大對策",
           "body": "服用 bisoprolol 等 β-blocker 會壓低最大心跳，此時套用 `220 − age` 會嚴重高估強度造成危險！改用：\n1. ==帶藥測得之實際 HRR==（目標 40–80% HRR）。\n2. =={{prof:Borg RPE}}==（6–20 量表採 11–13 早期、12–16 進階；0–10 修正量表 **5–6 中等、7–8 劇烈**）。\n3. ==Talk Test（說話測試）==：能完整說句子但不能唱歌 ≈ 中等強度（VT₁）；只能講幾個字 ≈ 高強度（VT₂）。\n4. ==住院／極早期粗估==：AMI 後用 `Resting HR + 20 bpm`；心臟術後用 `Resting HR + 30 bpm`（併 RPE ≤ 13）。",
           "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "間歇訓練（HIIT / SIT）與四大運動類型完整處方表",
+      "subtitle": "不只做有氧！阻力（上肢 30–40% / 下肢 50–60% 1RM）、柔軟度與平衡缺一不可",
+      "source_ref": "PPT p.43, 45, 49, 51｜共筆 p.20–23",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_27_fig_21.jpg",
+          "caption": "連續 vs 間歇訓練：HIIT（高強度間歇，≥ 80–100% peak HR）與 SIT（衝刺間歇，≥ 100% VO₂peak），以 20–240 秒高強度穿插 60–360 秒低強度恢復。"
+        },
+        {
+          "image": "lec_27_fig_22.jpg",
+          "caption": "四大運動類型 FITT 原表：有氧（5 天/週，30 分）、阻力（2–3 天/週，上肢 30–40% 1RM、下肢 50–60% 1RM，8–12 下 × 2–4 組）、柔軟度（2–3 天/週，停 10–30 秒累積 60 秒）、平衡（太極／瑜珈 20–30 分）。"
+        }
+      ],
+      "prose": "特別補充特殊族群安全紅線（PPT p.49, 51）：**Phase I 住院啟動條件**須 8 小時內無新發胸痛或新心電圖變化且心肌酵素穩定下降；**開胸／CABG 後**採胸骨保護（避免推拉舉 > 2–4 kg，上肢重訓延後 5–8 週）；**ICD 患者**訓練心跳必須比 ==ICD 偵測放電頻率低至少 10–15 bpm==；**HFrEF** 每日量體重，1–3 天驟增 > 1.8 kg 暫停訓練；**周邊動脈疾病（PAD）**須走到中重度跛行（3–4/5）休息再走，每次 30–50 分鐘！",
+      "bullets": [
+        {
+          "head": "訓練當下立即終止標準（PPT p.47）",
+          "body": "SBP > 240 / DBP > 110 或 SBP 反降 > 20 mmHg；異常心跳反應；胸痛、過喘、頭暈混亂；蒼白冷汗、新雜音／S3／囉音；嚴重心律不整、2°/3° AVB 或急性 ST 變化。"
         }
       ]
     },
@@ -346,10 +491,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "117-65 / 116-59",
       "stem": "Cardiopulmonary exercise testing (CPET) 的 indication 不包含下列何項？",
       "options": [
-        { "label": "(A)", "text": "換心手術前的評估", "correct": false, "explain": "屬於 CPET 預後與術前風險評估之適應症。" },
-        { "label": "(B)", "text": "做完心導管手術後，要進行心肺復健前", "correct": false, "explain": "屬於 CPET 評估運動生理反應、制定個人運動處方之標準適應症。" },
-        { "label": "(C)", "text": "慢性阻塞性肺病（COPD）", "correct": false, "explain": "投影片與共筆紅字標註：肺部疾病（如 COPD）為 CPET 重要適應症。" },
-        { "label": "(D)", "text": "急性主動脈剝離病人", "correct": true, "explain": "錯誤敘述（本題應選）。急性主動脈剝離（Acute aortic dissection）為 CPET 的「絕對禁忌症（Absolute contraindication）」，絕不可做運動測試！" }
+        {
+          "label": "(A)",
+          "text": "換心手術前的評估",
+          "correct": false,
+          "explain": "屬於 CPET 預後與術前風險評估之適應症。"
+        },
+        {
+          "label": "(B)",
+          "text": "做完心導管手術後，要進行心肺復健前",
+          "correct": false,
+          "explain": "屬於 CPET 評估運動生理反應、制定個人運動處方之標準適應症。"
+        },
+        {
+          "label": "(C)",
+          "text": "慢性阻塞性肺病（COPD）",
+          "correct": false,
+          "explain": "投影片與共筆紅字標註：肺部疾病（如 COPD）為 CPET 重要適應症。"
+        },
+        {
+          "label": "(D)",
+          "text": "急性主動脈剝離病人",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。急性主動脈剝離（Acute aortic dissection）為 CPET 的「絕對禁忌症（Absolute contraindication）」，絕不可做運動測試！"
+        }
       ],
       "takeaway": "急性主動脈剝離、2 天內 AMI、失代償心衰與有症狀重度 AS 皆為 CPET 絕對禁忌症。"
     },
@@ -357,10 +522,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "117-64 / 115-99",
       "stem": "什麼時候要終止心肺復健的運動？",
       "options": [
-        { "label": "(A)", "text": "血壓收縮壓 240 mmHg", "correct": false, "explain": "達運動終止血壓標準（SBP > 240 mmHg 或 DBP > 110 mmHg，或 SBP 下降 > 20 mmHg）。" },
-        { "label": "(B)", "text": "心跳異常變快", "correct": false, "explain": "屬於異常心率反應（上升過快、無法上升或下降），須終止運動。" },
-        { "label": "(C)", "text": "病人感覺頭昏，冒冷汗", "correct": false, "explain": "分別屬於中樞神經缺血症狀與灌注不良徵象（pallor / cold sweat），須立即終止。" },
-        { "label": "(D)", "text": "以上皆是", "correct": true, "explain": "正確（本題應選）。上述 A、B、C 三項全為運動訓練課程的明確終止指標。" }
+        {
+          "label": "(A)",
+          "text": "血壓收縮壓 240 mmHg",
+          "correct": false,
+          "explain": "達運動終止血壓標準（SBP > 240 mmHg 或 DBP > 110 mmHg，或 SBP 下降 > 20 mmHg）。"
+        },
+        {
+          "label": "(B)",
+          "text": "心跳異常變快",
+          "correct": false,
+          "explain": "屬於異常心率反應（上升過快、無法上升或下降），須終止運動。"
+        },
+        {
+          "label": "(C)",
+          "text": "病人感覺頭昏，冒冷汗",
+          "correct": false,
+          "explain": "分別屬於中樞神經缺血症狀與灌注不良徵象（pallor / cold sweat），須立即終止。"
+        },
+        {
+          "label": "(D)",
+          "text": "以上皆是",
+          "correct": true,
+          "explain": "正確（本題應選）。上述 A、B、C 三項全為運動訓練課程的明確終止指標。"
+        }
       ],
       "takeaway": "心肺復健訓練終止：SBP>240/DBP>110/掉>20、異常心率、頭暈胸痛、蒼白冷汗、2°/3° AVB 或急性 ST 變化。"
     },
@@ -368,10 +553,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "117-63 / 116-58似 / 115-98",
       "stem": "你是一名 22 歲的健康學生，想要將運動的 Intensity 訂在 Vigorous（最大心跳的 85%）。請問你運動時的心跳至少要達到多少才算達標？（最大心跳預估值使用公式為 220 - age）",
       "options": [
-        { "label": "(A)", "text": "128", "correct": false, "explain": "遠低於目標強度（198 × 0.85 ≈ 168.3 bpm）。" },
-        { "label": "(B)", "text": "143", "correct": false, "explain": "未達標（約僅 72% HRmax）。" },
-        { "label": "(C)", "text": "158", "correct": false, "explain": "未達標（約僅 80% HRmax）。" },
-        { "label": "(D)", "text": "178", "correct": true, "explain": "正確（本題應選）。未提供 HRrest 故採 HR method：HRmax = 220 − 22 = 198 bpm；198 × 85% = 168.3 bpm，題幹問「至少要達到多少才算達標」，四選項中僅 178 bpm（116 年為 170，117 年改尾數為 178）超過 168.3 bpm。" }
+        {
+          "label": "(A)",
+          "text": "128",
+          "correct": false,
+          "explain": "遠低於目標強度（198 × 0.85 ≈ 168.3 bpm）。"
+        },
+        {
+          "label": "(B)",
+          "text": "143",
+          "correct": false,
+          "explain": "未達標（約僅 72% HRmax）。"
+        },
+        {
+          "label": "(C)",
+          "text": "158",
+          "correct": false,
+          "explain": "未達標（約僅 80% HRmax）。"
+        },
+        {
+          "label": "(D)",
+          "text": "178",
+          "correct": true,
+          "explain": "正確（本題應選）。未提供 HRrest 故採 HR method：HRmax = 220 − 22 = 198 bpm；198 × 85% = 168.3 bpm，題幹問「至少要達到多少才算達標」，四選項中僅 178 bpm（116 年為 170，117 年改尾數為 178）超過 168.3 bpm。"
+        }
       ],
       "takeaway": "題目沒給 HRrest 用 HR method；看清題幹「至少達標」須大於計算門檻（168.3）。"
     },
@@ -379,10 +584,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "117-62 / 116-57 / 115-97",
       "stem": "開立運動處方的時候，會使用 FITT-VP model，下列何者為非？",
       "options": [
-        { "label": "(A)", "text": "Frequency", "correct": false, "explain": "屬於 FITT-VP 的 F（頻率）。" },
-        { "label": "(B)", "text": "Interval", "correct": true, "explain": "錯誤敘述（本題應選）。FITT-VP 中的 I 是「Intensity（強度）」，不是 Interval（間歇）。" },
-        { "label": "(C)", "text": "Time", "correct": false, "explain": "屬於 FITT-VP 的第一個 T（Training Time）。" },
-        { "label": "(D)", "text": "Volume", "correct": false, "explain": "屬於 FITT-VP 的 V（訓練總量）。" }
+        {
+          "label": "(A)",
+          "text": "Frequency",
+          "correct": false,
+          "explain": "屬於 FITT-VP 的 F（頻率）。"
+        },
+        {
+          "label": "(B)",
+          "text": "Interval",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。FITT-VP 中的 I 是「Intensity（強度）」，不是 Interval（間歇）。"
+        },
+        {
+          "label": "(C)",
+          "text": "Time",
+          "correct": false,
+          "explain": "屬於 FITT-VP 的第一個 T（Training Time）。"
+        },
+        {
+          "label": "(D)",
+          "text": "Volume",
+          "correct": false,
+          "explain": "屬於 FITT-VP 的 V（訓練總量）。"
+        }
       ],
       "takeaway": "FITT-VP＝Frequency、Intensity、Training Time、Training Type、Volume、Progression。"
     },
@@ -390,10 +615,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "117-61 / 115-96",
       "stem": "下列何者不是病人接受心肺復健後的好處？",
       "options": [
-        { "label": "(A)", "text": "五年的死亡率下降", "correct": false, "explain": "正確好處（5 年死亡率下降 28–46%）。" },
-        { "label": "(B)", "text": "心肌梗塞的再發生率下降", "correct": false, "explain": "正確好處（再發非致命性 MI 下降 31%）。" },
-        { "label": "(C)", "text": "生活品質提升", "correct": false, "explain": "正確好處（aerobic capacity、日常耐受與生活品質上升）。" },
-        { "label": "(D)", "text": "心臟肌肉的氧氣需求量提升", "correct": true, "explain": "錯誤敘述（本題應選）。心肺復健可降低靜息與相同負荷下的心率與血壓，使「心肌需氧量（myocardial oxygen demand）下降」，而非提升！" }
+        {
+          "label": "(A)",
+          "text": "五年的死亡率下降",
+          "correct": false,
+          "explain": "正確好處（5 年死亡率下降 28–46%）。"
+        },
+        {
+          "label": "(B)",
+          "text": "心肌梗塞的再發生率下降",
+          "correct": false,
+          "explain": "正確好處（再發非致命性 MI 下降 31%）。"
+        },
+        {
+          "label": "(C)",
+          "text": "生活品質提升",
+          "correct": false,
+          "explain": "正確好處（aerobic capacity、日常耐受與生活品質上升）。"
+        },
+        {
+          "label": "(D)",
+          "text": "心臟肌肉的氧氣需求量提升",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。心肺復健可降低靜息與相同負荷下的心率與血壓，使「心肌需氧量（myocardial oxygen demand）下降」，而非提升！"
+        }
       ],
       "takeaway": "心肺復健使心肌氧氣需求量「下降（↓）」——115 與 117 連考反轉陷阱！"
     },
@@ -401,10 +646,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "115-100",
       "stem": "根據 WHO 的 physical activity 指引，成人族群的建議以下何者為非？",
       "options": [
-        { "label": "(A)", "text": "should do at least 100 minutes of moderate-intensity aerobic physical activity", "correct": true, "explain": "錯誤敘述（本題應選）。WHO 建議成人每週至少應累積「150 分鐘（150–300 分鐘）」中等強度有氧活動，而非 100 分鐘。" },
-        { "label": "(B)", "text": "or at least 75 minutes of vigorous-intensity aerobic physical activity", "correct": false, "explain": "正確（每週 75–150 分鐘高強度有氧活動）。" },
-        { "label": "(C)", "text": "replacing sedentary time with physical activity of any intensity (including light intensity) provides health benefits", "correct": false, "explain": "正確（任何強度活動取代久坐皆有益處）。" },
-        { "label": "(D)", "text": "should also do muscle-strengthening activities at moderate or greater intensity that involve all major muscle groups on 2 or more days a week", "correct": false, "explain": "正確（每週至少 2 天主要肌群肌力訓練）。" }
+        {
+          "label": "(A)",
+          "text": "should do at least 100 minutes of moderate-intensity aerobic physical activity",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。WHO 建議成人每週至少應累積「150 分鐘（150–300 分鐘）」中等強度有氧活動，而非 100 分鐘。"
+        },
+        {
+          "label": "(B)",
+          "text": "or at least 75 minutes of vigorous-intensity aerobic physical activity",
+          "correct": false,
+          "explain": "正確（每週 75–150 分鐘高強度有氧活動）。"
+        },
+        {
+          "label": "(C)",
+          "text": "replacing sedentary time with physical activity of any intensity (including light intensity) provides health benefits",
+          "correct": false,
+          "explain": "正確（任何強度活動取代久坐皆有益處）。"
+        },
+        {
+          "label": "(D)",
+          "text": "should also do muscle-strengthening activities at moderate or greater intensity that involve all major muscle groups on 2 or more days a week",
+          "correct": false,
+          "explain": "正確（每週至少 2 天主要肌群肌力訓練）。"
+        }
       ],
       "takeaway": "WHO 成人運動基準：每週 ≥ 150 分中等強度 或 ≥ 75 分高強度有氧，外加 ≥ 2 天肌力訓練。"
     },
@@ -412,10 +677,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "114-96",
       "stem": "區分有氧運動和無氧運動的主要方式？",
       "options": [
-        { "label": "(A)", "text": "依運動頻率", "correct": false, "explain": "頻率決定週訓練次數，非有氧／無氧區分依據。" },
-        { "label": "(B)", "text": "依運動參與人數", "correct": false, "explain": "無關。" },
-        { "label": "(C)", "text": "依運動時的能量來源", "correct": true, "explain": "正確（本題應選）。有氧運動主要依賴有氧氧化代謝供應能量，無氧運動則以無氧糖解與磷酸肌酸系統為主（亦反映於 CPET 之無氧閾值 AT）。" },
-        { "label": "(D)", "text": "依運動場的溫溼度", "correct": false, "explain": "無關。" }
+        {
+          "label": "(A)",
+          "text": "依運動頻率",
+          "correct": false,
+          "explain": "頻率決定週訓練次數，非有氧／無氧區分依據。"
+        },
+        {
+          "label": "(B)",
+          "text": "依運動參與人數",
+          "correct": false,
+          "explain": "無關。"
+        },
+        {
+          "label": "(C)",
+          "text": "依運動時的能量來源",
+          "correct": true,
+          "explain": "正確（本題應選）。有氧運動主要依賴有氧氧化代謝供應能量，無氧運動則以無氧糖解與磷酸肌酸系統為主（亦反映於 CPET 之無氧閾值 AT）。"
+        },
+        {
+          "label": "(D)",
+          "text": "依運動場的溫溼度",
+          "correct": false,
+          "explain": "無關。"
+        }
       ],
       "takeaway": "有氧 vs 無氧的生理本質在於運動時身體供應 ATP 的能量代謝途徑。"
     },
@@ -423,10 +708,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "114-97",
       "stem": "下列關於攝（耗）氧量的敘述何者錯誤？",
       "options": [
-        { "label": "(A)", "text": "代表心肺功能好壞", "correct": false, "explain": "正確（VO₂max 是衡量心肺適能的黃金指標）。" },
-        { "label": "(B)", "text": "單位可以是升／分鐘", "correct": false, "explain": "正確（絕對攝氧量單位為 L/min 或 mL/min）。" },
-        { "label": "(C)", "text": "1 MET = 3.5 CC/MIN", "correct": true, "explain": "錯誤敘述（本題應選）。相對攝氧量必須除以體重，正確單位為 **3.5 mL O₂ / kg / min**（遺漏了 per kg 體重！）。" },
-        { "label": "(D)", "text": "耗氧量公式 = CARDIAC OUTPUT × (A-V O2 DIFFERENCE)", "correct": false, "explain": "正確（Fick equation：VO₂ = CO × 動靜脈氧差）。" }
+        {
+          "label": "(A)",
+          "text": "代表心肺功能好壞",
+          "correct": false,
+          "explain": "正確（VO₂max 是衡量心肺適能的黃金指標）。"
+        },
+        {
+          "label": "(B)",
+          "text": "單位可以是升／分鐘",
+          "correct": false,
+          "explain": "正確（絕對攝氧量單位為 L/min 或 mL/min）。"
+        },
+        {
+          "label": "(C)",
+          "text": "1 MET = 3.5 CC/MIN",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。相對攝氧量必須除以體重，正確單位為 **3.5 mL O₂ / kg / min**（遺漏了 per kg 體重！）。"
+        },
+        {
+          "label": "(D)",
+          "text": "耗氧量公式 = CARDIAC OUTPUT × (A-V O2 DIFFERENCE)",
+          "correct": false,
+          "explain": "正確（Fick equation：VO₂ = CO × 動靜脈氧差）。"
+        }
       ],
       "takeaway": "1 MET = 3.5 mL O₂ / kg / min（絕對不可漏掉 `/kg`）；Fick 公式 VO₂ = CO × (a-vO₂ diff)。"
     },
@@ -434,10 +739,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "114-98",
       "stem": "下列關於有氧運動處方之內容（FITT-VP）何者錯誤？",
       "options": [
-        { "label": "(A)", "text": "運動強度（Intensity）可以使用心跳、耗氧量及自覺用力係數當指標", "correct": false, "explain": "正確（HR/HRR、VO₂/VO₂R/METs 與 Borg RPE）。" },
-        { "label": "(B)", "text": "運動總量（Volume）等於頻率 × 強度 × 時間", "correct": false, "explain": "正確（≥ 500–1000 MET-min/week）。" },
-        { "label": "(C)", "text": "運動的進展（Progression）心臟病患建議先調高強度沒問題才調高時間", "correct": true, "explain": "錯誤敘述（本題應選）。對心臟病患與高齡衰弱者，應「先延長運動時間（Duration），確定穩定耐受後再逐步調高運動強度（Intensity）」，才安全。" },
-        { "label": "(D)", "text": "運動的形式（Type）建議為大肌肉群規律性的運動", "correct": false, "explain": "正確（如快走、騎車、游泳等大肌群有氧）。" }
+        {
+          "label": "(A)",
+          "text": "運動強度（Intensity）可以使用心跳、耗氧量及自覺用力係數當指標",
+          "correct": false,
+          "explain": "正確（HR/HRR、VO₂/VO₂R/METs 與 Borg RPE）。"
+        },
+        {
+          "label": "(B)",
+          "text": "運動總量（Volume）等於頻率 × 強度 × 時間",
+          "correct": false,
+          "explain": "正確（≥ 500–1000 MET-min/week）。"
+        },
+        {
+          "label": "(C)",
+          "text": "運動的進展（Progression）心臟病患建議先調高強度沒問題才調高時間",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。對心臟病患與高齡衰弱者，應「先延長運動時間（Duration），確定穩定耐受後再逐步調高運動強度（Intensity）」，才安全。"
+        },
+        {
+          "label": "(D)",
+          "text": "運動的形式（Type）建議為大肌肉群規律性的運動",
+          "correct": false,
+          "explain": "正確（如快走、騎車、游泳等大肌群有氧）。"
+        }
       ],
       "takeaway": "心臟病患運動進展原則：先增加時間（Duration），最後才謹慎調高強度（Intensity）。"
     },
@@ -445,10 +770,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "114-99",
       "stem": "心臟復健的分期中第一期指的是？",
       "options": [
-        { "label": "(A)", "text": "加護病房期", "correct": false, "explain": "屬於住院急性期的一部分。" },
-        { "label": "(B)", "text": "剛入院開刀前", "correct": false, "explain": "住院期間皆可涵蓋。" },
-        { "label": "(C)", "text": "開完刀住普通病房", "correct": false, "explain": "屬於 Phase I 住院步行與出院衛教期。" },
-        { "label": "(D)", "text": "以上皆是", "correct": true, "explain": "正確（本題應選）。Phase I 急性期泛指整個住院期間（包含醫療穩定後的 ICU、術前衛教與普通病房階段）。" }
+        {
+          "label": "(A)",
+          "text": "加護病房期",
+          "correct": false,
+          "explain": "屬於住院急性期的一部分。"
+        },
+        {
+          "label": "(B)",
+          "text": "剛入院開刀前",
+          "correct": false,
+          "explain": "住院期間皆可涵蓋。"
+        },
+        {
+          "label": "(C)",
+          "text": "開完刀住普通病房",
+          "correct": false,
+          "explain": "屬於 Phase I 住院步行與出院衛教期。"
+        },
+        {
+          "label": "(D)",
+          "text": "以上皆是",
+          "correct": true,
+          "explain": "正確（本題應選）。Phase I 急性期泛指整個住院期間（包含醫療穩定後的 ICU、術前衛教與普通病房階段）。"
+        }
       ],
       "takeaway": "Phase I＝住院急性期；Phase II＝出院後早期門診（6–12 週）；Phase III＝團體維持訓練；Phase IV＝預防。"
     },
@@ -462,10 +807,30 @@ window.CARDIO_LECTURES["27"] = {
         }
       ],
       "options": [
-        { "label": "(A)", "text": "姿勢引流法", "correct": true, "explain": "舊題正解（本題應選）。姿勢引流法（Postural drainage）、拍痰、扣擊震顫與咳嗽技巧皆屬於 Chest care（肺部清潔）。" },
-        { "label": "(B)", "text": "放鬆呼吸（RELAXATION/POSITIONING）", "correct": false, "explain": "屬於 Breathing 範疇。" },
-        { "label": "(C)", "text": "Respiratory muscle training", "correct": false, "explain": "於舊圖中歸類於 Activity（呼吸肌訓練）。" },
-        { "label": "(D)", "text": "腹式呼吸法", "correct": false, "explain": "屬於 Breathing（橫膈呼吸動作誘發技巧）。" }
+        {
+          "label": "(A)",
+          "text": "姿勢引流法",
+          "correct": true,
+          "explain": "舊題正解（本題應選）。姿勢引流法（Postural drainage）、拍痰、扣擊震顫與咳嗽技巧皆屬於 Chest care（肺部清潔）。"
+        },
+        {
+          "label": "(B)",
+          "text": "放鬆呼吸（RELAXATION/POSITIONING）",
+          "correct": false,
+          "explain": "屬於 Breathing 範疇。"
+        },
+        {
+          "label": "(C)",
+          "text": "Respiratory muscle training",
+          "correct": false,
+          "explain": "於舊圖中歸類於 Activity（呼吸肌訓練）。"
+        },
+        {
+          "label": "(D)",
+          "text": "腹式呼吸法",
+          "correct": false,
+          "explain": "屬於 Breathing（橫膈呼吸動作誘發技巧）。"
+        }
       ],
       "takeaway": "舊老師題（劉老師未講）：Chest care＝拍痰、扣擊震顫、姿勢引流、咳嗽技巧。"
     },
@@ -473,10 +838,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "113-96",
       "stem": "下列何者不是運動處方的內容？",
       "options": [
-        { "label": "(A)", "text": "運動強度（intensity）", "correct": false, "explain": "屬於 FITT-VP 之 I。" },
-        { "label": "(B)", "text": "運動頻率（frequency）", "correct": false, "explain": "屬於 FITT-VP 之 F。" },
-        { "label": "(C)", "text": "運動模式（type）", "correct": false, "explain": "屬於 FITT-VP 之第二個 T。" },
-        { "label": "(D)", "text": "運動時機（timing）", "correct": true, "explain": "錯誤敘述（本題應選）。FITT-VP 中的 T 是運動持續時間「Time」，而非運動時機「Timing」。" }
+        {
+          "label": "(A)",
+          "text": "運動強度（intensity）",
+          "correct": false,
+          "explain": "屬於 FITT-VP 之 I。"
+        },
+        {
+          "label": "(B)",
+          "text": "運動頻率（frequency）",
+          "correct": false,
+          "explain": "屬於 FITT-VP 之 F。"
+        },
+        {
+          "label": "(C)",
+          "text": "運動模式（type）",
+          "correct": false,
+          "explain": "屬於 FITT-VP 之第二個 T。"
+        },
+        {
+          "label": "(D)",
+          "text": "運動時機（timing）",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。FITT-VP 中的 T 是運動持續時間「Time」，而非運動時機「Timing」。"
+        }
       ],
       "takeaway": "兩個 T 分別是 Time（持續時間）與 Type（運動模式），不是 Timing。"
     },
@@ -484,10 +869,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "113-97",
       "stem": "55 歲男性心肌梗塞病患，其休息時坐姿心跳為 75 下/分鐘，準備接受第二期心臟復健訓練，依「Heart rate reserve」方式採 60%~80% 運動強度，其合理的運動強度目標區應該約為每分鐘心跳幾下？",
       "options": [
-        { "label": "(A)", "text": "90-120", "correct": false, "explain": "過低。" },
-        { "label": "(B)", "text": "100-130", "correct": false, "explain": "過低。" },
-        { "label": "(C)", "text": "130-150", "correct": true, "explain": "正確（本題應選）。HRmax = 220 − 55 = 165 bpm；HRR = 165 − 75 = 90 bpm。下限 = 75 + 90 × 0.6 = 129 bpm；上限 = 75 + 90 × 0.8 = 147 bpm，約落在 130–150 bpm。" },
-        { "label": "(D)", "text": "150-170", "correct": false, "explain": "過高且接近甚至超過最大心跳 165 bpm。" }
+        {
+          "label": "(A)",
+          "text": "90-120",
+          "correct": false,
+          "explain": "過低。"
+        },
+        {
+          "label": "(B)",
+          "text": "100-130",
+          "correct": false,
+          "explain": "過低。"
+        },
+        {
+          "label": "(C)",
+          "text": "130-150",
+          "correct": true,
+          "explain": "正確（本題應選）。HRmax = 220 − 55 = 165 bpm；HRR = 165 − 75 = 90 bpm。下限 = 75 + 90 × 0.6 = 129 bpm；上限 = 75 + 90 × 0.8 = 147 bpm，約落在 130–150 bpm。"
+        },
+        {
+          "label": "(D)",
+          "text": "150-170",
+          "correct": false,
+          "explain": "過高且接近甚至超過最大心跳 165 bpm。"
+        }
       ],
       "takeaway": "HRR（Karvonen）公式：Target HR = [(220 − age − HRrest) × %] + HRrest。"
     },
@@ -495,10 +900,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "113-98 / 112-93 / 111-93 / 110-23 / 109-24",
       "stem": "對於穩定心衰竭患者，接受短期心肺復健後，其日常生活的改善主要原因為何？（舊老師考點，現師未講這麼細）",
       "options": [
-        { "label": "(A)", "text": "改善左心室功能", "correct": false, "explain": "短期訓練尚無法顯著提升左心室射血分率（Myocardial training effects 需較長期）。" },
-        { "label": "(B)", "text": "增加心肌血流量的供給", "correct": false, "explain": "非短期主因。" },
-        { "label": "(C)", "text": "冠狀動側枝循環增加", "correct": false, "explain": "非短期變化主因。" },
-        { "label": "(D)", "text": "改善周邊肌肉對氧氣的攝取", "correct": true, "explain": "舊題正解（本題應選）。短期心肺復健主要透過「周邊訓練效應（Peripheral training effects）」，提升骨骼肌粒線體密度、微血管與氧氣利用攝取能力，迅速改善日常生活耐受度。" }
+        {
+          "label": "(A)",
+          "text": "改善左心室功能",
+          "correct": false,
+          "explain": "短期訓練尚無法顯著提升左心室射血分率（Myocardial training effects 需較長期）。"
+        },
+        {
+          "label": "(B)",
+          "text": "增加心肌血流量的供給",
+          "correct": false,
+          "explain": "非短期主因。"
+        },
+        {
+          "label": "(C)",
+          "text": "冠狀動側枝循環增加",
+          "correct": false,
+          "explain": "非短期變化主因。"
+        },
+        {
+          "label": "(D)",
+          "text": "改善周邊肌肉對氧氣的攝取",
+          "correct": true,
+          "explain": "舊題正解（本題應選）。短期心肺復健主要透過「周邊訓練效應（Peripheral training effects）」，提升骨骼肌粒線體密度、微血管與氧氣利用攝取能力，迅速改善日常生活耐受度。"
+        }
       ],
       "takeaway": "舊老師五連考題：心衰短期復健進步主因＝周邊骨骼肌攝氧利用改善（Peripheral effect）。"
     },
@@ -506,10 +931,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "113-99 / 109-25",
       "stem": "某人從事 6 個 METs 的運動，此代表他每分鐘每公斤消耗多少西西氧氣的活動量？",
       "options": [
-        { "label": "(A)", "text": "15", "correct": false, "explain": "15 mL/kg/min 約為 4.3 METs。" },
-        { "label": "(B)", "text": "18", "correct": false, "explain": "18 mL/kg/min 約為 5.1 METs。" },
-        { "label": "(C)", "text": "21", "correct": true, "explain": "正確（本題應選）。1 MET = 3.5 mL O₂/kg/min；6 × 3.5 = 21 mL/kg/min。" },
-        { "label": "(D)", "text": "24", "correct": false, "explain": "24 mL/kg/min 約為 6.9 METs。" }
+        {
+          "label": "(A)",
+          "text": "15",
+          "correct": false,
+          "explain": "15 mL/kg/min 約為 4.3 METs。"
+        },
+        {
+          "label": "(B)",
+          "text": "18",
+          "correct": false,
+          "explain": "18 mL/kg/min 約為 5.1 METs。"
+        },
+        {
+          "label": "(C)",
+          "text": "21",
+          "correct": true,
+          "explain": "正確（本題應選）。1 MET = 3.5 mL O₂/kg/min；6 × 3.5 = 21 mL/kg/min。"
+        },
+        {
+          "label": "(D)",
+          "text": "24",
+          "correct": false,
+          "explain": "24 mL/kg/min 約為 6.9 METs。"
+        }
       ],
       "takeaway": "METs 換算口訣：MET 數 × 3.5 = 每分鐘每公斤耗氧量（mL/kg/min）。"
     },
@@ -517,10 +962,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "113-100",
       "stem": "代表心肌耗氧量（心臟所做的功）的最佳指標為何？（舊老師考點，現師未講）",
       "options": [
-        { "label": "(A)", "text": "心跳", "correct": false, "explain": "僅反映心率，未納入後負荷壓力做功。" },
-        { "label": "(B)", "text": "收縮壓", "correct": false, "explain": "僅反映壓力，未納入跳動次數。" },
-        { "label": "(C)", "text": "心跳與收縮壓的乘積", "correct": true, "explain": "舊題正解（本題應選）。Rate-Pressure Product（RPP = HR × SBP）代表心臟做功與心肌耗氧量的臨床最佳指標。" },
-        { "label": "(D)", "text": "心跳與平均血壓的乘積", "correct": false, "explain": "RPP 定義使用的是「收縮壓 SBP」，非平均動脈壓 MAP。" }
+        {
+          "label": "(A)",
+          "text": "心跳",
+          "correct": false,
+          "explain": "僅反映心率，未納入後負荷壓力做功。"
+        },
+        {
+          "label": "(B)",
+          "text": "收縮壓",
+          "correct": false,
+          "explain": "僅反映壓力，未納入跳動次數。"
+        },
+        {
+          "label": "(C)",
+          "text": "心跳與收縮壓的乘積",
+          "correct": true,
+          "explain": "舊題正解（本題應選）。Rate-Pressure Product（RPP = HR × SBP）代表心臟做功與心肌耗氧量的臨床最佳指標。"
+        },
+        {
+          "label": "(D)",
+          "text": "心跳與平均血壓的乘積",
+          "correct": false,
+          "explain": "RPP 定義使用的是「收縮壓 SBP」，非平均動脈壓 MAP。"
+        }
       ],
       "takeaway": "舊老師題（劉老師未講）：RPP（雙乘積）＝ 心跳 × 收縮壓（HR × SBP）。"
     },
@@ -528,10 +993,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "112-91 / 111-91",
       "stem": "下列何者「不是」運動處方的內容？",
       "options": [
-        { "label": "(A)", "text": "運動強度（intensity）", "correct": false, "explain": "屬於 FITT-VP 之 I。" },
-        { "label": "(B)", "text": "運動頻率（frequency）", "correct": false, "explain": "屬於 FITT-VP 之 F。" },
-        { "label": "(C)", "text": "運動模式（type）", "correct": false, "explain": "屬於 FITT-VP 之 T。" },
-        { "label": "(D)", "text": "運動耐力（endurance）", "correct": true, "explain": "錯誤敘述（本題應選）。運動耐力（Endurance）是病人體能評估結果或訓練目標，不屬於 FITT-VP 運動處方項目。" }
+        {
+          "label": "(A)",
+          "text": "運動強度（intensity）",
+          "correct": false,
+          "explain": "屬於 FITT-VP 之 I。"
+        },
+        {
+          "label": "(B)",
+          "text": "運動頻率（frequency）",
+          "correct": false,
+          "explain": "屬於 FITT-VP 之 F。"
+        },
+        {
+          "label": "(C)",
+          "text": "運動模式（type）",
+          "correct": false,
+          "explain": "屬於 FITT-VP 之 T。"
+        },
+        {
+          "label": "(D)",
+          "text": "運動耐力（endurance）",
+          "correct": true,
+          "explain": "錯誤敘述（本題應選）。運動耐力（Endurance）是病人體能評估結果或訓練目標，不屬於 FITT-VP 運動處方項目。"
+        }
       ],
       "takeaway": "運動處方 FITT-VP 不包含耐力（endurance）、時機（timing）或間歇（interval）。"
     },
@@ -539,10 +1024,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "112-92 / 111-92",
       "stem": "50 歲男性心肌梗塞病患，其休息時坐姿心跳為 70 下/分鐘，準備接受第二期心臟復健訓練，依「Heart rate reserved」方式採 60%~80% 運動強度，其合理的運動強度目標區應該約為每分鐘心跳多少下？",
       "options": [
-        { "label": "(A)", "text": "90-110", "correct": false, "explain": "過低。" },
-        { "label": "(B)", "text": "100-120", "correct": false, "explain": "過低。" },
-        { "label": "(C)", "text": "110-130", "correct": false, "explain": "偏低。" },
-        { "label": "(D)", "text": "130-150", "correct": true, "explain": "正確（本題應選）。HRmax = 220 − 50 = 170 bpm；HRR = 170 − 70 = 100 bpm。下限 = 70 + 100 × 0.6 = 130 bpm；上限 = 70 + 100 × 0.8 = 150 bpm。" }
+        {
+          "label": "(A)",
+          "text": "90-110",
+          "correct": false,
+          "explain": "過低。"
+        },
+        {
+          "label": "(B)",
+          "text": "100-120",
+          "correct": false,
+          "explain": "過低。"
+        },
+        {
+          "label": "(C)",
+          "text": "110-130",
+          "correct": false,
+          "explain": "偏低。"
+        },
+        {
+          "label": "(D)",
+          "text": "130-150",
+          "correct": true,
+          "explain": "正確（本題應選）。HRmax = 220 − 50 = 170 bpm；HRR = 170 − 70 = 100 bpm。下限 = 70 + 100 × 0.6 = 130 bpm；上限 = 70 + 100 × 0.8 = 150 bpm。"
+        }
       ],
       "takeaway": "50 歲、HRrest 70、60–80% HRR → 整數剛好等於 130–150 bpm。"
     },
@@ -550,10 +1055,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "112-94 / 111-94",
       "stem": "某人從事 4 個 METs 的運動，此代表他每分鐘每公斤消耗多少西西氧氣的活動量？",
       "options": [
-        { "label": "(A)", "text": "12", "correct": false, "explain": "12 mL/kg/min。" },
-        { "label": "(B)", "text": "14", "correct": true, "explain": "正確（本題應選）。4 × 3.5 = 14 mL O₂/kg/min。" },
-        { "label": "(C)", "text": "16", "correct": false, "explain": "16 mL/kg/min。" },
-        { "label": "(D)", "text": "18", "correct": false, "explain": "18 mL/kg/min。" }
+        {
+          "label": "(A)",
+          "text": "12",
+          "correct": false,
+          "explain": "12 mL/kg/min。"
+        },
+        {
+          "label": "(B)",
+          "text": "14",
+          "correct": true,
+          "explain": "正確（本題應選）。4 × 3.5 = 14 mL O₂/kg/min。"
+        },
+        {
+          "label": "(C)",
+          "text": "16",
+          "correct": false,
+          "explain": "16 mL/kg/min。"
+        },
+        {
+          "label": "(D)",
+          "text": "18",
+          "correct": false,
+          "explain": "18 mL/kg/min。"
+        }
       ],
       "takeaway": "4 METs × 3.5 = 14 mL/kg/min。"
     },
@@ -561,10 +1086,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "112-95 / 111-95 / 110-25",
       "stem": "代表心肌耗氧量（心臟所做的功）的最佳指標為何？（舊老師考點，現師未講）",
       "options": [
-        { "label": "(A)", "text": "心跳", "correct": false, "explain": "不完整。" },
-        { "label": "(B)", "text": "收縮壓", "correct": false, "explain": "不完整。" },
-        { "label": "(C)", "text": "心跳及收縮壓的乘積", "correct": true, "explain": "舊題正解（本題應選）。RPP = HR × SBP。" },
-        { "label": "(D)", "text": "血氧飽和濃度（SaO2）", "correct": false, "explain": "SaO₂ 反映血氧飽和度，非心臟機械做功與心肌耗氧量指標。" }
+        {
+          "label": "(A)",
+          "text": "心跳",
+          "correct": false,
+          "explain": "不完整。"
+        },
+        {
+          "label": "(B)",
+          "text": "收縮壓",
+          "correct": false,
+          "explain": "不完整。"
+        },
+        {
+          "label": "(C)",
+          "text": "心跳及收縮壓的乘積",
+          "correct": true,
+          "explain": "舊題正解（本題應選）。RPP = HR × SBP。"
+        },
+        {
+          "label": "(D)",
+          "text": "血氧飽和濃度（SaO2）",
+          "correct": false,
+          "explain": "SaO₂ 反映血氧飽和度，非心臟機械做功與心肌耗氧量指標。"
+        }
       ],
       "takeaway": "舊老師題：心肌耗氧量指標＝RPP（HR × SBP）。"
     },
@@ -572,10 +1117,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "110-21",
       "stem": "下列何者是運動處方的內容？",
       "options": [
-        { "label": "(A)", "text": "運動量消耗", "correct": false, "explain": "非直接對應詞彙。" },
-        { "label": "(B)", "text": "運動呼吸頻率", "correct": false, "explain": "運動處方開立的是運動頻率（Frequency，每週幾天），而非呼吸頻率。" },
-        { "label": "(C)", "text": "運動強度進展速率", "correct": true, "explain": "正確（本題應選）。對應 Progression（運動進程／進展，無論舊版五要素或現行 FITT-VP 之 P 皆包含）。" },
-        { "label": "(D)", "text": "運動自覺喘息分數", "correct": false, "explain": "RPE 是用來監測 Intensity 的工具，並非要素名稱本身。" }
+        {
+          "label": "(A)",
+          "text": "運動量消耗",
+          "correct": false,
+          "explain": "非直接對應詞彙。"
+        },
+        {
+          "label": "(B)",
+          "text": "運動呼吸頻率",
+          "correct": false,
+          "explain": "運動處方開立的是運動頻率（Frequency，每週幾天），而非呼吸頻率。"
+        },
+        {
+          "label": "(C)",
+          "text": "運動強度進展速率",
+          "correct": true,
+          "explain": "正確（本題應選）。對應 Progression（運動進程／進展，無論舊版五要素或現行 FITT-VP 之 P 皆包含）。"
+        },
+        {
+          "label": "(D)",
+          "text": "運動自覺喘息分數",
+          "correct": false,
+          "explain": "RPE 是用來監測 Intensity 的工具，並非要素名稱本身。"
+        }
       ],
       "takeaway": "Progression（進展）同時存在於舊版五要素與新版 FITT-VP。"
     },
@@ -583,10 +1148,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "110-22",
       "stem": "一位 60 歲正常男性，休息時心跳 75 下/分，若以「Karvonen's Heart Rate reserve」公式的 60% 當作運動強度，則其運動時的心跳目標區約為每分鐘幾下？",
       "options": [
-        { "label": "(A)", "text": "115", "correct": false, "explain": "過低。" },
-        { "label": "(B)", "text": "125", "correct": true, "explain": "正確（本題應選）。HRmax = 220 − 60 = 160 bpm；HRR = 160 − 75 = 85 bpm；Target = 75 + 85 × 0.6 = 75 + 51 = 126 bpm（最接近選項 125）。" },
-        { "label": "(C)", "text": "135", "correct": false, "explain": "過高。" },
-        { "label": "(D)", "text": "145", "correct": false, "explain": "過高。" }
+        {
+          "label": "(A)",
+          "text": "115",
+          "correct": false,
+          "explain": "過低。"
+        },
+        {
+          "label": "(B)",
+          "text": "125",
+          "correct": true,
+          "explain": "正確（本題應選）。HRmax = 220 − 60 = 160 bpm；HRR = 160 − 75 = 85 bpm；Target = 75 + 85 × 0.6 = 75 + 51 = 126 bpm（最接近選項 125）。"
+        },
+        {
+          "label": "(C)",
+          "text": "135",
+          "correct": false,
+          "explain": "過高。"
+        },
+        {
+          "label": "(D)",
+          "text": "145",
+          "correct": false,
+          "explain": "過高。"
+        }
       ],
       "takeaway": "[(220 − 60) − 75] × 0.6 + 75 = 126 bpm ≈ 125。"
     },
@@ -594,10 +1179,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "110-24",
       "stem": "某人從事 8 個 METs 的運動，此代表他每分鐘每公斤消耗多少西西的氧氣活動量？",
       "options": [
-        { "label": "(A)", "text": "24", "correct": false, "explain": "偏低。" },
-        { "label": "(B)", "text": "26", "correct": false, "explain": "偏低。" },
-        { "label": "(C)", "text": "28", "correct": true, "explain": "正確（本題應選）。8 × 3.5 = 28 mL/kg/min。" },
-        { "label": "(D)", "text": "30", "correct": false, "explain": "偏高。" }
+        {
+          "label": "(A)",
+          "text": "24",
+          "correct": false,
+          "explain": "偏低。"
+        },
+        {
+          "label": "(B)",
+          "text": "26",
+          "correct": false,
+          "explain": "偏低。"
+        },
+        {
+          "label": "(C)",
+          "text": "28",
+          "correct": true,
+          "explain": "正確（本題應選）。8 × 3.5 = 28 mL/kg/min。"
+        },
+        {
+          "label": "(D)",
+          "text": "30",
+          "correct": false,
+          "explain": "偏高。"
+        }
       ],
       "takeaway": "8 METs × 3.5 = 28 mL/kg/min。"
     },
@@ -605,10 +1210,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "109-21",
       "stem": "長期運動訓練可改善下列參數，但何者除外？",
       "options": [
-        { "label": "(A)", "text": "最大攝氧量", "correct": false, "explain": "長期有氧訓練可有效提升 VO₂max。" },
-        { "label": "(B)", "text": "預估最高心跳值", "correct": true, "explain": "正確（本題應選）。預估最高心跳值（220 − age）僅由年齡決定，不會因長期運動訓練而提升；運動訓練主要降低靜息與次極量運動心率。" },
-        { "label": "(C)", "text": "心臟搏出量", "correct": false, "explain": "長期訓練可增加最大心搏出量（Stroke volume）。" },
-        { "label": "(D)", "text": "動靜脈氧差", "correct": false, "explain": "長期訓練可提升周邊肌肉攝氧能力，加大動靜脈氧差（a-vO₂ diff）。" }
+        {
+          "label": "(A)",
+          "text": "最大攝氧量",
+          "correct": false,
+          "explain": "長期有氧訓練可有效提升 VO₂max。"
+        },
+        {
+          "label": "(B)",
+          "text": "預估最高心跳值",
+          "correct": true,
+          "explain": "正確（本題應選）。預估最高心跳值（220 − age）僅由年齡決定，不會因長期運動訓練而提升；運動訓練主要降低靜息與次極量運動心率。"
+        },
+        {
+          "label": "(C)",
+          "text": "心臟搏出量",
+          "correct": false,
+          "explain": "長期訓練可增加最大心搏出量（Stroke volume）。"
+        },
+        {
+          "label": "(D)",
+          "text": "動靜脈氧差",
+          "correct": false,
+          "explain": "長期訓練可提升周邊肌肉攝氧能力，加大動靜脈氧差（a-vO₂ diff）。"
+        }
       ],
       "takeaway": "VO₂max = SV × HRmax × (a-vO₂ diff)：訓練會改善 SV 與 a-vO₂ diff，但不改變 HRmax（220−age）。"
     },
@@ -616,10 +1241,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "109-22",
       "stem": "下列何者不是運動處方的內容？（舊老師五要素時代考題）",
       "options": [
-        { "label": "(A)", "text": "運動強度", "correct": false, "explain": "屬於運動處方要素。" },
-        { "label": "(B)", "text": "運動頻率", "correct": false, "explain": "屬於運動處方要素。" },
-        { "label": "(C)", "text": "運動模式", "correct": false, "explain": "屬於運動處方要素（Mode / Type）。" },
-        { "label": "(D)", "text": "運動自覺喘息分數", "correct": true, "explain": "正確（本題應選）。RPE 自覺分數屬於強度監測工具，並非運動處方五大／FITT-VP 核心要素項目。" }
+        {
+          "label": "(A)",
+          "text": "運動強度",
+          "correct": false,
+          "explain": "屬於運動處方要素。"
+        },
+        {
+          "label": "(B)",
+          "text": "運動頻率",
+          "correct": false,
+          "explain": "屬於運動處方要素。"
+        },
+        {
+          "label": "(C)",
+          "text": "運動模式",
+          "correct": false,
+          "explain": "屬於運動處方要素（Mode / Type）。"
+        },
+        {
+          "label": "(D)",
+          "text": "運動自覺喘息分數",
+          "correct": true,
+          "explain": "正確（本題應選）。RPE 自覺分數屬於強度監測工具，並非運動處方五大／FITT-VP 核心要素項目。"
+        }
       ],
       "takeaway": "處方要素為 FITT-VP；RPE 是用來設定與監測 Intensity（強度）的工具。"
     },
@@ -627,10 +1272,30 @@ window.CARDIO_LECTURES["27"] = {
       "year": "109-23",
       "stem": "一位 50 歲正常男性，休息時心跳 80 下/分，若以「Karvonen's Heart Rate reserve」公式的 60% 當作運動強度，則其運動時的目標心跳約為每分鐘幾下？",
       "options": [
-        { "label": "(A)", "text": "125", "correct": false, "explain": "偏低。" },
-        { "label": "(B)", "text": "135", "correct": true, "explain": "正確（本題應選）。HRmax = 220 − 50 = 170 bpm；HRR = 170 − 80 = 90 bpm；Target = 80 + 90 × 0.6 = 80 + 54 = 134 bpm（最接近 135）。" },
-        { "label": "(C)", "text": "145", "correct": false, "explain": "偏高。" },
-        { "label": "(D)", "text": "155", "correct": false, "explain": "偏高。" }
+        {
+          "label": "(A)",
+          "text": "125",
+          "correct": false,
+          "explain": "偏低。"
+        },
+        {
+          "label": "(B)",
+          "text": "135",
+          "correct": true,
+          "explain": "正確（本題應選）。HRmax = 220 − 50 = 170 bpm；HRR = 170 − 80 = 90 bpm；Target = 80 + 90 × 0.6 = 80 + 54 = 134 bpm（最接近 135）。"
+        },
+        {
+          "label": "(C)",
+          "text": "145",
+          "correct": false,
+          "explain": "偏高。"
+        },
+        {
+          "label": "(D)",
+          "text": "155",
+          "correct": false,
+          "explain": "偏高。"
+        }
       ],
       "takeaway": "[(220 − 50) − 80] × 0.6 + 80 = 134 bpm ≈ 135。"
     }
