@@ -11,6 +11,10 @@
       --text: #0f172a;
       --muted: #475569;
       --border: #e2e8f0;
+      --pharm: #4f46e5;
+      --pharm-soft: #eef2ff;
+      --pharm-line: #c7d2fe;
+      --pharm-text: #4338ca;
       --cardio: #e11d48;
       --cardio-soft: #fff1f2;
       --cardio-line: #fecdd3;
@@ -143,6 +147,7 @@
       box-shadow: var(--shadow);
       transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
+    a.block-card.pharm  { --accent: var(--pharm);  --accent-soft: var(--pharm-soft);  --accent-line: var(--pharm-line);  --accent-text: var(--pharm-text); }
     a.block-card.cardio { --accent: var(--cardio); --accent-soft: var(--cardio-soft); --accent-line: var(--cardio-line); --accent-text: var(--cardio-text); }
     a.block-card.pulm   { --accent: var(--pulm);   --accent-soft: var(--pulm-soft);   --accent-line: var(--pulm-line);   --accent-text: var(--pulm-text); }
     a.block-card.endo   { --accent: var(--endo);   --accent-soft: var(--endo-soft);   --accent-line: var(--endo-line);   --accent-text: var(--endo-text); }
@@ -222,6 +227,20 @@
 
   <div class="wrap">
     <main class="grid">
+      <a class="block-card pharm" href="./pharmacology/index.html">
+        <div class="block-head-box">
+          <div class="block-head-row">
+            <span class="block-badge">藥理學</span>
+            <span class="block-zh">藥理學</span>
+          </div>
+          <div class="block-en">Pharmacology（期中考・期末考）</div>
+        </div>
+        <div class="foot">
+          <span class="progress-pill" id="pharm-prog">已讀完 0 / 14 堂（期中考）</span>
+          <span class="go-link">進入藥理學 →</span>
+        </div>
+      </a>
+
       <a class="block-card cardio" href="./cardio/index.html">
         <div class="block-head-box">
           <div class="block-head-row">
@@ -339,21 +358,22 @@
   <script>
     (function () {
       var blocks = [
-        ["m4_cardio_mastered_v1", "cardio-prog", 31],
-        ["m4_pulm_mastered_v1", "pulm-prog", 22],
-        ["m4_endo_mastered_v1", "endo-prog", 18],
-        ["m4_ent_mastered_v1", "ent-prog", 12],
-        ["m4_gi_mastered_v1", "gi-prog", 22],
-        ["m4_neuro_mastered_v1", "neuro-prog", 21],
-        ["m4_psy_mastered_v1", "psy-prog", 24],
-        ["m4_derm_mastered_v1", "derm-prog", 14]
+        ["m4_pharm_mid_mastered_v1", "pharm-prog", 14, "（期中考）"],
+        ["m4_cardio_mastered_v1", "cardio-prog", 31, ""],
+        ["m4_pulm_mastered_v1", "pulm-prog", 22, ""],
+        ["m4_endo_mastered_v1", "endo-prog", 18, ""],
+        ["m4_ent_mastered_v1", "ent-prog", 12, ""],
+        ["m4_gi_mastered_v1", "gi-prog", 22, ""],
+        ["m4_neuro_mastered_v1", "neuro-prog", 21, ""],
+        ["m4_psy_mastered_v1", "psy-prog", 24, ""],
+        ["m4_derm_mastered_v1", "derm-prog", 14, ""]
       ];
       for (var i = 0; i < blocks.length; i++) {
         try {
           var map = JSON.parse(localStorage.getItem(blocks[i][0]) || "{}");
           var done = Object.values(map).filter(Boolean).length;
           var el = document.getElementById(blocks[i][1]);
-          if (el) el.textContent = "已讀完 " + done + " / " + blocks[i][2] + " 堂";
+          if (el) el.textContent = "已讀完 " + done + " / " + blocks[i][2] + " 堂" + blocks[i][3];
         } catch (e) {}
       }
 
