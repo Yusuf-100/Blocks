@@ -236,7 +236,7 @@
           <div class="block-en">Pharmacology（期中考・期末考）</div>
         </div>
         <div class="foot">
-          <span class="progress-pill" id="pharm-prog">已讀完 0 / 14 堂（期中考）</span>
+          <span class="progress-pill" id="pharm-prog">已讀完 0 / 26 堂</span>
           <span class="go-link">進入藥理學 →</span>
         </div>
       </a>
@@ -357,8 +357,14 @@
 
   <script>
     (function () {
+      try {
+        var pm = JSON.parse(localStorage.getItem("m4_pharm_mid_mastered_v1") || "{}");
+        var pf = JSON.parse(localStorage.getItem("m4_pharm_fin_mastered_v1") || "{}");
+        var pd = Object.values(pm).filter(Boolean).length + Object.values(pf).filter(Boolean).length;
+        var pel = document.getElementById("pharm-prog");
+        if (pel) pel.textContent = "已讀完 " + pd + " / 26 堂";
+      } catch (e) {}
       var blocks = [
-        ["m4_pharm_mid_mastered_v1", "pharm-prog", 14, "（期中考）"],
         ["m4_cardio_mastered_v1", "cardio-prog", 31, ""],
         ["m4_pulm_mastered_v1", "pulm-prog", 22, ""],
         ["m4_endo_mastered_v1", "endo-prog", 18, ""],

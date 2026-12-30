@@ -227,14 +227,14 @@
       <a class="exam-card fin" href="./final/index.html">
         <div>
           <div class="head-box">
-            <span class="pill">期末範圍</span>
+            <span class="pill">期末範圍｜12 堂課</span>
             <h2 class="card-title">藥理學期末考</h2>
             <div class="card-sub">Pharmacology Final</div>
           </div>
-          <p class="card-desc">期末考範圍講義與共筆整理將於課程展開後陸續收錄於此處。</p>
+          <p class="card-desc">依考古程度分為三類：類別一最不考古（01–03：鎮靜安眠藥、肝炎與肝病、中樞退化疾病）、類別二相對考古（04–08：抗癲癇、降血糖、腸胃蠕動止吐與 IBS/IBD、胃酸 PUD/GERD、鴉片止痛藥）、類別三完全考古（09–12：全身與局部麻醉、濫用藥物、骨質鈣代謝、甲狀腺藥物）。</p>
         </div>
         <div class="foot">
-          <span class="empty-pill">目前尚未收錄</span>
+          <span class="progress-pill" id="pharm-fin-prog" style="background:#f0fdfa;color:#0f766e;">已讀完 0 / 12 堂</span>
           <span class="go-link">進入藥理學期末考 →</span>
         </div>
       </a>
@@ -248,6 +248,12 @@
         var done = Object.values(map).filter(Boolean).length;
         var el = document.getElementById("pharm-mid-prog");
         if (el) el.textContent = "已讀完 " + done + " / 14 堂";
+      } catch (e) {}
+      try {
+        var mapF = JSON.parse(localStorage.getItem("m4_pharm_fin_mastered_v1") || "{}");
+        var doneF = Object.values(mapF).filter(Boolean).length;
+        var elF = document.getElementById("pharm-fin-prog");
+        if (elF) elF.textContent = "已讀完 " + doneF + " / 12 堂";
       } catch (e) {}
 
       var ticking = false;
