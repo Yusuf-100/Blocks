@@ -3,248 +3,399 @@ window.PATH_MID_LECTURES["10"] = {
     "id": "10",
     "code": "20260929-2",
     "title": "Lung Pathology Part II",
-    "short_title": "肉芽腫與肺泡沉積（Sarcoidosis/HP/PAP）、肺血管病（PE/PH）、細菌／病毒／慢性肺炎（TB 詳解）、四大原發肺癌與 EGFR 差異、肋膜間皮瘤與胸腺瘤",
+    "short_title": "完整學習版（涵蓋 PPT 126 頁）：Sarcoidosis/HP/DIP/RB-ILD/PLCH/PAP、PE 與 PH（BMPR2/叢狀病變）、Goodpasture、細菌／病毒（流感/COVID）／吸入／肺膿瘍、TB 全譜、黴菌與 PJP、四大肺癌（EGFR/TP53/RB/Azzopardi）＋類癌／轉移、肋膜積液與張力氣胸、間皮瘤（2027 高峰）與胸腺疾病（DiGeorge/增生/Thymoma/胸腺癌）",
     "teacher": "葉奕成",
     "category": 1,
     "cat_label": "LECTURE｜正課講義",
     "difficulty": 5,
     "recommended_years": "109–117（葉奕成醫師長期命題，極高重複率）",
-    "exam_trend": "Part II 五大超高頻主題：==PE（>95% 下肢深靜脈、saddle embolus）與 Sarcoidosis（非壞死性肉芽腫、雙肺門 LN）==、==細菌性（neutrophils）vs 病毒性（lymphocytes）vs TB（Ghon＝初感染、雙上葉空洞＝再活化、AFB 紅桿）==、==四大肺癌（AdCA 最常見／周邊／EGFR ~50%；SCC 抽菸男／中央／keratinization；SCLC 最惡性／TP53+RB）==、==Mesothelioma（惡性、25–45 年潛伏期、2027 高峰）==、==Thymoma（MG、預後優於胸腺癌）==。"
+    "exam_trend": "Part II 高頻必考核心：==PE（>95% 下肢 DVT、saddle embolus）與 Sarcoidosis（非壞死性肉芽腫、雙肺門 LN）==、==細菌性（neutrophils）vs 病毒性（lymphocytes）vs TB（Ghon 初感染、雙上葉空洞再活化、AFB 紅桿）==、==四大肺癌（AdCA 周邊／女性／EGFR 東亞 40–55%；SCC 抽菸男／中央／keratinization；SCLC 最惡性／TP53+RB／Azzopardi）==、==Mesothelioma（惡性、25–45 年潛伏、僅 7–10% 發病）==與 ==Thymoma（MG、immature T cells）==。本版完整覆蓋 126 頁簡報所有章節與數據！"
   },
   "sections": [
     {
       "layout": "editorial_lead",
-      "title": "課程總覽與零基礎導讀：肺臟病理（下）",
-      "subtitle": "從肉芽腫肺病、肺栓塞、肺炎與 TB，到台灣人最關鍵的肺癌基因差異、間皮瘤與胸腺瘤",
-      "source_ref": "PPT p.1–126｜共筆-2 p.1–86",
+      "title": "課程總覽與零基礎導讀：肺臟病理（下）完整學習版",
+      "subtitle": "涵蓋 126 頁 PPT 全部知識——從肉芽腫肺病、肺血管急症、感染全譜到肺癌、肋膜與胸腺",
+      "source_ref": "PPT p.1–126｜共筆-2",
       "paragraphs": [
-        "肺臟病理 Part II 是臨床價值最高、也是考古重複率極高的一堂課：上半段涵蓋**肉芽腫性肺病（Sarcoidosis / HP / TB）**、**肺栓塞（PE）與肺高壓（PH）**及**細菌 vs 病毒性肺炎**；下半段則聚焦**四大原發肺癌（特別強調東亞 EGFR 突變差異）**、**惡性肋膜間皮瘤**與**胸腺瘤（MG）**。",
-        "本版已移除冗餘圖庫頁，僅精選 18 張高辨識度 PPT 圖；*全部 55 張 2017–2025 實驗考圖統一去重精講於第 14 堂 Lung Pathology (LAB)。*"
+        "肺臟病理 Part II 銜接 Part I 後半的肉芽腫／特殊間質肺病（Sarcoidosis / HP / DIP / RB-ILD / PLCH / PAP），接著依序展開**肺血管病（PE、PH、Goodpasture）**、**肺炎與感染全譜（細菌、病毒、流感／新冠、吸入、肺膿瘍、TB、黴菌、PJP）**、**原發與轉移肺腫瘤**、**肋膜疾病（積液、氣胸、間皮瘤）**，最後收尾於**胸腺疾病（DiGeorge、增生、胸腺瘤與胸腺癌）**。",
+        "本版已完整補齊所有簡報頁碼與細節（含 *BMPR2 / 叢狀病變*、*Goodpasture α3 collagen IV / 漿置換*、*流感 epidemic vs pandemic*、*Aspergillus 三型 + fruiting bodies*、*Cryptococcus mucicarmine*、*PJP 4–6 μm*、*Azzopardi effect*、*Carcinoid syndrome*、*Empyema/Chylothorax*、*台灣 2027 間皮瘤高峰* 與 *胸腺發育／增生／癌*）。*全部 2017–2025 實驗跑台考圖統一去重精講於第 14 堂 Lung Pathology (LAB)。*"
       ],
       "bullets": [
         {
-          "head": "PE、肉芽腫與肺炎",
-          "body": "**{{past:PE}}** >95% 來自下肢 DVT；**{{past:Sarcoidosis}}**＝非壞死肉芽腫＋雙肺門淋巴結。細菌肺炎＝**{{past:neutrophils}}**，病毒＝**{{past:lymphocytes}}**；兩者皆可是 CAP。"
+          "head": "特殊 ILD ＆ 肺血管疾病",
+          "body": "**{{past:Sarcoidosis}}**（非壞死肉芽腫＋雙肺門 LN）；**HP**（細支氣管中心）；**DIP vs RB-ILD**；**PAP**（anti-GM-CSF、Crazy-paving）。**{{past:PE}}**（>95% 下肢 DVT）；**PH**（mPAP ≥25、*BMPR2*）；**Goodpasture**（anti-GBM）。"
         },
         {
-          "head": "肺結核（TB）必背",
-          "body": "初感染＝**{{past:Ghon complex}}**；再活化＝**雙上葉尖端空洞**；典型為 **{{past:necrotizing granuloma}}**（caseous）＋ **{{past:AFB}}** 桃紅桿菌（非黴菌！）。"
+          "head": "急性肺炎、TB 與伺機黴菌",
+          "body": "細菌＝**{{past:neutrophils}}**、病毒＝**{{past:lymphocytes}}**（皆可 CAP）。**TB**：Ghon＝初感染、上葉空洞＝再活化、**{{past:AFB}}** 紅桿。**Aspergillus** 三型、**Cryptococcus**、AIDS **PJP**。"
         },
         {
-          "head": "肺癌、間皮瘤與胸腺瘤",
-          "body": "**{{past:AdCA}}**（台灣第一、周邊、**{{past:EGFR}}**）；**{{past:SCC}}**（抽菸男、中央、**{{past:keratinization}}**）；**{{past:SCLC}}**（最惡性、TP53/RB）；**{{past:Mesothelioma}}**（25–45 年潛伏）；**{{past:Thymoma}}**（伴 **{{past:MG}}**）。"
+          "head": "肺癌、肋膜與胸腺",
+          "body": "**{{past:AdCA}}**（周邊／EGFR 40–55%）；**{{past:SCC}}**（中央／角化）；**{{past:SCLC}}**（最惡性／TP53+RB）；**Carcinoid**（<40 歲）。**Mesothelioma**（25–45 年潛伏、僅 7–10% 得病）；**{{past:Thymoma}}**（**{{past:MG}}**＋immature T cells）。"
         }
       ],
-      "exam_focus": "1. ==PE & Sarcoidosis==：PE 來源下肢深靜脈；Sarcoidosis 非壞死肉芽腫＋雙肺門 LN＋女性略多。\n2. ==肺炎 & TB==：細菌＝neutrophil（皆可 CAP）、病毒＝lymphocyte；TB Ghon＝初感染、上葉空洞＝再活化、AFB 紅桿。\n3. ==肺癌==：AdCA（周邊／EGFR 台灣半數）；SCC（中央／抽菸／角化）；SCLC（最惡性／TP53+RB）。\n4. ==Mesothelioma==：惡性、潛伏 25–45 年、暴露者僅 7–10% 得病、contraction atelectasis。\n5. ==Thymoma==：前縱隔＋MG、預後優於胸腺癌。",
-      "skip_scope": "罕見肺血管炎細部亞型可略過；實驗跑台統一於第 14 堂。",
-      "study_route": "- p.1：01. 課程總覽與零基礎導讀：肺臟病理（下）\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3：03. 特殊間質病變（HP / PAP）與肉芽腫性肺病清單\n- p.4：04. 肺血管疾病：肺栓塞（PE）與肺高壓（PH）\n- p.5：05. 細菌性 vs 病毒性肺炎\n- p.6：06. 肺結核（Tuberculosis, TB）：初感染、再活化與特殊染色\n- p.7：07. 肺腺癌（Adenocarcinoma）與台灣 EGFR 突變差異\n- p.8：08. 抽菸相關中央型肺癌：鱗狀細胞癌（SCC）與小細胞癌（SCLC）\n- p.9：09. 肋膜腔疾病（Mesothelioma）與前縱隔胸腺瘤（Thymoma）\n- p.10：10. 考前最後檢核與高頻記憶錨點"
+      "exam_focus": "1. ==Sarcoidosis & PE==：非壞死肉芽腫＋雙肺門 LN；PE >95% 下肢深靜脈。\n2. ==肺炎 & TB==：細菌＝neutrophils、病毒＝lymphocytes；TB Ghon＝初感染、上葉空洞＝再活化、AFB 紅桿（非黴菌！）。\n3. ==肺癌==：AdCA（周邊／台灣第一／EGFR 40–55%）；SCC（中央／抽菸／角化）；SCLC（最惡性／TP53+RB）。\n4. ==Mesothelioma==：惡性、潛伏 25–45 年、暴露者僅 7–10% 發病、contraction atelectasis。\n5. ==Thymoma==：前縱隔＋MG＋immature T cells（預後優於胸腺癌）。",
+      "skip_scope": "少見黴菌（Histoplasmosis / Blastomycosis / Coccidioidomycosis）流行區細節僅略述，重點掌握 Aspergillus、Cryptococcus 與 PJP。",
+      "study_route": "- p.1：01. 課程總覽與零基礎導讀：肺臟病理（下）完整學習版\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3：03. 特殊間質肺病速通：Sarcoidosis、HP、DIP / RB-ILD、PLCH 與 PAP\n- p.4：04. 肺血管疾病（上）：肺栓塞（PE）、鞍狀栓子與出血性梗塞\n- p.5：05. 肺血管疾病（下）：肺高壓（PH / BMPR2）＆ Goodpasture 症候群\n- p.6：06. 社區型肺炎：細菌性（Lobar vs Broncho）vs 病毒性（流感 / COVID-19）\n- p.7：07. 吸入性肺炎（Aspiration）與肺膿瘍（Lung Abscess）\n- p.8：08. 慢性肺炎與肺結核（TB）：Primary / Secondary / Miliary 與特殊染色\n- p.9：09. 黴菌性肺炎（Aspergillus / Cryptococcus）＆ 免疫不全 PJP\n- p.10：10. 肺腫瘤（上）：肺腺癌（Adenocarcinoma）與東西方 EGFR 差異\n- p.11：11. 肺腫瘤（下）：SCC、SCLC（Azzopardi）、Carcinoid 與轉移癌\n- p.12：12. 肋膜腔疾病：積液、氣胸／張力氣胸與惡性肋膜間皮瘤（Mesothelioma）\n- p.13：13. 胸腺病理（Thymus）：DiGeorge、胸腺增生、胸腺瘤（MG）與胸腺癌\n- p.14：14. 考前最後檢核與高頻記憶錨點"
     },
     {
       "layout": "narrative_figure",
-      "title": "特殊間質病變（HP / PAP）與肉芽腫性肺病清單",
-      "subtitle": "壞死性肉芽腫找 TB／GPA；非壞死性肉芽腫找 Sarcoidosis／HP！",
-      "source_ref": "PPT p.9–22｜共筆-2 p.5–13",
+      "title": "特殊間質肺病速通：Sarcoidosis、HP、DIP / RB-ILD、PLCH 與 PAP",
+      "subtitle": "銜接 Part I 的後半段講義重點（PPT p.3–24）——壞死找 TB/GPA，非壞死找 Sarcoid/HP！",
+      "source_ref": "PPT p.3–24",
       "fig_pos": "bottom",
       "fig_grid": true,
       "keep_together": true,
-      "prose": "許多考生容易把所有間質肺病都混為肉芽腫。葉老師必考的區分非常簡單：**會壞死的肉芽腫（Necrotizing）**是 **TB 與 GPA（Wegener）**；**不會壞死的肉芽腫（Non-necrotizing）**是 **Sarcoidosis（類肉瘤病）與 Hypersensitivity pneumonitis（過敏性肺炎 HP）**——而氣喘與 IPF **都不是**肉芽腫！此外 **DIP** 與 **RB-ILD** 是兩大明確與抽菸相關的間質性肺病。",
+      "prose": "葉老師 Part II 開頭先複習四組限制性間質肺病。記得核心鑑別：**壞死性肉芽腫**＝TB 與 GPA；**非壞死性肉芽腫**＝**{{past:Sarcoidosis}}**（沿淋巴血管分布）與 **HP**（以細支氣管為中心）；氣喘與 IPF **皆無肉芽腫**！",
       "figures": [
         {
           "image": "lec_10_fig_01.jpg",
-          "caption": "過敏性肺炎 HP（PPT p.9）：吸入有機粉塵引發之免疫反應，切片見細支氣管周圍鬆散的「非壞死性肉芽腫」與淋巴球浸潤。"
+          "caption": "過敏性肺炎 HP（PPT p.9）：吸入有機抗原（農夫肺／養鴿肺／空調肺），病變以細支氣管為中心，含間質發炎與鬆散非壞死肉芽腫。"
         },
         {
           "image": "lec_10_fig_02.jpg",
-          "caption": "肺泡蛋白沉積症 PAP（PPT p.22）：90% 源自自體免疫 anti-GM-CSF 導致巨噬細胞失能；肺泡腔填滿粉紅均質脂蛋白，CT 見招牌 Crazy-paving pattern。"
-        }
-      ],
-      "bullets": [
-        {
-          "head": "{{past:Sarcoidosis（類肉瘤病）}} 四大考點",
-          "body": "① 病因不明（@@絕非石棉暴露、非抽菸！@@）；② 好發**女性略高於男性**；③ CXR 招牌為**雙側肺門淋巴結對稱腫大**；④ 屬**限制性肺病**，切片見密集 **{{past:non-necrotizing granulomas}}**，多數預後良好。",
-          "exam": true
-        }
-      ]
-    },
-    {
-      "layout": "narrative_figure",
-      "title": "肺血管疾病：肺栓塞（PE）與肺高壓（PH）",
-      "subtitle": "PE >95% 來自下肢深靜脈血栓（DVT）；BMPR2 突變只佔少數遺傳型 PH，多數 PH 是次發！",
-      "source_ref": "PPT p.29–40｜共筆-2 p.10–14",
-      "fig_pos": "bottom",
-      "fig_grid": true,
-      "keep_together": true,
-      "prose": "肺栓塞（Pulmonary embolism, PE）是臨床極危險的隱形殺手，因為 **60–80% 小栓子無症狀**（多數可被溶解），但一旦大血塊卡住肺動脈主幹分岔處形成 **{{past:saddle embolus}}**，就能立刻引發急性右心衰與猝死！",
-      "figures": [
+          "caption": "脫屑性間質性肺炎 DIP（PPT p.14）：30–50 歲抽菸者，肺泡腔塞滿棕色 smokers' macrophages（對戒菸＋類固醇反應極佳）。"
+        },
         {
           "image": "lec_10_fig_03.jpg",
-          "caption": "鞍狀栓子 Saddle embolus（PPT p.29）：巨大血栓橫跨卡死肺動脈左右分岔處，阻斷雙側血流極為致命。"
-        },
+          "caption": "肺泡蛋白沉積症 PAP（PPT p.22）：90% 自體免疫 **anti-GM-CSF** → 肺泡塞滿均質脂蛋白液、CT 呈 **Crazy-paving pattern**。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "Part II 開場重點數據速核（PPT p.3–24）",
+          "body": "- **{{past:Sarcoidosis}}**：<40 歲年輕女性略多、非裔>白>亞、**90% 雙肺門 LN**、沿淋巴管血管之 **non-necrotizing granuloma**；65–70% 幾無殘留恢復。\n- **HP**：急性（暴露 **4–6 hr** 發燒喘、持續 12 hr–數天）vs 慢性（纖維化）。\n- **DIP vs RB-ILD**：**smokers' macrophages** 在肺泡（DIP，戒菸＋類固醇）vs 在呼吸細支氣管周邊（RB-ILD，戒菸）。\n- **PLCH**：年輕抽菸者、不規則囊腔、部分帶 ***BRAF* 突變**。\n- **PAP**：90% anti-GM-CSF；治療＝全肺灌洗（whole-lung lavage）＋ GM-CSF。",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "肺血管疾病（上）：肺栓塞（PE）、鞍狀栓子與出血性梗塞",
+      "subtitle": ">95% 來自下肢深靜脈血栓（DVT）；60–80% 無症狀，卻佔成人急性住院死亡的 10%！",
+      "source_ref": "PPT p.26–31",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "**Pulmonary embolism（PE）**幾乎全為栓子塞住肺動脈（**>95% 源自下肢深靜脈血栓 DVT**）。造成兩大危機：① **呼吸窘迫**（有通氣但無灌流 V/Q mismatch）；② **血流動力崩潰**（阻塞阻力暴增 → 急性右心衰）。七大誘因：**久坐臥床（immobilization）、心衰竭、創傷、口服避孕藥、惡性腫瘤、手術、遺傳高凝血疾病**。",
+      "figures": [
         {
           "image": "lec_10_fig_04.jpg",
-          "caption": "肺出血性梗塞（PPT p.30）：小血栓堵住肺動脈遠端分支；因肺具雙套供血（肺＋支氣管動脈），形成楔形深暗紅色出血梗塞。"
-        }
-      ],
-      "bullets": [
-        {
-          "head": "{{past:PE}} 必背鐵律與 {{past:PH}} 基因陷阱",
-          "body": "① **PE 來源**：>95% 來自**{{past:下肢深層靜脈血栓（DVT）}}**（@@非心臟、非肺靜脈！@@），危險因子含久坐臥床、心衰、口服避孕藥、創傷，約 30% 會復發。\n② **肺高壓（PH）**：大多數 PH 為**次發性**（繼發於左心衰、COPD 等心肺病）；**BMPR2 突變**確實導致原發／遺傳型 PH，但只佔總數極少部分！",
-          "exam": true
-        }
-      ]
-    },
-    {
-      "layout": "narrative_figure",
-      "title": "細菌性 vs 病毒性肺炎",
-      "subtitle": "兩者皆可造成社區型肺炎（CAP）——顯微一看 Neutrophils vs Lymphocytes 立刻分出！",
-      "source_ref": "PPT p.46–52｜共筆-2 p.18–30",
-      "fig_pos": "bottom",
-      "fig_grid": true,
-      "keep_together": true,
-      "prose": "急性肺炎最愛考**病原類型與浸潤細胞配對**：無論細菌或病毒都可以造成**社區型肺炎（{{past:CAP}}）**！細菌性肺炎（大葉性 lobar 或小葉支氣管性 bronchopneumonia）典型表現高燒膿痰、肺泡腔滿布 **{{past:neutrophils}}**；病毒性肺炎症狀較溫和、主要侵犯肺泡間質、滿布 **{{past:lymphocytes}}**。",
-      "figures": [
-        {
-          "image": "lec_10_fig_05.jpg",
-          "caption": "大葉性細菌性肺炎（PPT p.47）：整葉沿葉間裂均勻實變（consolidation），經典四階段：Congestion → Red hepatization → Gray hepatization → Resolution。"
+          "caption": "鞍狀栓子 Saddle embolus（PPT p.29）：巨大血栓卡死於左右肺動脈主幹分岔處，可立即引發急性右心衰竭與猝死。"
         },
         {
-          "image": "lec_10_fig_06.jpg",
-          "caption": "病毒性間質肺炎（PPT p.52）：肺泡間隔增寬並充滿單核淋巴球浸潤，肺泡腔內相對乾淨無膿性滲出物。"
+          "image": "lec_10_fig_05.jpg",
+          "caption": "肺出血性梗塞（PPT p.30）：小栓子阻塞遠端分支（約 **10% 發生**），楔形尖端指向肺門；因肺雙重血供形成出血性缺血壞死。"
         }
       ],
       "bullets": [
         {
-          "head": "急性肺炎細胞浸潤速記",
-          "body": "**細菌性**：肺泡腔塞滿 **{{past:neutrophils}}** 與纖維素（典型 Streptococcus pneumoniae）。**病毒性／非典型**：肺泡壁（間質）增厚並浸潤 **{{past:lymphocytes}}**（如 Mycoplasma、流感、COVID-19）。**慢性肺炎（TB／黴菌）**：以 **{{past:granuloma}}** 為主。",
+          "head": "PE 必背四大臨床數據（PPT p.31）",
+          "body": "① **60–80% 臨床無症狀（silent）**；② 僅 **10%** 產生肺出血性梗塞；③ **30% 高復發風險**；④ 佔成人急性住院死亡原因約 **10%**。",
           "exam": true
         }
       ]
     },
     {
       "layout": "narrative_figure",
-      "title": "肺結核（Tuberculosis, TB）：初感染、再活化與特殊染色",
-      "subtitle": "Ghon complex＝初感染；雙上葉尖端空洞＝再活化；乾酪壞死肉芽腫＋AFB 桃紅細桿！",
-      "source_ref": "PPT p.66–71｜共筆-2 p.38–48",
+      "title": "肺血管疾病（下）：肺高壓（PH / BMPR2）＆ Goodpasture 症候群",
+      "subtitle": "PH 多數為次發性（心肺病），BMPR2 只佔少數原發遺傳型；Goodpasture＝肺出血＋RPGN！",
+      "source_ref": "PPT p.32–41",
       "fig_pos": "bottom",
       "fig_grid": true,
       "keep_together": true,
-      "prose": "肺結核（TB）是台灣與病理考試的雙重常客。致病菌為 *Mycobacterium tuberculosis*（**細菌**，@@絕非黴菌！@@），因其富含蠟質細胞壁無法用一般 Gram stain 上色，必須靠 **{{past:Acid-fast stain (AFB)}}** 染成桃紅色細桿菌才能確診。",
+      "prose": "定義上，靜止狀態**平均肺動脈壓（mPAP）≥ 25 mmHg** 即為**肺高壓（Pulmonary hypertension, PH）**，最終導致右心室肥厚與**失代償肺心症（cor pulmonale）**死亡。而 **Goodpasture syndrome** 則是肺出血症候群中最經典的自體免疫雙打疾病（另有特發性肺含鐵血黃素沉積症與血管炎相關出血）。",
       "figures": [
         {
+          "image": "lec_10_fig_06.jpg",
+          "caption": "肺高壓病理變化（PPT p.34–35）：中層平滑肌肥厚（medial hypertrophy）、內膜纖維化、動脈硬化斑塊與招牌 **叢狀病變（plexiform lesion）**。"
+        },
+        {
           "image": "lec_10_fig_07.jpg",
-          "caption": "Primary TB—Ghon complex（PPT p.66）：初次感染典型組合——肺實質周邊小病灶 ＋ 同側肺門淋巴結腫大。"
+          "caption": "Goodpasture 肺出血（PPT p.39）：肺泡內出血與大量含鐵血黃素巨噬細胞（Prussian blue 染鮮藍）。"
         },
         {
           "image": "lec_10_fig_08.jpg",
-          "caption": "Secondary TB 再活化（PPT p.67）：好發於免疫力下降成人之「雙側上肺葉尖端」，常形成空洞（cavitation）與廣泛纖維化。"
+          "caption": "Goodpasture 免疫螢光 IF（PPT p.40）：沿基底膜呈光滑 **線性（linear）免疫球蛋白 IgG 沉積**。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "Primary PH vs Secondary PH（PPT p.32, 36）",
+          "body": "- **Primary PH（少見）**：**20–40 歲女性**，多有遺傳背景（***BMPR2* 基因突變**）。\n- **Secondary PH（最常見！）**：COPD／ILD、心臟病（二尖瓣狹窄）、反覆肺栓塞、自體免疫、睡眠呼吸中止。\n- 治療：矯正原發因、血管擴張劑、肺移植。"
         },
         {
+          "head": "Goodpasture Syndrome 核心重點（PPT p.38, 41）",
+          "body": "抗體攻擊 **第四型膠原蛋白 α3 鏈（anti-GBM autoantibody）** → 同步摧毀腎絲球基底膜（**RPGN 快速進展性腎衰竭**）與肺泡基底膜（**壞死出血性間質肺炎、咳血**）。治療靠**密集血漿置換（plasmapheresis）＋免疫抑制劑**。"
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "社區型肺炎：細菌性（Lobar vs Broncho）vs 病毒性（流感 / COVID-19）",
+      "subtitle": "兩者皆可是 CAP！細菌看「肺泡腔 Neutrophils」，病毒看「間質 Lymphocytes」！",
+      "source_ref": "PPT p.43–58",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "肺炎症候群依獲得環境分為：社區型（CAP）、醫療照護相關（HCAP）、院內型（HAP）、吸入性、慢性、壞死／肺膿瘍與免疫不全型。其中健康人最常得到 **{{past:CAP（社區型肺炎）}}**，**無論細菌或病毒都可以引發！**",
+      "figures": [
+        {
           "image": "lec_10_fig_09.jpg",
-          "caption": "TB 壞死性肉芽腫（PPT p.70）：中央均質無結構粉紅乾酪狀壞死（caseous necrosis），外圍由類上皮巨噬細胞與 Langhans 多核巨細胞環繞。"
+          "caption": "細菌性肺炎兩大分布（PPT p.46–48）：左為 **Bronchopneumonia**（斑片多發實變）；右為 **Lobar pneumonia**（整葉均勻實變）。"
         },
         {
           "image": "lec_10_fig_10.jpg",
-          "caption": "Acid-fast stain / Ziehl-Neelsen（PPT p.71）：藍色背景下可見纖細微彎的桃紅色抗酸桿菌（AFB），證實結核菌感染。"
-        }
-      ],
-      "bullets": [
-        {
-          "head": "{{past:肺結核（TB）}} 四大必考重點",
-          "body": "① 病原為細菌 *Mycobacterium tuberculosis*（@@非黴菌！無法以 Gram stain 染色@@），**{{past:Acid-fast stain (AFB)}}** 染成**桃紅色細桿**。\n② 典型組織變化為 **{{past:necrotizing granuloma}}（caseous necrosis）**，含巨噬細胞與 Langhans 多核巨細胞（@@非嗜中性球！@@）。\n③ **Ghon complex**＝Primary 初感染；**上肺葉尖端空洞**＝Secondary 再活化；**Miliary TB**＝免疫力低下者血行全身播散。",
-          "exam": true
-        }
-      ]
-    },
-    {
-      "layout": "narrative_figure",
-      "title": "肺腺癌（Adenocarcinoma）與台灣 EGFR 突變差異",
-      "subtitle": "台灣第一大肺癌、好發周邊與不抽菸女性——東亞 EGFR 突變率約 40–55%（歐美僅 5–15%）！",
-      "source_ref": "PPT p.91–93｜共筆-2 p.58–62",
-      "fig_pos": "bottom",
-      "fig_grid": true,
-      "keep_together": true,
-      "prose": "肺部惡性腫瘤中，**轉移性腫瘤**整體最常見（常呈多發圓球結節）。在原發肺癌中，台灣近數十年發生率明顯改變：**{{past:Adenocarcinoma（肺腺癌）}}**已躍居第一且持續上升（特別是不抽菸女性），其驅動基因在東西方差異極大，是標靶治療（TKI）的核心依據。",
-      "figures": [
+          "caption": "大葉性肺炎實變大體（PPT p.47）：經典四階段：充血 → 紅肝變 → 灰肝變 → 消退吸收。"
+        },
         {
           "image": "lec_10_fig_11.jpg",
-          "caption": "肺腺癌 Adenocarcinoma 肉眼（PPT p.91）：典型位於「肺臟周邊（peripheral）」之單發黃白色結節，與抽菸關聯相對較弱。"
+          "caption": "細菌性肺炎顯微（PPT p.49）：肺泡腔塞滿富含 **{{past:neutrophils（嗜中性球）}}** 的纖維素性滲出物。"
         },
         {
           "image": "lec_10_fig_12.jpg",
-          "caption": "東西方肺腺癌驅動基因分布比較（PPT p.93）：東亞以 EGFR 突變為主（40–55%），歐美則以 KRAS 突變較高（20–30%），EGFR 僅 5–15%。"
+          "caption": "病毒性間質肺炎（PPT p.52）：發炎位於**肺泡壁間質**，充滿 **{{past:lymphocytes}}**／巨噬細胞，偶見病毒包涵體（如 CMV）。"
         }
       ],
       "bullets": [
         {
-          "head": "{{past:Adenocarcinoma}} 考點總覽",
-          "body": "**周邊位置**、**不抽菸女性**好發、台灣發生率第一且上升中；顯微呈腺管排列（acinar / papillary / lepidic），分子檢測重點為 **{{past:EGFR}} / ALK / ROS1**。",
-          "exam": true
+          "head": "細菌性 CAP 八大病原與併發症（PPT p.45, 50）",
+          "body": "**最常見：*Streptococcus pneumoniae***；另有 *H. influenzae*、*M. catarrhalis*、*S. aureus*、*K. pneumoniae*、*P. aeruginosa*、*Legionella*、*Mycoplasma*。症狀高燒畏寒膿痰；三大併發症：**肺膿瘍（abscess）、膿胸（empyema）、菌血症（bacteremia）**。"
+        },
+        {
+          "head": "病毒性肺炎：流感（Epidemic vs Pandemic）＆ 新冠（PPT p.51–57）",
+          "body": "常見病毒：流感 A/B、hMPV、冠狀病毒（SARS-CoV-2）、RSV、腺病毒、麻疹、水痘；多輕微自癒但可併發細菌感染或 ARDS。\n- **流感**：A/B/C 依核蛋白；亞型依 **H1–3（血凝素）與 N1–2（神經胺酸酶）**。**Epidemic（小流行）**＝H/N 突變（部分人有抗性）；**Pandemic（大流行，如 1918 殺 2–4 千萬人）**＝與動物病毒基因重組（所有人無抗性）。"
         }
       ]
     },
     {
       "layout": "narrative_figure",
-      "title": "抽菸相關中央型肺癌：鱗狀細胞癌（SCC）與小細胞癌（SCLC）",
-      "subtitle": "老菸槍男性中央腫塊——看見角化珠是 SCC，深藍小圓細胞配 TP53/RB 就是最惡性的 SCLC！",
-      "source_ref": "PPT p.95–98｜共筆-2 p.63–68",
+      "title": "吸入性肺炎（Aspiration）與肺膿瘍（Lung Abscess）",
+      "subtitle": "意識不清呛入胃酸或口腔菌叢——好發重力下垂肺區，常演變成化膿空洞肺膿瘍！",
+      "source_ref": "PPT p.59–63",
       "fig_pos": "bottom",
       "fig_grid": true,
       "keep_together": true,
-      "prose": "相較於腺癌偏重周邊與不抽菸女性，**Squamous cell carcinoma（SCC）** 與 **Small cell carcinoma（SCLC）** 都與**重度抽菸**強烈相關，且典型位於**中央／肺門大支氣管旁**，容易阻塞氣道導致阻塞性肺炎或肺塌陷。",
+      "prose": "**吸入性肺炎**發生於嘔吐或吞嚥反射異常者（如昏迷、酗酒、中風），同時包含**胃酸化學損傷**與**口腔厭氧菌細菌感染**，病程猛烈常致命。若造成肺組織化膿性壞死液化並挖出空腔，即為 **Lung abscess（肺膿瘍）**。",
       "figures": [
         {
           "image": "lec_10_fig_13.jpg",
-          "caption": "肺鱗癌 SCC 肉眼（PPT p.95）：典型位於「中央／肺門大支氣管旁」，抽菸男性好發，常堵塞氣道引起肺塌陷。"
+          "caption": "吸入性肺炎切片（PPT p.61）：下垂肺區斑片實變、嗜中性球壞死，招牌線索是**外來食物異物顆粒引發多核巨細胞反應**！"
         },
         {
           "image": "lec_10_fig_14.jpg",
-          "caption": "肺鱗癌切片（PPT p.96）：招牌粉紅同心圓角化現象（keratinization / keratin pearl），偶見細胞間橋。"
-        },
-        {
-          "image": "lec_10_fig_15.jpg",
-          "caption": "小細胞肺癌 SCLC（PPT p.98）：深藍小圓細胞、細胞質極少、擠壓偽影（crush artifact），生長最快、預後最差（TP53 / RB 突變）。"
+          "caption": "肺膿瘍 Lung abscess（PPT p.63）：肺實質化膿壞死掏出明顯厚壁膿腔，最常見病因即為吸入感染物質。"
         }
       ],
       "bullets": [
         {
-          "head": "SCC vs SCLC 一秒對照",
-          "body": "- **{{past:Squamous cell carcinoma (SCC)}}**：**中央**、抽菸男性、**{{past:keratinization}}**、常見空洞化與高血鈣（PTHrP）。\n- **{{past:Small cell carcinoma (SCLC)}}**：**中央**、重度抽菸男性、**{{past:TP53 + RB}}**、早期轉移、**@@最惡性預後最差@@**（以化放療為主，多不適合手術）。",
+          "head": "Lung Abscess 六大病因（PPT p.62）",
+          "body": "① **吸入感染物（第一常見！）**；② 先前原發肺感染；③ 敗血性栓子；④ 腫瘤阻塞壞死；⑤ 外傷／鄰近器官蔓延／血行播散；⑥ 不明原因（cryptogenic）。"
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "慢性肺炎與肺結核（TB）：Primary / Secondary / Miliary 與特殊染色",
+      "subtitle": "TB 是「細菌」絕非黴菌！Ghon＝初感染、雙上葉尖端空洞＝再活化、AFB 染桃紅細桿！",
+      "source_ref": "PPT p.64–71",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "慢性肺炎好發於免疫正常者，典型表現為**{{past:肉芽腫性發炎}}（granulomatous inflammation）**（病原含細菌 TB、黴菌、寄生蟲）。TB 致病菌為 ***Mycobacterium tuberculosis***（另有 *M. bovis*、*M. africanum*），因厚蠟質細胞壁無法用 Gram stain 染色，須以 **{{past:Acid-fast stain (AFB)}}** 確診！",
+      "figures": [
+        {
+          "image": "lec_10_fig_15.jpg",
+          "caption": "Primary TB — Ghon complex（PPT p.66）：初次感染未致敏宿主——肺實質周邊病灶 ＋ 同側肺門淋巴結腫大。"
+        },
+        {
+          "image": "lec_10_fig_16.jpg",
+          "caption": "Secondary TB（PPT p.67）：潛伏再活化或外源再感染——典型侵犯**雙側上肺葉尖端**，伴**空洞化（cavitation）與纖維鈣化疤痕**。"
+        },
+        {
+          "image": "lec_10_fig_17.jpg",
+          "caption": "Progressive / Miliary TB（PPT p.68）：老人或免疫低下者侵蝕血管支氣管，血行播散全身（圖示脾臟粟粒狀 TB 結節）。"
+        },
+        {
+          "image": "lec_10_fig_18.jpg",
+          "caption": "TB 抗酸染色 AFB（PPT p.71）：藍背景下清楚見纖細微彎的**桃紅色抗酸桿菌**（切片搭乾酪壞死＋Langhans 巨細胞）。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "TB 考前防呆三鐵律",
+          "body": "① *M. tuberculosis* 是 **細菌**（@@絕非黴菌！@@）；② 組織學招牌是 **{{past:necrotizing granuloma}}（caseous necrosis）＋ Langhans giant cells**（@@非嗜中性球！@@）；③ **Ghon complex＝Primary**；**上葉尖端空洞＝Secondary**。",
           "exam": true
         }
       ]
     },
     {
       "layout": "narrative_figure",
-      "title": "肋膜腔疾病（Mesothelioma）與前縱隔胸腺瘤（Thymoma）",
-      "subtitle": "間皮瘤 90% 有石棉史但暴露者僅 7–10% 得病；胸腺瘤才伴隨重症肌無力（MG）！",
-      "source_ref": "PPT p.109–126｜共筆-2 p.72–82",
+      "title": "黴菌性肺炎（Aspergillus / Cryptococcus）＆ 免疫不全 PJP",
+      "subtitle": "麴菌依免疫狀態演三齣戲；AIDS 肺囊蟲見泡沫滲出液＋4–6 μm 碗狀／船狀囊體！",
+      "source_ref": "PPT p.72–81",
       "fig_pos": "bottom",
       "fig_grid": true,
       "keep_together": true,
-      "prose": "先防呆三個常混淆的名詞：**Pleural effusion**＝肋膜腔積**液**（常見心衰竭）；**Pneumothorax**＝肋膜腔積**氣**；**Empyema**＝**膿胸**（發炎膿液，@@絕非 Emphysema 肺氣腫！@@）。另外，肋膜最常見的惡性腫瘤其實是**轉移癌（metastatic tumor）**，其次才是原發的惡性間皮瘤。",
+      "prose": "黴菌性肺炎重點掌握 **Aspergillosis（三型！）**、**Cryptococcosis** 與愛滋病最常見的機會性肺炎——**Pneumocystis jirovecii（PJP）**。免疫不全者其他常見病原尚有 CMV、*MAC*（*M. avium-intracellulare*）與侵襲性念珠菌。",
       "figures": [
         {
-          "image": "lec_10_fig_16.jpg",
-          "caption": "惡性肋膜間皮瘤 Mesothelioma（PPT p.113）：厚實黃白色腫瘤外殼緊緊包裹整葉肺臟，常併發收縮性肺塌陷（contraction atelectasis）。"
+          "image": "lec_10_fig_19.jpg",
+          "caption": "麴菌球 Aspergilloma（PPT p.74）：\"Ball in hole\"——麴菌定殖在既有空洞（如舊 TB 洞）內形成黴菌球。"
         },
         {
-          "image": "lec_10_fig_17.jpg",
-          "caption": "胸腺瘤 Thymoma 肉眼（PPT p.121）：位於前縱隔腔，呈分葉狀黃褐色包膜腫瘤；依是否穿透包膜分為 invasive 與 noninvasive。"
+          "image": "lec_10_fig_20.jpg",
+          "caption": "侵襲性麴菌症（PPT p.75–76）：免疫低下者出現壞死性肺炎與血管侵犯；特徵：**有隔膜、45° 銳角分枝菌絲**（偶見 fruiting bodies）。"
         },
         {
-          "image": "lec_10_fig_18.jpg",
-          "caption": "胸腺瘤 Thymoma 顯微（PPT p.124）：淡染腫瘤上皮細胞與大量深藍不成熟 T 淋巴球（immature T cells）混雜，伴重症肌無力（MG）且預後優於胸腺癌。"
+          "image": "lec_10_fig_21.jpg",
+          "caption": "隱球菌 Cryptococcus（PPT p.77–78）：5–10 μm 帶厚莢膜酵母菌（土壤／**鳥糞**），**Mucicarmine (+) 染紅莢膜**；侵犯腦膜炎與肺肉芽腫。"
+        },
+        {
+          "image": "lec_10_fig_22.jpg",
+          "caption": "肺囊蟲肺炎 PJP（PPT p.80–81）：**AIDS 最常見機會性感染**；H&E 見肺泡內**泡沫狀滲出液（frothy/foamy exudate）**，銀染見 **4–6 μm 碗／船形囊體**。"
         }
       ],
       "bullets": [
         {
-          "head": "{{past:Malignant mesothelioma}} 必考數據",
-          "body": "屬高度惡性肋膜腫瘤（50% 一年內死亡）。**約 90% 患者有石棉暴露史**，但暴露者一生中**僅 7–10% 會發病**；潛伏期長達 **{{past:25–45 年}}**，台灣預估於 **2027 年**達死亡高峰，常合併 **contraction atelectasis**。",
-          "exam": true
+          "head": "Aspergillus 三型分清宿主狀態（PPT p.73）",
+          "body": "① **ABPA（過敏性支氣管肺麴菌症）**：健康人／氣喘者產生過敏反應；② **Aspergilloma（黴菌球）**：既有空洞內定殖；③ **Invasive aspergillosis（侵襲性）**：**免疫低下者**壞死性肺炎＋侵犯血管。"
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "肺腫瘤（上）：肺腺癌（Adenocarcinoma）與東西方 EGFR 差異",
+      "subtitle": "台灣第一大原發肺癌且持續上升——周邊位置、不抽菸女性、東亞 EGFR 40–55%！",
+      "source_ref": "PPT p.83–93",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "原發肺腫瘤中 **90–95% 是惡性上皮癌（Carcinomas）**、**5% 為類癌（Carcinoid）**、2–5% 為間質或其他。肺癌為**全球癌症死亡第一名**（高峰 65–74 歲，**80% 與抽菸相關**，另有石棉、輻射與空汙）。近年女性與不抽菸者比例最高的 **{{past:Adenocarcinoma}}** 已全面超車鱗癌。",
+      "figures": [
+        {
+          "image": "lec_10_fig_23.jpg",
+          "caption": "肺腺癌大體（PPT p.91）：典型位於**肺臟周邊（peripheral）**、體積相對鱗癌較小；癌前病變為 **AAH（非典型腺瘤增生）→ AIS（原位腺癌）**。"
         },
         {
-          "head": "{{past:Thymoma}} vs Thymic carcinoma",
-          "body": "伴隨 **{{past:重症肌無力（myasthenia gravis, MG）}}** 的是 **{{past:Thymoma}}**（@@非胸腺癌！@@）。顯微由腫瘤上皮細胞混雜大量 **{{past:immature T cells}}** 組成，預後明顯優於極惡性的胸腺癌（thymic carcinoma）。",
+          "image": "lec_10_fig_24.jpg",
+          "caption": "東西方肺腺癌驅動基因分布（PPT p.93）：**東亞 EGFR 突變 40–55%**（歐美僅 5–15%）；歐美則 KRAS 較高（20–30%）；其他標靶含 **ALK、ROS1、BRAF、RET**。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "{{past:Adenocarcinoma}} 考前必背四關鍵",
+          "body": "① **周邊（peripheral）**；② **女性與不抽菸者最常見**；③ 癌前＝**AAH / AIS**；④ **東亞 {{past:EGFR}} 突變約 50%**（歐美僅 10%），是標靶治療（TKI）的核心依據。",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "肺腫瘤（下）：SCC、SCLC（Azzopardi）、Carcinoid 與轉移癌",
+      "subtitle": "中央抽菸男性找 SCC/SCLC；年輕非吸菸支氣管息肉找 Carcinoid；多發圓球結節找轉移癌！",
+      "source_ref": "PPT p.94–102",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "相較於腺癌好發周邊，**SCC** 與最惡性的 **SCLC** 都牢牢佔據**中央／肺門大支氣管**並與抽菸男性高度綁定。另外記住：**肺臟是全身轉移性惡性腫瘤最常見的停靠站！**",
+      "figures": [
+        {
+          "image": "lec_10_fig_25.jpg",
+          "caption": "肺鱗癌 SCC 大體（PPT p.95）：中央／肺門大支氣管旁，癌前＝鱗狀異生與原位癌（CIS）。"
+        },
+        {
+          "image": "lec_10_fig_26.jpg",
+          "caption": "肺鱗癌顯微（PPT p.96）：招牌粉紅 **{{past:keratinization}}（角化珠）**與**細胞間橋（intercellular bridges）**。"
+        },
+        {
+          "image": "lec_10_fig_27.jpg",
+          "caption": "小細胞肺癌 SCLC（PPT p.98）：最惡性！小細胞質少、細顆粒核染色質、血管壁藍染（**Azzopardi effect**）；**TP53 (75–90%) ＋ RB (~100%)**。"
+        },
+        {
+          "image": "lec_10_fig_28.jpg",
+          "caption": "類癌 Carcinoid（PPT p.100–101）：低中度神經內分泌瘤（1–5%），多 <40 歲（20–40% 不抽菸）；中央支氣管息肉樣，10% 出現類癌徵候群（腹瀉／潮紅／發紺）。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "治療原則與轉移癌特徵（PPT p.99, 102）",
+          "body": "- **肺癌治療**：早期＝手術；晚期＝化療、放療、標靶（腺癌驅動基因）、免疫治療。\n- **轉移性肺腫瘤（Metastatic tumors）**：最常見表現為**雙肺多發界線清楚的圓球結節（multiple discrete nodules）**（PPT p.102）。",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "肋膜腔疾病：積液、氣胸／張力氣胸與惡性肋膜間皮瘤（Mesothelioma）",
+      "subtitle": "Empyema 是膿胸不是肺氣腫！間皮瘤潛伏 25–45 年，台灣預估 2027 年達死亡高峰！",
+      "source_ref": "PPT p.103–115",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "正常肋膜腔僅有 **< 15 mL** 清澈漿液。積液過多五大機轉：靜水壓↑、血管通透性↑、滲透壓↓、肋膜腔負壓↑、淋巴引流↓。特別防呆名詞：**Empyema（膿胸）≠ Emphysema（肺氣腫）**！",
+      "figures": [
+        {
+          "image": "lec_10_fig_29.jpg",
+          "caption": "右側張力性氣胸 Tension pneumothorax（PPT p.109）：空氣只進不出累積壓迫縱隔，將心臟氣管明顯推向**對側（左側）**，屬致命急症！"
+        },
+        {
+          "image": "lec_10_fig_30.jpg",
+          "caption": "間皮瘤潛伏期與台灣高峰預測（PPT p.111–112）：暴露後約 40 年（25–45 年）發病，台灣預估 **2027 年**達高峰！"
+        },
+        {
+          "image": "lec_10_fig_31.jpg",
+          "caption": "惡性肋膜間皮瘤大體（PPT p.113）：厚實黃白腫瘤外殼包裹臟／壁層肋膜，引發 **contraction atelectasis**。"
+        },
+        {
+          "image": "lec_10_fig_32.jpg",
+          "caption": "間皮瘤三大分型（PPT p.113–114）：**Epithelioid（60–80%）**、Sarcomatoid（10–12%）、Biphasic（10–15%）。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "肋膜積液四大類型與氣胸兩關鍵（PPT p.105–107）",
+          "body": "- **積液**：**Empyema**（膿性滲出液）、**Hydrothorax**（多心衰）、**Hemothorax**（創傷／主動脈瘤破）、**Chylothorax**（乳白色淋巴液）。\n- **氣胸**：年輕人 **Spontaneous idiopathic**（肋膜下小氣泡 subpleural blebs 破裂，易復發）；**Tension**（縱隔向對側偏移致命）。"
+        },
+        {
+          "head": "{{past:Malignant Mesothelioma}} 必背五數據（PPT p.110, 115）",
+          "body": "① **90%** 有石棉暴露史；② 重度暴露者一生僅 **7–10%** 發病；③ 潛伏期 **{{past:25–45 年}}**；④ 同時合併肺石棉纖維化（asbestosis）約 **20%**；⑤ **50% 於 12 個月內死亡**（極少存活 >2 年）。",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "胸腺病理（Thymus）：DiGeorge、胸腺增生、胸腺瘤（MG）與胸腺癌",
+      "subtitle": "Thymoma 有包膜、有不成熟 T 細胞、伴隨重症肌無力（MG）；胸腺癌三項通通「沒有」！",
+      "source_ref": "PPT p.116–126",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "胸腺是 T 細胞成熟的「**胸腺大學（thymic university）**」，會隨年齡漸進退化萎縮。考題最愛把 **Thymoma（胸腺瘤）** 與極惡性的 **Thymic carcinoma（胸腺癌）** 拿來做「有沒有 MG、有沒有不成熟 T 細胞、有沒有包膜」的對照陷阱！",
+      "figures": [
+        {
+          "image": "lec_10_fig_33.jpg",
+          "caption": "胸腺瘤 Thymoma 大體（PPT p.123）：前縱隔分葉狀灰白堅硬腫塊；依是否穿透纖維包膜分 **non-invasive vs invasive**。"
+        },
+        {
+          "image": "lec_10_fig_34.jpg",
+          "caption": "胸腺瘤顯微（PPT p.124）：腫瘤上皮細胞混雜大量**良性不成熟 T 淋巴球（thymocytes）**。"
+        },
+        {
+          "image": "lec_10_fig_35.jpg",
+          "caption": "胸腺癌 Thymic carcinoma（PPT p.125）：最惡性胸腺上皮癌——**無包膜分葉、無不成熟 T 細胞、罕見 MG、預後極差**。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "胸腺發育與增生（PPT p.120–122）",
+          "body": "- **Thymic hypoplasia / aplasia**：**DiGeorge syndrome**（細胞免疫嚴重缺陷）。\n- **Thymic cyst**：多意外發現，含漿液或黏液。\n- **Follicular / Lymphoid hyperplasia**：**生發中心大增，最常見於重症肌無力（MG）！**\n- **True thymic hyperplasia**：比同年齡正常大，但組織結構正常。"
+        },
+        {
+          "head": "{{past:Thymoma}} vs Thymic Carcinoma（必考！）",
+          "body": "- **{{past:Thymoma}}**：具包膜分葉、含 **{{past:immature T cells}}**、**強烈關聯 {{past:MG（重症肌無力）}}**與自體免疫、多惰性但可侵犯轉移。\n- **Thymic carcinoma**：**無包膜、無不成熟 T 細胞、極少伴隨 MG**、預後差。",
           "exam": true
         }
       ]
@@ -256,23 +407,23 @@ window.PATH_MID_LECTURES["10"] = {
       "source_ref": "0929-2 總結",
       "take_homes": [
         {
-          "head": "PE & Sarcoidosis",
-          "body": "PE >95% 下肢 DVT、saddle embolus 堵主幹；Sarcoidosis 非壞死肉芽腫＋雙肺門 LN＋女性略多。"
+          "head": "PE、PH 與 Goodpasture",
+          "body": "PE >95% 下肢 DVT（60–80% 沉默、30% 復發）；PH 多次發（BMPR2 少數、plexiform）；Goodpasture＝anti-GBM α3 IV、線性 IF、RPGN+咳血。"
         },
         {
-          "head": "肺炎與 TB",
-          "body": "細菌＝neutrophils、病毒＝lymphocytes（皆可為 CAP）；TB：Ghon＝初感染、雙上葉空洞＝再活化、AFB 紅桿。"
+          "head": "肺炎、TB 與黴菌",
+          "body": "細菌＝neutrophils、病毒＝lymphocytes（皆可 CAP）；TB（Ghon/上葉空洞/AFB 紅桿）；Aspergillus 三型、Crypto Mucicarmine+、AIDS PJP 泡沫。"
         },
         {
-          "head": "三大原發肺癌",
-          "body": "AdCA（周邊／女性／台灣 EGFR 50%）；SCC（中央／抽菸／角化）；SCLC（中央／TP53+RB／最惡性）。"
+          "head": "肺癌與轉移",
+          "body": "AdCA（周邊／女不抽菸／EGFR 東亞 40–55%）；SCC（中央／角化／間橋）；SCLC（最惡性／TP53+RB／Azzopardi）；Carcinoid <40 歲。"
         },
         {
-          "head": "間皮瘤與胸腺瘤",
-          "body": "Mesothelioma（惡性、25–45 年潛伏、僅 7–10% 發病）；Thymoma（前縱隔＋MG＋immature T cells）。"
+          "head": "肋膜與胸腺",
+          "body": "Empyema≠Emphysema；Mesothelioma（90% 石棉、7–10% 得病、25–45 年潛伏、2027 高峰）；Thymoma（包膜＋immature T＋MG）vs 胸腺癌（皆無）。"
         }
       ],
-      "mnemonics": "- **肉芽腫會不會爛**：「**TB/GPA** 會壞死，**Sarcoid/HP** 不壞死；氣喘 IPF 沒肉芽腫」。\n- **肺癌雙極**：「不抽菸女周邊＝AdCA（EGFR）；老菸槍男中央＝SCC（角化）／SCLC（最毒）」。"
+      "mnemonics": "- **肉芽腫分類**：「**TB/GPA** 壞死，**Sarcoid/HP** 不壞死」。\n- **肺癌鐵三角**：「周邊女腺 **EGFR**、中央男鱗**角化珠**、中央小細 **TP53/RB** 最毒」。\n- **胸腺瘤 vs 胸腺癌**：「瘤有 **MG** 有 T 細胞有包膜，癌三項通通沒有」。"
     }
   ],
   "quizzes": [

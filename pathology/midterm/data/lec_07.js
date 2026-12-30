@@ -3,234 +3,275 @@ window.PATH_MID_LECTURES["07"] = {
     "id": "07",
     "code": "20260922-1",
     "title": "Head & Neck Pathology Part I: Upper Respiratory System",
-    "short_title": "過敏性鼻炎與息肉、鼻腔壞死三劍客（Aspergillus/GPA/NK-T lymphoma）、鼻竇乳頭瘤與血管纖維瘤、鼻咽癌（NPC）、NUT 癌、嗅神經母細胞瘤與喉癌",
+    "short_title": "完整學習版（涵蓋 PPT p.1–93＋喉部）：鼻炎／鼻竇炎／咽喉與會厭炎急症、鼻腔壞死三劍客（Aspergillus/Mucor/GPA/NK-T lymphoma）、反應性息肉、鼻竇乳頭瘤三亞型、血管纖維瘤、NPC 兩大對比、NUT 中線癌、ONB 與喉部乳突瘤／喉癌",
     "teacher": "郭盈汝",
     "category": 1,
     "cat_label": "LECTURE｜正課講義",
     "difficulty": 4,
     "recommended_years": "110–117（郭盈汝醫師連續命題，簡報紅字／粗體即考點，高度重複）",
-    "exam_trend": "郭盈汝老師考點極度集中且反覆改寫相同觀念：==鼻咽癌 NPC（東方人、EBV、頸部淋巴結腫大為初發、非角化型對放療最佳）==、==鼻腔壞死三劍客（Aspergillus、GPA 肺＋腎、NK/T lymphoma 亞洲男＋EBV）==、==Sinonasal papilloma 三亞型（exophytic 惡變率最低、inverted 易復發可惡變）==、==Nasopharyngeal angiofibroma（青春期男＋CTNNB1）==、==NUT midline carcinoma（<1 年死、無 EBV）==、==Olfactory neuroblastoma（篩板上方、15/50 雙峰）==。"
+    "exam_trend": "郭盈汝老師考點極度集中：==NPC（東方人、EBV、頸部淋巴結 70% 初發、非角化型 5 年存活 70–98% 放療最佳）==、==壞死三劍客（Aspergillus 非 Candida、GPA 肺＋腎＋PR3-ANCA 95%、NK/T lymphoma 亞洲男＋EBV）==、==Sinonasal papilloma 三亞型（exophytic 最低、inverted 易復發 10% 惡變＋EGFR）==、==Angiofibroma（青春期男、紅髮白膚、CTNNB1、FAP）==、==NUT 癌（NUT-BRD4、<1 年死、無 EBV）==、==ONB（篩板上方、15/50 雙峰、啞鈴狀、Synaptophysin/S100）==。本版完整補齊上呼吸道所有感染／急症與數據！"
   },
   "sections": [
     {
       "layout": "editorial_lead",
-      "title": "課程總覽與零基礎導讀：頭頸病理（上）上呼吸道",
-      "subtitle": "從鼻腔發炎、壞死性病灶到鼻咽癌與喉癌——掌握「位置 × 病毒 × 基因 × 惡變率」四大關鍵",
-      "source_ref": "PPT｜共筆-1 p.1–33",
+      "title": "課程總覽與零基礎導讀：頭頸病理（上）上呼吸道完整學習版",
+      "subtitle": "從普通感冒、兒童致命會厭炎、壞死三劍客到 NPC、NUT 癌與喉癌——零遺漏涵蓋 PPT p.1–93＋喉部",
+      "source_ref": "PPT p.1–93｜共筆-1 p.1–33",
       "paragraphs": [
-        "上呼吸道（鼻腔、鼻竇、鼻咽、喉部）雖然空間不大，但聚集了大量極具考相的特色疾病。郭盈汝老師出題邏輯非常清晰：**最愛把兩三個名字或表現接近的疾病拿來互換選項**（例如把 EBV 寫成 HPV、把 Aspergillus 寫成 Candida、把非角化型寫成角化型）。",
-        "讀這堂課時請把重點鎖定在「**反面陷阱**」與「**三件套鑑別**」：壞死性鼻病灶三劍客、鼻竇乳頭瘤三亞型、NPC 兩大分型。所有實驗跑台原圖統一於第 13 堂 Head & Neck Pathology (LAB) 集中精講。"
+        "上呼吸道（鼻腔、鼻竇、鼻咽、喉部）雖然空間小，卻聚集大量極具辨識度的疾病。**郭盈汝老師命題最愛「互換病毒／族群／預後」陷阱**（例如 EBV 寫成 HPV、Aspergillus 寫成 Candida、非角化型寫成角化型）。",
+        "本版已完整補齊簡報中所有發炎感染（含 *Kartagener syndrome*、鼻竇炎三大併發症、*Laryngo-epiglottitis* 兒童窒息急症）、血管纖維瘤（含術前栓塞與 FAP）、NPC 5 年存活數據（20% vs 70–98%）、NUT-BRD4 轉位、ONB 免疫標記與喉乳突瘤 RRP！實驗跑台原圖統一於第 13 堂 Head & Neck Pathology (LAB)。"
       ],
       "bullets": [
         {
-          "head": "鼻腔發炎、息肉與壞死三劍客",
-          "body": "過敏性鼻炎見 **{{past:eosinophils}}**；鼻息肉與聲帶息肉皆**{{past:非真正腫瘤}}**。壞死三劍客：**{{past:Aspergillus}}**（非 Candida）、**{{past:GPA}}**（呼吸道＋腎）、**{{past:Extranodal NK/T cell lymphoma}}**（亞洲男性＋{{past:EBV}}）。"
+          "head": "感染急症、反應性息肉與壞死三劍客",
+          "body": "過敏性鼻炎見 **{{past:eosinophils}}**；會厭炎（**切勿躺平或伸物入口！**）；鼻息肉與聲帶息肉皆**{{past:非真正腫瘤}}**。壞死三劍客：**{{past:Aspergillus}}**（vs Mucor 糖尿病）、**{{past:GPA}}**（c-ANCA 95%）、**{{past:NK/T cell lymphoma}}**（亞洲男＋{{past:EBV}}）。"
         },
         {
-          "head": "良性鼻竇／鼻咽腫瘤",
-          "body": "Sinonasal papilloma 惡變率：**{{past:exophytic}}（最低）** < **{{past:inverted}}（中、易復發）** < oncocytic（最高）。**{{past:Nasopharyngeal angiofibroma}}** 好發青春期男性、具 **{{past:CTNNB1}}** 突變。"
+          "head": "良性腫瘤三傑",
+          "body": "**Angiofibroma**（青春期男＋**{{past:CTNNB1}}**＋FAP）；**Sinonasal papilloma**（Inverted 最常見/10% 惡變/EGFR；Exophytic 惡變最低）；**Laryngeal papilloma**（HPV 6/11、雙峰、1–4% 惡變）。"
         },
         {
-          "head": "鼻咽癌 NPC、NUT 癌與喉癌",
-          "body": "**{{past:NPC}}**：東方人、**{{past:EBV}}**、頸部淋巴結腫大、**{{past:nonkeratinizing}} 放療效果最好**。**{{past:NUT midline carcinoma}}**：<1 年死、無 EBV。**喉癌**：95% 為抽菸相關 SCC，聲門型預後佳。"
+          "head": "惡性腫瘤五大核心",
+          "body": "**{{past:NPC}}**（東方人＋**{{past:EBV}}**＋**{{past:nonkeratinizing}}** 放療佳）；**{{past:NUT midline carcinoma}}**（NUT-BRD4、<1 年死）；**{{past:Olfactory neuroblastoma}}**（篩板、15/50 雙峰）；**喉癌**（95% SCC、聲門預後最佳）。"
         }
       ],
-      "exam_focus": "1. ==NPC==：東方人、{{past:EBV}}（非 HPV！）、頸部淋巴結初發、{{past:nonkeratinizing}} 對放療效果最好。\n2. ==鼻腔壞死三劍客==：Aspergillus、GPA（呼吸道＋腎）、NK/T lymphoma（亞洲男＋EBV）。\n3. ==Sinonasal papilloma==：exophytic 最低；inverted 良性但易復發可惡變（非 EBV）。\n4. ==Angiofibroma==：青春期男性＋{{past:CTNNB1}}（非 EGFR）。\n5. ==NUT 癌==：預後極差（<1 年死）、無 EBV；==ONB==：篩板上方、15/50 雙峰。",
-      "skip_scope": "罕見鼻竇軟組織肉瘤細部亞型未列重點，掌握上述核心即可。",
-      "study_route": "- p.1：01. 課程總覽與零基礎導讀：頭頸病理（上）上呼吸道\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3：03. 鼻腔發炎、反應性息肉與壞死性病灶三劍客\n- p.4：04. 良性鼻竇乳頭瘤（Sinonasal Papilloma）與血管纖維瘤\n- p.5：05. 鼻咽癌（Nasopharyngeal Carcinoma, NPC）\n- p.6：06. NUT 中線癌、嗅神經母細胞瘤（ONB）與喉部鱗癌（Laryngeal SCC）\n- p.7：07. 上呼吸道重點疾病速查比較表\n- p.8：08. 考前最後檢核與高頻記憶錨點"
+      "exam_focus": "1. ==NPC==：東方人、{{past:EBV}}（非 HPV！）、頸部 LN 70% 初發、{{past:nonkeratinizing}} 放療效果最佳（5 年存活 70–98%）。\n2. ==壞死三劍客==：Aspergillus（非 Candida）、GPA（呼吸道＋肺＋腎、PR3-ANCA 95%）、NK/T lymphoma（亞洲男＋EBV）。\n3. ==Sinonasal papilloma==：exophytic 最低；inverted 良性但易復發約 10% 惡變。\n4. ==Angiofibroma==：青春期男性＋{{past:CTNNB1}}（非 EGFR）。\n5. ==NUT 癌==：<1 年死、無 EBV；==ONB==：篩板上方、15/50 雙峰。",
+      "skip_scope": "罕見鼻竇軟組織肉瘤細部亞型未列重點，掌握上述完整架構即可。",
+      "study_route": "- p.1：01. 課程總覽與零基礎導讀：頭頸病理（上）上呼吸道完整學習版\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3：03. 上呼吸道發炎、鼻竇炎（含 Kartagener）與兒童會厭炎急症\n- p.4：04. 鼻腔壞死性病灶三劍客：黴菌（Aspergillus/Mucor）、GPA 與 NK/T 淋巴瘤\n- p.5：05. 反應性息肉 vs 良性腫瘤（血管纖維瘤、鼻竇乳頭瘤與喉乳突瘤）\n- p.6：06. 鼻咽癌（NPC）：東方人專屬 EBV 相關腫瘤與放療差異\n- p.7：07. NUT 中線癌、嗅神經母細胞瘤（ONB）與喉部鱗癌（Laryngeal SCC）\n- p.8：08. 上呼吸道重點疾病速查總表 (1/2)\n- p.9：09. 上呼吸道重點疾病速查總表 (2/2)\n- p.10：10. 考前最後檢核與高頻記憶錨點"
     },
     {
       "layout": "narrative_figure",
-      "title": "鼻腔發炎、反應性息肉與壞死性病灶三劍客",
-      "subtitle": "鼻腔出現潰瘍壞死時，病理醫師腦中立刻浮現三大鑑別：黴菌、GPA、NK/T 淋巴瘤！",
-      "source_ref": "共筆-1 p.4–11",
+      "title": "上呼吸道發炎、鼻竇炎（含 Kartagener）與兒童會厭炎急症",
+      "subtitle": "過敏性鼻炎充滿嗜酸性球；咽喉炎找 GAS 防風濕熱；兒童急性會厭炎絕對不能躺平或壓舌頭！",
+      "source_ref": "PPT p.3–18｜共筆-1 p.3–6",
       "fig_pos": "bottom",
       "fig_grid": true,
       "keep_together": true,
-      "prose": "先記一個基本觀念：**過敏性鼻炎（allergic rhinitis）**切片充滿的是 **{{past:eosinophils（嗜酸性球）}}**（絕非 monocytes）；而門診常見的 **鼻息肉（inflammatory/nasal polyp）** 與 **聲帶息肉（vocal cord polyp/nodule）** 都只是慢性刺激引發的**{{past:反應性非腫瘤病灶}}**（非癌前病變！）。然而一旦鼻腔出現「壞死性、破壞性病灶」，就必須立刻排查以下三劍客。",
+      "prose": "上呼吸道包含鼻腔、鼻竇、咽喉與會厭。多數急性發炎（病毒性感冒、過敏性鼻炎、一般喉炎）屬自限性；但**細菌性咽喉炎（GAS）可能留下心腎後遺症**，**鼻竇炎可往眼眶／顱內蔓延**，而**嬰幼兒會厭炎更是瞬間窒息的致命急症！**",
       "figures": [
         {
           "image": "lec_07_fig_01.jpg",
-          "caption": "黴菌性鼻竇炎—Aspergillus（共筆 p.7）：鼻腔鼻竇最常見的黴菌感染（非 Candida！），GMS 銀染可見均勻粗細、有隔膜、呈 45° 銳角分枝之菌絲。"
+          "caption": "上呼吸道與副鼻竇解剖概覽（共筆 p.3）：鼻腔、副鼻竇、鼻咽、口咽與喉部相互連通，阻塞即誘發感染。"
         },
         {
           "image": "lec_07_fig_02.jpg",
-          "caption": "肉芽腫性多血管炎 GPA（共筆 p.8）：舊稱 Wegener，侵犯上呼吸道、肺臟與腎臟，伴地圖狀壞死肉芽腫與 c-ANCA（PR3）陽性。"
-        },
-        {
-          "image": "lec_07_fig_03.jpg",
-          "caption": "Extranodal NK/T cell lymphoma, nasal type（共筆 p.9）：亞洲與拉美男性好發、與 EBV 高度相關，血管中心性破壞造成中線壞死，預後極差。"
+          "caption": "過敏性鼻炎 Allergic rhinitis（PPT p.8–9）：俗稱花粉熱（hay fever），IgE 媒介第一型過敏，切片充滿粉紅顆粒的 **eosinophils**。"
         }
       ],
       "bullets": [
         {
-          "head": "1. 黴菌性鼻竇炎——最常見 {{past:Aspergillus}}",
-          "body": "在鼻腔鼻竇最常引起的黴菌是 **{{past:Aspergillus（麴菌）}}**（@@考題最愛故意寫成 Candida albicans！@@）。免疫正常者可形成非侵襲性黴菌球；免疫低下者則會侵襲血管造成壞死。"
+          "head": "鼻炎（Rhinitis）三型與鼻竇炎（Sinusitis）併發症（PPT p.7–13）",
+          "body": "- **Infectious rhinitis（感冒）**：多病毒，可繼發細菌（笑話：治療一週好、不理它 7 天好）。\n- **Allergic rhinitis**：花粉／塵蟎，IgE 媒介，見 **{{past:eosinophils}}**（非單核球！）。\n- **Chronic rhinitis**：反覆發作，常與鼻中膈彎曲或阻塞性鼻息肉有關。\n- **Sinusitis**：多繼發鼻炎（上顎竇可源自牙根尖感染），少數見 **Kartagener syndrome（纖毛缺陷三聯徵：支氣管擴張＋鼻竇炎＋內臟反轉 situs inversus）**；三大危險併發症＝**蔓延眼眶、骨髓炎（osteomyelitis）、硬腦膜靜脈竇血栓炎**。"
         },
         {
-          "head": "2. Granulomatosis with Polyangiitis ({{past:GPA}})",
-          "body": "絕不只影響鼻腔！它是**同時侵犯{{past:上呼吸道＋肺臟＋腎臟}}**的全身性自體免疫小血管炎（**c-ANCA / PR3 陽性**），可造成鼻中膈穿孔與鞍鼻畸形。",
-          "exam": true
-        },
-        {
-          "head": "3. Extranodal {{past:NK/T cell lymphoma}}, nasal type",
-          "body": "極具地域性：**好發亞洲與拉丁美洲 50–60 歲男性**（絕非北美！），與 **{{past:EBV 感染}}** 高度相關（@@非 HPV！@@）。特徵是血管中心性破壞造成中線壞死，**預後很差**。",
-          "exam": true
+          "head": "咽喉炎與致命急症：Laryngo-epiglottitis（PPT p.14–18）",
+          "body": "- **Pharyngitis / Tonsillitis**：細菌最常見 **β-hemolytic GAS** → 注意晚期後遺症 **風濕熱（RF）** 與 **鏈球菌感染後腎絲球炎（PSGN）**。\n- **Laryngitis**：URI、抽菸、胃食道逆流（偶為 TB／白喉）。\n- **@@Laryngo-epiglottitis（嬰幼兒急症！）@@**：RSV、*H. influenzae* 或 β-hemolytic streptococci 致會厭與聲帶驟腫（喘鳴、吞嚥困難、發紺）。**@@絕對禁止讓病童躺平或將任何東西（壓舌板）放入口中！@@** 否則誘發喉痙攣瞬間完全窒息死亡。"
         }
       ]
     },
     {
       "layout": "narrative_figure",
-      "title": "良性鼻竇乳頭瘤（Sinonasal Papilloma）與血管纖維瘤",
-      "subtitle": "Exophytic 惡變最低、Inverted 向內翻轉易復發；Angiofibroma 鎖定「青春期男性＋CTNNB1」",
-      "source_ref": "共筆-1 p.12–16",
+      "title": "鼻腔壞死性病灶三劍客：黴菌（Aspergillus/Mucor）、GPA 與 NK/T 淋巴瘤",
+      "subtitle": "鼻腔一旦出現破壞潰瘍壞死——先排查這三個大魔王（特別要排除黴菌與惡性）！",
+      "source_ref": "PPT p.20–28, 76–79｜共筆-1 p.7–9",
       "fig_pos": "bottom",
       "fig_grid": true,
       "keep_together": true,
-      "prose": "這兩類都是良性腫瘤，卻各有一個臨床上不能掉以輕心的特徵：**Inverted papilloma** 會像樹根一樣往黏膜下翻轉生長、切不乾淨極易復發且有惡變風險；**Nasopharyngeal angiofibroma** 雖然良性，卻充滿薄壁血管，一旦活檢或手術極易大出血！",
+      "prose": "遇到鼻腔鼻竇侵襲性壞死性病灶時，病理醫師腦中立刻亮起三大鑑別紅燈：**① 急性侵襲性黴菌（Aspergillus / Mucormycosis）**、**② 肉芽腫性多血管炎（GPA）**、**③ 鼻型結外 NK/T 細胞淋巴瘤**。**注意：診斷 GPA 之前一定要先排除黴菌與惡性腫瘤！**",
       "figures": [
         {
+          "image": "lec_07_fig_03.jpg",
+          "caption": "Aspergillus 麴菌（共筆 p.7）：鼻腔鼻竇**最常見**黴菌（非 Candida！）；免疫正常致過敏，免疫低下則侵襲血管壞死；均勻粗細有隔 **45° 銳角分枝**。"
+        },
+        {
           "image": "lec_07_fig_04.jpg",
-          "caption": "內翻性乳突瘤 Inverted papilloma（共筆 p.12）：表面上皮呈圓滑巢狀向黏膜下層內翻增生（endophytic growth），基底膜仍完整。"
+          "caption": "Mucormycosis 毛黴菌對照（共筆 p.7）：免疫正常無害，**糖尿病酮酸中毒／重度免疫低下者致命**；寬大無隔 **90° 直角分枝**。"
         },
         {
           "image": "lec_07_fig_05.jpg",
-          "caption": "鼻咽血管纖維瘤 Nasopharyngeal angiofibroma（共筆 p.15）：纖維間質中穿插大量無肌層薄壁血管，好發青春期男性，易反覆流鼻血。"
+          "caption": "GPA（舊稱 Wegener，PPT p.26–28）：地圖狀壞死＋肉芽腫＋血管炎，同時侵犯**上呼吸道＋肺＋腎**，**95% PR3-ANCA (c-ANCA) 陽性**。"
+        },
+        {
+          "image": "lec_07_fig_06.jpg",
+          "caption": "Extranodal NK/T cell lymphoma, nasal type（PPT p.77–79）：亞洲／拉美 50–60 歲男、**EBV 相關**、血管中心破壞（angiocentric）、極易誤診為一般發炎！"
         }
       ],
       "bullets": [
         {
-          "head": "Sinonasal Papilloma 三亞型惡變率排序（必背！）",
-          "body": "① **{{past:Exophytic（外生型）}}**：**惡性轉變機率最低**（與 HPV 6/11 較有關）；② **{{past:Inverted（內翻型）}}**：良性但**復發率高、具惡變風險**（須手術切除並長期追蹤，**與 EBV 無關**）；③ **Oncocytic type（嗜酸細胞型）**：惡變率最高（@@陷阱常寫成最低或扯上 EGFR！@@）。",
-          "exam": true
-        },
-        {
-          "head": "{{past:Nasopharyngeal angiofibroma}}",
-          "body": "好發於**青春期小男孩或年輕男性**（@@陷阱常寫中年女性或小女孩！@@），分子特徵為 **{{past:CTNNB1（β-catenin）mutation}}**（非 EGFR 突變！）。",
+          "head": "三劍客必考核心數字",
+          "body": "- **{{past:Aspergillus}}**：鼻竇最常見黴菌（@@陷阱常寫 Candida albicans！@@）；**Mucor**：糖尿病。\n- **{{past:GPA}}**：侵犯**{{past:上呼吸道＋肺＋腎}}**、**PR3-ANCA（95%）**、未治 **80% 一年內死亡**（治療轉慢性）。\n- **{{past:NK/T cell lymphoma}}**：亞洲／拉美 50–60 歲男性（非北美！）、**{{past:EBV}}（非 HPV！）**、迅速致命；混雜大量發炎細胞容易誤診。",
           "exam": true
         }
       ]
     },
     {
       "layout": "narrative_figure",
-      "title": "鼻咽癌（Nasopharyngeal Carcinoma, NPC）",
-      "subtitle": "東方人專屬頭頸高頻癌——EBV 相關、頸部淋巴結腫大就醫、非角化型對放療效果最好！",
-      "source_ref": "共筆-1 p.24–27",
+      "title": "反應性息肉 vs 良性腫瘤（血管纖維瘤、鼻竇乳頭瘤與喉乳突瘤）",
+      "subtitle": "息肉不是腫瘤！Inverted papilloma 易復發約 10% 惡變；Angiofibroma 鎖定青春男＋CTNNB1！",
+      "source_ref": "PPT p.30–60｜共筆-1 p.10–16",
       "fig_pos": "bottom",
       "fig_grid": true,
       "keep_together": true,
-      "prose": "鼻咽癌（NPC）在北美與白人極罕見，卻盛行於華南、台灣與東南亞（**東方人為主**）。因為鼻咽腔位置隱蔽，早期症狀不明顯，高達 **70% 以上病患是以「{{past:無痛性頸部淋巴結腫大}}」作為初發表現（initial presentation）**，治療以**放射線治療（RT）**為主力。",
+      "prose": "分辨清楚哪些只是**反應性增生（非腫瘤、不會變癌）**，哪些是**真正良性腫瘤卻有復發／大出血／惡變風險**！",
       "figures": [
         {
-          "image": "lec_07_fig_06.jpg",
-          "caption": "角化型鼻咽癌 Keratinizing NPC（共筆 p.25）：可見明顯角化珠與細胞間橋，與抽菸較有關、EBV 關聯較弱，對放射線治療效果「最差」。"
+          "image": "lec_07_fig_07.jpg",
+          "caption": "鼻息肉 Inflammatory polyp（PPT p.31–32）：反覆鼻炎導致黏膜水腫突起（常見嗜酸性球），**反應性非腫瘤**。"
         },
         {
-          "image": "lec_07_fig_07.jpg",
-          "caption": "非角化型鼻咽癌 Nonkeratinizing NPC（共筆 p.26）：腫瘤細胞界線模糊呈融合片狀（syncytial）、空亮核大核仁，混雜密集反應性淋巴球（又稱淋巴上皮癌）。"
+          "image": "lec_07_fig_08.jpg",
+          "caption": "聲帶息肉／結節 Singer's nodule（PPT p.33）：真聲帶上因重度抽菸或過度用聲造成沙啞，**無癌變風險！**"
+        },
+        {
+          "image": "lec_07_fig_09.jpg",
+          "caption": "內翻性乳頭瘤 Inverted papilloma（PPT p.50–53）：三亞型中最常見！表面上皮圓滑內翻至黏膜下，局部具侵襲性且約 **10% 惡變**（EGFR 突變／低危 HPV）。"
+        },
+        {
+          "image": "lec_07_fig_10.jpg",
+          "caption": "鼻咽血管纖維瘤 Angiofibroma（PPT p.35–45）：青春期白膚紅髮男性、富血管易大出血（**術前須血管栓塞**），**CTNNB1（β-catenin）突變**。"
         }
       ],
       "bullets": [
         {
-          "head": "NPC 必考四大核心（連年改寫選項！）",
-          "body": "1. **流行病學**：好發**{{past:東方人}}**，北美少見。\n2. **病毒關聯**：絕大多數與 **{{past:EBV（Epstein-Barr virus）}}** 有關（@@陷阱年年故意寫成 HPV！@@）。\n3. **臨床表現**：原發不明顯，常以 **{{past:頸部淋巴結腫大}}** 為 initial presentation。\n4. **分型與放療**：**{{past:Nonkeratinizing（非角化型）}}** 對**放射線治療效果最好**；Keratinizing 放療效果最差（5 年存活率差）。",
+          "head": "Sinonasal Papilloma 三亞型惡變率與分子比較",
+          "body": "① **{{past:Exophytic（外生型）}}**：**惡變率最低**；② **{{past:Inverted（內翻型）}}**：**最常見**，良性但局部可侵襲眼眶／顱內、**復發率高、約 10% 惡變**（*EGFR* 突變、低危 HPV，**與 EBV 無關**）；③ **Oncocytic（嗜酸細胞型）**：惡變率最高。",
           "exam": true
+        },
+        {
+          "head": "{{past:Sinonasal Tract Angiofibroma}} 細節（PPT p.35, 45）",
+          "body": "好發**青春期男性**（白膚紅髮經典描述）；**20% 復發、9% 死亡**；手術首選（**術前栓塞減出血**）。基因：**{{past:CTNNB1}}**（編碼 β-catenin，IHC 呈核染色）；可散發或**合併 FAP（家族性腺瘤性息肉症）**！",
+          "exam": true
+        },
+        {
+          "head": "Laryngeal Squamous Papilloma（喉乳突瘤, PPT p.56–60）",
+          "body": "雙峰分布：**兒童（<5 歲）與成人**；**HPV 6 & 11**；細長指狀纖維血管軸心（fibrovascular core）；極易復發，**1–4% 惡變為 SCC**（輻射、抽菸促發）。"
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "鼻咽癌（NPC）：東方人專屬 EBV 相關腫瘤與放療差異",
+      "subtitle": "非角化型 5 年存活率 70–98% vs 角化型僅 20%——考題年年必考雙重互換陷阱！",
+      "source_ref": "PPT p.63–75｜共筆-1 p.24–27",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "**Nasopharyngeal carcinoma（NPC）**與淋巴組織關係緊密，早期症狀極為隱匿，高達 **70% 病患是以「{{past:無痛性頸部淋巴結腫大}}」就醫**，是頭頸部「**原發不明轉移癌（Metastasis of Unknown Origin, MUO）**」最重要的來源！地理分布具鮮明特色：**華南成人、非洲兒童盛行，北美極罕見**。",
+      "figures": [
+        {
+          "image": "lec_07_fig_11.jpg",
+          "caption": "角化型 NPC（PPT p.66–69）：通常 **EBV 陰性**、對放療有抗性（radioresistant），**5 年存活率僅約 20%**。"
+        },
+        {
+          "image": "lec_07_fig_12.jpg",
+          "caption": "非角化型 NPC（PPT p.70–75）：**Syncytium（融合片狀細胞）**、界線模糊、空亮核大核仁、混雜大量淋巴球（lymphoepithelial carcinoma）。"
+        },
+        {
+          "image": "lec_07_fig_13.jpg",
+          "caption": "EBER 原位雜交（共筆 p.27）：核內深棕／黑陽性證明 **EBV 感染**，為非角化型 NPC 確診利器。"
         }
       ],
-      "callout": {
-        "kind": "exam",
-        "title": "郭老師最愛的雙重陷阱",
-        "body": "NPC 考題十年如一日，幾乎每年都從這兩句挑一句改錯：① 把「EBV」偷換成「HPV」；② 把「非角化型對放療效果最好」偷換成「角化型效果最好」！"
-      }
+      "bullets": [
+        {
+          "head": "NPC 三大 WHO 分型與核心數據比較（PPT p.65–66）",
+          "body": "① **Keratinizing SCC**：多 **EBV (−)**｜**放療抗性**｜5 年存活 **20%**。\n② **{{past:Nonkeratinizing SCC}}**（含分化與未分化型）：**{{past:EBV (+)}}（EBER 陽性）**｜**{{past:對放療極敏感（radiosensitive）}}**｜5 年存活 **70–98%**！\n③ **Basaloid SCC**：少見，具侵襲性。",
+          "exam": true
+        }
+      ]
     },
     {
       "layout": "narrative_figure",
       "title": "NUT 中線癌、嗅神經母細胞瘤（ONB）與喉部鱗癌（Laryngeal SCC）",
-      "subtitle": "三個不同位置的特色惡性腫瘤——別把 NUT 癌誤診成普通 SCC！",
-      "source_ref": "共筆-1 p.28–32",
+      "subtitle": "NUT 癌最易誤診成普通 SCC；ONB 記「篩板＋啞鈴狀＋15/50 雙峰」；喉癌 95% 是 SCC！",
+      "source_ref": "PPT p.80–93, 140｜共筆-1 p.28–32",
       "fig_pos": "bottom",
       "fig_grid": true,
       "keep_together": true,
-      "prose": "這三個腫瘤在考卷上經常與 NPC 並排出現在「何者為是／非」題組裡。**NUT midline carcinoma** 因為形態像分化不良的 SCC 而極易被誤診，但實際上預後殘酷得多；**Olfactory neuroblastoma** 則須牢記它獨有的解剖位置與雙峰年齡分布；**Laryngeal SCC** 則佔咽喉部惡性腫瘤高達 95%。",
+      "prose": "鼻咽與喉部收尾三大惡性腫瘤各具明確陷阱：NUT 癌需要靠分子／特殊檢測才不會被誤診成一般鱗癌；ONB 必須認清它的位置與小圓藍細胞鑑別；而 Laryngeal SCC 則佔了頭頸喉部惡性腫瘤高達 95%。",
       "figures": [
         {
-          "image": "lec_07_fig_08.jpg",
-          "caption": "嗅神經母細胞瘤 Olfactory neuroblastoma（共筆 p.30）：起源於鼻腔上方篩板（cribriform plate）的嗅覺神經上皮，可見小圓藍細胞與玫瑰花結（rosette）。"
+          "image": "lec_07_fig_14.jpg",
+          "caption": "NUT midline carcinoma（PPT p.80–81）：常見 **NUT–BRD4 染色體轉位**，與 EBV 無關；極具侵襲性、對治療抗性強，多數患者 **< 1 年死亡**。"
         },
         {
-          "image": "lec_07_fig_09.jpg",
-          "caption": "喉部鱗狀細胞癌 Laryngeal SCC（共筆 p.31）：咽喉部最常見惡性腫瘤（95% 為 SCC），與抽菸喝酒高度相關，由 dysplasia 演變而來。"
+          "image": "lec_07_fig_15.jpg",
+          "caption": "嗅神經母細胞瘤 ONB（PPT p.82–93）：起源於神經外胚層嗅覺細胞，呈**啞鈴狀（dumbbell）**跨居篩板上下，小圓藍細胞伴纖維網基質（Synaptophysin+ / S100+）。"
+        },
+        {
+          "image": "lec_07_fig_16.jpg",
+          "caption": "喉部鱗狀細胞癌（PPT p.140｜共筆 p.31）：多位於聲帶，症狀為持續沙啞、異物感、吞嚥困難與咳血。"
         }
       ],
       "bullets": [
         {
-          "head": "{{past:NUT midline carcinoma}}（極易誤診！）",
-          "body": "分子特徵為 ***NUT* 基因重排／轉位（rearrangement）**，**與 EBV 無關**。常被誤診為一般鱗狀細胞癌，但**{{past:預後極差}}**，對現有治療反應不佳，病人多於**診斷後一年內死亡**。",
-          "exam": true
+          "head": "{{past:Olfactory Neuroblastoma (ONB)}} 必考重點（PPT p.83–85）",
+          "body": "- **位置**：**{{past:鼻腔上部與篩板（cribriform plate）}}**（可侵犯篩竇與前顱窩；**@@絕不在蝶竇、斜坡 clivus 或蝶鞍 sella！@@**）。\n- **年齡與存活**：**雙峰分布（15 歲與 50 歲）**；5 年存活率 **40–90%**。\n- **DDx（小圓藍細胞）**：腦下垂體腺瘤、淋巴瘤、小細胞癌、黑色素瘤、Ewing、橫紋肌肉瘤。"
         },
         {
-          "head": "{{past:Olfactory neuroblastoma (ONB)}}",
-          "body": "好發於 **{{past:篩板（cribriform plate）與鼻腔上半部}}**（非下鼻甲、非 sella region！）。發病年齡呈**雙峰分布：約 15 歲與 50 歲**（絕非只見於剛出生嬰兒）。"
-        },
-        {
-          "head": "{{past:Laryngeal SCC}} 與聲門預後",
-          "body": "絕大多數與**抽菸喝酒**相關，由 **dysplasia** 逐步惡變（@@並非大多由良性喉乳突瘤惡變！@@）。**聲門（glottis）**最常見，因早期聲音沙啞而較早診斷、**預後較佳**；**聲門下（subglottis）**症狀晚、易淋巴轉移而預後較差。"
+          "head": "{{past:Laryngeal SCC}} 與聲門分區預後",
+          "body": "與**抽菸喝酒**高度相關（非大多源自喉乳突瘤！）。**聲門型（glottic）**最常見，早期沙啞＋淋巴管少 → **預後佳**；**聲門下（subglottic）**發現晚易轉移 → 預後差。"
         }
       ]
     },
     {
       "layout": "comparison_table",
-      "title": "上呼吸道重點疾病速查比較表",
-      "subtitle": "病毒、基因突變與預後重點一表收攏",
-      "source_ref": "共筆-1 總整理",
+      "title": "上呼吸道重點疾病速查總表",
+      "subtitle": "病毒、基因突變、位置與關鍵數據一表鎖死",
+      "source_ref": "PPT p.1–93 總整理",
       "headers": [
         "疾病",
-        "病毒 / 基因 / 免疫標記",
-        "關鍵位置 / 族群",
-        "必記考點"
+        "病毒 / 基因 / 抗體",
+        "位置 / 族群",
+        "核心數據 / 考點"
       ],
       "rows": [
         [
-          "Aspergillus 鼻竇炎",
-          "45° 有隔均勻菌絲（GMS）",
-          "鼻腔鼻竇",
-          "鼻竇最常見黴菌（非 Candida）"
+          "Aspergillus vs Mucor",
+          "45° 有隔 vs 90° 無隔",
+          "鼻竇",
+          "Aspergillus 最常見；Mucor 糖尿病"
         ],
         [
           "GPA（Wegener）",
-          "c-ANCA / PR3",
+          "**PR3-ANCA (95%)**",
           "上呼吸道＋肺＋腎",
-          "多器官壞死肉芽腫血管炎"
+          "未治 80% 1 年內死"
         ],
         [
           "Extranodal NK/T lymphoma",
           "**EBV**（非 HPV）",
           "亞洲／拉美 50–60 歲男",
-          "中線壞死、預後極差"
+          "血管中心壞死、迅速致命"
         ],
         [
-          "Nasopharyngeal angiofibroma",
-          "**CTNNB1**（非 EGFR）",
-          "青春期男性",
-          "良性富血管、易出血"
+          "Angiofibroma",
+          "**CTNNB1**（β-catenin）",
+          "青春期男性（紅髮白膚）",
+          "20% 復發、術前栓塞、相關 FAP"
+        ],
+        [
+          "Inverted papilloma",
+          "EGFR / 低危 HPV",
+          "鼻腔側壁",
+          "最常見、**10% 惡變**"
         ],
         [
           "NPC（非角化型）",
-          "**EBV**（非 HPV）",
-          "東方人",
-          "頸淋巴結腫大、**放療效果最佳**"
+          "**EBV / EBER(+)**",
+          "華南成人／非洲童",
+          "70% 頸 LN、**5 年存活 70–98%**"
         ],
         [
           "NUT midline carcinoma",
-          "**NUT** gene rearrangement",
-          "頭頸／中線",
-          "無 EBV、**<1 年死亡**、易誤診 SCC"
+          "**NUT–BRD4**（無 EBV）",
+          "鼻咽／唾液腺／胸腹",
+          "**<1 年死亡**、易誤診 SCC"
         ],
         [
-          "Olfactory neuroblastoma",
-          "神經內分泌標記（Synaptophysin+）",
-          "篩板／鼻腔上部",
-          "**15 與 50 歲雙峰**"
+          "ONB",
+          "Synaptophysin / S100",
+          "篩板（非 sella）",
+          "**15 & 50 歲雙峰**、啞鈴狀"
         ]
       ]
     },
@@ -241,23 +282,23 @@ window.PATH_MID_LECTURES["07"] = {
       "source_ref": "0922-1 總結",
       "take_homes": [
         {
-          "head": "鼻腔壞死三劍客",
-          "body": "Aspergillus（非 Candida）、GPA（呼吸道＋腎）、NK/T lymphoma（亞洲男＋EBV）。"
+          "head": "發炎急症與壞死三劍客",
+          "body": "過敏鼻炎＝嗜酸性球；會厭炎禁躺平壓舌；三劍客＝Aspergillus（非 Candida）、GPA（PR3-ANCA 95%）、NK/T（亞洲男＋EBV）。"
         },
         {
-          "head": "良性陷阱",
-          "body": "鼻息肉／聲帶息肉非腫瘤；Exophytic 乳頭瘤惡變最低；Angiofibroma＝青春男＋CTNNB1。"
+          "head": "良性陷阱與乳頭瘤",
+          "body": "鼻／聲帶息肉非腫瘤；Angiofibroma＝青春男＋CTNNB1＋FAP；Inverted 最常見（10% 惡變）、Exophytic 最低。"
         },
         {
-          "head": "NPC 必背",
-          "body": "東方人＋EBV＋頸部淋巴結腫大初發＋非角化型對放療反應最好。"
+          "head": "NPC 雙重對比",
+          "body": "70% 頸 LN 初發；非角化型＝EBV+、放療敏感、5 年存活 70–98% vs 角化型＝EBV-、20%。"
         },
         {
-          "head": "NUT／ONB／喉癌",
-          "body": "NUT＝<1 年死、無 EBV；ONB＝篩板、15/50 雙峰；喉癌＝95% 抽菸相關 SCC，聲門預後佳。"
+          "head": "NUT / ONB / 喉癌",
+          "body": "NUT＝NUT-BRD4、<1 年死；ONB＝篩板啞鈴、15/50 雙峰；喉癌＝95% 抽菸相關 SCC，聲門預後佳。"
         }
       ],
-      "mnemonics": "- **EBV 二人組（頭頸上）**：「**NPC** ＋ **NK/T lymphoma** 都找 EBV（NUT 癌與 Inverted papilloma 無關！）」。\n- **基因錯配防呆**：「Angiofibroma 找 **CTNNB1**，不找 EGFR」。"
+      "mnemonics": "- **EBV 二人組**：「**NPC**＋**NK/T lymphoma** 都找 EBV；NUT 與 Inverted papilloma 無關」。\n- **基因錯配防呆**：「Angiofibroma 找 **CTNNB1**（FAP），Inverted 找 **EGFR**」。"
     }
   ],
   "quizzes": [

@@ -32,7 +32,7 @@ window.PATH_MID_LECTURES["13"] = {
         }
       ],
       "exam_focus": "看圖秒殺三重點：① **核的特色**：HSV＝3M、NPC＝大空亮核＋突出核仁；② **細胞排列**：Ameloblastoma＝逆極性柵欄、OKC＝瓦楞紙表面、ACC＝瑞士起司洞＋鑽神經；③ **背景間質**：PA＝藍灰軟骨黏液、Warthin＝淋巴濾泡、Mucocele＝黏液池無上皮。",
-      "study_route": "- p.1：01. 實驗總覽與跑台導讀：Head & Neck Pathology (LAB)\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3–14：核心圖譜與對照重點（共 15 頁，請搭配左側頁面表跳轉）\n- p.15：15. Case 13｜Adenoid Cystic Carcinoma（ACC）＆ 頸部囊腫與副神經節瘤"
+      "study_route": "- p.1：01. 實驗總覽與跑台導讀：Head & Neck Pathology (LAB)\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3：03. Case 1｜Nasopharyngeal Carcinoma（非角化型鼻咽癌 NPC）\n- p.4：04. Case 2｜Laryngeal Squamous Cell Carcinoma（喉部鱗癌）\n- p.5：05. Case 3｜Inverted Sinonasal Papilloma（內翻性鼻竇乳頭瘤）\n- p.6：06. Case 4｜Sinonasal Aspergillosis（鼻腔鼻竇麴菌感染）\n- p.7：07. Case 5｜Oral Squamous Cell Carcinoma（口腔鱗狀細胞癌）\n- p.8：08. Case 6｜HSV Infection（單純疱疹病毒 3M 特徵）\n- p.9：09. Case 7｜Ameloblastoma（造釉細胞瘤）\n- p.10：10. Case 8｜Odontogenic Keratocyst（OKC，齒源性角化囊腫）\n- p.11：11. Case 9｜Mucocele（黏液囊腫／假囊腫）\n- p.12：12. Case 10｜Pleomorphic Adenoma（PA，多形性腺瘤）\n- p.13：13. Case 11｜Warthin Tumor（華辛瘤）\n- p.14：14. Case 12｜Mucoepidermoid Carcinoma（MEC，黏液表皮樣癌）\n- p.15：15. Case 13｜Adenoid Cystic Carcinoma（ACC）＆ 頸部囊腫與副神經節瘤"
     },
     {
       "layout": "narrative_figure",
@@ -66,6 +66,10 @@ window.PATH_MID_LECTURES["13"] = {
           "head": "對應 Lecture 必考四大核心",
           "body": "① 好發**{{past:東方人}}**（北美極罕見）；② 高度相關病毒為 **{{past:EBV}}**（@@陷阱常寫成 HPV！@@）；③ 初發症狀常為 **{{past:無痛性頸部淋巴結腫大}}**；④ **{{past:Nonkeratinizing（非角化型）}}** 對**放射線治療（RT）效果最好**（Keratinizing 最差）。",
           "exam": true
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：低倍看似淋巴組織，高倍撥開淋巴球找融合片狀大核空亮＋大紅核仁；**加做 EBER ISH** 全核變黑確診 EBV(+)。**鑑別**：NK/T lymphoma 常見血管中心性破壞與壞死。"
         }
       ]
     },
@@ -88,6 +92,10 @@ window.PATH_MID_LECTURES["13"] = {
         {
           "head": "對應 Lecture 部位與預後差異",
           "body": "**聲門型（glottic）**最常見，因為早期就會聲音沙啞（hoarseness）而及早發現、加上淋巴管較少，**預後最好**；**聲門下（subglottic）**症狀出現晚且易轉移，預後最差。"
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：找穿透基底膜的不規則鱗狀細胞巢與同心圓角化珠。**鑑別**：須與良性聲帶息肉（無異型）及喉乳突瘤（基底膜完整、指狀纖維血管軸心）區分。"
         }
       ]
     },
@@ -119,6 +127,10 @@ window.PATH_MID_LECTURES["13"] = {
           "head": "對應 Lecture 三亞型惡變率",
           "body": "**{{past:Exophytic}}（最低）** < **{{past:Inverted}}（中、復發率極高且具惡變風險，須徹底手術並追蹤；與 EBV 無關！）** < **Oncocytic（最高）**。",
           "exam": true
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：上皮呈平滑圓弧向黏膜下「內翻」但不穿透基底膜；高倍可見上皮內微膿腫（嗜中性球）。**鑑別**：一旦出現核異型與不規則侵襲巢即須警惕 **10% 惡性轉變為 SCC**。"
         }
       ]
     },
@@ -141,6 +153,10 @@ window.PATH_MID_LECTURES["13"] = {
         {
           "head": "對應 Lecture 壞死三劍客鑑別",
           "body": "鼻腔鼻竇破壞壞死三劍客：① **{{past:Aspergillus}}**（@@考題陷阱常寫成 Candida albicans！@@）；② **{{past:GPA}}**（上呼吸道＋肺＋腎、c-ANCA）；③ **{{past:NK/T cell lymphoma}}**（亞洲男性＋EBV）。另對照：Mucormycosis 則為**粗寬無隔、90° 直角分枝**。"
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：確認均勻粗細、有隔膜、**45° 銳角分枝**（GMS 銀染更清楚）。**鑑別**：Mucormycosis 為寬扁不均、無隔膜、**90° 直角分枝**（好發糖尿病酮酸中毒）。"
         }
       ]
     },
@@ -194,6 +210,10 @@ window.PATH_MID_LECTURES["13"] = {
           "head": "對應 Lecture 3M 口訣與陷阱",
           "body": "**3M**：① **M**ultinucleation（多核）；② **M**olding（核彼此貼合擠壓變形）；③ **M**argination of chromatin（染色質推向核膜邊緣，中央呈毛玻璃狀）。@@陷阱：HSV「不只」發生於免疫不全或 HIV 病患！@@",
           "exam": true
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：直攻水泡邊緣上皮細胞抓 **3M——Multinucleation（多核）、Molding（相互壓平）、Margination（毛玻璃樣邊緣化）**。**提醒**：健康人壓力大熬夜也會發作，絕非限於 HIV！"
         }
       ]
     },
@@ -225,6 +245,10 @@ window.PATH_MID_LECTURES["13"] = {
           "head": "對應 Lecture 核心考點",
           "body": "本質是 **{{past:良性}}腫瘤**（@@不是惡性！非兒童好發，多中年，舊老師考點：好發下顎骨後方@@），但具局部侵襲性且**極易復發** → 必須採取 **wide excision（大範圍切除）**。另對照：最常見齒源性腫瘤是 **Odontoma（不復發）**。",
           "exam": true
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：找外圈整排**逆極性柵欄柱狀細胞**（核遠離基底膜）＋中央鬆散星芒網狀層（stellate reticulum）。**鑑別**：雖良性但易復發，必做 wide resection。"
         }
       ]
     },
@@ -248,6 +272,10 @@ window.PATH_MID_LECTURES["13"] = {
           "head": "對應 Lecture 核心考點",
           "body": "因其具局部侵襲性、易長出衛星子囊腫（daughter cysts）與**高復發率**，**必須與一般 Dentigerous cyst（第三大臼齒阻生，非蛀牙）特別區分**並徹底處理！多發性 OKC 須懷疑 Gorlin syndrome（*PTCH1* 突變）。",
           "exam": true
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：囊壁 6–8 層均勻厚度＋**瓦楞紙不完全角化表面**＋整齊柵欄基底層＋基底膜下裂隙。**鑑別**：復發率高達 60%，多發者必排查 Gorlin syndrome（*PTCH1*）。"
         }
       ]
     },
@@ -278,6 +306,10 @@ window.PATH_MID_LECTURES["13"] = {
         {
           "head": "對應 Lecture 考點提醒",
           "body": "本質為黏液外滲形成之**假囊腫（pseudocyst）**，@@絕非良性腫瘤！@@ 治療須連同破裂的周邊小唾液腺一併切除以免復發。"
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：淡藍黏液池內漂浮泡沫巨噬細胞，**關鍵確認「周圍沒有上皮襯裡」**（假囊腫！）。**鑑別**：有完整上皮的真囊腫需排除黏液囊腺癌或唾液腺導管囊腫。"
         }
       ]
     },
@@ -313,6 +345,10 @@ window.PATH_MID_LECTURES["13"] = {
           "head": "對應 Lecture 必考手術陷阱",
           "body": "好發**腮腺（Parotid）**、女性 40–60 歲、單發、與抽菸無關。因包膜常有微細足突，手術**須完整摘除腫瘤與周圍唾液腺**（@@絕不可只做單純挖除 enucleation！@@），否則極易復發且有癌化為 Carcinoma ex PA 之風險。",
           "exam": true
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：找**導管上皮＋肌上皮＋藍灰軟骨黏液樣間質（chondromyxoid stroma）**三元素。**鑑別**：ACC 也有藍球，但細胞核深染帶稜角且缺乏軟骨樣融合過渡、愛鑽神經（PNI）。"
         }
       ]
     },
@@ -348,6 +384,10 @@ window.PATH_MID_LECTURES["13"] = {
           "head": "對應 Lecture 必背流行病學",
           "body": "**抽菸中老年男性**高度相關、**10% 多發或雙側發生**；為良性第二常見唾液腺腫瘤，**幾乎不會惡性轉化**，確診後甚至可採取保守觀察。",
           "exam": true
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：亮粉紅**雙層嗜酸性上皮乳頭**＋深紫**淋巴濾泡生發中心**。**鑑別**：10% 雙側多發、高度綁定抽菸中老男，幾乎不會癌化。"
         }
       ]
     },
@@ -374,6 +414,10 @@ window.PATH_MID_LECTURES["13"] = {
         {
           "head": "對應 Lecture 分級與通則",
           "body": "低分化（high-grade）實質成分多、壞死明顯、預後較差；高分化（low-grade）囊腔與黏液細胞多、預後佳。記得通則：**腮腺**最常長腫瘤但惡性率最低，**舌下腺**最少長但惡性率最高（~70–90%）。"
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：同視野找出 **mucus＋squamoid＋intermediate** 三種細胞與黏液囊腔。**分子**：常帶 ***MAML2* 融合**，決定 low-grade vs high-grade 預後。"
         }
       ]
     },
@@ -409,6 +453,10 @@ window.PATH_MID_LECTURES["13"] = {
           "head": "對應 Lecture 考點收斂",
           "body": "**{{past:ACC}}**：生長雖慢卻極惡性，沿神經蔓延難以切淨 → **極易局部復發與遠端肺轉移**！**Paraganglioma**：Zellballen 細胞巢，**無法靠形態預測轉移風險**；**Cholesteatoma**：破壞聽小骨之**非腫瘤性**病灶。",
           "exam": true
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：低倍找**瑞士起司洞（cribriform）**、管狀或實質排列；**必掃周邊神經束尋找 PNI（鑽神經）！** 分子：***MYB-NFIB* 重排**；15 年存活僅 15%。"
         }
       ]
     }

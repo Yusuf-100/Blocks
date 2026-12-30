@@ -3,255 +3,347 @@ window.PATH_MID_LECTURES["08"] = {
     "id": "08",
     "code": "20260922-2",
     "title": "Head & Neck Pathology Part II: Oral Cavity, Salivary Gland, Neck & Ear",
-    "short_title": "口腔感染（Candida/EBV/HSV/Aphthous）、白斑紅斑與 HPV(+) 口咽癌、齒源性囊腫與腫瘤（Odontoma/Ameloblastoma/OKC）、唾液腺通則與三大腫瘤（PA/Warthin/ACC）、頸部囊腫與中耳膽脂瘤",
+    "short_title": "完整學習版（涵蓋 PPT p.94–266）：口腔感染與系統疾病口腔表徵、白斑紅斑（5–25% vs 90%）、傳統口腔 SCC vs HPV(+) 口咽癌、齒源性囊腫與腫瘤、口乾與四類唾液腺炎、唾液腺腫瘤通則與四大腫瘤（PA/Carcinoma ex PA/Warthin/MEC/ACC）、頸部囊腫、Paraganglioma 與中耳炎／膽脂瘤",
     "teacher": "郭盈汝",
     "category": 1,
     "cat_label": "LECTURE｜正課講義",
     "difficulty": 5,
     "recommended_years": "111–117（郭盈汝醫師連續命題，重複率極高）",
-    "exam_trend": "郭老師 Part II 超高頻六組：==口腔感染（Candida 放療免疫差、Hairy leukoplakia＝EBV、HSV 3M 非限 HIV、Aphthous 非 EBV）==、==紅斑惡性率高於白斑＋HPV(+) 口咽癌預後佳==、==齒源性（Odontoma 最常見、Ameloblastoma 良性易復發須 wide excision、OKC 易復發、Dentigerous＝第三大臼齒）==、==唾液腺通則（Parotid 最多良性、Sublingual 惡性率最高、Mucocele 假囊腫）==、==PA/Warthin/ACC==、==頸部囊腫（Thyroglossal 中線 vs Branchial 側邊）＋Paraganglioma＋Cholesteatoma 非腫瘤==。"
+    "exam_trend": "郭老師 Part II 題庫極度集中：==口腔感染（Candida/EBV Hairy leukoplakia/HSV 3M/Aphthous 非 EBV）==、==紅斑 90% 重度異生>>白斑 5–25%＋HPV(+) 口咽癌 p16+ 預後佳==、==齒源性（Odontoma 最常見/Ameloblastoma 良性易復發/OKC 60% 復發 Gorlin PTCH/Dentigerous 第三大臼齒）==、==唾液腺通則與比例（Parotid 64–80%/Sublingual 70–90% 惡性）==、==PA（enucleation 25% 復發/Carcinoma ex PA）/Warthin（雙側 10%/抽菸男）/MEC（MAML2）/ACC（MYB-NFIB/PNI/15 年存活 15%）==、==頸部囊腫＋Paraganglioma（SDHB）＋COM/Cholesteatoma 非腫瘤==。本版完整還原 173 頁簡報全細節！"
   },
   "sections": [
     {
       "layout": "editorial_lead",
-      "title": "課程總覽與零基礎導讀：頭頸病理（下）口腔、唾液腺、頸部與耳",
-      "subtitle": "六大必背模組——每一組都有超高重複率的「是非互換陷阱題」",
-      "source_ref": "PPT｜共筆-2 p.1–76",
+      "title": "課程總覽與零基礎導讀：頭頸病理（下）完整學習版",
+      "subtitle": "涵蓋 PPT p.94–266 全部知識——口腔、顎骨齒源性、唾液腺、頸部與耳部一網打盡",
+      "source_ref": "PPT p.94–266｜共筆-2 p.1–88",
       "paragraphs": [
-        "這堂課是整個期中考投資報酬率最高的章節之一！郭老師幾乎把所有考點都集中在**六個清楚獨立的小單元**：口腔感染、白斑／紅斑與口咽癌、齒源性囊腫腫瘤、唾液腺通則、唾液腺三大腫瘤（PA/Warthin/ACC），以及頸部囊腫／耳部膽脂瘤。",
-        "本頁正課聚焦於所有觀念、流行病學、病毒與手術處理原則的深度解析；相關必考跑台圖片的放大特寫則完整集中於第 13 堂 Head & Neck Pathology (LAB)。"
+        "本堂課涵蓋期中考範圍最廣、同時也最容易拿高分的一組章節！從**口腔黏膜發炎與系統疾病口腔表現**出發，依序走過**白斑／紅斑癌前病灶**、**口腔與口咽鱗癌**、**齒源性囊腫／腫瘤**、**唾液腺發炎與腫瘤全譜**、**頸部先天囊腫與副神經節瘤**，最後收尾於**中耳炎與膽脂瘤**。",
+        "本版已補齊先前省略的所有關鍵數字與疾病（如 **Systemic Disease 口腔表現表、唾液腺發炎四型 [Mumps/Bacterial/LESA/IgG4]、唾液腺精確百分比、Carcinoma ex PA、MEC 分級與 *MAML2*、ACC *MYB-NFIB* 與 5/10/15 年存活率、*SDHB* 轉移、壞死性外／中耳炎與 COM 併發症**）。"
       ],
       "bullets": [
         {
-          "head": "口腔感染與癌前病灶",
-          "body": "Candida（免疫差／頭頸放療）、Hairy leukoplakia（**{{past:EBV}}**）、HSV（3M、不只免疫差）、Aphthous（非 EBV）；紅斑惡性率 >> 白斑，**{{past:HPV(+) 口咽癌}}**預後較佳。"
+          "head": "口腔感染、系統表徵與癌前／口咽癌",
+          "body": "Aphthous（非 EBV）、HSV（3M 不限免疫差）、Candida、**{{past:Hairy leukoplakia}}（EBV）**；紅斑（90% 異生）>> 白斑（5–25%）；**{{past:HPV(+) 口咽癌}}**（扁桃腺／舌根、p16+、放療佳預後佳）。"
         },
         {
-          "head": "齒源性與唾液腺通則",
-          "body": "**{{past:Odontoma}}** 最常見（不復發）；**{{past:Ameloblastoma}}** 良性易復發需 **wide excision**；**{{past:OKC}}** 高復發；**{{past:Parotid}}** 最多但良性多、**{{past:Sublingual}}** 惡性率最高；**{{past:Mucocele}}** 是無上皮假囊腫。"
+          "head": "齒源性與唾液腺全譜",
+          "body": "**Odontoma**（最常見）、**Ameloblastoma**（良性 wide excision）、**OKC**（60% 復發／Gorlin *PTCH*）、**Dentigerous**（智齒）。唾液腺：**Parotid（64–80%，15–32% 惡）** vs **Sublingual（<1%，70–90% 惡）**；**PA / Warthin / MEC / ACC**。"
         },
         {
-          "head": "唾液腺三瘤與頸耳",
-          "body": "**PA**（完整切除）、**Warthin**（抽菸中老男、雙側）、**ACC**（PNI、易肺轉移）；中線＝**{{past:Thyroglossal}}**、側邊＝**{{past:Branchial}}**；**{{past:Paraganglioma}}** 形態難測轉移；**{{past:Cholesteatoma}}** 非腫瘤。"
+          "head": "頸部與耳部",
+          "body": "正中＝**{{past:Thyroglossal}}**、上外側＝**{{past:Branchial}}**；**Paraganglioma**（Zellballen、形態難測轉移、*SDHB*）；**COM → {{past:Cholesteatoma}}（非腫瘤）**。"
         }
       ],
-      "exam_focus": "1. ==口腔感染==：Hairy leukoplakia＝EBV；HSV 非僅免疫不全；Aphthous 非 EBV；Lobular capillary hemangioma 為良性。\n2. ==癌前與口咽癌==：紅斑惡性率高、兩者皆須追蹤；{{past:HPV(+) 口咽癌}}較年輕、放療佳預後佳。\n3. ==齒源性==：Odontoma 最常見；Ameloblastoma 良性易復發；OKC 易復發；Dentigerous cyst＝第三大臼齒阻生（非蛀牙）。\n4. ==唾液腺==：影像無法區分良惡；Parotid 最多、Sublingual 惡性最高；Mucocele 假囊腫；PA 勿 enucleation；Warthin 抽菸老男；ACC 慢但極惡。\n5. ==頸耳==：Thyroglossal 中線 vs Branchial 側邊；Paraganglioma 形態難測轉移；Cholesteatoma 非腫瘤。",
-      "skip_scope": "110 以前舊老師考點已於考古題明確標示；Acinic cell carcinoma 今年未教。",
-      "study_route": "- p.1：01. 課程總覽與零基礎導讀：頭頸病理（下）口腔、唾液腺、頸部與耳\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3：03. 口腔常見感染與反應性血管病灶\n- p.4：04. 癌前病變（白斑／紅斑）與口腔癌 vs HPV(+) 口咽癌\n- p.5：05. 齒源性囊腫與腫瘤（Odontogenic Lesions）\n- p.6：06. 唾液腺通則與黏液囊腫（Mucocele）\n- p.7：07. 唾液腺四大經典腫瘤（PA vs Warthin vs MEC vs ACC）總表\n- p.8：08. 唾液腺四大經典腫瘤顯微特徵對照（PA / Warthin / MEC / ACC）\n- p.9：09. 頸部先天囊腫、副神經節瘤與中耳膽脂瘤\n- p.10：10. 考前最後檢核與高頻記憶錨點"
+      "exam_focus": "1. ==口腔感染==：Hairy leukoplakia＝EBV；HSV 非僅 HIV；Aphthous 非 EBV；Pyogenic granuloma 為良性。\n2. ==癌前與口咽癌==：紅斑惡性率 90% >> 白斑 5–25%；HPV(+) 口咽癌 p16+、放療佳預後佳。\n3. ==齒源性==：Odontoma 最常見；Ameloblastoma 良性易復發；OKC 易復發（60%）／Gorlin；Dentigerous＝第三大臼齒。\n4. ==唾液腺==：Parotid 最多良性、Sublingual 惡性 70–90%；Mucocele 假囊腫；PA 勿 enucleation（25% 復發）；Warthin 抽菸男雙側 10%；ACC PNI＋15 年存活 15%。\n5. ==頸耳==：中線 Thyroglossal vs 側邊 Branchial；Paraganglioma 形態難測轉移；Cholesteatoma 非腫瘤。",
+      "skip_scope": "110 以前舊老師考點已於題庫註記；Acinic cell carcinoma 今年未詳教。",
+      "study_route": "- p.1：01. 課程總覽與零基礎導讀：頭頸病理（下）完整學習版\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3：03. 口腔常見發炎、感染與反應性血管病變\n- p.4：04. 全身性疾病之口腔表徵速查表\n- p.5：05. 癌前病變（白斑／紅斑）與口腔癌 vs HPV(+) 口咽癌\n- p.6：06. 齒源性囊腫與腫瘤（Dentigerous / Radicular / OKC / Odontoma / Ameloblastoma）\n- p.7：07. 唾液腺非腫瘤疾病：口乾症（Xerostomia）、四類唾液腺炎與 Mucocele\n- p.8：08. 唾液腺腫瘤部位惡性率通則\n- p.9：09. 唾液腺兩大良性王牌：Pleomorphic Adenoma（含癌化）＆ Warthin Tumor\n- p.10：10. 唾液腺兩大惡性王牌：MEC（MAML2）＆ ACC（MYB-NFIB / PNI）\n- p.11：11. 頸部先天囊腫、副神經節瘤（Paraganglioma）與耳部病變（Cholesteatoma）\n- p.12：12. 考前最後檢核與高頻記憶錨點"
     },
     {
       "layout": "narrative_figure",
-      "title": "口腔常見感染與反應性血管病灶",
-      "subtitle": "把 Candida、EBV、HSV 與 Aphthous ulcer 的致病原與好發族群徹底釘死！",
-      "source_ref": "共筆-2 p.5–19",
+      "title": "口腔常見發炎、感染與反應性血管病變",
+      "subtitle": "把 Aphthous、HSV 3M、Candida、Hairy leukoplakia 與懷孕牙齦瘤一次分清！",
+      "source_ref": "PPT p.96–127｜共筆-2 p.4–19",
       "fig_pos": "bottom",
       "fig_grid": true,
       "keep_together": true,
-      "prose": "口腔黏膜潮濕溫暖且佈滿菌叢，在免疫力低下、長期使用抗生素或**接受過頭頸部放射線治療導致口乾**時特別容易出現機會性感染。這一段最常考的陷阱是把各個病灶的病毒配對或好發族群刻意寫錯。",
+      "prose": "基礎概念：**<35 歲最常見掉牙原因＝蛀牙（caries）**；可逆性牙齦發炎＝**gingivitis**；不可逆破壞齒槽支撐＝**periodontitis**。其餘常見黏膜病灶最愛考致病原配對與「是不是惡性」的直覺陷阱。",
       "figures": [
         {
           "image": "lec_08_fig_01.jpg",
-          "caption": "口腔念珠菌感染 Oral Candidiasis（共筆 p.6）：多見於免疫差或頭頸放療後口乾病人；切片可見淡紫色菌絲／偽菌絲垂直穿透厚角質層。"
+          "caption": "口腔念珠菌 Candidiasis（PPT p.110–116）：最常見口腔黴菌；分 Pseudomembranous（thrush 可刮除）、Erythematous 與 Hyperplastic 三型。"
         },
         {
           "image": "lec_08_fig_02.jpg",
-          "caption": "單純疱疹病毒 HSV 感染（共筆 p.18）：經典細胞核 3M 特徵——多核（Multinucleation）、核互相擠壓（Molding）、染色質邊緣化（Margination）。"
-        }
-      ],
-      "bullets": [
-        {
-          "head": "四大口腔潰瘍／白斑感染鑑別（必考！）",
-          "body": "- **Oral Candidiasis（鵝口瘡）**：免疫差、糖尿病、抗生素、**頭頸部放射線治療後**。白色偽膜可刮除。\n- **{{past:Hairy leukoplakia（毛狀白斑）}}**：**免疫不全患者**舌側白斑，**@@與 EBV（Epstein-Barr virus）有關@@**（非 Candida、非 HPV！），不可刮除。\n- **{{past:HSV infection}}**：特徵 **3M**。@@陷阱：HSV「不只」發生在免疫差或 HIV 病人@@，健康人壓力大熬夜也會發作！\n- **Aphthous ulcer（復發性口瘡／嘴破）**：淺潰瘍 1–2 週自癒，與壓力／免疫有關，**@@與 EBV 或 HSV 無關@@**！",
-          "exam": true
+          "caption": "毛狀白斑 Hairy leukoplakia（PPT p.117–118）：**80% 見於 HIV/免疫不全患者**、位於**舌側緣**、**不可刮除**、**EBV 相關**！"
         },
         {
-          "head": "Lobular capillary hemangioma（Pregnancy tumor / Pyogenic granuloma）",
-          "body": "好發於**年輕人與懷孕婦女**牙齦。雖然**長得很快、容易流血**常被誤認成惡性腫瘤，但本質上純粹是 **@@良性血管增生病灶@@**（陷阱常寫成惡性需立刻根除手術！）。"
-        }
-      ]
-    },
-    {
-      "layout": "narrative_figure",
-      "title": "癌前病變（白斑／紅斑）與口腔癌 vs HPV(+) 口咽癌",
-      "subtitle": "紅斑比白斑更危險！傳統口腔癌看「菸酒檳榔＋TP53」，口咽癌看「HPV＋p16(+) 預後佳」",
-      "source_ref": "共筆-2 p.12, 24–28",
-      "fig_pos": "bottom",
-      "fig_grid": true,
-      "keep_together": true,
-      "prose": "口腔與口咽黏膜面對致癌物（台灣特別盛行**抽菸、喝酒、嚼檳榔**）時，常先出現**白斑（leukoplakia）**或**紅斑（erythroplakia）**等癌前病變。兩者都不能單靠肉眼判斷是否已變成原位癌或侵襲癌，因此**都需要切片或定期追蹤**。",
-      "figures": [
-        {
           "image": "lec_08_fig_03.jpg",
-          "caption": "口腔白斑 Leukoplakia（共筆 p.12）：無法歸類且刮不掉的白色斑塊，多數為良性角化增生，但部分隱藏 dysplasia 甚至惡變可能，仍須追蹤。"
+          "caption": "HSV 感染（PPT p.100–109）：Tzanck smear 見經典 **3M——Multinucleation、Molding、Margination**（嗜伊紅核內包涵體）。"
         },
         {
           "image": "lec_08_fig_04.jpg",
-          "caption": "口腔紅斑 Erythroplakia（共筆 p.12）：天鵝絨樣鮮紅斑塊，因表面缺乏角質保護且常已具重度異型增生，合併惡性腫瘤機率遠高於白斑！"
-        },
-        {
-          "image": "lec_08_fig_05.jpg",
-          "caption": "傳統口腔鱗狀細胞癌 Oral SCC（共筆 p.26）：台灣與菸、酒、檳榔高度相關，可見角化珠與侵襲性腫瘤巢，具 field cancerization。"
+          "caption": "化膿性肉芽腫 / Lobular capillary hemangioma（PPT p.122–127）：好發兒童／年輕人／**懷孕婦女牙齦（pregnancy tumor）**；長得極快易流血，卻是**良性血管增生**！"
         }
       ],
       "bullets": [
         {
-          "head": "傳統口腔 SCC vs {{past:HPV(+) 口咽鱗癌（Oropharyngeal SCC）}}",
-          "body": "**傳統口腔 SCC**：危險因子＝**菸、酒、檳榔**（多與 HPV **無關**）；常具 **TP53 mutation**、角化明顯。因長期整片黏膜受致癌物浸泡，存在 **{{past:field cancerization}}（區域癌化）**，容易陸續長出多個原發腫瘤，預後不理想。\n**{{past:HPV(+) 口咽癌}}**：好發扁桃腺／舌根，**p16 陽性**、發病年齡**較年輕**、角化較不明顯、**@@對放療反應佳、預後明顯比傳統口腔癌更好@@**！",
-          "exam": true
-        }
-      ]
-    },
-    {
-      "layout": "narrative_figure",
-      "title": "齒源性囊腫與腫瘤（Odontogenic Lesions）",
-      "subtitle": "最常見是 Odontoma！良性卻愛復發的是 Ameloblastoma 與 OKC！",
-      "source_ref": "共筆-2 p.31–38",
-      "fig_pos": "bottom",
-      "fig_grid": true,
-      "keep_together": true,
-      "prose": "齒源性病灶源自發育牙齒的殘餘上皮或間質，好發於上下顎骨內。郭老師這段幾乎年年考「**哪個最常見？哪個會復發？哪個跟第三大臼齒有關？**」——四個名字一次釐清就穩穩拿分。",
-      "figures": [
-        {
-          "image": "lec_08_fig_06.jpg",
-          "caption": "造釉細胞瘤 Ameloblastoma（共筆 p.35）：外圍整排逆極性柵欄狀高柱狀上皮，中央呈鬆散網狀 stellate reticulum；雖為良性但局部具侵襲性！"
-        },
-        {
-          "image": "lec_08_fig_07.jpg",
-          "caption": "齒源性角化囊腫 OKC（共筆 p.38）：瓦楞紙起伏表面（corrugated parakeratosis）、整齊深色基底細胞層與基底膜下裂隙（cleft）。"
-        }
-      ],
-      "bullets": [
-        {
-          "head": "齒源性四大必背重點",
-          "body": "1. **{{past:Odontoma（齒瘤）}}**：**最常見**的齒源性腫瘤（由牙釉質／牙本質等硬組織組成），**良性、不復發**，局部切除即可。\n2. **{{past:Ameloblastoma（造釉細胞瘤）}}**：**良性腫瘤**（@@不是惡性！非兒童好發，多中年，舊老師考點：好發下顎骨後方@@），但局部侵襲且**極易復發**，必須 **wide excision（大範圍切除）**。\n3. **{{past:Odontogenic keratocyst (OKC)}}**：外觀與其他囊腫類似，但因**局部侵襲力強與高復發率**，**必須特別區分**並徹底處理。\n4. **{{past:Dentigerous cyst（含齒囊腫）}}**：最常發生於**第三大臼齒（智齒）**，成因為牙齒**未萌出／阻生**（@@絕非與蛀牙有關！@@）。",
-          "exam": true
-        }
-      ]
-    },
-    {
-      "layout": "narrative_figure",
-      "title": "唾液腺通則與黏液囊腫（Mucocele）",
-      "subtitle": "腮腺最常長但最良性，舌下腺很少長但最容易惡性！臨床與影像「無法」確認良惡！",
-      "source_ref": "共筆-2 p.48–50",
-      "fig_pos": "left",
-      "keep_together": true,
-      "prose_top": true,
-      "prose": "唾液腺分為三大主腺（腮腺 Parotid、下頷腺 Submandibular、舌下腺 Sublingual）與無數小唾液腺。所有唾液腺發炎／口乾症（原因：自體免疫 Sjögren、頭頸放療、藥物、病毒、結石）導致唾液減少時，都會讓 **蛀牙（dental caries）與口腔念珠菌感染（Candida）風險大增**（@@注意：非 hairy leukoplakia！@@）。",
-      "figures": [
-        {
-          "image": "lec_08_fig_08.jpg",
-          "caption": "黏液囊腫 Mucocele（共筆 p.49）：好發於下嘴唇外傷咬傷處，黏液外滲形成「無上皮襯裡」的假囊腫（pseudocyst），非真正腫瘤！"
-        }
-      ],
-      "bullets": [
-        {
-          "head": "唾液腺腫瘤黃金三大通則（年年必考！）",
-          "body": "① **臨床與影像學檢查（CT/MRI/超音波）皆無法在術前確定良惡性**，必須靠**病理切片／細胞學**確診！\n② **好發率 vs 惡性率反比**：**{{past:Parotid（腮腺）}}** 最常長腫瘤（約 70–80%），但**惡性機率最低**；**{{past:Sublingual（舌下腺）}}** 最少長，但一旦長出**惡性機率最高**（約 70–90%）！\n③ **{{past:Mucocele}}**：常與**咬傷下嘴唇**有關，本質為黏液外滲之 **假囊腫（pseudocyst，無上皮襯裡）**，@@並非良性腫瘤@@。",
+          "head": "四大口腔潰瘍／白斑必考區分",
+          "body": "- **Aphthous ulcer（口瘡／嘴破）**：影響 40% 人口、極痛、**7–10 天自癒易復發**，原因不明具家族傾向（**@@與 EBV / HSV 無關！@@**）。\n- **HSV-1/2**：原發（2–4 歲急性齒齦口炎）；復發（潛伏神經節，壓力／UV／月經／URI 觸發 1–3 mm 成群水泡）。**@@陷阱：HSV「不只」發生於免疫不全或 HIV！@@**\n- **Oral Candidiasis**：正常菌叢伺機感染（免疫差、廣效抗生素、**口乾／放療**）；重度免疫差可深部擴散。\n- **{{past:Hairy leukoplakia}}**：**{{past:EBV 相關}}**、舌側、**不可刮除**（對照 Thrush 可刮除！）。\n- **Fibroma**：沿咬合線慢性刺激之反應性纖維增生。",
           "exam": true
         }
       ]
     },
     {
       "layout": "comparison_table",
-      "title": "唾液腺四大經典腫瘤（PA vs Warthin vs MEC vs ACC）總表",
-      "subtitle": "三大必考（PA、Warthin、ACC）加上最常見惡性癌（MEC）——一次搞定特徵、手術與預後！",
-      "source_ref": "共筆-2 p.51–67",
+      "title": "全身性疾病之口腔表徵速查表（PPT p.119 完整還原）",
+      "subtitle": "臨床內科與國考超愛用口腔徵象當破題線索！",
+      "source_ref": "PPT p.119",
       "headers": [
-        "腫瘤名稱",
-        "良惡 / 排行",
-        "好發族群與典型特徵",
-        "手術與預後關鍵"
+        "系統分類",
+        "疾病 / 因素",
+        "典型口腔表現"
       ],
       "rows": [
         [
-          "**{{past:Pleomorphic adenoma (PA)}}**",
-          "良性（**最常見**）",
-          "女性 40–60 歲多、單發、與抽菸無關；灰白軟骨切面＋ductal / myoepithelial / chondromyxoid stroma",
-          "須**完整摘除唾液腺**（@@勿只做 enucleation！@@），未切淨會復發並癌化為 Carcinoma ex PA"
+          "感染",
+          "Scarlet fever / Measles",
+          "草莓舌（strawberry tongue）｜科氏斑（Koplik spots）"
         ],
         [
-          "**{{past:Warthin tumor}}**",
-          "良性（第二常見）",
-          "**抽菸中老年男性**、**10% 多發或雙側**；灰棕囊性＋雙層嗜酸性上皮＋密集淋巴間質",
-          "幾乎**不會惡性轉化**，確診後甚至可觀察（多為美觀切除）"
+          "感染",
+          "IM (EBV) / Diphtheria / HIV",
+          "滲出性咽扁桃體炎｜髒灰假膜｜機會感染／Kaposi／Hairy leukoplakia"
         ],
         [
-          "**Mucoepidermoid carcinoma (MEC)**",
-          "惡性（**最常見惡性**）",
-          "囊腔與實質並存，含 **mucus＋squamoid＋intermediate** 三種細胞",
-          "依分化分級決定預後與切除範圍"
+          "皮膚",
+          "Lichen planus / Pemphigus / EM",
+          "網狀蕾絲白斑｜水泡大疱破潰糜爛｜Stevens-Johnson 徵候群"
         ],
         [
-          "**{{past:Adenoid cystic carcinoma (ACC)}}**",
-          "惡性（極易復發）",
-          "**生長緩慢但極惡性**；Cribriform（瑞士起司洞）/ tubular / solid＋招牌 **{{past:perineural invasion (PNI)}}**",
-          "沿神經鑽極難切乾淨 → **極易局部復發與遠端肺轉移**，預後極差！"
+          "血液",
+          "Pancytopenia & Leukemia",
+          "重度口腔感染可蔓延成頸部蜂窩炎（**Ludwig angina**）"
+        ],
+        [
+          "其他",
+          "Addison/Peutz-Jeghers｜Phenytoin｜懷孕",
+          "黑色素沉著｜**明顯牙齦纖維增生**｜**妊娠腫瘤（Pyogenic granuloma）**"
         ]
       ]
     },
     {
       "layout": "narrative_figure",
-      "title": "唾液腺四大經典腫瘤顯微特徵對照（PA / Warthin / MEC / ACC）",
-      "subtitle": "一眼認出雙相間質、嗜酸性淋巴間質、三種細胞混雜，以及瑞士起司洞合併神經侵犯！",
-      "source_ref": "共筆-2 p.55–66",
+      "title": "癌前病變（白斑／紅斑）與口腔癌 vs HPV(+) 口咽癌",
+      "subtitle": "紅斑 90% 已經是重度異生或原位／微侵襲癌！傳統口腔癌看 ABC，口咽癌看 HPV＋p16(+)！",
+      "source_ref": "PPT p.128–160｜共筆-2 p.12, 24–28",
       "fig_pos": "bottom",
       "fig_grid": true,
       "keep_together": true,
-      "prose": "正課與跑台都會把這四張顯微圖放在一起考辨識。記住最快的秒殺法則：看到軟骨樣藍灰背景＝**PA**；看到雙層粉紅細胞＋滿滿淋巴球＝**Warthin**；看到大黏液細胞混上皮巢＝**MEC**；看到瑞士起司洞（cribriform）包著神經＝**ACC**。",
+      "prose": "頭頸癌高達 **95% 為 SCC**（其餘多為唾液腺癌）。從 **Hyperplasia → Dysplasia → CIS → Invasive SCC** 演進過程中，最著名的兩個癌前指標是**白斑（Leukoplakia）**與更危險的**紅斑（Erythroplakia）**。整體頭頸 SCC 的 5 年存活率：**早期 80% vs 晚期僅 20%**！",
       "figures": [
         {
-          "image": "lec_08_fig_09.jpg",
-          "caption": "多形性腺瘤 PA（共筆 p.55）：經典三元素——導管上皮、肌上皮細胞與軟骨黏液樣間質（chondromyxoid stroma）。"
+          "image": "lec_08_fig_05.jpg",
+          "caption": "白斑 Leukoplakia（PPT p.130–131）：刮不掉且無法歸類的白色斑塊，**5–25%** 為癌前病變。"
         },
         {
-          "image": "lec_08_fig_10.jpg",
-          "caption": "Warthin tumor（共筆 p.58）：雙層嗜酸性柱狀／基底上皮形成乳頭囊腔，下方緊貼密集淋巴濾泡間質。"
+          "image": "lec_08_fig_06.jpg",
+          "caption": "紅斑 Erythroplakia（PPT p.132）：天鵝絨樣鮮紅糜爛斑塊，**高達 90%** 具重度異生或微侵襲 SCC（惡性風險 >> 白斑！）。"
         },
         {
-          "image": "lec_08_fig_11.jpg",
-          "caption": "黏液表皮樣癌 MEC（共筆 p.62）：最常見唾液腺惡性腫瘤，同時包含 mucus、squamoid 與 intermediate 三種細胞。"
+          "image": "lec_08_fig_07.jpg",
+          "caption": "傳統口腔 SCC 低倍（PPT p.143–144）：好發**舌腹側（少在舌背！）、口底、下唇、軟顎、頰黏膜、牙齦**。"
         },
         {
-          "image": "lec_08_fig_12.jpg",
-          "caption": "腺樣囊性癌 ACC（共筆 p.66）：典型瑞士起司洞（cribriform）與招牌神經周圍侵犯（perineural invasion, PNI）。"
+          "image": "lec_08_fig_08.jpg",
+          "caption": "口腔 SCC 高倍：角化珠與侵襲性腫瘤巢，具 TP53 / CDKN2A / PIK3CA / NOTCH1 突變。"
         }
       ],
       "bullets": [
         {
-          "head": "手術與預後核心提醒",
-          "body": "**PA** 絕不可只做 enucleation（易復發並癌化為 Carcinoma ex PA）；**ACC** 雖生長緩慢但沿神經侵犯，極易局部復發與遠端肺轉移，遠期預後最差。"
+          "head": "傳統口腔 SCC vs {{past:HPV(+) 口咽鱗癌}} 完整對比（PPT p.138–159）",
+          "body": "- **傳統口腔 SCC**：危險因子＝**菸、酒、檳榔（ABC）**；常見於口底／舌腹側；因整片黏膜受致癌物浸泡具 **{{past:field cancerization}}**（每年 3–7% 長出第二原發癌、**5 年高達 35% 多發**！）；預後差。\n- **{{past:HPV(+) 口咽癌}}**：好發**扁桃腺隱窩與舌根**；特徵為**小原發瘤卻伴隨明顯頸部淋巴結腫大**、非角化／基底樣分化差外觀、**p16 過度表現**、**@@對放療反應佳、預後明顯優於 HPV(-)！@@**",
+          "exam": true
         }
       ]
     },
     {
       "layout": "narrative_figure",
-      "title": "頸部先天囊腫、副神經節瘤與中耳膽脂瘤",
-      "subtitle": "送分定位題：前頸正中＝Thyroglossal；頸上外側＝Branchial cleft！",
-      "source_ref": "共筆-2 p.68–73",
+      "title": "齒源性囊腫與腫瘤（Dentigerous / Radicular / OKC / Odontoma / Ameloblastoma）",
+      "subtitle": "囊腫最易復發＝OKC（60%！）；腫瘤最常見＝Odontoma；良性卻須大範圍切除＝Ameloblastoma！",
+      "source_ref": "PPT p.161–177｜共筆-2 p.31–38",
       "fig_pos": "bottom",
       "fig_grid": true,
       "keep_together": true,
-      "prose": "頸部腫塊最基礎的問診分水嶺就是「**中線還是側邊？**」。除此之外，郭老師還特別愛考兩個觀念陷阱：Paraganglioma 無法靠切片長相判斷會不會轉移，以及 Cholesteatoma 雖然會破壞骨頭卻根本不是腫瘤。",
+      "prose": "齒源性病灶源自發育牙齒的殘餘上皮或間質。這五個經典名詞幾乎涵蓋所有牙科／頭頸病理考題，重點在於「**位置、跟蛀牙／智齒有沒有關、復發率與是否合併症候群**」。",
       "figures": [
         {
-          "image": "lec_08_fig_13.jpg",
-          "caption": "甲狀舌管囊腫 Thyroglossal duct cyst（共筆 p.68）：胚胎甲狀腺下降殘留管道，位於「前頸正中線」，上皮源自舌盲孔（foramen cecum）。"
+          "image": "lec_08_fig_09.jpg",
+          "caption": "含齒囊腫 Dentigerous cyst（PPT p.164）：單房透射影，最常合併**未萌出／阻生第三大臼齒（智齒）**，絕非蛀牙所致！"
         },
         {
-          "image": "lec_08_fig_14.jpg",
-          "caption": "鰓裂囊腫 Branchial cleft cyst（共筆 p.69）：位於「頸部上外側」，囊壁富含淋巴濾泡組織，內含清澈黏液。"
+          "image": "lec_08_fig_10.jpg",
+          "caption": "齒源性角化囊腫 OKC（PPT p.165–168）：10–40 歲後下顎骨；表面**瓦楞紙不完全角化**、整齊深色柵欄基底層＋基底膜下裂隙。"
+        },
+        {
+          "image": "lec_08_fig_11.jpg",
+          "caption": "造釉細胞瘤 Ameloblastoma（PPT p.174–177）：外層逆極性柱狀柵欄上皮＋中央鬆散網狀 **stellate reticulum**。"
         }
       ],
       "bullets": [
         {
-          "head": "{{past:Paraganglioma（副神經節瘤）}}",
-          "body": "起源於自主神經節，呈 Zellballen 細胞巢排列。它**並非完全良性**，可能出現遠端轉移；最重要考點：**@@無法透過病理形態特徵（如核質比）準確預測轉移機率@@**（*SDHB* 突變者轉移風險升高）。",
+          "head": "齒源性五大核心必背",
+          "body": "1. **{{past:Dentigerous cyst}}**：**第三大臼齒阻生**（非蛀牙）。\n2. **Periapical / Radicular cyst**：位於牙根尖，源自**嚴重蛀牙（caries）或外傷致長期牙髓炎**。\n3. **{{past:OKC}}**：未清淨**復發率高達 60%**；**80% 單發、20% 多發**——多發必聯想 **Gorlin / Nevoid BCC syndrome（*PTCH1* 突變）**。\n4. **{{past:Odontoma}}**：**最常見齒源性腫瘤**（牙釉質＋牙本質沉積），局部切除即癒、不復發。\n5. **{{past:Ameloblastoma}}**：**良性腫瘤**（非惡性！），生長慢但局部侵襲極易復發 → **wide resection（大範圍切除）並長期追蹤**。",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "唾液腺非腫瘤疾病：口乾症（Xerostomia）、四類唾液腺炎與 Mucocele",
+      "subtitle": "口乾會招來蛀牙與 Candida！Mucocele 是下嘴唇「無上皮假囊腫」而非腫瘤！",
+      "source_ref": "PPT p.178–193｜共筆-2 p.48–50",
+      "fig_pos": "left",
+      "keep_together": true,
+      "prose_top": true,
+      "prose": "唾液腺包含三大主腺（Parotid、Submandibular、Sublingual）與小唾液腺。**Xerostomia（口乾症）**主因自體免疫（**Sjögren syndrome**）、**頭頸放療**與**藥物**（抗膽鹼／抗憂鬱／降壓／抗組織胺／利尿劑），造成**蛀牙↑、口腔念珠菌感染（Candida）↑**與吞嚥說話困難（@@注意：不會致 hairy leukoplakia！@@）。",
+      "figures": [
+        {
+          "image": "lec_08_fig_12.jpg",
+          "caption": "黏液囊腫 Mucocele（PPT p.191–193）：最常見唾液腺發炎病灶，多因外傷咬傷下嘴唇致導管破裂黏液滲出；為無上皮襯裡之 **pseudocyst（假囊腫）**。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "四大唾液腺炎（Sialadenitis, PPT p.184–190）",
+          "body": "1. **Mumps（腮腺炎，病毒最常見）**：多侵犯腮腺；兒童自限，**成人可併發胰臟炎、睪丸炎與不孕！**\n2. **Bacterial sialadenitis**：多侵犯**下頷腺**（*S. aureus / S. viridans*），常見於**結石阻塞＋脫水**（單側）。\n3. **Lymphoepithelial sialadenitis（LESA）**：90% 腮腺，常關聯 **Sjögren syndrome**，**↑ MALT 淋巴瘤風險**！\n4. **Chronic sclerosing sialadenitis**：**IgG4-related disease**，無痛雙側腫大；三寶：**IgG4⁺ 漿細胞↑、車輪狀纖維化（storiform fibrosis）、閉塞性靜脈炎（obliterative phlebitis）**。"
+        }
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "唾液腺腫瘤部位惡性率通則（PPT p.194–198 完整數字還原）",
+      "subtitle": "臨床與影像學「無法」在術前區分良惡——必須靠病理組織學確診！",
+      "source_ref": "PPT p.194–198",
+      "headers": [
+        "唾液腺",
+        "佔所有腫瘤比例",
+        "其中惡性比例",
+        "必記記憶法"
+      ],
+      "rows": [
+        [
+          "**{{past:Parotid gland（腮腺）}}**",
+          "**64–80%**（最多！）",
+          "**15–32%**（最低！）",
+          "最多長但最良性"
+        ],
+        [
+          "**Submandibular gland（下頷腺）**",
+          "7–11%",
+          "41–45%",
+          "約近一半惡性"
+        ],
+        [
+          "**{{past:Sublingual gland（舌下腺）}}**",
+          "**< 1%**（最少！）",
+          "**70–90%**（最高！）",
+          "最少長但最毒惡性！"
+        ],
+        [
+          "**Minor salivary gland（小唾液腺）**",
+          "9–23%",
+          "**50%**",
+          "對半開（ACC 50% 在此！）"
+        ]
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "唾液腺兩大良性王牌：Pleomorphic Adenoma（含癌化）＆ Warthin Tumor",
+      "subtitle": "PA 單純挖除 25% 復發且隨年數癌化；Warthin 專愛抽菸中老男、10% 雙側多發！",
+      "source_ref": "PPT p.200–223｜共筆-2 p.51–58",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "良性唾液腺腫瘤幾乎被 **PA** 與 **Warthin tumor** 包辦。兩者不僅外觀切片截然不同，連病患性別、抽菸史與手術風險也南轅北轍！",
+      "figures": [
+        {
+          "image": "lec_08_fig_13.jpg",
+          "caption": "PA 大體（PPT p.204）：灰白軟骨質感結節，包膜表面有微小足突（pseudopodia）。"
+        },
+        {
+          "image": "lec_08_fig_14.jpg",
+          "caption": "PA 顯微（PPT p.205–207）：三元素——導管上皮（ductal）、肌上皮（myoepithelial）與藍灰軟骨黏液樣間質（chondromyxoid stroma）。"
+        },
+        {
+          "image": "lec_08_fig_15.jpg",
+          "caption": "Warthin 大體（PPT p.216–218）：幾乎只在腮腺、灰棕囊性分泌腔。"
+        },
+        {
+          "image": "lec_08_fig_16.jpg",
+          "caption": "Warthin 顯微（PPT p.217–219）：亮粉紅**雙層嗜酸性上皮（柱狀＋立方基底）**＋**密集淋巴濾泡間質**。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "{{past:Pleomorphic Adenoma (PA)}} ＆ Carcinoma ex PA（PPT p.201–213）",
+          "body": "最常見唾液腺腫瘤（佔腮腺 **60%**），與抽菸無關。\n- **復發率**：單純挖除（enucleation）高達 **25%**；廣泛切除（wide resection）僅 **4%**！\n- **惡變風險隨時間上升**：<5 年約 **2%** → **>15 年達 10%**！\n- **Carcinoma ex PA**：長年舊腫瘤突然快速變大，具高度侵襲性，**5 年死亡率高達 30–50%**！",
           "exam": true
         },
         {
-          "head": "{{past:Cholesteatoma（中耳膽脂瘤）}}",
-          "body": "常與慢性中耳炎與耳膜穿孔有關，本質上是角化鱗狀上皮掉入中耳堆積形成的 **@@非腫瘤性病灶@@**！雖然不是癌症，但會持續膨脹侵蝕破壞周邊聽小骨，且切除後容易復發。",
+          "head": "{{past:Warthin Tumor}}（PPT p.214–217）",
+          "body": "第二常見良性，幾乎只在腮腺；**40–60 歲抽菸男性**；**10% 多發、10% 雙側**；復發率僅 **2%**，幾乎不癌化。",
           "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "唾液腺兩大惡性王牌：MEC（MAML2）＆ ACC（MYB-NFIB / PNI）",
+      "subtitle": "MEC 是最常見惡性；ACC 長很慢卻鑽神經、15 年存活率慘跌至 15%！",
+      "source_ref": "PPT p.224–238｜共筆-2 p.61–67",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "這兩種惡性唾液腺腫瘤都有明確的專屬融合基因與截然不同的臨床結局：看到「三種細胞＋囊實並存」找 **MEC**；看到「瑞士起司洞＋鑽神經」直接秒殺 **ACC**！",
+      "figures": [
+        {
+          "image": "lec_08_fig_17.jpg",
+          "caption": "黏液表皮樣癌 MEC（PPT p.224–228）：最常見惡性唾液腺癌（15%），**MAML2 基因融合**；含 mucus＋squamoid＋intermediate 三種細胞。"
+        },
+        {
+          "image": "lec_08_fig_18.jpg",
+          "caption": "腺樣囊性癌 ACC（PPT p.230–236）：**50% 位於小唾液腺**、**MYB–NFIB 重排**；cribriform（起司洞）/ tubular / solid＋招牌 **{{past:perineural invasion (PNI)}}**。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "MEC 分級與預後差異（PPT p.225）",
+          "body": "- **Low-grade MEC**：復發 15%、罕見轉移、**5 年存活 > 90%**。\n- **High-grade MEC**：復發 25–30%、遠端轉移 30%、**5 年存活僅 50%**。"
+        },
+        {
+          "head": "{{past:ACC}} 長期預後數字（PPT p.231–232）",
+          "body": "生長緩慢卻頑強不屈，**>50% 廣泛遠端轉移（最常轉移至肺臟！）**。存活率逐年崩跌：**5 年 60–70% → 10 年 30% → 15 年僅 15%！**",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "頸部先天囊腫、副神經節瘤（Paraganglioma）與耳部病變（Cholesteatoma）",
+      "subtitle": "前頸正中＝甲狀舌管、上外側＝鰓裂囊腫；Paraganglioma 形態難測轉移；膽脂瘤非腫瘤！",
+      "source_ref": "PPT p.239–266｜共筆-2 p.68–73",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "收尾涵蓋三個頸部送分主題與耳部常見病變：**中線 vs 側邊頸部囊腫**、神經內分泌來源的 **Paraganglioma（Carotid body tumor）**，以及中耳炎併發之 **Cholesteatoma（膽脂瘤）**。",
+      "figures": [
+        {
+          "image": "lec_08_fig_19.jpg",
+          "caption": "甲狀舌管囊腫 Thyroglossal duct cyst（PPT p.244–248）：位於**前頸正中線**、連接舌骨，源自舌盲孔至氣管前之胚胎甲狀腺遷徙路徑。"
+        },
+        {
+          "image": "lec_08_fig_20.jpg",
+          "caption": "鰓裂囊腫 Branchial cleft cyst（PPT p.241–243）：多源自第二鰓弓殘餘，位於**頸部上外側**（SCM 前緣）、20–40 歲年輕成人、壁含淋巴組織。"
+        },
+        {
+          "image": "lec_08_fig_21.jpg",
+          "caption": "副神經節瘤 Paraganglioma（PPT p.252–257）：頭頸佔 70% 腎上腺外副神經節瘤（最常見 carotid body）；經典 **Zellballen 細胞巢**＋sustentacular cells。"
+        },
+        {
+          "image": "lec_08_fig_22.jpg",
+          "caption": "中耳膽脂瘤 Cholesteatoma（PPT p.264–266）：慢性中耳炎（COM）耳膜穿孔後角化上皮掉入中耳堆積，為**非腫瘤性囊性病灶**，但會侵蝕聽小骨且易復發！"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "{{past:Paraganglioma}} 核心考點（PPT p.254–255）",
+          "body": "家族型：腎上腺關聯 **MEN2**；頭頸關聯 ***SDH* 基因（特別是 *SDHB* 突變轉移率最高！）**。**@@無法靠病理形態預測是否轉移@@**，約 50% 因局部浸潤而致命。"
+        },
+        {
+          "head": "耳部發炎與中耳炎併發症（PPT p.259–266）",
+          "body": "外耳炎／中耳炎（兒童多，病毒→漿液→細菌→反覆 **AOM → COM**）／內耳迷路炎。**COM** 可穿破耳膜蔓延至乳突或顱內引發**顳葉腦炎／腦膿瘍**；**糖尿病患者壞死性中耳炎（惡性外耳炎）**具高度破壞性。"
         }
       ]
     },
@@ -262,23 +354,23 @@ window.PATH_MID_LECTURES["08"] = {
       "source_ref": "0922-2 總結",
       "take_homes": [
         {
-          "head": "口腔感染與癌前",
-          "body": "Hairy leukoplakia＝EBV；HSV 3M 不限免疫差；Aphthous 非 EBV；紅斑惡性率高；HPV(+) 口咽癌放療佳預後佳。"
+          "head": "口腔與癌前",
+          "body": "Hairy leukoplakia＝EBV（舌側刮不掉）；HSV 3M 不限 HIV；Aphthous 非 EBV；紅斑 90% 異生 >> 白斑 5–25%；HPV(+) 口咽癌 p16+ 預後佳。"
         },
         {
-          "head": "齒源性四傑",
-          "body": "Odontoma 最常見；Ameloblastoma 良性易復發（wide excision）；OKC 易復發；Dentigerous cyst＝第三大臼齒阻生。"
+          "head": "齒源性五傑",
+          "body": "Dentigerous＝智齒；Radicular＝蛀牙；OKC＝60% 復發/Gorlin PTCH；Odontoma 最常見；Ameloblastoma 良性 wide resection。"
         },
         {
-          "head": "唾液腺通則與三瘤",
-          "body": "Parotid 最多良性、Sublingual 惡性最高；Mucocele 假囊腫；PA 完整切除、Warthin 抽菸老男雙側、ACC PNI＋肺轉移。"
+          "head": "唾液腺通則與四瘤",
+          "body": "Parotid 64–80%（最低惡性）vs Sublingual <1%（70–90% 惡性）；PA 勿 enucleation（25% 復發）；Warthin 抽菸男雙側 10%；MEC MAML2；ACC MYB-NFIB/PNI/15y 15%。"
         },
         {
-          "head": "頸耳送分題",
-          "body": "正中線＝Thyroglossal；上外側＝Branchial；Paraganglioma 形態難測轉移；Cholesteatoma 非腫瘤。"
+          "head": "頸耳重點",
+          "body": "正中 Thyroglossal vs 側邊 Branchial；Paraganglioma（SDHB、形態難測轉移）；Cholesteatoma 非腫瘤侵蝕聽小骨。"
         }
       ],
-      "mnemonics": "- **口腔病毒防呆**：「毛狀白斑找 **EBV**，口咽癌找 **HPV**，嘴巴破（Aphthous）不找病毒」。\n- **頸部囊腫定位**：「**中**央甲狀舌，**側**邊鰓裂囊」。\n- **唾液腺兩極**：「**腮**腺最多最良性，**舌下**最少最惡性」。"
+      "mnemonics": "- **口腔病毒防呆**：「毛狀白斑找 **EBV**，口咽癌找 **HPV**，嘴破不找病毒」。\n- **唾液腺基因雙星**：「**MEC → MAML2**；**ACC → MYB-NFIB**」。\n- **頸部定位**：「**中**央甲狀舌，**側**邊鰓裂囊」。"
     }
   ],
   "quizzes": [

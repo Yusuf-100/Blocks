@@ -63,6 +63,10 @@ window.PATH_MID_LECTURES["12"] = {
           "head": "對應 Lecture 核心知識",
           "body": "① **成人最常見**原發性心臟良性腫瘤（對照：兒童最常見為 Rhabdomyoma + TSC1/2 spider cell）；② **90% 長在左心房卵圓窩（fossa ovalis）**；③ 外觀光滑者易引起瓣膜球閥**阻塞**，絨毛鬆散者易脫落引發**周邊動脈栓塞與中風**。",
           "exam": true
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：① 低倍看稀疏淡藍黏液背景與出血；② 高倍確認星狀／梭狀瘤細胞圍繞血管形成環狀結構。**鑑別**：須排除心腔機化血栓（無 myxoma cells，常見明顯層狀纖維蛋白與含鐵血黃素）。"
         }
       ]
     },
@@ -94,6 +98,10 @@ window.PATH_MID_LECTURES["12"] = {
           "head": "對應 Lecture 核心知識與鑑別",
           "body": "① 一般 IE 多犯左心（主動脈／二尖瓣），但**靜脈毒癮者特別愛侵犯右心三尖瓣**（敗血性栓子打向肺臟造成雙肺栓塞！）；② **Acute IE**（*S. aureus*）可攻正常瓣膜、破壞力極強，**Subacute IE**（*S. viridans*）多攻異常瓣膜；③ 鑑別四大贅生物：**RHD**（小整齊閉合緣無菌）、**NBTE**（癌症 DIC 無發炎）、**Libman-Sacks**（SLE 瓣膜兩側）。",
           "exam": true
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：① 低倍找瓣膜表面龐大不規則嗜鹼團塊（細菌叢）與壞死瓣葉；② **必加做 Gram stain** 區分 G(+) 紫藍球菌（*S. aureus*）或 G(-) 紅桿。**鑑別**：NBTE 溫和小顆且**完全無菌無發炎**。"
         }
       ]
     },
@@ -160,6 +168,10 @@ window.PATH_MID_LECTURES["12"] = {
           "head": "對應遺傳機轉與台灣必背突變",
           "body": "**X 染色體性聯遺傳**溶小體儲積症，***GLA* 基因突變**導致酵素 **α-galactosidase A（AGAL）** 異常，無法將 **{{prof:Gb3}}**（globotriaosylceramide）代謝而堆積於心肌。**台灣發生率高，最常見遲發型心臟突變位點為 {{prof:IVS4+919G>A}}**（務必與 ATTR 的 Ala97Ser 分清！）。",
           "exam": true
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：① H&E 見心肌細胞大量空泡（易誤認製片假影！）；② **Masson trichrome** 染藍確認間質纖維化；③ **Toluidine blue（半薄切片保存 Gb3 脂質）**見深藍同心圓 **myelin body**；④ EM 證實斑馬小體（zebra bodies）。台灣必記 ***GLA* `IVS4+919G>A`**！"
         }
       ]
     },
@@ -195,6 +207,10 @@ window.PATH_MID_LECTURES["12"] = {
           "head": "對應 Lecture 知識與台灣必背突變",
           "body": "**體染色體顯性家族遺傳**，***TTR* 基因突變**導致 transthyretin 無法運送維生素 A 而形成不可溶 **β-pleated sheet** 纖維，常沉積於神經與心臟（造成**限制性心肌症 RCM**、自律神經失調）。**台灣最常見突變為 {{prof:Ala97Ser}}**；臨床另可見老年野生型（ATTRwt）。切片確認唯一金標準：{{past:Congo red stain}}！",
           "exam": true
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：① H&E 見粉紅無結構均質物質擠開心肌；② **Masson** 染淡灰藍（不同於鮮藍膠原纖維化！）；③ **Congo red 偏光呈蘋果綠雙折射**；④ EM 見 7.5–10 nm 直細絲；⑤ 搭配 **Tc-99m PYP** 與正常 Kappa/Lambda 排除 AL 骨髓瘤。台灣必記 ***TTR* `Ala97Ser`**！"
         }
       ]
     },
@@ -275,6 +291,10 @@ window.PATH_MID_LECTURES["12"] = {
         {
           "head": "對應 Lecture（Blood Vessels）重點",
           "body": "① **成因**：**高血壓（> 90%）**為頭號殺手，年輕患者須想到結締組織疾病（**Marfan syndrome**、**Ehlers-Danlos type IV**）；② **分類**：**Type A** 含升主動脈（急症，易破裂造成心包填塞或冠狀動脈阻塞）、**Type B** 僅累及降主動脈；③ 剝離沿線可封閉頸、腎動脈分支造成中風或急性腎衰竭。"
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：大體見雙腔主動脈假腔出血；切片做彈力纖維染色可見中層 **cystic medial degeneration**（彈性纖維斷裂流失＋淡藍黏液基質池）。**關聯**：高血壓（中年男）或 Marfan（年輕人）。"
         }
       ]
     },
@@ -336,6 +356,10 @@ window.PATH_MID_LECTURES["12"] = {
         {
           "head": "CAV vs CAD 五維度直接鑑別（併入本案）",
           "body": "① **位置**：CAV 侵犯移植心臟的**心肌內細小分支** vs CAD 位於**近端大型冠狀動脈**。\n② **斑塊型態**：CAV **瀰漫且同心圓狀（concentric）** vs CAD **局部且偏心狀（eccentric）**。\n③ **發炎現象**：CAV **明顯有發炎細胞浸潤** vs CAD 罕見。\n④ **Internal elastic lamina（IEL）**：CAV **單層完整連續** vs CAD 不連續斷裂成多層。\n⑤ **鈣化**：CAV **無** vs CAD **有**。"
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：① 冠脈管腔呈現**均勻同心圓（concentric）平滑肌內膜增厚**；② **Elastic stain 顯示內彈性膜（IEL）單層完整未斷裂**（對比 CAD 偏心斑塊常伴鈣化與 IEL 斷裂）。"
         }
       ]
     }

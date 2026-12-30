@@ -37,7 +37,7 @@ window.PATH_MID_LECTURES["14"] = {
         }
       ],
       "exam_focus": "考前 10 分鐘優先把 **4×（Sarcoid / Emphysema / TB）** 與 **3×（DAD / AdCA / SCC）** 六個疾病的視覺招牌與特殊染色（AFB、PAS、GMS、TTF-1/p40）練到 1 秒反射！",
-      "study_route": "- p.1：01. 實驗總覽與 9 年頻率導讀：Lung Pathology (LAB)\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3–16：核心圖譜與對照重點（共 17 頁，請搭配左側頁面表跳轉）\n- p.17：17. 1×｜Asthma Sputum（氣喘痰液）＆ Thymoma（前縱隔胸腺瘤）"
+      "study_route": "- p.1：01. 實驗總覽與 9 年頻率導讀：Lung Pathology (LAB)\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3：03. 4×｜Sarcoidosis（類肉瘤病）\n- p.4：04. 4×｜Centriacinar Emphysema（中央小葉肺氣腫）\n- p.5：05. 4×｜Pulmonary Tuberculosis（肺結核 TB）\n- p.6：06. 3×｜ARDS / DAD（瀰漫性肺泡損傷）\n- p.7：07. 3×｜Pulmonary Adenocarcinoma（肺腺癌）\n- p.8：08. 3×｜Squamous Cell Carcinoma (SCC, 肺鱗癌)\n- p.9：09. 2×｜IPF / UIP（特發性肺纖維化／尋常型間質性肺炎）\n- p.10：10. 2×｜CWP / PMF（複雜型煤礦工塵肺症）\n- p.11：11. 2×｜Pulmonary Hemorrhagic Infarct（肺出血性梗塞）\n- p.12：12. 2×｜Pleural Plaque & Asbestos Body（石棉肋膜斑塊與石棉小體）\n- p.13：13. 2×｜Malignant Mesothelioma（惡性肋膜間皮瘤）\n- p.14：14. 1×｜Heart Failure Cells（慢性左心衰竭肺淤血）\n- p.15：15. 1×｜Pulmonary Alveolar Proteinosis（PAP，肺泡蛋白沉積症）\n- p.16：16. 1×｜Lobar Pneumonia（大葉性肺炎）＆ Invasive Aspergillosis\n- p.17：17. 1×｜Asthma Sputum（氣喘痰液）＆ Thymoma（前縱隔胸腺瘤）"
     },
     {
       "layout": "narrative_figure",
@@ -63,6 +63,10 @@ window.PATH_MID_LECTURES["14"] = {
           "head": "對應 Lecture Part II 核心考點",
           "body": "① **病因不明**（@@絕非石棉、非抽菸引起！@@）；② 好發**女性略高於男性**；③ 必先排除 TB / 黴菌（AFB/GMS 陰性）；④ 多數預後良好，對類固醇反應佳。",
           "exam": true
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：確認「**無中央壞死**」且沿淋巴血管支氣管分布之緊密肉芽腫；**必排除 TB/黴菌（AFB/GMS 陰性）**。對照 4× 雙雄之一的 TB（必有乾酪壞死）。"
         }
       ]
     },
@@ -90,6 +94,10 @@ window.PATH_MID_LECTURES["14"] = {
           "head": "對應 Lecture Part I 核心考點",
           "body": "屬 **{{past:阻塞性肺病}}（FEV1/FVC↓）**，臨床表現 **Pink puffer ＋ {{past:barrel chest}}**。對照：**Panacinar emphysema** 則為整顆腺泡均勻破壞、偏重**下肺葉**、與 **α1-antitrypsin 缺乏**有關。",
           "exam": true
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：大體看氣腔擴大主要位於**上肺葉 acinus 中央呼吸細支氣管處**且周圍伴碳末，**無纖維化**。對照下肺葉均質擴大的 Panacinar（α1-AT 缺乏）。"
         }
       ]
     },
@@ -121,6 +129,10 @@ window.PATH_MID_LECTURES["14"] = {
           "head": "對應 Lecture Part II 陷阱防呆",
           "body": "*Mycobacterium tuberculosis* 是**細菌**（@@絕非黴菌！@@），Gram stain 無法染色；**Ghon complex**＝初感染（肺周邊＋同側肺門淋巴結）；**上肺葉尖端空洞**＝Secondary 再活化；**Miliary TB**＝血行全身播散。",
           "exam": true
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：三連看——① 大體上葉乾酪空洞；② H&E 均質粉紅壞死＋Langhans 巨細胞；③ **AFB 藍底桃紅細桿**。記住 TB 是細菌絕非黴菌！"
         }
       ]
     },
@@ -152,6 +164,10 @@ window.PATH_MID_LECTURES["14"] = {
           "head": "對應 Lecture Part I 機轉",
           "body": "核心為**微血管內皮與 Type I 肺泡上皮受損**造成通透性大增（非靜水壓高之左右心衰竭！）。晚期進入機化修復期會見 Type II 增生並可能演變為間質纖維化。",
           "exam": true
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：緊盯肺泡壁與肺泡管內緣是否貼附一層**亮粉紅色均質 hyaline membrane**。**鑑別**：心因性肺水腫僅有粉紅澄清液體與 heart failure cells，**沒有 hyaline membrane**。"
         }
       ]
     },
@@ -183,6 +199,10 @@ window.PATH_MID_LECTURES["14"] = {
           "head": "對應 Lecture Part II 台灣特色",
           "body": "台灣發生率第一且持續上升，好發**不抽菸女性**；東亞 **{{past:EGFR mutation}}** 約 **40–55%**（歐美僅 5–15%），是標靶藥物 TKI 的核心檢測對象。",
           "exam": true
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：周邊腫瘤大體＋切片腺管／乳頭／lepidic 排列；IHC 確認 **TTF-1 / Napsin A (+)**。台灣必記東亞 **EGFR 40–55%**。"
         }
       ]
     },
@@ -209,6 +229,10 @@ window.PATH_MID_LECTURES["14"] = {
         {
           "head": "對應 Lecture Part II 4-Panel IHC 鑑別",
           "body": "臨床遇到分化不良的非小細胞肺癌（NSCLC）時，常用免疫組化區分：**SCC 陽性＝p40 / p63 / CK5/6**；**Adenocarcinoma 陽性＝TTF-1 / Napsin A**。SCC 亦常分泌 PTHrP 引發**副腫瘤高血鈣**。"
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：中央大氣道腫塊＋切片粉紅**角化珠與細胞間橋**；IHC 確認 **p40 / p63 / CK5/6 (+)**。"
         }
       ]
     },
@@ -239,6 +263,10 @@ window.PATH_MID_LECTURES["14"] = {
         {
           "head": "對應 Lecture Part I 鑑別重點",
           "body": "屬限制性肺病（FVC↓、DLCO↓），**平均存活僅 3.8 年、不可逆**。最大鑑別：**NSIP** 呈「瀰漫均勻一致」（預後佳）；**COP** 肺泡腔內塞滿 Masson body（類固醇反應佳）。"
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：CT 與大體必抓「**雙下葉＋肋膜下蜂窩肺**」；切片找「**正常＋fibroblastic foci＋honeycomb**」時空異質性。對照 **NSIP（均勻一致）**。"
         }
       ]
     },
@@ -261,6 +289,10 @@ window.PATH_MID_LECTURES["14"] = {
         {
           "head": "對應 Lecture Part I 塵肺對照",
           "body": "**CWP**＝煤塵；**Silicosis（矽肺症）**＝SiO₂（結晶性矽），上肺葉同心圓膠原結節且**顯著增加 TB 感染風險**；**Asbestosis**＝石棉（見下葉間質纖維化與 asbestos body）。"
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：煤礦工全肺切片見 **≥1 cm 巨大漆黑融合纖維化疤痕（PMF）**＝Complicated CWP（<10%）。"
         }
       ]
     },
@@ -283,6 +315,10 @@ window.PATH_MID_LECTURES["14"] = {
         {
           "head": "對應 Lecture Part II 核心考點",
           "body": ">95% 肺栓塞（PE）血塊來自**下肢 DVT**。因肺具**肺動脈＋支氣管動脈雙重血供**，故形成出血性（紅色）梗塞而非白色梗塞。大栓子卡主幹分岔處則為致命 **saddle embolus**。"
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：肋膜下銳利楔形深暗紅出血實變（尖端朝肺門）。連結下肢 DVT 與雙重血供。"
         }
       ]
     },
@@ -313,6 +349,10 @@ window.PATH_MID_LECTURES["14"] = {
         {
           "head": "對應 Lecture Part I 石棉四大疾病",
           "body": "① **Pleural plaque**（最常見、良性）；② **Asbestosis**（下肺葉間質纖維化＋asbestos body）；③ **Lung cancer**（合併抽菸風險倍增）；④ **Mesothelioma**（高度惡性、潛伏 25–45 年）。"
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：大體看壁層肋膜**瓷白色光滑鈣化斑塊（良性！）**；顯微找肺泡／間質內**金棕色串珠棒狀 asbestos body**（Prussian blue+）。"
         }
       ]
     },
@@ -339,6 +379,10 @@ window.PATH_MID_LECTURES["14"] = {
         {
           "head": "對應 Lecture Part II 必考數字",
           "body": "**約 90% 患者有石棉暴露史**，但暴露者一生中**僅 7–10% 會發病**；潛伏期 **{{past:25–45 年}}**，50% 於一年內死亡，台灣預估 **2027 年**達死亡高峰。"
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：黃白厚腫瘤外殼緊包整葉肺（contraction atelectasis）；IHC **Calretinin / WT1 (+)** 與肺腺癌鑑別。潛伏期 25–45 年。"
         }
       ]
     },
@@ -361,6 +405,10 @@ window.PATH_MID_LECTURES["14"] = {
         {
           "head": "對應 Lecture Part I 機轉",
           "body": "屬**心因性（靜水壓上升）肺水腫／慢性被動充血**，大體肺臟呈現質韌鏽褐色的「brown induration」。對照：碳末（anthracosis）為**純黑色**且不具鐵反應。"
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：肺泡內成群含**金棕色粗顆粒巨噬細胞**（Prussian blue 染鮮藍）。對照純黑色碳末 anthracosis。"
         }
       ]
     },
@@ -387,6 +435,10 @@ window.PATH_MID_LECTURES["14"] = {
         {
           "head": "對應 Lecture Part II 致病機轉",
           "body": "約 90% 為自體免疫產生 **anti-GM-CSF 抗體**，導致肺泡巨噬細胞失能、無法清除過多的界面活性劑（surfactant）。臨床首選治療為全肺灌洗（whole lung lavage）。"
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：CT **Crazy-paving**＋切片肺泡塞滿**均質粉紅無細胞脂蛋白（PAS+）**而肺泡壁保持乾淨無纖維化。"
         }
       ]
     },
@@ -417,6 +469,10 @@ window.PATH_MID_LECTURES["14"] = {
         {
           "head": "對應 Lecture Part II 四階段",
           "body": "大葉性肺炎依序為：**Congestion → Red hepatization → Gray hepatization → Resolution**；顯微浸潤主力為 **neutrophils**（病毒性則為 **lymphocytes**）。"
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：大葉性實變沿葉間裂整齊停住＋嗜中性球滲出；同頁 Aspergillosis GMS 銀染鎖定 **45° 銳角有隔黑菌絲**。"
         }
       ]
     },
@@ -447,6 +503,10 @@ window.PATH_MID_LECTURES["14"] = {
         {
           "head": "對應 Lecture 核心重點",
           "body": "**Atopic asthma**＝**Type I hypersensitivity（IgE 媒介）**，見支氣管平滑肌肥厚、基底膜增厚與嗜酸性球浸潤。**Thymoma** 才伴隨 **MG**（非胸腺癌！），預後遠優於胸腺癌。"
+        },
+        {
+          "head": "考場看圖判讀步驟與關鍵鑑別（DDx）",
+          "body": "**判讀步驟**：痰液雙寶 **Curschmann spiral（螺旋黏液）＋Charcot-Leyden crystal（橘紅菱形）**；Thymoma 鎖定前縱隔包膜腫塊＋MG＋不成熟 T 細胞。"
         }
       ]
     }

@@ -3,223 +3,316 @@ window.PATH_MID_LECTURES["04"] = {
     "id": "04",
     "code": "20260908-3",
     "title": "Hemodynamic, Thrombosis & Shock",
-    "short_title": "水腫四大機轉（Transudate vs Exudate）、充血與鬱血（Heart failure cells/Nutmeg liver）、正常止血與抗血栓、Virchow 三要素與血栓/DIC/VITT、栓塞、梗塞與休克",
+    "short_title": "完整學習版（涵蓋 PPT 57 頁）：水腫四大機轉與肝硬化、充血 vs 鬱血（Heart failure cells/Nutmeg liver）、止血與抗血栓三特性、Virchow 三角/Lines of Zahn/DIC/VITT、五大栓塞、紅白梗塞、休克分期與葉克膜（ECMO）",
     "teacher": "梁文議",
     "category": 1,
     "cat_label": "LECTURE｜正課講義",
     "difficulty": 4,
     "recommended_years": "108–117（梁文議老師考題重複率極高）",
-    "exam_trend": "考點極經典且連年重複：==Edema 四大機轉與肝硬化==、==Transudate vs Exudate==、==Heart failure cells（肺臟！）與 Nutmeg liver（右心衰！）==、==Antithrombotic 三特性==、==Virchow triad==、==Lines of Zahn==、==DIC 出血風險==、==肺栓塞來源==、==Red vs White infarct 與缺氧耐受度==、==Septic shock（G(-)）與 Cardiogenic shock 預後差==。"
+    "exam_trend": "考點非常經典且連年重複：==Edema 四大機轉與肝硬化==、==Transudate vs Exudate（肺水腫）==、==Heart failure cells（肺臟！）與 Nutmeg liver（右心衰！）==、==Antithrombotic 三特性==、==Virchow triad==、==Lines of Zahn==、==DIC 出血風險與 VITT 避 heparin==、==肺栓塞來源==、==Red vs White infarct 與缺氧耐受度==、==Septic shock（G(-)）與 Cardiogenic shock 預後差==。本版完整還原 57 頁 PPT（含 VITT 與 **ECMO 葉克膜適應症／禁忌症**）！"
   },
   "sections": [
     {
       "layout": "editorial_lead",
-      "title": "課程總覽與零基礎導讀：血流動力學、血栓栓塞與休克",
-      "subtitle": "把「水跑出去（水腫／鬱血） → 血凝固住（止血／血栓／DIC） → 塞住缺血（栓塞／梗塞） → 全身崩潰（休克）」連成一條線",
-      "source_ref": "PPT｜共筆-2/3 p.38–54",
+      "title": "課程總覽與零基礎導讀：血流動力學、血栓栓塞與休克完整學習版",
+      "subtitle": "涵蓋 57 頁 PPT 全部知識——從水分進出平衡、止血與血栓風暴，到休克分期與葉克膜原理",
+      "source_ref": "PPT p.1–57｜共筆-3",
       "paragraphs": [
-        "正常循環依賴兩個微妙平衡：**Starling 壓力平衡**（把水留住血管裡）與**凝血／抗凝血平衡**（受傷時立刻止血，沒受傷時絕不亂結塊）。這堂課幾乎每一段都對應到臨床上最常見也最致命的急重症：肺水腫、肝硬化腹水、深層靜脈血栓、肺栓塞、心肌梗塞、DIC 與敗血性休克。",
-        "梁老師的題目非常直球，關鍵在於避開幾個最經典的「**位置與方向陷阱**」——例如心衰細胞在肺不在心、荳蔻肝是右心衰不是左心衰、DIC 會同時血栓又嚴重出血、敗血性休克最常見是革蘭氏陰性菌。"
+        "人體體重約 **60% 是水分**（2/3 在細胞內、1/3 在細胞外間質／第三空間；僅 **5%** 在血漿）。這堂課探討的是「體液與血液跑錯地方或流速異常」引發的六大核心病理：**水腫（Edema）、充血／鬱血與出血（Hemorrhage）、血栓形成（Thrombosis + DIC + VITT）、栓塞（Embolism）、梗塞（Infarction）與休克（Shock + ECMO）**。",
+        "本版已補齊全部 57 頁簡報細節（含 *VITT 腺病毒疫苗血栓*、*五大栓塞臨床數字*、*七大休克靶器官病理*與 *ECMO 葉克膜原理及健保禁忌*）。"
       ],
       "bullets": [
         {
-          "head": "水腫與鬱血四大招牌",
-          "body": "Edema 四大機轉（靜水壓↑、膠體滲透壓↓、淋巴阻塞、{{past:sodium retention}}）；左心衰肺水腫屬 {{past:transudate}}；{{past:Heart failure cells}} 在@@肺臟@@；{{past:Nutmeg liver}} 源自@@右心衰@@。"
+          "head": "水腫、鬱血與出血",
+          "body": "Edema 四大機轉（靜水壓↑、滲透壓↓、淋巴阻塞、**{{past:sodium retention}}**）；**肝硬化**兼具靜水壓↑＋滲透壓↓！**{{past:Heart failure cells}}** 在**肺泡**；**{{past:Nutmeg liver}}** 來自**右心衰**。"
         },
         {
           "head": "止血、血栓、DIC 與 VITT",
-          "body": "{{past:Antithrombotic}} 三特性：Antiplatelet、Anticoagulant、Fibrinolytic。{{past:Virchow triad}} 三要素＋{{past:Lines of Zahn}}；{{past:DIC}} 消耗凝血因子導致嚴重出血。"
+          "body": "**{{past:Antithrombotic}} 三特性**（Antiplatelet / Anticoagulant / Fibrinolytic）；**{{past:Virchow triad}}**；**{{past:Lines of Zahn}}**；**{{past:DIC}}** 演變為**嚴重出血**；**VITT** 禁 **{{past:heparin}}**。"
         },
         {
-          "head": "栓塞、梗塞與休克",
-          "body": "{{past:PE}} >95% 來自{{past:下肢深靜脈}}；缺氧耐受度：neuron < myocardial < fibroblast；{{past:MI}} 為 white infarct；{{past:Septic shock}} 最常見為 G(-) 菌。"
+          "head": "栓塞、梗塞、休克與 ECMO",
+          "body": "**{{past:PE}} >95% 下肢 DVT**；**MI**＝**{{past:white infarct}}**；缺氧耐受 `neuron < myocardial cell < fibroblast`；**{{past:Septic shock}}** 70% **{{past:Gram-negative}}**；ECMO 封閉循環不需貯血槽。"
         }
       ],
-      "exam_focus": "1. ==Edema 四機轉==：肝硬化兼具靜水壓↑＋滲透壓↓；不含 sodium loss / iron deficiency。\n2. ==Pulmonary edema==：{{past:左心衰}}＝{{past:transudate}}；感染／ARDS＝exudate。\n3. ==鬱血陷阱==：{{past:Heart failure cells}} 在@@肺泡@@；{{past:Nutmeg liver}} 在@@右心衰@@。\n4. ==血栓／DIC／VITT==：{{past:Lines of Zahn}}、{{past:DIC}} 出血風險、VITT（腺病毒疫苗）避用 {{past:heparin}}。\n5. ==栓塞與梗塞==：{{past:PE}} 來自下肢 DVT；雙套供血不易梗塞；MI 為 white infarct。\n6. ==Shock==：{{past:Gram-negative sepsis}} 最常見；{{past:Cardiogenic shock}} 預後差。",
-      "skip_scope": "VITT 各國細部流行病學比例與休克各器官次要微細條列，老師課堂快速帶過，掌握原則即可。",
-      "study_route": "- p.1：01. 課程總覽與零基礎導讀：血流動力學、血栓栓塞與休克\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3：03. 水腫（Edema）四大機轉與 Transudate vs Exudate\n- p.4：04. 充血（Hyperemia）vs 鬱血（Congestion）兩大招牌切片\n- p.5：05. 出血命名、正常止血與內皮抗血栓三特性\n- p.6：06. 血栓（Thrombosis）、Virchow 三要素、DIC 與 VITT\n- p.7：07. 栓塞（Embolism）與梗塞（Infarction）完整比較表\n- p.8：08. 休克（Shock）：三大分類、三階段與敗血性休克機轉\n- p.9：09. 考前最後檢核與高頻記憶錨點"
+      "exam_focus": "1. ==Edema 四機轉==：靜水壓↑、滲透壓↓、淋巴阻塞、{{past:sodium retention}}（無 sodium loss）。\n2. ==Pulmonary edema==：{{past:左心衰}}＝{{past:transudate}}；感染＝exudate。\n3. ==鬱血陷阱==：{{past:Heart failure cells}} 在肺；{{past:Nutmeg liver}} 源自右心衰。\n4. ==血栓與凝血==：{{past:Lines of Zahn}}；{{past:DIC}}→消耗出血；VITT 避 {{past:heparin}}。\n5. ==栓塞梗塞休克==：PE >95% 下肢深靜脈；MI＝white infarct；Septic＝G(-)；Cardiogenic 預後差。",
+      "skip_scope": "VITT 跨國統計數字表與罕見栓塞個案僅作參考；休克靶器官形態與 ECMO 完整收錄供臨床連結學習。",
+      "study_route": "- p.1：01. 課程總覽與零基礎導讀：血流動力學、血栓栓塞與休克完整學習版\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3：03. 水腫（Edema）四大病生理機轉與臨床實例\n- p.4：04. 充血（Hyperemia）vs 鬱血（Congestion）：肺褐色硬化與豆蔻肝\n- p.5：05. 出血（Hemorrhage）、正常止血與內皮抗血栓三特性\n- p.6：06. 血栓形成（Thrombosis）、Virchow Triad、Lines of Zahn 與四種結局\n- p.7：07. 特殊致命凝血風暴：DIC（消耗性凝血病變）＆ VITT（疫苗血栓）\n- p.8：08. 五大栓塞（Embolism）與臨床數字全整理\n- p.9：09. 梗塞（Infarction）：紅 vs 白、缺氧耐受度與影響因子\n- p.10：10. 休克（Shock）五大分類、三階段演進與七大靶器官病理\n- p.11：11. 臨床救命維生系統：葉克膜（ECMO）原理、適應症與健保禁忌\n- p.12：12. 考前最後檢核與高頻記憶錨點"
     },
     {
       "layout": "narrative_figure",
-      "title": "水腫（Edema）四大機轉與 Transudate vs Exudate",
-      "subtitle": "從 Starling Forces 推導為什麼肝硬化肚子大、腎病臉腫、左心衰肺積水！",
-      "source_ref": "共筆-2/3 p.39–40",
-      "fig_pos": "left",
+      "title": "水腫（Edema）四大病生理機轉與臨床實例",
+      "subtitle": "肝硬化腹水雙重打擊：門脈靜水壓上升 ＋ 白蛋白減少致滲透壓下降！",
+      "source_ref": "PPT p.2–11",
+      "fig_pos": "bottom",
+      "fig_grid": true,
       "keep_together": true,
-      "prose_top": true,
-      "prose": "微血管內的液體去留由**向外推的靜水壓（hydrostatic pressure）**與**向內拉的血漿膠體滲透壓（oncotic pressure，主要靠白蛋白 albumin）**拔河決定，多餘的組織液則靠**淋巴管**回收。只要這個平衡被打破，液體就會滯留間質造成水腫（edema）或體腔積水（effusion）。",
+      "prose": "**Edema（水腫）**是液體過度蓄積於組織間質空間。依部位命名：**Hydrothorax（肋膜積水）、Hydropericardium（心包積水）、Hydroperitoneum / Ascites（腹水）**，而全身重度皮下水腫則稱為 **Anasarca**。所有原因皆歸屬於四大病生理分類（@@陷阱：絕對沒有 sodium loss 或 iron deficiency！@@）。",
       "figures": [
         {
           "image": "lec_04_fig_01.jpg",
-          "caption": "水腫四大病理機轉示意圖（共筆 p.39）：靜水壓升高、血漿滲透壓降低、淋巴阻塞與鈉水滯留。"
-        }
-      ],
-      "bullets": [
-        {
-          "head": "Edema 四大機轉與代表疾病",
-          "body": "① **靜水壓↑（推力太大）**：心衰竭、DVT、靜脈壓迫；② **膠體滲透壓↓（拉力變弱，低白蛋白）**：腎病症候群、**肝硬化**、嚴重營養不良（*肝硬化同時具門脈靜水壓↑＋白蛋白合成↓！*）；③ **淋巴阻塞**：乳癌術後淋巴水腫、象皮病；④ **{{past:鈉水滯留（Sodium retention）}}**：腎衰竭、RAAS 過度活化（@@陷阱：不含 sodium loss 或 iron deficiency！@@）。",
-          "exam": true
+          "caption": "水腫四大機轉總覽（共筆 p.39）：靜水壓上升、血漿滲透壓下降、淋巴回流阻塞與鈉水滯留。"
         },
-        {
-          "head": "漏出液（Transudate）vs 滲出液（Exudate）",
-          "body": "**{{past:Transudate（漏出液）}}**：因純粹**壓力失衡**（血管壁正常沒破洞），故**低蛋白（<3 g/dL）、比重低、細胞極少**——代表：{{past:左心衰肺水腫}}、肝硬化腹水、腎病。\n**Exudate（滲出液）**：因**發炎／血管通透性↑**（破大洞），故**高蛋白（>3 g/dL）、比重高、充滿白血球**——代表：細菌肺炎、ARDS、惡性腫瘤。",
-          "exam": true
-        }
-      ]
-    },
-    {
-      "layout": "narrative_figure",
-      "title": "充血（Hyperemia）vs 鬱血（Congestion）兩大招牌切片",
-      "subtitle": "考場 1 秒防呆：Heart failure cells 在「肺」，Nutmeg liver 在「右心衰」！",
-      "source_ref": "共筆-2/3 p.42",
-      "fig_pos": "bottom",
-      "fig_grid": true,
-      "keep_together": true,
-      "prose": "**Hyperemia（充血）**是「主動性」小動脈擴張灌進更多含氧血（組織**紅潤溫熱**，如運動肌肉或急性發炎）；**Congestion（鬱血）**則是「被動性」靜脈回流卡住造成缺氧血淤積（組織**青紫冰冷**，長期會導致慢性缺氧與纖維化）。",
-      "figures": [
         {
           "image": "lec_04_fig_02.jpg",
-          "caption": "慢性肺鬱血—Heart failure cells（共筆 p.42）：左心衰導致肺泡微血管充血滲血，巨噬細胞吞噬血鐵素變成棕褐色，位置在「肺泡腔」內。"
-        },
-        {
-          "image": "lec_04_fig_03.jpg",
-          "caption": "慢性肝鬱血—Nutmeg liver（共筆 p.42）：右心衰回堵下腔靜脈與肝靜脈，肝小葉中央區（central vein 周圍）缺氧壞死呈紅棕色斑紋。"
+          "caption": "Transudate（漏出液）vs Exudate（滲出液）（共筆 p.40）：漏出液低蛋白清澈（心衰）；滲出液高蛋白含細胞（發炎感染）。"
         }
       ],
       "bullets": [
         {
-          "head": "兩大必考位置陷阱",
-          "body": "① **{{past:Heart failure cells}}**（含 hemosiderin 的巨噬細胞）位於 **@@肺臟（肺泡腔）@@**，源自左心衰竭肺鬱血，不是長在心臟裡面！\n② **{{past:Nutmeg liver}}（荳蔻肝）** 源自 **@@右心衰竭@@**（直接經肝靜脈回堵），不是左心衰竭！",
+          "head": "四大水腫機轉完整明細（PPT p.7–10）",
+          "body": "1. **Increased Hydrostatic Pressure（靜水壓↑）**：靜脈回流受阻（CHF、束縮性心包炎、血栓／外壓、久坐下肢）、小動脈擴張（熱／神經體液）；**肝硬化腹水（兼具門脈高壓＋低蛋白滲透壓↓！）**。\n2. **Reduced Plasma Osmotic Pressure（滲透壓↓／低蛋白）**：**肝硬化**（白蛋白合成↓）、營養不良、**蛋白流失腸病**、**腎病症候群（nephrotic syndrome）**。\n3. **Lymphatic Obstruction（淋巴阻塞）**：發炎、惡性淋巴轉移、手術淋巴廓清、放療後纖維化。\n4. **{{past:Sodium Retention}}（鈉滯留）**：**腎衰竭＋攝鹽過多**、腎小管再吸收↑（腎低灌流 → **RAAS 活化**）。",
           "exam": true
+        },
+        {
+          "head": "三大臨床水腫部位範例（PPT p.11）",
+          "body": "- **Subcutaneous edema**：CHF、腎病症候群。\n- **Pulmonary edema**：**{{past:左心衰}} / 腎衰＝{{past:transudate}}**；ARDS／**肺部感染＝exudate**／過敏。\n- **Brain edema**：高血壓危象、靜脈阻塞、創傷、腦炎。"
         }
       ]
     },
     {
       "layout": "narrative_figure",
-      "title": "出血命名、正常止血與內皮抗血栓三特性",
-      "subtitle": "平時內皮細胞是「超級不沾鍋」，必須同時具備抗血小板、抗凝血與纖溶三大防線",
-      "source_ref": "共筆-2/3 p.43–45",
+      "title": "充血（Hyperemia）vs 鬱血（Congestion）：肺褐色硬化與豆蔻肝",
+      "subtitle": "主動紅潤叫充血；被動青紫叫鬱血——兩個經典位置陷阱年年考！",
+      "source_ref": "PPT p.12–18",
       "fig_pos": "bottom",
       "fig_grid": true,
       "keep_together": true,
-      "prose": "正常止血是一個高度精密的連鎖反應：血管受傷瞬間**收縮** → 暴露 vWF 吸引血小板黏附成**初級止血栓** → 啟動凝血級聯產生 **fibrin** 網住血小板與紅血球成**次級永久血栓** → 最後由抗凝與纖溶系統踩煞車防止整條血管被塞死。",
+      "prose": "**Hyperemia** 與 **Congestion** 都會讓局部組織血量增加，但方向完全相反：**Hyperemia 是「主動進太多（小動脈擴張、充氧血紅潤）」**，如運動肌肉與發炎；**Congestion 是「被動出不去（靜脈回流受阻、缺氧血青紫 cyanosis）」**，如心衰竭或局部靜脈阻塞。",
       "figures": [
         {
-          "image": "lec_04_fig_04.jpg",
-          "caption": "正常止血序列（共筆 p.44）：血管收縮 → 初級止血（血小板栓）→ 次級止血（fibrin 網）→ 纖維溶解修復。"
+          "image": "lec_04_fig_03.jpg",
+          "caption": "慢性肺鬱血與 Heart failure cells（PPT p.17）：肺靜脈／左心衰造成微血管出血，巨噬細胞吞噬含鐵血黃素呈現棕色（位於**肺泡**內！）。"
         },
         {
-          "image": "lec_04_fig_05.jpg",
-          "caption": "正常內皮抗血栓三特性（共筆 p.45）：Antiplatelet、Anticoagulant 與 Fibrinolytic 共同維持血管通暢。"
+          "image": "lec_04_fig_04.jpg",
+          "caption": "慢性肝鬱血 Nutmeg liver 豆蔻肝（PPT p.18）：肝靜脈／IVC／**右心衰**回流受阻，肝小葉中央區暗紅凹陷壞死對比周圍較淡棕褐色健康肝細胞。"
         }
       ],
       "bullets": [
         {
-          "head": "皮膚黏膜出血依大小命名",
-          "body": "**Petechiae（瘀點，1–2 mm）** → **Purpura（紫斑，≥ 3 mm）** → **Ecchymoses（瘀青，> 1–2 cm）**；組織內部積血成塊稱為 **Hematoma（血腫）**。慢性反覆小出血（如消化道潰瘍／月經過多）最常引起**缺鐵性貧血**。"
-        },
-        {
-          "head": "{{past:Antithrombotic properties}} 三大支柱（必背！）",
-          "body": "① **{{past:Antiplatelet effects}}**：分泌 **PGI₂、NO、ADPase** 阻止血小板黏附聚集。\n② **{{past:Anticoagulant effects}}**：表現 **thrombomodulin**（活化 Protein C）與 **heparin-like molecules**（活化 Antithrombin III）。\n③ **{{past:Fibrinolytic effects}}**：分泌 **tPA** 溶解 fibrin。\n*考題陷阱：絕不包含 chemotaxis 或 phagocytic effects！*",
+          "head": "兩大絕對不准寫錯的位置陷阱",
+          "body": "- **{{past:Heart failure cells}}**（hemosiderin-laden macrophages）：位置在 **@@肺臟（肺泡腔）@@**，源自左心衰（@@絕不在心臟！@@）。\n- **{{past:Nutmeg liver}}**（豆蔻肝）：源自 **@@右心衰竭@@**（經 IVC／肝靜脈回推，@@非左心衰！@@）。",
           "exam": true
         }
       ]
     },
     {
       "layout": "narrative_figure",
-      "title": "血栓（Thrombosis）、Virchow 三要素、DIC 與 VITT",
-      "subtitle": "如何分辨死前血栓（Lines of Zahn）與死後血塊？為什麼 DIC 反而會大出血？",
-      "source_ref": "共筆-2/3 p.46–48｜PPT p.27",
-      "fig_pos": "left",
+      "title": "出血（Hemorrhage）、正常止血與內皮抗血栓三特性",
+      "subtitle": "血管破裂才出血；正常內皮會用三道防護罩防止血液莫名凝固！",
+      "source_ref": "PPT p.19–23",
+      "fig_pos": "bottom",
+      "fig_grid": true,
       "keep_together": true,
-      "prose_top": true,
-      "prose": "病理性血栓（thrombus）就是「在不該凝血的時間地點啟動止血」。它的成因全數歸納於德國病理大師提出的 **{{past:Virchow Triad}}（三要素）**：**① {{past:Endothelial injury}}（內皮損傷）**、**② {{past:Stasis or turbulence}}（血流停滯或亂流）**、**③ {{past:Hypercoagulability}}（高凝血狀態）**。",
+      "prose": "正常止血（hemostasis）負責在完整血管維持血液流動，並在破損處迅速形成局部止血栓。而 **{{prof:Thrombosis（血栓形成）}}** 本質上就是「**不恰當地啟動正常止血機制**」。",
       "figures": [
         {
+          "image": "lec_04_fig_05.jpg",
+          "caption": "正常止血機轉步驟（共筆 p.44）：血管收縮 → 初級止血（血小板黏附聚集）→ 次級凝血瀑布（fibrin 網）→ 纖維溶解調節。"
+        },
+        {
           "image": "lec_04_fig_06.jpg",
-          "caption": "贊氏紋 Lines of Zahn（PPT p.27）：活體流動血液中形成的真血栓可見「淡白層（血小板＋fibrin）」與「暗紅層（紅血球）」交替條紋，用來區分死後軟凍狀血塊。"
+          "caption": "內皮抗血栓三特性（共筆 p.45）：Antiplatelet（PGI₂/NO）、Anticoagulant（thrombomodulin/heparin-like）、Fibrinolytic（tPA）。"
         }
       ],
       "bullets": [
         {
-          "head": "血栓的四種結局",
-          "body": "① **Propagation（擴大延伸）**至完全阻塞；② **Embolization（脫落栓塞）**衝往下游；③ **Dissolution（纖維溶解）**（最理想結局，早期有機會）；④ **Organization & recanalization（機化與再通）**（長入肉芽與新微血管恢復部分血流）。"
+          "head": "出血大小命名與臨床意義（PPT p.19–20）",
+          "body": "- **{{prof:Petechiae（瘀點）}}**：1–2 mm；**{{prof:Purpura（紫斑）}}**：≥ 3 mm；**{{prof:Ecchymoses（瘀青）}}**：> 1–2 cm；**Hematoma**：組織內積血；體腔積血：hemothorax / hemopericardium / hemoperitoneum / hemarthrosis。\n- **致命因素**：取決於**出血量與速度**（健康成人快失 20% 或慢失更多仍可代償）、**位置（{{prof:腦部}}極危險！）**；慢性反覆出血致 **缺鐵性貧血**。"
         },
         {
-          "head": "{{past:DIC}}（瀰漫性血管內凝血）與 {{past:VITT}}",
-          "body": "**DIC**：重大敗血症（G-）、羊水栓塞或嚴重創傷導致全身微血管到處長滿 fibrin 血栓 → **瞬間榨乾血小板與所有凝血因子＋啟動過度纖溶** → 從血栓風暴急轉變成**@@致命性全身出血@@**！\n**VITT**（腺病毒載體疫苗，如 AZ/J&J）：產生 **anti-PF4 抗體**引起特殊部位血栓併血小板低下（白種人＞亞洲人），治療**@@嚴禁使用 heparin@@**！",
+          "head": "{{past:Antithrombotic properties}} 三特性（必背！）",
+          "body": "① **{{past:Antiplatelet effects}}**（PGI₂、NO、ADPase）；② **{{past:Anticoagulant effects}}**（thrombomodulin、heparin-like）；③ **{{past:Fibrinolytic effects}}**（tPA 溶解 fibrin）。*考題陷阱：不含 Chemotaxis 或 Phagocytic effects！*",
           "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "血栓形成（Thrombosis）、Virchow Triad、Lines of Zahn 與四種結局",
+      "subtitle": "活體真血栓必有「粉白（血小板+纖維蛋白）與暗紅（RBC）」交替的 Lines of Zahn！",
+      "source_ref": "PPT p.24–28",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "判斷一個血管內血塊是「生前真血栓」還是「死後血凝塊」，顯微鏡下就看有沒有層狀條紋——**{{past:Lines of Zahn}}**。動脈血栓好發順序：**Coronary > cerebral > femoral**；心腔壁上的附壁血栓稱 **mural thrombi**；靜脈血栓（phlebothrombosis）則常見於下肢。",
+      "figures": [
+        {
+          "image": "lec_04_fig_07.jpg",
+          "caption": "Lines of Zahn（PPT p.27）：真血栓呈現淡粉紅層（血小板＋fibrin）與深暗紅層（RBC）交替排列。"
+        },
+        {
+          "image": "lec_04_fig_08.jpg",
+          "caption": "血栓四種結局（PPT p.28）：擴大（Propagation）、脫落（Embolization）、溶解（Dissolution）、機化與再通（Organization & recanalization）。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "{{past:Virchow Triad}}（血栓形成三大要素）",
+          "body": "① **{{past:Endothelial injury}}**（MI 心內膜、潰瘍粥狀斑塊、血管炎）；② **{{past:Stasis or turbulence}}**（久坐、AFib、靜脈曲張）；③ **{{past:Hypercoagulability}}**（遺傳凝血異常、惡性腫瘤、懷孕）。",
+          "exam": true
+        },
+        {
+          "head": "血栓四結局（PPT p.28 紅字）",
+          "body": "**Propagation**（堆積堵塞血管）、**Embolization**（脫落栓塞遠端）、**Dissolution**（纖溶清除，最理想）、**Organization & recanalization**（長入纖維肉芽並重新開通微血管或併入管壁）。"
         }
       ]
     },
     {
       "layout": "comparison_table",
-      "title": "栓塞（Embolism）與梗塞（Infarction）完整比較表",
-      "subtitle": "肺栓塞來源、紅白梗塞器官分布與缺氧耐受度排序一次鎖定！",
-      "source_ref": "共筆-2/3 p.49–50",
+      "title": "特殊致命凝血風暴：DIC（消耗性凝血病變）＆ VITT（疫苗血栓）",
+      "subtitle": "DIC 最弔詭的真相：「原本到處長血栓，最後卻演變成止不住的大出血！」",
+      "source_ref": "PPT p.29–34",
       "headers": [
-        "分類 / 項目",
-        "核心定義與來源",
-        "代表器官 / 關鍵特徵"
+        "疾病",
+        "核心機轉與臨床矛盾",
+        "常見誘因 / 避雷治療"
       ],
       "rows": [
         [
-          "**{{past:Pulmonary embolism (PE)}}**",
-          "**> 95% 來自下肢深靜脈血栓（DVT）**",
-          "久坐、長期臥床、心衰、口服避孕藥；**Saddle embolus** 卡主幹可猝死"
+          "**{{past:DIC}}**<br>（Disseminated Intravascular Coagulation）",
+          "微循環廣泛產生 **fibrin 血栓** → **快速消耗血小板與凝血因子（consumption coagulopathy）**＋啟動纖溶 → 演變為 **{{past:嚴重出血疾患}}**！",
+          "**產科**（胎盤早剝、死胎、羊水栓塞、子癲前症）｜**感染**（G(-) 敗血症、腦膜炎球菌、黴菌、瘧疾）｜**腫瘤**（胰/攝護腺/肺/胃癌、**APL**）｜**重大組織損傷**（創傷、燒傷、大手術，非 minor injury）"
         ],
         [
-          "Fat / Air / Amniotic embolism",
-          "長骨骨折脂肪球／減壓病氮氣泡／生產羊水",
-          "脂肪栓塞見肺與腦微栓塞＋瘀點；羊水栓塞極易併發 **DIC**"
+          "**VITT**<br>（疫苗誘發免疫血栓併血小板低下）",
+          "2021 年發現於 **腺病毒載體 COVID-19 疫苗（AZ / J&J）**後 **4–28 天**；陰離子結合陽離子 PF4 → 產生 **anti-PF4 抗體**引發血栓與低血小板",
+          "症狀：劇烈頭痛/癲癇、腹痛、腿腫痛、胸痛喘；白種人多於亞洲人；**@@治療禁用 {{past:heparin}}！@@**"
+        ]
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "五大栓塞（Embolism）與臨床數字全整理（PPT p.35–40）",
+      "subtitle": "栓塞＝「固體、液體或氣體團塊」隨血流卡住遠端血管！",
+      "source_ref": "PPT p.35–40",
+      "headers": [
+        "栓塞種類",
+        "來源 / 進入路徑",
+        "關鍵數據與臨床表現"
+      ],
+      "rows": [
+        [
+          "**{{past:Pulmonary thromboembolism (PE)}}**",
+          "**>95% 來自{{past:膝蓋以上下肢深靜脈血栓（DVT）}}** → 右心 → 肺",
+          "**60–80% 無臨床症狀**；阻塞 **≥60%** 肺循環引發右心衰／猝死；另有 saddle embolus"
         ],
         [
-          "**Red（出血性）infarct**",
-          "血液重新滲入鬆軟壞死組織",
-          "靜脈阻塞（睪丸／卵巢扭轉）、鬆軟器官或**雙套供血器官（肺、腸）**"
+          "**Systemic thromboembolism**",
+          "**80% 來自心內附壁血栓**（2/3 左心室梗塞、1/4 左心房）；其他＝動脈瘤、斑塊、贅生物",
+          "最常卡在：**下肢（75%）**、**腦部（10%）**、腸腎脾上肢"
         ],
         [
-          "**{{past:White（蒼白／貧血性）infarct}}**",
-          "單一終末動脈阻塞，無側枝血流滲入",
-          "緻密實質器官：**{{past:心臟（MI）}}、腎臟、脾臟**（楔形黃白病灶）"
+          "**Fat embolism（脂肪栓塞）**",
+          "**長骨骨折（骨髓脂肪）**、軟組織創傷、燒傷 → 肺",
+          "傷後 **1–3 天**突發呼吸迫促、呼吸困難與心跳過速"
         ],
         [
-          "**雙套供血保護**",
-          "擁有兩套獨立血流供應較不易梗塞",
-          "**肺臟**（肺動脈＋支氣管動脈）、**肝臟**（肝動脈＋門靜脈）"
+          "**Air embolism（氣體栓塞）**",
+          "產科處置、胸壁創傷（需 **>100 cc** 才有症狀）；減壓過快",
+          "**the bends**（肌肉關節劇痛，高壓氧艙治療）；慢性 **Caisson disease（潛水夫病）**致股骨頭／脛骨／肱骨缺血壞死"
         ],
         [
-          "**組織缺氧耐受度**",
-          "對缺血最敏感 → 最耐受排序",
-          "**{{past:Neurons（3–4 分）}}** < Myocardial（20–30 分） < Fibroblasts（數小時）"
+          "**Amniotic fluid embolism（羊水栓塞）**",
+          "1/50,000 生產；子宮靜脈 → IVC → 肺循環",
+          "**死亡率 20–40%**！突發喘、發紺、休克、抽搐、**DIC（50%）**；肺微血管見**胎兒鱗狀上皮、胎毛、胎脂、黏液**"
         ]
       ]
     },
     {
       "layout": "narrative_figure",
-      "title": "休克（Shock）：三大分類、三階段與敗血性休克機轉",
-      "subtitle": "休克不是「低血壓」而已，而是全身組織「有效灌流不足」導致細胞缺氧死亡",
-      "source_ref": "共筆-2/3 p.51–53",
+      "title": "梗塞（Infarction）：紅 vs 白、缺氧耐受度與影響因子",
+      "subtitle": "雙重血供鬆軟臟器（肺）變紅色出血；單一終末動脈實質臟器（心/腎/脾）變白色貧血！",
+      "source_ref": "PPT p.41–46",
       "fig_pos": "left",
       "keep_together": true,
       "prose_top": true,
-      "prose": "所有類型的休克最終都通往同一個致命結果：有效循環血量或幫浦輸出不足，引發全身廣泛缺氧與代謝性酸中毒。三大主型為 **Cardiogenic（心因性）**、**Hypovolemic（低血容性）** 與 **Septic（敗血性）**（另有神經性與過敏性休克）。",
+      "prose": "**Infarction（梗塞）**即缺血性壞死，**近 99% 由動脈血栓或栓塞阻塞引起**（少見原因：痙攣、斑塊出血、腫瘤壓迫、**扭轉 torsion / volvulus**、疝氣絞扼、外傷斷血）。依顏色分**紅色（出血性）**與**白色（貧血性）**，依有無細菌分 **septic** 或 **bland**。",
       "figures": [
         {
-          "image": "lec_04_fig_07.jpg",
-          "caption": "敗血性休克病理生理（共筆 p.52）：微生物內毒素觸發免疫風暴 → 全身血管過度擴張、微血管滲漏與微血栓（DIC）→ 多重器官衰竭。"
+          "image": "lec_04_fig_09.jpg",
+          "caption": "心肌梗塞 MI（PPT p.45）：典型實質臟器終末動脈阻塞造成之**白色（貧血性）梗塞**（凝固性壞死）。"
         }
       ],
       "bullets": [
         {
-          "head": "三大主型與預後考點",
-          "body": "① **{{past:Cardiogenic shock}}**：心臟泵衰竭（大面積 MI、心律不整、心包填塞、大塊 PE），**@@預後最差@@**。\n② **Hypovolemic shock**：大量出血、燒傷、嚴重嘔吐腹瀉脫水。\n③ **{{past:Septic shock}}**：最常見病原為 **{{past:Gram-negative}} 細菌（內毒素 LPS）**（非 G+！），易併發 **DIC 與 ARDS**。**預後**：年輕健康者較佳，高齡合併症多或心因／敗血性休克差。",
+          "head": "Red（出血性）vs White（貧血性）梗塞（必背！）",
+          "body": "- **Red infarct**：① 靜脈阻塞（如卵巢扭轉）；② 鬆軟組織（**肺**）；③ **雙重血供（肺、肝）**；④ 先前鬱血處；⑤ 再灌注血流恢復處。\n- **White infarct**：**終末動脈阻塞之實質臟器**——**{{past:心（MI）}}、腎、脾**（組織緊密限制血液滲入）。",
           "exam": true
         },
         {
-          "head": "休克演變三階段",
-          "body": "**非進行期（代償期）**：交感反射心跳快、周邊血管收縮保住腦心血流 → **進行期**：組織缺氧產生乳酸酸中毒、血管放鬆、血壓直墜 → **不可逆期**：廣泛細胞壞死、多重器官衰竭（難以救回）。"
+          "head": "決定是否梗塞的四大因子與缺氧耐受度（PPT p.46）",
+          "body": "① 血管供應性質（dual vs end-arterial）；② 阻塞速度；③ 血氧含量；④ **缺氧敏感度（必背！）**：**神經元（僅耐 3–4 分鐘） < 心肌細胞（20–30 分鐘） < 纖維母細胞（可撐數小時）**。",
+          "exam": true
         }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "休克（Shock）五大分類、三階段演進與七大靶器官病理",
+      "subtitle": "Septic shock 70% 來自 G(-) 內毒素；Cardiogenic shock 預後極差；年輕低容休克救回率達 80–90%！",
+      "source_ref": "PPT p.47–54",
+      "fig_pos": "left",
+      "keep_together": true,
+      "prose_top": true,
+      "prose": "**Shock（休克／心血管崩潰）**是許多致命臨床事件的最終共同出口（大出血、大面積燒傷創傷、大 MI、大肺栓塞、敗血症），核心就是全身組織灌流嚴重不足與細胞缺氧。",
+      "figures": [
+        {
+          "image": "lec_04_fig_10.jpg",
+          "caption": "敗血性休克機轉（PPT p.50）：70% 為 **Gram-negative 內毒素（LPS）**引發之全身發炎風暴、血管擴張通透性大增、DIC 與多重器官衰竭。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "休克五大分類與預後（PPT p.48–51, 54）",
+          "body": "1. **{{past:Cardiogenic shock}}**（心臟泵衰：大 MI、心室心律不整、心包填塞、肺栓塞）→ **{{past:預後差}}**。\n2. **Hypovolemic shock**（出血、燒傷體液流失）→ **年輕人適當治療存活率 80–90%**。\n3. **{{past:Septic shock}}**（**70% {{past:Gram-negative}} 內毒素**，死亡率 25–50%，G(-) 嚴重者可達 75%！）。\n4. **Neurogenic shock**（麻醉意外、脊髓損傷）；5. **Anaphylactic shock**（全身 IgE 第一型過敏）。",
+          "exam": true
+        },
+        {
+          "head": "休克三階段演進（PPT p.52）",
+          "body": "① **Initial nonprogressive phase**：交感反射代償維持重要器官灌流；② **Progressive stage**：組織低灌流、乳酸酸中毒失衡惡化；③ **Irreversible stage**：嚴重細胞損傷，已無力回天。"
+        },
+        {
+          "head": "參考補充：休克七大靶器官形態（PPT p.53）",
+          "body": "腸胃道（出血性腸病）、肝（脂肪變性／中央出血性壞死）、腎上腺（皮質脂質耗竭）、腎（**急性腎小管壞死 ATN**、少尿無尿）、肺（**DAD / shock lung**）、心（凝固壞死／心內膜下出血／contraction band necrosis）、腦（缺血性腦病變）。"
+        }
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "臨床救命維生系統：葉克膜（ECMO）原理、適應症與健保禁忌",
+      "subtitle": "簡報收尾臨床專題——弄懂 ECMO 與開刀房「人工心肺機」最大的構造差別！",
+      "source_ref": "PPT p.55–57",
+      "headers": [
+        "項目",
+        "講義核心重點整理"
+      ],
+      "rows": [
+        [
+          "**ECMO 原理**",
+          "Extracorporeal Membrane Oxygenation（體外膜氧合）：人工幫浦抽出靜脈血 → 氧合器排除 CO₂ 充入 O₂ → 送回動脈或靜脈"
+        ],
+        [
+          "**vs 人工心肺機最大差異**",
+          "人工心肺機為**開放系統**（需貯血槽排空氣 → 需大量抗凝血劑）；**ECMO 為封閉循環**（不需貯血槽、血流不停滯 → 抗凝血需求低，可延長使用於加護病房！）"
+        ],
+        [
+          "**心臟適應症**",
+          "急性 MI、失代償心肌病、心肌炎、敗血症、嚴重低體溫、移植後併發症、心因性休克"
+        ],
+        [
+          "**肺臟適應症**",
+          "ARDS、肺栓塞、COVID-19、先天性橫膈赫尼亞、胎便吸入、流感、漢他病毒、肺高壓、肺炎、呼吸衰竭、創傷"
+        ],
+        [
+          "**健保絕對禁忌（不給付）**",
+          "不可逆腦病變、惡性腫瘤末期、不可逆心肺疾且不適合移植者、不可逆多重器官衰竭"
+        ],
+        [
+          "**相對禁忌（逐案審查）**",
+          "進展性退化全身疾病、不可控感染、不可控出血、重度免疫不全"
+        ]
       ]
     },
     {
@@ -229,23 +322,23 @@ window.PATH_MID_LECTURES["04"] = {
       "source_ref": "0908-3 總結",
       "take_homes": [
         {
-          "head": "水腫與鬱血陷阱",
-          "body": "肝硬化兼具靜水壓↑＋滲透壓↓；左心衰肺水腫＝transudate；Heart failure cells 在肺泡；Nutmeg liver 源自右心衰。"
+          "head": "水腫與鬱血",
+          "body": "四機轉（靜水壓↑、滲透壓↓、淋巴阻塞、sodium retention）；肝硬化兼具前兩者；Heart failure cells 在肺、Nutmeg liver 源自右心衰。"
         },
         {
-          "head": "止血與血栓",
-          "body": "Antithrombotic＝Antiplatelet + Anticoagulant + Fibrinolytic；Virchow triad；Lines of Zahn＝活體真血栓。"
+          "head": "抗血栓與血栓",
+          "body": "Antiplatelet/Anticoagulant/Fibrinolytic；Virchow 三角；Lines of Zahn；DIC→消耗出血；VITT（腺病毒疫苗）禁 heparin。"
         },
         {
-          "head": "DIC 與 VITT",
-          "body": "DIC 消耗血小板／凝血因子演變成嚴重出血；VITT（腺病毒疫苗）禁忌 heparin。"
+          "head": "栓塞與梗塞",
+          "body": "PE >95% 下肢 DVT；羊水栓塞 50% 併 DIC；缺氧耐受 neuron < myocyte < fibroblast；MI＝white infarct、肺＝red infarct。"
         },
         {
-          "head": "梗塞與休克",
-          "body": "PE >95% 來自下肢 DVT；MI＝white infarct；缺氧耐受度：腦 < 心 < 纖維母；Septic shock 最常見 G(-) 菌。"
+          "head": "休克與 ECMO",
+          "body": "Septic 70% G(-) 內毒素；Cardiogenic 預後差；年輕低容救回 80–90%；ECMO 為封閉循環無貯血槽。"
         }
       ],
-      "mnemonics": "- **兩大位置防呆**：「心衰細胞住**肺**裡，荳蔻肝靠**右**心衰」。\n- **缺氧敏感度**：「腦 3–4 分、心 20–30 分、纖維母數小時」。"
+      "mnemonics": "- **抗血栓三招**：「**板凝溶**」（Antiplatelet、Anticoagulant、Fibrinolytic，無吞噬／趨化！）。\n- **缺氧耐受度**：「**腦 3–4 分、心 20–30 分、纖維母數小時**」。\n- **鬱血不迷路**：「**心衰細胞住在肺，豆蔻肝源自右心衰**」。"
     }
   ],
   "quizzes": [

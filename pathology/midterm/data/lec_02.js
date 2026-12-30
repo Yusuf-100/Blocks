@@ -3,326 +3,574 @@ window.PATH_MID_LECTURES["02"] = {
     "id": "02",
     "code": "20260908-1",
     "title": "Neoplasia",
-    "short_title": "腫瘤命名與六大惡性例外、良惡性鑑別、原位癌與轉移途徑、癌症十大特徵（Hallmarks）、致癌／抑癌／修復基因、致癌病毒與分級分期（Grading vs TNM）",
+    "short_title": "完整學習版（涵蓋 PPT 89 頁）：良惡鑑別與命名六大例外、鱗癌／腺癌演進、四大癌症基因與遺傳症候群、癌症十大標誌全路徑、致癌因子／病毒、副腫瘤症候群、Grading vs TNM 分期與 IHC／分子診斷",
     "teacher": "王蕾琪",
     "category": 1,
     "cat_label": "LECTURE｜正課講義",
     "difficulty": 5,
     "recommended_years": "108–117（王蕾琪老師授課清楚，考點極度集中於 PPT 紅字與核心觀念）",
-    "exam_trend": "高頻必考六大塊：==良性 vs 惡性腫瘤（分化、N/C ratio、核深染、異形有絲分裂）==、==六大惡性 -oma 例外==、==Oncogene vs Tumor Suppressor Gene（RB、TP53、APC、BRAF、BRCA1/2）==、==癌症十大特徵（Warburg effect↔PET、免疫療法、EGFR inhibitor）==、==致癌病毒配對==與 ==Grading vs TNM Staging==。"
+    "exam_trend": "王蕾琪老師高頻必考六大塊：==良性 vs 惡性腫瘤==（分化、N/C ratio、核深染、異形有絲分裂、浸潤轉移）、==命名例外（看似 -oma 實為惡性）==、==Oncogene vs Tumor Suppressor Gene（RB/TP53/APC/BRAF/BRCA1-2）==、==癌症十大特徵（Warburg→PET、免疫療法、EGFR 標靶、侵襲轉移四步驟）==、==致癌病毒配對（HPV/EBV/HBV/HHV-8/HTLV-1）==與 ==Grading vs TNM Staging==。本版已完整還原 89 頁簡報所有主題與表格！"
   },
   "sections": [
     {
       "layout": "editorial_lead",
-      "title": "課程總覽與零基礎導讀：腫瘤總論（Neoplasia）核心架構",
-      "subtitle": "把「命名規則 → 顯微良惡 → 基因煞車油門 → 十大特徵 → 臨床分級分期」一次串通",
-      "source_ref": "PPT p.1–86｜共筆-1 p.1–62",
+      "title": "課程總覽與零基礎導讀：腫瘤總論（Neoplasia）完整學習版",
+      "subtitle": "涵蓋 89 頁 PPT 全部知識——從形態學辨識良惡、命名規則一路打通到分子標靶與免疫治療",
+      "source_ref": "PPT p.1–89｜共筆-1",
       "paragraphs": [
-        "「腫瘤（Neoplasm）」指的是組織發生了不受生理調控、自主性異常增生的細胞群；它並不一定等於「癌症」（只有**惡性腫瘤 malignant neoplasm** 才叫癌症）。這堂課是讀懂後續所有器官腫瘤（心臟黏液瘤、鼻咽癌、口腔癌、四大肺癌）的共同語言。",
-        "學習主軸非常明確：① **先學會看名字**（特別抓出長得像良性的六大叛徒 `-oma`）；② **看顯微鏡怎麼判別良惡**（分化、核質比、異形有絲分裂、有沒有衝破基底膜）；③ **背熟分子基因油門（Oncogene）vs 煞車（Tumor suppressor）**與癌症十大特徵的標靶藥物對應；④ **分清 Grading（長多醜）vs Staging（跑多遠）**。"
+        "Neoplasia（腫瘤，俗稱「長東西」）是整本病理學與臨床腫瘤科的核心總論。**王蕾琪老師強調這堂課只要打好五大基本功，後面所有器官的癌症章節都會瞬間變簡單**：① 良性 vs 惡性的肉眼／顯微／行為差異；② 命名規則與惡性例外；③ 四大癌症基因與十大特徵（Hallmarks）；④ 致癌因子與多步驟致癌；⑤ 分級（Grade）、分期（Stage/TNM）與病理分子診斷。",
+        "本版完整收錄所有 89 頁 PPT 內容（包含每個訊息傳遞路徑、遺傳癌症症候群全表、化學／輻射／病毒致癌、惡病體質、副腫瘤症候群、IHC 與標靶治療），並清楚標示重點與補充範圍。"
       ],
       "bullets": [
         {
-          "head": "命名規則與六大惡性例外",
-          "body": "良性多結尾 `-oma`；惡性上皮稱 `-carcinoma`、間質稱 `-sarcoma`。**六大結尾 `-oma` 卻是惡性**：{{past:Lymphoma}}、{{past:Melanoma}}、{{past:Mesothelioma}}、{{past:Chordoma}}、Seminoma、Hepatoma（HCC）！"
+          "head": "良惡鑑別、形態光譜與命名六大例外",
+          "body": "區別 swelling（水腫／發炎／出血）vs 真正腫瘤（自主性 autonomic＋單株 monoclonal）。@@六大 -oma 結尾卻是惡性@@：{{past:Lymphoma}}、{{past:Melanoma}}、{{past:Mesothelioma}}、{{past:Chordoma}}、Seminoma、Hepatoma。"
         },
         {
-          "head": "基因三大主角",
-          "body": "Oncogene（油門，單套突變）：{{past:BRAF}}、{{past:EGFR}}、ALK、ERBB2。Tumor suppressor（煞車，Two-hit）：{{past:RB}}、{{past:TP53}}、{{past:APC}}、{{past:BRCA1/2}}。DNA 修復：{{past:MSH2 / MLH1 / MSH6}}。"
+          "head": "分子基礎：Oncogene / TSG / 十大特徵",
+          "body": "Oncogene（gain of function）：{{past:EGFR}}、{{past:ERBB2}}、{{past:ALK}}、RAS、{{past:BRAF}}、MYC。TSG（loss of function / Two-hit）：{{past:RB}}、{{prof:TP53}}、{{past:APC}}、{{past:BRCA1/2}}。DNA 修復：{{past:MSH2/MLH1/MSH6}}。"
         },
         {
-          "head": "十大特徵、病毒與分期",
-          "body": "PET 造影靠 {{past:Warburg effect}}；免疫療法對抗免疫逃脫；病毒必配 {{past:EBV}}、HPV 16/18、HBV、{{past:HHV-8}}、HTLV-1；分級看分化、TNM 分期看擴散。"
+          "head": "致癌因子、臨床分期與病理診斷",
+          "body": "致癌病毒：HPV 16/18（E6/E7）、{{past:EBV}}、HBV/HCV、{{past:HHV-8}}、HTLV-1。{{past:Grading}}（分化程度）vs {{past:TNM Staging}}（T 大小深度／N 淋巴結／M 遠端轉移）。"
         }
       ],
-      "exam_focus": "1. ==良性 vs 惡性==：分化、N/C ratio、{{past:hyperchromasia}}、{{past:atypical mitosis}}、浸潤與轉移。\n2. ==命名例外==：{{past:Chordoma}}、{{past:Lymphoma}}、{{past:Melanoma}}、{{past:Mesothelioma}} 皆惡性；CNS 腫瘤靠分級不靠名字。\n3. ==分子基因==：{{prof:RB}}（chr13／骨肉瘤）、{{prof:TP53}}、{{past:APC}}、{{past:BRCA1/2}}（乳癌＋卵巢癌）、{{past:BRAF}}（Oncogene）。\n4. ==致癌病毒==：EBV、HPV 16/18、HBV、HHV-8（Kaposi）、HTLV-1。\n5. ==Grading vs TNM Staging==。",
-      "skip_scope": "流行病學詳細死亡率排名與罕見化學致癌物複雜結構可快速瀏覽；重點放在致癌病毒與 UV 紫外線 pyrimidine dimer 觀念。",
-      "study_route": "- p.1：01. 課程總覽與零基礎導讀：腫瘤總論（Neoplasia）核心架構\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3：03. 良性腫瘤 vs 惡性腫瘤核心差異與命名規則\n- p.4：04. 上皮腫瘤光譜：正常成熟秩序 → 乳突瘤 → 尖銳濕疣\n- p.5：05. 原位癌（CIS）、侵襲性鱗癌（SCC）與轉移途徑\n- p.6：06. 腺體腫瘤判讀與異形有絲分裂陷阱\n- p.7：07. 癌症分子基因上：致癌基因（Oncogene）＝油門卡死\n- p.8：08. 癌症分子基因下：抑癌基因（Tumor Suppressor）＝煞車失靈\n- p.9：09. 癌症十大特徵（Hallmarks of Cancer）與臨床應用\n- p.10：10. 致癌病毒、腫瘤診斷免疫染色（IHC）與分級／分期總表 (1/2)\n- p.11：11. 致癌病毒、腫瘤診斷免疫染色（IHC）與分級／分期總表 (2/2)\n- p.12：12. 考前最後檢核與高頻記憶錨點"
+      "exam_focus": "1. ==良性 vs 惡性==：分化、N/C ratio、{{past:hyperchromasia}}、{{past:atypical mitosis}}、浸潤性生長與**轉移**。\n2. ==命名例外==：{{past:Lymphoma}}、{{past:Melanoma}}、{{past:Mesothelioma}}、{{past:Chordoma}}、Seminoma、Hepatoma 皆惡性。\n3. ==分子基因==：{{prof:RB}}（chr 13、骨肉瘤）、{{prof:TP53}}（最常突變）、{{past:APC}}（Wnt）、{{past:BRCA1/2}}（乳癌＋卵巢癌）、{{past:BRAF}}（Oncogene）。\n4. ==Hallmarks 對應療法==：PET → {{past:Warburg effect}}；免疫治療 → PD-1/CTLA-4；EGFR 標靶 → 拮抗增生訊號。\n5. ==病毒配對與分期==：HPV（E6 抑 p53 / E7 抑 RB）、EBV、HHV-8、HTLV-1；Grading 看分化、Staging 看擴散（TNM）。",
+      "skip_scope": "流行病學各年份細部統計數字圖表與罕見化學致癌物結構僅作背景了解，掌握核心概念即可。",
+      "study_route": "- p.1：01. 課程總覽與零基礎導讀：腫瘤總論（Neoplasia）完整學習版\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3：03. 腫瘤定義與「良性 vs 惡性」完整比較表\n- p.4：04. 腫瘤命名規則與「六大惡性 -oma 例外」 (1/2)\n- p.5：05. 腫瘤命名規則與「六大惡性 -oma 例外」 (2/2)\n- p.6：06. 命名陷阱例外、良性畸胎瘤與器官分類\n- p.7：07. 鱗狀上皮腫瘤演進光譜：正常 → 乳突瘤 → 菜花 → 原位癌 → 侵襲癌\n- p.8：08. 鱗癌轉移切片 ＆ 腺體腫瘤演進：Adenoma vs Adenocarcinoma\n- p.9：09. 四大癌症基因與遺傳性癌症症候群全表 (1/2)\n- p.10：10. 四大癌症基因與遺傳性癌症症候群全表 (2/2)\n- p.11：11. 癌症十大特徵（Hallmarks）＆ 致癌基因（Oncogenes）訊號路徑\n- p.12：12. 抑癌基因（Tumor Suppressor Genes）：Knudson Two-Hit、RB、TP53 與 APC\n- p.13：13. 癌症代謝（Warburg Effect / IDH）、逃避死亡與血管新生\n- p.14：14. 侵襲轉移四步驟、三大擴散路徑與免疫逃脫（PD-1 / CTLA-4）\n- p.15：15. 三大致癌因子（化學／輻射／微生物）與多步驟致癌 (1/2)\n- p.16：16. 三大致癌因子（化學／輻射／微生物）與多步驟致癌 (2/2)\n- p.17：17. 臨床影響、惡病體質、副腫瘤症候群與多步驟致癌\n- p.18：18. Grading vs TNM Staging、病理免疫染色（IHC）與分子治療\n- p.19：19. 考前最後檢核與高頻記憶錨點"
     },
     {
       "layout": "comparison_table",
-      "title": "良性腫瘤 vs 惡性腫瘤核心差異與命名規則",
-      "subtitle": "分辨兩者最可靠、唯一 100% 確定惡性的鐵證永遠是「轉移（Metastasis）」",
-      "source_ref": "PPT p.4–32｜共筆-1 p.3–18",
+      "title": "腫瘤定義與「良性 vs 惡性」完整比較表（PPT p.4–8）",
+      "subtitle": "真正的 Neoplasm 具「自主性（Autonomic）」與「單株性（Monoclonal）」——別與發炎水腫混淆！",
+      "source_ref": "PPT p.4, 6–8",
       "headers": [
-        "比較維度",
-        "良性腫瘤（Benign）",
-        "惡性腫瘤（Malignant / Cancer）"
+        "比較項目",
+        "Benign（良性腫瘤）",
+        "Malignant（惡性腫瘤 / Cancer）"
       ],
       "rows": [
         [
           "分化程度（Differentiation）",
-          "分化良好（well-differentiated），長得像正常組織",
-          "分化不良至間變（anaplasia），失去正常構造"
+          "**良好**（似正常組織）",
+          "**差**（不似正常組織，甚至無法辨認來源）"
         ],
         [
-          "細胞核特徵",
-          "大小均勻、**N/C ratio 正常**、核仁小、染色均勻",
-          "多形性（pleomorphism）、**N/C ratio ↑**、{{past:hyperchromasia}}（核深染）、大核仁"
+          "細胞學（Cytology）",
+          "N/C ratio 較小、核染色正常、**無 Anaplasia**",
+          "**N/C ratio 較大**、**{{past:Hyperchromasia}}（核深染）**、**Anaplasia (+)**"
         ],
         [
-          "有絲分裂（Mitosis）",
-          "少見且**形態規則正常**",
-          "數量多且可見異常**{{past:atypical mitosis}}**（三極／不對稱）"
+          "功能（Function）",
+          "較接近正常組織",
+          "常喪失正常功能（偶有異位激素分泌）"
         ],
         [
-          "生長速度與邊界",
-          "慢、膨脹性生長、常有**完整纖維包膜**",
-          "快、浸潤性（invasive）破壞周邊、無包膜"
+          "生長速率與有絲分裂",
+          "較慢；mitoses 少見且規則",
+          "較快；常見 **{{past:Atypical mitoses}}**（異形有絲分裂）"
         ],
         [
-          "轉移能力（Metastasis）",
-          "**絕不會轉移**",
-          "**可轉移**（判斷惡性的最明確標準！）"
+          "邊界與生長方式",
+          "常有**包膜**、邊界清楚、膨脹性（expansile）",
+          "多**無包膜**、**浸潤並破壞周圍組織**"
         ],
         [
-          "一般命名通則",
-          "組織名 + **-oma**（例外見下）",
-          "上皮：**-carcinoma**；間質：**-sarcoma**"
+          "**局部侵襲（Invasion）**",
+          "**無**",
+          "**有**"
+        ],
+        [
+          "**遠端轉移（Metastasis）**",
+          "**無（絕不轉移！）**",
+          "**有（最鐵的惡性指標！）**"
         ]
-      ],
-      "footer": {
-        "kind": "exam",
-        "title": "必背！看起來像良性（-oma 結尾）卻是惡性的六大叛徒",
-        "body": "① **{{past:Lymphoma}}**（淋巴癌）、② **{{past:Melanoma}}**（黑色素瘤）、③ **{{past:Mesothelioma}}**（間皮瘤）、④ **{{past:Chordoma}}**（脊索瘤）、⑤ **Seminoma**（精原細胞瘤）、⑥ **Hepatoma**（肝細胞癌 HCC）。另註：**CNS 腦腫瘤**不能靠命名分良惡，須依病理分級（Grade I–IV）！而 **Teratoma（畸胎瘤）** 源自三胚層生殖細胞（卵巢成熟型多良性，睪丸成人型多惡性）。"
-      }
+      ]
     },
     {
-      "layout": "narrative_figure",
-      "title": "上皮腫瘤光譜：正常成熟秩序 → 乳突瘤 → 尖銳濕疣",
-      "subtitle": "從子宮頸上皮看懂「分化（differentiation）」與 HPV 感染引起的凹空細胞（koilocyte）",
-      "source_ref": "PPT p.12–17｜共筆-1 p.7–10",
-      "fig_pos": "bottom",
-      "fig_grid": true,
-      "keep_together": true,
-      "prose": "正常複層鱗狀上皮具有極為整齊的**成熟秩序（maturation）**：最底層基底細胞核大、負責分裂補充；越往表層移動，細胞越扁平、細胞質越多、核變得越小越扁（**N/C ratio 逐漸下降**）。良性上皮腫瘤（如乳突瘤）雖然會向外長成突起，但仍然乖乖遵守這套從底到頂的成熟秩序。",
-      "figures": [
-        {
-          "image": "lec_02_fig_01.jpg",
-          "caption": "良性乳突瘤 Papilloma（PPT p.14）：上皮圍繞纖維血管軸心（fibrovascular core）呈指狀向外增生，分化良好且無細胞核異型。"
-        },
-        {
-          "image": "lec_02_fig_02.jpg",
-          "caption": "尖銳濕疣 Condyloma acuminatum（PPT p.16）：常由低風險 HPV 6/11 引起，雖為良性菜花但表層可見典型核變異與核周空泡的凹空細胞（koilocytes）。"
-        }
+      "layout": "comparison_table",
+      "title": "腫瘤命名規則與「六大惡性 -oma 例外」（PPT p.29–31）",
+      "subtitle": "上皮癌叫 Carcinoma、間質肉瘤叫 Sarcoma——看到這些 -oma 結尾卻「通通都是惡性」！",
+      "source_ref": "PPT p.9, 29–31",
+      "headers": [
+        "組織起源",
+        "良性（Benign）",
+        "惡性（Malignant）"
       ],
-      "bullets": [
-        {
-          "head": "命名小提醒：Polyp vs Papilloma vs Adenoma",
-          "body": "所有肉眼突向管腔或表面的腫塊都可以叫 **polyp（息肉）**（但未必是腫瘤，如鼻息肉）；顯微鏡下帶纖維血管軸心的乳突狀上皮稱 **papilloma**；源自腺體上皮的良性腫瘤稱 **adenoma**。"
-        }
+      "rows": [
+        [
+          "上皮 — 腺體（Gland）",
+          "Adenoma",
+          "Adenocarcinoma"
+        ],
+        [
+          "上皮 — 鱗狀上皮",
+          "Squamous papilloma",
+          "Squamous cell carcinoma (SCC)"
+        ],
+        [
+          "間質 — 纖維／脂肪",
+          "Fibroma / Lipoma",
+          "Fibrosarcoma / Liposarcoma"
+        ],
+        [
+          "間質 — 平滑肌／骨骼肌",
+          "Leiomyoma / Rhabdomyoma",
+          "Leiomyosarcoma / Rhabdomyosarcoma"
+        ],
+        [
+          "間質 — 軟骨／骨／血管",
+          "Chondroma / Osteoma / Hemangioma",
+          "Chondrosarcoma / Osteosarcoma / Angiosarcoma"
+        ],
+        [
+          "單一胚層多種分化（唾液腺）",
+          "Mixed tumor (Pleomorphic adenoma)",
+          "Malignant mixed tumor"
+        ],
+        [
+          "二種以上胚層（生殖腺）",
+          "Mature teratoma",
+          "Immature teratoma"
+        ],
+        [
+          "**血液細胞 / CNS**",
+          "（無良性命名）",
+          "Leukemia / Lymphoma；CNS 依**分級**判斷"
+        ]
       ]
     },
     {
       "layout": "narrative_figure",
-      "title": "原位癌（CIS）、侵襲性鱗癌（SCC）與轉移途徑",
-      "subtitle": "「基底膜（basement membrane）」是良性／原位癌與真正侵襲癌的生死分界線！",
-      "source_ref": "PPT p.18–22｜共筆-1 p.11–14",
-      "fig_pos": "bottom",
-      "fig_grid": true,
-      "keep_together": true,
-      "prose": "當上皮細胞累積突變出現異型增生（dysplasia），卻**還被基底膜穩穩擋在上皮層內**時，最嚴重稱為 **{{past:原位癌（Carcinoma in situ, CIS）}}**——此時因為碰不到黏膜下層的淋巴管與微血管，@@完全沒有轉移風險，完整切除幾乎 100% 痊癒@@。一旦腫瘤細胞突破基底膜闖入間質，就正式成為具有轉移潛力的**侵襲癌（invasive carcinoma）**。",
-      "figures": [
-        {
-          "image": "lec_02_fig_03.jpg",
-          "caption": "原位癌 CIS 與侵襲性 SCC 對照（PPT p.18）：左側異型細胞佔據全層上皮但仍限於基底膜內（CIS）；右側癌細胞已突破基底膜深入間質。"
-        },
-        {
-          "image": "lec_02_fig_06.jpg",
-          "caption": "淋巴結轉移（PPT p.22）：上皮癌（Carcinoma）最常先沿淋巴管轉移至區域淋巴結（可見腫瘤巢佔據淋巴竇）。"
-        }
-      ],
-      "bullets": [
-        {
-          "head": "鱗狀細胞癌（SCC）特徵與好發位置",
-          "body": "主要長在身體與外界交界處：頭頸口腔、食道、肺部（抽菸化生→異生→SCC）、子宮頸、肛門與皮膚。中高分化者顯微可見粉紅漩渦狀**角化珠（keratin pearl）**與細胞間橋（intercellular bridges）。"
-        },
-        {
-          "head": "三大轉移途徑與通則",
-          "body": "① **淋巴管轉移（Lymphatic spread）**：**上皮癌（Carcinoma）**最偏好的早期途徑（先到前哨淋巴結 sentinel LN）；② **血行轉移（Hematogenous spread）**：**肉瘤（Sarcoma）**最偏好，常隨靜脈回流卡進**肺臟與肝臟**；③ **體腔播散（Seeding）**：如卵巢癌掉進腹膜腔（omental caking）。"
-        }
-      ]
-    },
-    {
-      "layout": "narrative_figure",
-      "title": "腺體腫瘤判讀與異形有絲分裂陷阱",
-      "subtitle": "不要一看到「mitosis（有絲分裂）」就喊惡性！真正危險的是「atypical mitosis」",
-      "source_ref": "PPT p.25–27｜共筆-1 p.15–16",
-      "fig_pos": "bottom",
-      "fig_grid": true,
-      "keep_together": true,
-      "prose": "腺上皮腫瘤從良性 **Adenoma** 到惡性 **Adenocarcinoma** 的關鍵差別，在於是否還維持單層整齊的管腔極性、細胞核是否擠成多層且變形深染，以及是否向深處間質浸潤引起纖維反應（desmoplasia）。",
-      "figures": [
-        {
-          "image": "lec_02_fig_04.jpg",
-          "caption": "良性腺瘤 Adenoma（PPT p.25）：腺體排列規則、基底膜完整且細胞分化成熟，核形態整齊。"
-        },
-        {
-          "image": "lec_02_fig_05.jpg",
-          "caption": "惡性腺癌多形性（PPT p.27）：明顯核大小不一、核仁粗大、深染（hyperchromasia）與 N/C ratio 大幅上升。"
-        }
-      ],
-      "bullets": [
-        {
-          "head": "有絲分裂判讀陷阱",
-          "body": "正常腸道隱窩、傷口修復與良性增生組織中都會見到規則對稱的 mitosis；只有**不對稱、三極或混亂的 {{past:atypical mitosis}}（異形有絲分裂）**，才強烈提示染色體分配失控的惡性腫瘤。",
-          "exam": true
-        }
-      ]
-    },
-    {
-      "layout": "narrative_figure",
-      "title": "癌症分子基因上：致癌基因（Oncogene）＝油門卡死",
-      "subtitle": "只需「單一套」對偶基因發生 Gain-of-function 突變，就能把細胞踩進無限分裂！",
-      "source_ref": "PPT p.45–50｜共筆-1 p.25–30",
+      "title": "命名陷阱例外、良性畸胎瘤與器官分類",
+      "subtitle": "背起來這六個「偽裝成 -oma 的大魔王」——考卷出現必送分！",
+      "source_ref": "PPT p.9, 31",
       "fig_pos": "left",
       "keep_together": true,
       "prose_top": true,
-      "prose": "正常細胞內的 **原致癌基因（Proto-oncogene）** 負責在「真的需要分裂時」傳遞生長訊號（包括生長因子、受體 RTK、訊號傳遞分子、轉錄因子與細胞週期調節蛋白）。一旦發生 **Gain-of-function 突變、基因擴增或染色體轉位** 變成 **Oncogene**，就算沒有外界指令，開關也永遠卡在 ON——@@只需要單一套（single allele / dominant）突變就能促進癌化@@。",
-      "figures": [
-        {
-          "image": "lec_02_fig_08.jpg",
-          "caption": "RTK 受體酪胺酸激酶訊號路徑（PPT p.46）：EGFR、HER2、ALK 與下游 RAS-RAF-MEK-ERK 皆為常見標靶藥作用點。"
-        }
-      ],
-      "bullets": [
-        {
-          "head": "必背常考 Oncogene 名單（PPT 紅字＋考古）",
-          "body": "- **受體類（RTK）**：**{{past:EGFR}}**（台灣肺腺癌標靶）、**{{past:ERBB2 / HER2}}**（乳癌／胃癌擴增）、**{{past:ALK}}**（肺腺癌重排）。\n- **下游訊號傳導**：**RAS**（胰臟癌／大腸癌，最常見突變 oncogene）、**{{past:BRAF}}**（黑色素瘤／甲狀腺乳突癌 V600E）、**GNAQ**（葡萄膜黑色素瘤）。\n- **轉錄因子**：**MYC**（Burkitt lymphoma `t(8;14)`）。",
-          "exam": true
-        }
-      ],
-      "callout": {
-        "kind": "exam",
-        "title": "考試最愛混搭題：哪一個「不是」抑癌基因？",
-        "body": "常考選項固定會把 BRAF、EGFR、ALK、ERBB2 或 RAS 混進 TP53 / RB / APC / BRCA 裡！記住：**受體與訊號開關＝油門（Oncogene）**，**修 DNA 與擋週期＝煞車（Tumor Suppressor）**。"
-      }
-    },
-    {
-      "layout": "narrative_figure",
-      "title": "癌症分子基因下：抑癌基因（Tumor Suppressor）＝煞車失靈",
-      "subtitle": "Knudson Two-hit 雙擊假說：必須「兩套」都壞掉才失控！必背 RB、TP53、APC 與 BRCA1/2",
-      "source_ref": "PPT p.51–56｜共筆-1 p.31–36",
-      "fig_pos": "bottom",
-      "fig_grid": true,
-      "keep_together": true,
-      "prose": "與油門相反，**抑癌基因（Tumor suppressor gene）** 是細胞裡的煞車與警衛——它們負責擋下細胞週期、修復 DNA 或直接命令壞掉的細胞去凋亡。因為有爸爸與媽媽給的兩套備份，通常必須兩套全部 **Loss-of-function** 才會煞車完全失靈（**Knudson Two-hit hypothesis**）：家族遺傳患者一出生就少了一套備份，所以特別年輕就發癌！",
+      "prose": "正常命名規則是良性加字尾 **`-oma`**、惡性上皮稱 **`-carcinoma`**、惡性間質（中胚層）稱 **`-sarcoma`**。但有六個歷史沿用名稱雖然以 `-oma` 結尾，**本質卻百分百是惡性腫瘤**！",
       "figures": [
         {
           "image": "lec_02_fig_09.jpg",
-          "caption": "Knudson 雙擊假說（PPT p.52）：散發型須在同一個體細胞撞壞兩次；遺傳型出生就帶一個胚系突變，只要再撞壞一次就發病（年輕＋多發雙側）。"
-        },
-        {
-          "image": "lec_02_fig_10.jpg",
-          "caption": "RB 細胞週期剎車路徑（PPT p.53）：正常 RB 綁住 E2F 擋在 G1→S 關卡；磷酸化或缺失 RB 會釋出 E2F 強行推進 DNA 複製。"
+          "caption": "畸胎瘤 Teratoma（PPT p.31）：源自多潛能生殖細胞，同時包含外、中、內胚層等多種成熟組織（毛髮、牙齒、脂肪、軟骨）。"
         }
       ],
       "bullets": [
         {
-          "head": "{{prof:RB}}（染色體 13q14）——G1 關卡守門員",
-          "body": "家族遺傳型 **Retinoblastoma（視網膜母細胞瘤）**常呈雙側多發，且患者長大後極高機率得到第二種癌症：**{{past:Osteosarcoma（骨肉瘤）}}**！",
+          "head": "六大 -oma 結尾卻「皆為惡性」的例外（必背！）",
+          "body": "① **{{past:Lymphoma}}（淋巴瘤）**；② **{{past:Melanoma}}（黑色素瘤）**；③ **Seminoma（精細胞瘤）**；④ **{{past:Mesothelioma}}（間皮瘤）**；⑤ **Hepatoma（＝Hepatocellular carcinoma，肝癌）**；⑥ **{{past:Chordoma}}（脊索瘤）**。",
           "exam": true
         },
         {
-          "head": "{{prof:TP53}}（染色體 17p13）——基因體守護者",
-          "body": "人類癌症中最常突變的抑癌基因！偵測到 DNA 損傷 → 活化 **p21** 煞車週期爭取修復時間；修不好就啟動 **Bax/PUMA** 誘導凋亡。胚系突變造成 **Li-Fraumeni syndrome**（多發癌症）。",
-          "exam": true
-        },
-        {
-          "head": "{{past:APC}} 與 DNA 修復基因（{{past:BRCA1/2}}、MMR）",
-          "body": "**APC**：Wnt 路徑煞車（缺失使 β-catenin 堆進細胞核增生），胚系突變引發 **FAP**（上百顆大腸息肉必癌變）。**{{past:BRCA1/2}}**：雙股斷裂修復（同源重組），顯著增加**{{past:乳癌與卵巢癌}}**風險。**MMR 錯配修復（{{past:MSH2 / MLH1 / MSH6}}）**：缺陷導致微衛星不穩定（MSI），引發 **Lynch syndrome**（遺傳性非息肉大腸癌）。",
-          "exam": true
+          "head": "分化（Differentiation）與間變（Anaplasia）概念",
+          "body": "分化越好＝長得越像正常組織（惡性度較低）；**Anaplasia（間變）**代表細胞「退回原始未分化狀態」，失去正常排列與功能，是惡性腫瘤的重要指標。"
         }
       ]
     },
     {
       "layout": "narrative_figure",
-      "title": "癌症十大特徵（Hallmarks of Cancer）與臨床應用",
-      "subtitle": "不要只背英文標題！王蕾琪老師最愛考「哪項臨床檢查或藥物對應哪個特徵？」",
-      "source_ref": "PPT p.41, 58–68｜共筆-1 p.37–46",
+      "title": "鱗狀上皮腫瘤演進光譜：正常 → 乳突瘤 → 菜花 → 原位癌 → 侵襲癌",
+      "subtitle": "看懂子宮頸的「成熟秩序」如何崩潰——有沒有穿透基底膜是 CIS 與侵襲癌的生死界線！",
+      "source_ref": "PPT p.10–22",
       "fig_pos": "bottom",
       "fig_grid": true,
       "keep_together": true,
-      "prose": "Hanahan 與 Weinberg 歸納出癌細胞取得自主生存能力的經典特徵（含代謝重編與逃避免疫摧毀）。近十年臨床腫瘤學幾乎所有突破性檢查與標靶／免疫治療，都精準打在這些特徵上。",
+      "prose": "鱗狀細胞癌（SCC）好發於進出人體的介面：**頭頸與口腔（頰／牙齦／舌）、食道、肺臟（長期抽菸化生 → 異生 → SCC）、子宮頸、肛門與皮膚**。從良性乳突增生到致命轉移，每一步都有極清晰的顯微指標。",
       "figures": [
         {
-          "image": "lec_02_fig_07.jpg",
-          "caption": "癌症核心特徵總覽（PPT p.41）：持續生長訊號、逃避抑癌、抵抗凋亡、永生增殖（端粒酶）、血管新生、侵襲轉移、代謝重編與免疫逃脫。"
+          "image": "lec_02_fig_01.jpg",
+          "caption": "正常子宮頸上皮（PPT p.12）：由基底層往上成熟秩序井然——核漸變小、細胞質變多、N/C ratio 下降。"
         },
         {
-          "image": "lec_02_fig_11.jpg",
-          "caption": "瓦氏效應 Warburg effect（PPT p.58）：即使氧氣充足，癌細胞仍偏好高效率低產能的「有氧糖解」，狂吃葡萄糖以供應合成細胞元件的原料。"
+          "image": "lec_02_fig_02.jpg",
+          "caption": "良性鱗狀乳突瘤（PPT p.14）：多見於食道／上呼吸道，呈樹枝狀外生增生但分化良好、無核異型。"
+        },
+        {
+          "image": "lec_02_fig_03.jpg",
+          "caption": "尖銳濕疣 Condyloma（PPT p.16）：與低風險 HPV 有關，表層常見凹空細胞與輕度異型核。"
+        },
+        {
+          "image": "lec_02_fig_04.jpg",
+          "caption": "原位癌（CIS）vs 侵襲癌（PPT p.18）：左為原位癌（全層異型但基底膜完整未穿透）；右已穿透基底膜侵入間質！"
         }
       ],
       "bullets": [
         {
-          "head": "三大必考「特徵 ↔ 臨床工具／藥物」配對",
-          "body": "① **{{past:Warburg effect}}（異常糖解代謝）** ↔ **PET 正子攝影（FDG）**（靠癌細胞狂吞葡萄糖發亮抓轉移！）。\n② **{{past:Avoiding immune destruction}}（免疫逃脫，如 PD-L1/PD-1）** ↔ **免疫檢查點抑制劑（Immunotherapy）**。\n③ **{{past:Proliferative signaling}}（持續增生訊號）** ↔ **{{past:EGFR inhibitors}}** 等標靶藥物。",
-          "exam": true
+          "head": "{{past:原位癌（Carcinoma in situ, CIS）}} 定義",
+          "body": "異型腫瘤細胞已佔據**{{past:全層上皮}}**，但**@@尚未穿透基底膜侵犯下方間質@@**（故不會轉移，完整切除可治癒）。"
         },
         {
-          "head": "侵襲與轉移四步驟（陷阱拆解！）",
-          "body": "① **E-cadherin 喪失**（上皮細胞鬆脫分離）→ ② **基底膜與 ECM 降解**（靠 **MMPs** 酶剪破）→ ③ **附著新基質與移動** → ④ 進出血管形成新轉移灶。@@注意：Enabling replicative immortality（端粒酶活化永生）不屬於侵襲轉移步驟！@@"
+          "head": "角化、淋巴血管侵犯與轉移",
+          "body": "高分化 SCC 仍保留製造角質能力（見粉紅 **keratin pearl 角化珠**）；一旦腫瘤細胞鑽入淋巴管／血管形成 **lymphovascular tumor emboli（LVI）**，就會進一步轉移至區域淋巴結（Carcinoma 優先走淋巴管；Sarcoma 優先走血行）。"
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "鱗癌轉移切片 ＆ 腺體腫瘤演進：Adenoma vs Adenocarcinoma",
+      "subtitle": "大腸是最佳教科書——良性腺瘤已具異生（dysplasia），突破黏膜肌層即成腺癌！",
+      "source_ref": "PPT p.20–28",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "腺癌（Adenocarcinoma）同樣常見於全身有腺體的器官：**頭頸／上呼吸道（分泌黏液）、食道（Barrett's）、肺、胃／小腸／大腸、胰管、肝膽管（cholangiocarcinoma）、婦科（卵巢／輸卵管／子宮內膜／子宮頸）與乳房（ductal carcinoma）**。",
+      "figures": [
+        {
+          "image": "lec_02_fig_05.jpg",
+          "caption": "SCC 角化珠（PPT p.20）：高分化鱗癌可見同心圓粉紅角化現象。"
+        },
+        {
+          "image": "lec_02_fig_06.jpg",
+          "caption": "淋巴結轉移（PPT p.22）：惡性鱗癌細胞巢取代正常淋巴組織。"
+        },
+        {
+          "image": "lec_02_fig_07.jpg",
+          "caption": "大腸帶蒂腺瘤 Adenoma（PPT p.25）：含纖維血管柄，頭部覆蓋深藍色異型增生（dysplastic）腺管，屬於癌前病變。"
+        },
+        {
+          "image": "lec_02_fig_08.jpg",
+          "caption": "腺癌惡性細胞學（PPT p.27）：明顯核多形性（nuclear pleomorphism）與三極／不對稱**異形有絲分裂（atypical mitosis）**。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "判讀陷阱：正常 Mitosis 不等於惡性！",
+          "body": "正常組織修復（如腸道隱窩）與良性腫瘤也可出現規則的有絲分裂；真正強烈指向惡性的是 **{{past:atypical mitosis}}（異形／異常有絲分裂）**、極端核多形性與核深染（hyperchromasia）。",
+          "exam": true
         }
       ]
     },
     {
       "layout": "comparison_table",
-      "title": "致癌病毒、腫瘤診斷免疫染色（IHC）與分級／分期總表",
-      "subtitle": "把最後必考的三塊拼圖一次整理清楚",
-      "source_ref": "PPT p.70–86｜共筆-1 p.48–58",
+      "title": "四大癌症基因與遺傳性癌症症候群全表（PPT p.38–39 還原）",
+      "subtitle": "把「體顯性癌症症候群」與「體隱性 DNA 修復缺陷症候群」一次完整收齊！",
+      "source_ref": "PPT p.38–39",
       "headers": [
-        "主題",
-        "項目 / 病毒",
-        "對應代表癌症或核心意義"
+        "遺傳模式與症候群",
+        "突變基因",
+        "核心相關腫瘤／機轉"
       ],
       "rows": [
         [
-          "DNA 致癌病毒",
-          "**{{past:EBV}}**",
-          "鼻咽癌（NPC）、Burkitt lymphoma、Hodgkin lymphoma、NK/T 淋巴瘤"
+          "AD｜**{{prof:Retinoblastoma}}**",
+          "**{{prof:RB}}**",
+          "視網膜母細胞瘤（雙側）＋第二癌 **{{past:osteosarcoma}}**"
         ],
         [
-          "DNA 致癌病毒",
-          "**HPV 16 / 18**（高風險）",
-          "子宮頸癌、口咽鱗癌（E6 綁 p53、E7 綁 RB）"
+          "AD｜Li-Fraumeni syndrome",
+          "**{{prof:TP53}}**",
+          "全身多種惡性腫瘤（年輕多發）"
         ],
         [
-          "DNA 致癌病毒",
-          "**HBV**（＋RNA 病毒 HCV）",
-          "肝細胞癌（HCC，慢性肝炎→肝硬化→癌）"
+          "AD｜Familial melanoma",
+          "CDKN2A (p16)",
+          "家族性黑色素瘤、胰臟癌"
         ],
         [
-          "DNA 致癌病毒",
-          "**{{past:HHV-8}}**",
-          "Kaposi sarcoma（卡波西氏肉瘤，常見於 AIDS）"
+          "AD｜**{{prof:FAP / 大腸癌}}**",
+          "**{{prof:APC}}**",
+          "家族性腺瘤性息肉症 → 必演變為大腸癌"
         ],
         [
-          "RNA 致癌病毒",
-          "**HTLV-1**",
-          "成人 T 細胞白血病／淋巴瘤（Adult T-cell leukemia/lymphoma）"
+          "AD｜Neurofibromatosis 1 & 2",
+          "NF1, NF2",
+          "神經纖維瘤／聽神經鞘瘤"
         ],
         [
-          "其他致癌物",
-          "紫外線（UVB）",
-          "造成 DNA **pyrimidine dimer（T-T dimer）**，靠 NER 修復（缺陷→著色性乾皮症 XP）"
+          "AD｜**{{prof:乳癌／卵巢癌}}**",
+          "**{{prof:BRCA1, BRCA2}}**",
+          "遺傳性乳癌、卵巢癌（DNA 雙股斷裂修復缺陷）"
         ],
         [
-          "{{past:Grading}}（分級）",
-          "看原發腫瘤**分化程度**",
-          "Grade 1 分化好 → Grade 3/4 分化差／異型明顯（**長得多醜？**）"
+          "AD｜MEN 1 & 2",
+          "MEN1, RET",
+          "多發性內分泌腫瘤症候群"
         ],
         [
-          "{{past:TNM Staging}}（分期）",
-          "看腫瘤**擴散範圍**",
-          "**T**＝大小與侵犯深度；**N**＝淋巴結轉移；**M**＝遠端轉移（**跑得多遠？**預後最關鍵！）"
+          "AD｜**{{prof:HNPCC（Lynch）}}**",
+          "**{{past:MSH2, MLH1, MSH6}}**",
+          "遺傳性非息肉症大腸癌（**MMR 錯配修復缺陷**）"
+        ],
+        [
+          "AD｜Nevoid BCC syndrome（Gorlin）",
+          "PTCH1",
+          "多發基底細胞癌＋多發 OKC"
+        ],
+        [
+          "AR｜**Xeroderma pigmentosum（XP）**",
+          "NER 基因群",
+          "紫外線 T-T dimer 無法修復 → 皮膚癌"
+        ],
+        [
+          "AR｜Ataxia-telangiectasia / Bloom / Fanconi",
+          "ATM / BLM / 交聯修復",
+          "染色體不穩定、淋巴瘤／白血病風險大增"
         ]
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "癌症十大特徵（Hallmarks）＆ 致癌基因（Oncogenes）訊號路徑",
+      "subtitle": "Cancer 是一種遺傳／表觀遺傳疾病——驅動突變（Driver mutations）把油門踩死！",
+      "source_ref": "PPT p.40–48",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "正常細胞的生長受到生長因子嚴格管控。**Proto-oncogenes** 是正常的促生長基因；一旦發生 **Gain-of-function（單套等位基因突變、轉位或擴增）**就變成失控的 **Oncogenes**，製造出持續自嗨的 **oncoprotein**，驅動「自給自足的增生訊號」。",
+      "figures": [
+        {
+          "image": "lec_02_fig_10.jpg",
+          "caption": "癌症十大特徵 Hallmarks of Cancer（PPT p.41）：涵蓋增生、逃避抑癌、抵抗死亡、永生、血管新生、侵襲轉移、代謝重編、免疫逃脫與發炎／基因不穩定。"
+        },
+        {
+          "image": "lec_02_fig_11.jpg",
+          "caption": "受體酪胺酸激酶 RTK 與 RAS 路徑（PPT p.46）：生長因子受體（EGFR/ERBB2）→ RAS/GAP → RAF(BRAF)/MAPK 與 PI3K/AKT，驅動細胞分裂。"
+        },
+        {
+          "image": "lec_02_fig_12.jpg",
+          "caption": "非受體酪胺酸激酶 Non-RTK（PPT p.47）：位於胞質或核內，常透過染色體轉位（如 BCR-ABL）持續活化驅動白血病。"
+        }
       ],
-      "footer": {
-        "kind": "basic",
-        "title": "副腫瘤症候群（Paraneoplastic Syndrome）一句記",
-        "body": "並非腫瘤壓迫或轉移直接引起，而是腫瘤異常分泌荷爾蒙／細胞激素所致（例如：肺小細胞癌分泌 ACTH → Cushing 或 ADH → SIADH 低血鈉；肺鱗癌分泌 PTHrP → 高血鈣）。"
-      }
+      "bullets": [
+        {
+          "head": "四大常見 Oncogene 類型與臨床配對",
+          "body": "1. **RTK / 膜受體**：**{{past:EGFR}}**（肺腺癌標靶）、**{{past:ERBB2 / HER2}}**（乳癌擴增）、**{{past:ALK}}**（肺腺癌轉位）。\n2. **Non-RTK**：*ABL*（CML *BCR-ABL* 染色體轉位）。\n3. **訊號傳導分子**：*RAS*（胰臟／大腸癌，GAP 缺陷使其卡在活化 GTP 態）、**{{past:BRAF}}**（黑色素瘤／甲狀腺癌）、*GNAQ*。\n4. **轉錄因子（Amplification）**：**MYC**（Burkitt lymphoma *t(8;14)*、神經母細胞瘤 *N-MYC* 擴增）。",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "抑癌基因（Tumor Suppressor Genes）：Knudson Two-Hit、RB、TP53 與 APC",
+      "subtitle": "煞車必須「左右兩邊都斷掉（Two-hit / LOH）」才會徹底失靈衝下懸崖！",
+      "source_ref": "PPT p.49–56",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "與 Oncogene 單套就作亂不同，**Tumor Suppressor Genes（抑癌基因）**是 **Loss-of-function**，通常遵守 **Knudson 的 Two-hit hypothesis**：必須兩條等位基因都失去功能（例如遺傳一條壞的＋後天體細胞缺失另一條＝**LOH, Loss of heterozygosity**）才會致癌。",
+      "figures": [
+        {
+          "image": "lec_02_fig_13.jpg",
+          "caption": "Knudson Two-hit 假說（PPT p.52）：散發型需同細胞發生兩次突變（多單側）；遺傳型出生就帶 1 hit，另一條極易喪失（雙側早發）。"
+        },
+        {
+          "image": "lec_02_fig_14.jpg",
+          "caption": "RB 細胞週期總管（PPT p.53）：低磷酸化 RB 緊抓 E2F 煞住 G1→S；Cyclin D/CDK4 磷酸化 RB 後釋出 E2F 啟動分裂。"
+        },
+        {
+          "image": "lec_02_fig_15.jpg",
+          "caption": "TP53 基因體守護者（PPT p.54）：人類癌症「最常突變的基因」！DNA 損傷時活化 p21（停週期修復）或 BAX/PUMA（啟動凋亡），並促衰老。"
+        },
+        {
+          "image": "lec_02_fig_16.jpg",
+          "caption": "APC / Wnt / β-catenin 路徑（PPT p.55）：正常 APC 會分解 β-catenin 踩煞車；APC 失活後 β-catenin 堆積入核瘋狂活化增生基因（大腸癌始動關鍵）。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "必考鑑別：哪個是抑癌基因（TSG）？",
+          "body": "優先抓住 **{{past:RB}}**、**{{past:TP53}}**、**{{past:APC}}**、**{{past:BRCA1/2}}**（@@別跟 BRAF、EGFR、ALK、ERBB2、RAS 等 Oncogene 搞混！@@）。",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "癌症代謝（Warburg Effect / IDH）、逃避死亡與血管新生",
+      "subtitle": "癌細胞就算氧氣充足也寧可「瘋狂吃糖走糖解」——正是 PET 正子造影能抓出癌症的原理！",
+      "source_ref": "PPT p.57–61",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "許多初學者會疑惑：明明氧化磷酸化可產生 **36 ATP**，癌細胞為什麼要改用只產 **2 ATP** 的**有氧糖解（aerobic glycolysis）**？王老師引用經典名言解答：**「生長中細胞粒線體最重要的任務不是製造 ATP，而是提供合成脂質、蛋白與核苷酸所需的中間碳骨架（biosynthetic intermediates）！」**",
+      "figures": [
+        {
+          "image": "lec_02_fig_17.jpg",
+          "caption": "Warburg Effect（PPT p.58）：癌細胞瘋狂攝取葡萄糖走糖解發酵成乳酸，以換取大量生合成原料；臨床利用 FDG-PET 正子掃描顯影。"
+        },
+        {
+          "image": "lec_02_fig_18.jpg",
+          "caption": "突變 IDH 與致癌代謝物（PPT p.59）：Krebs cycle 中的 IDH 突變後產生異常 oncometabolite (2-HG)，干擾表觀遺傳修飾（見於膠質瘤與 AML）。"
+        },
+        {
+          "image": "lec_02_fig_19.jpg",
+          "caption": "逃避細胞死亡（PPT p.60）：如濾泡性淋巴瘤 t(14;18) 過度表現抑凋亡基因 BCL2，使異常細胞逃脫粒線體凋亡。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "腫瘤血管新生（Angiogenesis, PPT p.61）",
+          "body": "腫瘤長大缺氧時會透過 **HIF-1α** 活化轉錄促血管新生因子 **VEGF**（RAS/MYC/MAPK 也會上調 VEGF）；相對地，正常 **p53** 會誘發抑制因子 **thrombospondin-1**。抗 VEGF 標靶藥可延長晚期癌症存活，但無法單獨根治。"
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "侵襲轉移四步驟、三大擴散路徑與免疫逃脫（PD-1 / CTLA-4）",
+      "subtitle": "掉出原發部位後能活下來還找得到新家——免疫檢查點抑制劑專打這道隱形斗篷！",
+      "source_ref": "PPT p.62–68",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "轉移（metastasis）是惡性腫瘤最致命的關卡，需要歷經完整的**侵襲與轉移瀑布（invasion-metastasis cascade）**；同時，免疫系統原本能靠 **MHC-I + CD8⁺ CTL** 辨識並摧毀癌細胞，因此成功的癌症還必須演化出**免疫逃脫（immune evasion）**機制。",
+      "figures": [
+        {
+          "image": "lec_02_fig_20.jpg",
+          "caption": "侵襲轉移步驟（PPT p.62）：① 細胞間黏附喪失（E-cadherin 失活）→ ② 基底膜與基質降解（MMPs / cathepsins）→ ③ EMT（TWIST/SNAIL）→ ④ 血管內散播與歸巢（CD44）。"
+        },
+        {
+          "image": "lec_02_fig_21.jpg",
+          "caption": "腫瘤免疫逃脫（PPT p.67）：篩選出抗原陰性變異株、下調 MHC-I 表現、或分泌抑制分子（TGF-β、PD-L1）。"
+        },
+        {
+          "image": "lec_02_fig_22.jpg",
+          "caption": "免疫檢查點抑制信號（PPT p.68）：PD-1/PD-L1 與 CTLA-4 原本踩住 T 細胞煞車防自體免疫；癌細胞劫持此開關逃避攻擊，免疫檢查點抑制劑即是鬆開煞車！"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "三大擴散路徑（Pathways of Spread）",
+          "body": "① **Direct seeding（體腔播種）**：腹膜、肋膜、心包膜、蜘蛛膜下腔、關節腔（如胃癌／卵巢癌種入腹膜）；② **Lymphatic spread**（Carcinoma 首選，常見哨兵淋巴結 sentinel LN）；③ **Hematogenous spread**（Sarcoma 首選；常停留在第一個遇見的微血管床——**肺臟與肝臟**）。"
+        },
+        {
+          "head": "免疫療法最佳受益族群",
+          "body": "免疫檢查點抑制劑（anti-PD-1 / PD-L1 / CTLA-4）拮抗的是 **{{past:avoiding immune destruction}}**，在**高突變負荷（high mutational burden，產生較多新抗原 neoantigens）**的腫瘤效果最顯著！*提醒：端粒酶永生化非侵襲轉移機轉。*",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "三大致癌因子（化學／輻射／微生物）與多步驟致癌（PPT p.70–75）",
+      "subtitle": "致癌病毒年年必考：HPV E6/E7 雙殺 p53 & RB、EBV、HBV/HCV、HHV-8 與 HTLV-1！",
+      "source_ref": "PPT p.70–75",
+      "headers": [
+        "類別",
+        "代表致癌因子",
+        "核心機轉與對應癌症"
+      ],
+      "rows": [
+        [
+          "**化學（直接型）**",
+          "Alkylating agents（部分化療藥）",
+          "不須代謝直接攻擊 DNA（可誘發次發白血病）"
+        ],
+        [
+          "**化學（間接型）**",
+          "PAHs（香菸／烤肉）、芳香胺染料、亞硝胺（加工肉）、**Aflatoxin B1**、重金屬／石棉",
+          "須經肝臟代謝活化成致癌中間物（Aflatoxin→肝癌）"
+        ],
+        [
+          "**輻射（Radiation）**",
+          "**UV 紫外線**、游離輻射",
+          "UV 產生 **T-T dimers**；若 **NER 修復缺陷（XP）**→ 皮膚癌"
+        ],
+        [
+          "**RNA 致癌病毒**",
+          "**HTLV-1**",
+          "感染 CD4⁺ T → ↑IL-2/IL-2R/GM-CSF → 多株增生再突變 → **Adult T-cell leukemia/lymphoma**"
+        ],
+        [
+          "**DNA 病毒 — HPV**",
+          "低危 6/11（菜花）；**高危 16/18**",
+          "**E6 抑制 p53**、**E7 結合抑制 pRB** → 子宮頸癌／口咽癌"
+        ],
+        [
+          "**DNA 病毒 — {{past:EBV}}**",
+          "Epstein-Barr virus",
+          "**Burkitt lymphoma、Hodgkin、鼻咽癌（NPC）**"
+        ],
+        [
+          "**DNA 病毒 — HBV/HCV**",
+          "B / C 型肝炎病毒",
+          "慢性發炎再生突變 → **Hepatocellular carcinoma（HCC）**"
+        ],
+        [
+          "**DNA 病毒 — {{past:HHV-8}}**",
+          "KSHV",
+          "**Kaposi sarcoma**"
+        ],
+        [
+          "**細菌**",
+          "***Helicobacter pylori***（幽門桿菌）",
+          "慢性胃炎／淋巴濾泡 → **胃癌與胃 MALT 淋巴瘤**"
+        ]
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "臨床影響、惡病體質、副腫瘤症候群與多步驟致癌",
+      "subtitle": "Paraneoplastic syndromes 是臨床破案關鍵——還沒摸到腫瘤，全身症狀就先亮紅燈！",
+      "source_ref": "PPT p.75, 77–79",
+      "headers": [
+        "臨床現象 / 類別",
+        "代表症狀與機轉"
+      ],
+      "rows": [
+        [
+          "**腫塊效應（Mass effect）**",
+          "腦下垂體腺瘤壓視交叉→視力受損；總膽管癌→阻塞性黃疸；另有破裂、出血、扭轉、梗塞"
+        ],
+        [
+          "**惡病體質（Cancer cachexia）**",
+          "食慾差＋基礎代謝↑＋虛弱消瘦，由 **TNF-α、IL-1、IFNs** 等發炎激素驅動"
+        ],
+        [
+          "**副腫瘤 — 內分泌（Endocrinopathy）**",
+          "異位分泌類激素：**高／低血鈣（PTHrP）、SIADH（小細胞肺癌）、Cushing syndrome（ACTH）**"
+        ],
+        [
+          "**副腫瘤 — 神經肌肉**",
+          "免疫交叉反應：**Myasthenia gravis（重症肌無力，胸腺瘤）**"
+        ],
+        [
+          "**副腫瘤 — 皮膚表現**",
+          "**Acanthosis nigricans（黑棘皮病）**、Dermatomyositis（皮肌炎）"
+        ],
+        [
+          "**副腫瘤 — 血管與血液**",
+          "高凝血產物：**游走性靜脈血栓（Trousseau）、DIC**"
+        ]
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "Grading vs TNM Staging、病理免疫染色（IHC）與分子治療",
+      "subtitle": "Grading 看「細胞多醜（分化）」；Staging 看「跑了多遠（TNM）」——兩者絕不可混淆！",
+      "source_ref": "PPT p.80–87",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "最終病理報告必須同時回答三個問題：**是什麼癌（診斷＋免疫染色確認來源）？分化好不好（Grade 1–4）？擴散到哪裡（TNM Stage I–IV）？** 加上現代分子檢測（FISH / PCR / NGS）直接決定病人能不能用標靶藥或免疫治療。另提醒（PPT p.75）：實驗室將正常上皮轉化為癌細胞通常需多步驟累積——*RAS 活化 ＋ RB 失活 ＋ p53 失活 ＋ PP2A 失活 ＋ Telomerase 持續表現*。",
+      "figures": [
+        {
+          "image": "lec_02_fig_23.jpg",
+          "caption": "免疫組織化學染色 IHC — p53（PPT p.83）：泌尿上皮癌異常過度表現深棕核染色，提示 TP53 突變。"
+        },
+        {
+          "image": "lec_02_fig_24.jpg",
+          "caption": "IHC — HER2/Neu（PPT p.84）：乳癌與部分胃癌標靶用藥指標；若呈 equivocal（2+）須加做 FISH 確認基因擴增。"
+        },
+        {
+          "image": "lec_02_fig_25.jpg",
+          "caption": "TNM 分期示意（PPT p.86）：T＝原發腫瘤大小與侵犯深度、N＝區域淋巴結轉移、M＝遠端轉移。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "{{past:Grading}} vs {{past:Staging (TNM)}}（必背！）",
+          "body": "- **Grading（分級）**：看原發腫瘤**分化程度**（G1 well、G2 moderately、G3 poorly、G4 undifferentiated）。\n- **Staging（分期）**：看**疾病擴散範圍**（T 大小深度、N 淋巴結、M 遠端轉移；分 Stage I–IV），通常**比分級更能預測預後**！",
+          "exam": true
+        },
+        {
+          "head": "六大必背腫瘤標記（Tumor Markers, PPT p.82）",
+          "body": "**PSA**（攝護腺癌）、**AFP**（肝細胞癌 HCC／生殖細胞瘤）、**CEA**（大腸癌）、**hCG**（滋養層腫瘤）、**CA125**（卵巢癌）、**TTF-1**（甲狀腺癌／肺腺癌）。"
+        },
+        {
+          "head": "五大治療與預後指標（PPT p.87）",
+          "body": "手術、放療、化療、**標靶治療（EGFR / ALK / BRAF / HER2）**、**免疫治療（PD-1 / PD-L1）**。預後評估指標：DFS（無病存活）、疾病相關死亡與 2 / 5 / 10 年存活率。"
+        }
+      ]
     },
     {
       "layout": "clinical_takeaways",
@@ -331,23 +579,23 @@ window.PATH_MID_LECTURES["02"] = {
       "source_ref": "0908-1 總結",
       "take_homes": [
         {
-          "head": "惡性叛徒 -oma",
-          "body": "Lymphoma、Melanoma、Mesothelioma、Chordoma、Seminoma、Hepatoma 皆為惡性；CNS 腫瘤依分級判斷。"
+          "head": "良惡與例外",
+          "body": "轉移＝惡性鐵證；Atypical mitosis/hyperchromasia/N:C↑；六大惡性 -oma：Lymphoma, Melanoma, Seminoma, Mesothelioma, Hepatoma, Chordoma。"
         },
         {
-          "head": "油門 vs 煞車基因",
-          "body": "Oncogene（單套）：BRAF/EGFR/ALK/ERBB2/RAS/MYC；抑癌（Two-hit）：RB（骨肉瘤）/TP53/APC/BRCA1/2。"
+          "head": "Oncogene vs TSG",
+          "body": "Oncogene（單套）：EGFR/ERBB2/ALK/RAS/BRAF/MYC。TSG（Two-hit）：RB/TP53/APC/BRCA1-2。修復：MSH2/MLH1/MSH6（Lynch）、XP（UV NER）。"
         },
         {
-          "head": "三大臨床特徵配對",
-          "body": "PET 造影＝Warburg effect；免疫療法＝immune destruction；標靶藥＝EGFR proliferative signaling。"
+          "head": "Hallmarks 與病毒",
+          "body": "Warburg→PET；免疫治療→PD-1/CTLA-4；HPV 16/18（E6 抑 p53/E7 抑 RB）、EBV、HBV/HCV、HHV-8、HTLV-1、H. pylori。"
         },
         {
-          "head": "分級 vs 分期",
-          "body": "Grading 看分化醜不醜；Staging（TNM）看跑多遠，對預後與治療選擇最具決定性。"
+          "head": "分級、分期與標記",
+          "body": "Grade＝分化、Stage＝TNM 擴散；PSA/AFP/CEA/hCG/CA125/TTF-1；HER2 2+ 加做 FISH。"
         }
       ],
-      "mnemonics": "- **惡性 -oma 六叛徒**：「淋黑間脊精肝」（Lymphoma / Melanoma / Mesothelioma / Chordoma / Seminoma / Hepatoma）。\n- **Carcinoma vs Sarcoma**：「上皮愛走淋巴（Carcinoma→Lymph），肉瘤愛走血管（Sarcoma→Blood）」。\n- **G vs TNM**：「Grade 看臉（分化），Stage 看跑（T 大小、N 淋巴、M 轉移）」。"
+      "mnemonics": "- **六大惡性 -oma**：「**淋黑精間肝脊**」（Lymphoma、Melanoma、Seminoma、Mesothelioma、Hepatoma、Chordoma）。\n- **HPV 雙殺**：「**E6 抓 p53（6×5≈3? 記 5+6 順口），E7 抓 pRB**」。\n- **分級 vs 分期**：「Grade 看長多醜，Stage 看跑多遠」。"
     }
   ],
   "quizzes": [

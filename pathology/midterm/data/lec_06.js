@@ -40,7 +40,7 @@ window.PATH_MID_LECTURES["06"] = {
       ],
       "exam_focus": "==張富邦老師高頻必考重點==：\n- {{past:RHD}}：GAS 免疫交叉反應（非直接感染）、Aschoff body / Anitschkow cell、慢性 **Fish mouth / commissural fusion**。\n- {{past:IE}}：Acute（*S. aureus* 攻正常瓣膜、毒癮三尖瓣）vs Subacute（*S. viridans* 攻異常瓣膜）；NBTE（腺癌／高凝血）；LSE（SLE、瓣膜兩側）。\n- {{past:DCM}}（收縮差、四腔大）vs {{past:HCM}}（舒張差、100% 基因、不對稱中膈肥厚、myocyte disarray）vs {{past:RCM}}（amyloidosis）。\n- {{past:心臟腫瘤}}：轉移瘤遠多於原發；成人良性最常見 **Myxoma**、瓣膜海葵 **PFE**、兒童最常見 **Rhabdomyoma（TSC1/2）**。",
       "skip_scope": "共筆註記「人工瓣膜置換併發症（117 內容，今年未細講）」與「RCM 罕見病因（Endomyocardial fibrosis、Loeffler、Endocardial fibroelastosis）」僅供國考參考，考試權重較低。",
-      "study_route": "- p.1：01. 課程總覽與零基礎導讀：心臟病理學（下）\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3：03. 風濕熱（RF）與風濕性心臟病（RHD）\n- p.4：04. 感染性心內膜炎（Infective Endocarditis, IE）\n- p.5：05. 四大增殖性心內膜炎（Vegetative Endocarditis）完整比較表\n- p.6：06. 非感染性心內膜炎（NBTE／LSE）與人工瓣膜併發症\n- p.7：07. 心肌症上：擴張型（DCM）與 ARVC\n- p.8：08. 心肌症下：肥厚型（HCM）與限制型（RCM／Amyloidosis）\n- p.9：09. 三大心肌症（DCM vs HCM vs RCM）快速比較表\n- p.10：10. 心肌炎（Myocarditis）與四大組織切片型態\n- p.11：11. 心包疾病：心包填塞與急／慢性心包炎\n- p.12：12. 心臟腫瘤：轉移癌與三大原發良性腫瘤\n- p.13：13. 考前最後檢核與高頻記憶錨點"
+      "study_route": "- p.1：01. 課程總覽與零基礎導讀：心臟病理學（下）\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3：03. 風濕熱（RF）與風濕性心臟病（RHD）\n- p.4：04. 感染性心內膜炎（Infective Endocarditis, IE）\n- p.5：05. 四大增殖性心內膜炎（Vegetative Endocarditis）完整比較表\n- p.6：06. 非感染性心內膜炎（NBTE／LSE）與人工瓣膜併發症\n- p.7：07. 心肌症上：擴張型（DCM）與 ARVC\n- p.8：08. 心肌症下：肥厚型（HCM）與限制型（RCM／Amyloidosis）\n- p.9：09. 三大心肌症（DCM vs HCM vs RCM）快速比較表\n- p.10：10. 心肌炎（Myocarditis）與四大組織切片型態\n- p.11：11. 心肌炎（Myocarditis）五大類型與特殊病因總整理\n- p.12：12. 心包疾病：心包填塞與急／慢性心包炎\n- p.13：13. 心包炎五大急慢性形態 ＆ 腫瘤波及心臟六大途徑\n- p.14：14. 心臟腫瘤：轉移癌與三大原發良性腫瘤\n- p.15：15. 考前最後檢核與高頻記憶錨點"
     },
     {
       "layout": "narrative_figure",
@@ -235,6 +235,10 @@ window.PATH_MID_LECTURES["06"] = {
           "head": "限制型心肌症（RCM）與 Amyloidosis",
           "body": "雙心房擴大但心室大小幾乎正常，主因心室僵硬無法舒張。病因包括放射線纖維化、結節病（sarcoidosis）、轉移瘤，以及最關鍵的 **Amyloidosis**（不可溶 β-pleated sheet 蛋白沉積）：分**多發性骨髓瘤輕鏈（AL 型）**、**老年野生型（ATTRwt）**與**家族突變型（ATTRv）**。@@切片必做 Congo red 確認蘋果綠雙折射！@@（少見 RCM 如非洲 Endomyocardial fibrosis、嗜酸性球浸潤 Loeffler endocarditis、幼兒 Endocardial fibroelastosis 僅供國考參考）。",
           "exam": true
+        },
+        {
+          "head": "台灣兩大必須認得的心肌沉積症基因（銜接第 12 堂 LAB！）",
+          "body": "- **Fabry disease**（X-linked、*GLA* / α-Gal A 缺陷 → 堆積 **Gb3**）：台灣最常見突變 **`IVS4+919G>A`**，常偽裝成 HCM；特染 **Toluidine blue** 見同心圓 **myelin body**。\n- **ATTRv amyloidosis**（AD、*TTR* 突變）：台灣最常見突變 **`Ala97Ser`**，伴雙側腕隧道症候群＋多發神經病變＋Tc-99m **PYP** 陽性＋**Congo red 蘋果綠雙折射**。"
         }
       ],
       "callout": {
@@ -310,6 +314,44 @@ window.PATH_MID_LECTURES["06"] = {
       ]
     },
     {
+      "layout": "comparison_table",
+      "title": "心肌炎（Myocarditis）五大類型與特殊病因總整理",
+      "subtitle": "病毒（Coxsackie A/B）最常見；嗜酸性球找藥物過敏；巨細胞型預後最慘！",
+      "source_ref": "PPT p.66–67｜共筆-2",
+      "headers": [
+        "組織形態 / 病因",
+        "主要浸潤細胞 / 特徵",
+        "關鍵臨床與預後"
+      ],
+      "rows": [
+        [
+          "**Lymphocytic myocarditis**",
+          "深藍小圓淋巴球＋水腫＋心肌壞死",
+          "**最常見型態**；多為病毒（**Coxsackie A/B、ECHO、Influenza、HIV、CMV**）；切片無法單獨分辨病毒種類"
+        ],
+        [
+          "**Hypersensitivity myocarditis**",
+          "滿布粉紅顆粒 **嗜酸性球（eosinophils）**",
+          "常源自**藥物過敏**（methyldopa、sulfonamides 等）"
+        ],
+        [
+          "**Giant-cell myocarditis**",
+          "多核巨細胞（融合巨噬細胞）",
+          "病因不明／自體免疫；**進展猛烈、預後極差**"
+        ],
+        [
+          "**Chagas disease**",
+          "南美洲錐蟲 ***Trypanosoma cruzi***",
+          "直接寄生心肌細胞內，可致慢性擴張型心肌症與傳導阻滯"
+        ],
+        [
+          "**其他特殊病原（補充）**",
+          "白喉桿菌、萊姆病（*Borrelia*）、弓蟲",
+          "可造成心律不整、猝死或慢性演變為 DCM"
+        ]
+      ]
+    },
+    {
       "layout": "narrative_figure",
       "title": "心包疾病：心包填塞與急／慢性心包炎",
       "subtitle": "重點在於「積液速度」——慢累積 500 mL 都沒事，快出血 200 mL 就會窒息致死！",
@@ -333,6 +375,54 @@ window.PATH_MID_LECTURES["06"] = {
           "head": "慢性心包炎兩大結局",
           "body": "**Adhesive mediastinopericarditis**（與縱隔沾黏）；**Constrictive pericarditis（束縮性心包炎）**：心臟被一層厚硬緻密的纖維疤痕緊緊箍住，嚴重限制舒張功能（臨床表徵極似 RCM，須手術剝除疤痕）。"
         }
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "心包炎五大急慢性形態 ＆ 腫瘤波及心臟六大途徑（PPT p.68–69, 73）",
+      "subtitle": "心包填塞「慢 500 沒事、快 200 致命」；癌症波及心臟遠不只直接轉移！",
+      "source_ref": "PPT p.68–69, 73｜共筆-2",
+      "headers": [
+        "分類 / 形態",
+        "關鍵外觀 / 機轉",
+        "常見病因與重要提示"
+      ],
+      "rows": [
+        [
+          "**Serous pericarditis**",
+          "清澈漿液性滲液（正常 `<50 mL`）",
+          "一般發炎、腫瘤、**尿毒症（uremia）**"
+        ],
+        [
+          "**Fibrinous / Serofibrinous**",
+          "**最常見！** 塗奶油吐司外觀（bread-and-butter）",
+          "**Acute MI、Dressler syndrome、心臟手術、尿毒症、放療、SLE**"
+        ],
+        [
+          "**Purulent pericarditis**",
+          "黃綠膿液（suppurative）",
+          "細菌感染（直接擴散或血行）"
+        ],
+        [
+          "**Hemorrhagic pericarditis**",
+          "血性滲出液",
+          "**惡性腫瘤擴散**、結核（TB）"
+        ],
+        [
+          "**Caseous pericarditis**",
+          "黃白起司樣乾酪壞死",
+          "**TB（結核病）**、黴菌"
+        ],
+        [
+          "**慢性 Constrictive pericarditis**",
+          "厚硬緻密纖維疤痕緊箍心臟",
+          "限制舒張功能（臨床極似 RCM，需手術剝除）"
+        ],
+        [
+          "**腫瘤間接波及心臟（PPT p.73）**",
+          "遠比原發心臟腫瘤常見（5% 癌亡者有心臟侵犯）",
+          "轉移／直接侵犯｜**高凝血 → NBTE**｜**類癌心臟病**｜骨髓瘤 **AL 類澱粉**｜嗜鉻細胞瘤兒茶酚胺心肌炎｜**化放療毒性（doxorubicin）**"
+        ]
       ]
     },
     {
@@ -368,6 +458,10 @@ window.PATH_MID_LECTURES["06"] = {
           "head": "{{past:橫紋肌瘤（Rhabdomyoma）}}——兒童最常見原發瘤",
           "body": "常因阻塞流出道於 **1 歲左右**發現，多發長入心室腔；**約 50% 合併結節性硬化症（Tuberous sclerosis, TSC1/TSC2 突變）**。招牌病理細胞是因肝醣溶出形成放射線狀細絲的 **spider cell**。",
           "exam": true
+        },
+        {
+          "head": "其他原發良性／惡性心臟腫瘤補充",
+          "body": "**Fibroma**（兒童第二常見）、**Lipoma**；原發惡性極罕見（最常見為右心房 **Angiosarcoma**）。整體而言，轉移癌遠比原發腫瘤常見（約 **5% 癌症死亡者**有心臟波及）。"
         }
       ]
     },

@@ -40,7 +40,7 @@ window.PATH_MID_LECTURES["05"] = {
       ],
       "exam_focus": "==張富邦老師核心高頻考點==：\n- 左心衰最常見成因＝{{past:ischemic heart disease}}；{{past:Nutmeg liver}}＝右心衰！\n- {{past:VSD}} 最常見（membranous 90%、初期 L→R）；{{past:TOF}} 四聯徵含 VSD（非 ASD！）。\n- {{past:LAD}} 供心尖／LV 前壁／中膈前壁；缺血最先傷 {{past:subendocardium}}（內 1/3）。\n- MI 時序：{{past:1–3 天 neutrophils}}（陷阱常寫 macrophages！）、7–10 天 macrophages 與肉芽組織、再灌流見 {{past:contraction band necrosis}}。\n- {{past:MVP}} 好發年輕女性（1:7）、{{past:myxomatous degeneration}}、易合併 Marfan syndrome。",
       "skip_scope": "110 以前屬於舊老師命題（例如 cTnT/cTnI vs CK-MB 精確上升曲線、Regurgitation 細部病因表），共筆已標示老師快速帶過或舊老師考點；於相關章節保留觀念供參但降級排版。",
-      "study_route": "- p.1：01. 課程總覽與零基礎導讀：心臟病理學（上）\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3–15：核心圖譜與對照重點（共 16 頁，請搭配左側頁面表跳轉）\n- p.16：16. 考前最後檢核與高頻記憶錨點"
+      "study_route": "- p.1：01. 課程總覽與零基礎導讀：心臟病理學（上）\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3：03. 正常心臟、老化變化與心肌適應重塑\n- p.4：04. 心臟衰竭（CHF）：功能分類與左／右心衰全身表現\n- p.5：05. 先天性心臟病（CHD）上：總論與非發紺型左→右分流\n- p.6：06. 先天性心臟病（CHD）下：發紺型右→左分流與主動脈縮窄\n- p.7：07. 先天性心臟病（CHD）血流動力學與關鍵特徵總表\n- p.8：08. 缺血性心臟病（IHD）與急性斑塊破裂機轉\n- p.9：09. 心肌梗塞（MI）：壞死三型與冠狀動脈灌流區域\n- p.10：10. 心肌梗塞（MI）肉眼與顯微時序演變總表 (1/2)\n- p.11：11. 心肌梗塞（MI）肉眼與顯微時序演變總表 (2/2)\n- p.12：12. MI 組織演變彩圖與再灌流傷害（Reperfusion Injury）\n- p.13：13. 心肌梗塞致命併發症、慢性 IHD 與猝死（SCD）\n- p.14：14. 急性心肌梗塞（MI）心肌標記動力學 ＆ 八大併發症總整理 (1/2)\n- p.15：15. 急性心肌梗塞（MI）心肌標記動力學 ＆ 八大併發症總整理 (2/2)\n- p.16：16. 高血壓性心臟病（HHD）：全身性左心 vs 肺源性右心\n- p.17：17. 退化性瓣膜病：鈣化性主動脈瓣狹窄（AS）與二尖瓣環鈣化（MAC）\n- p.18：18. 二尖瓣脫垂（Mitral Valve Prolapse, MVP）\n- p.19：19. 考前最後檢核與高頻記憶錨點"
     },
     {
       "layout": "narrative_figure",
@@ -198,6 +198,56 @@ window.PATH_MID_LECTURES["05"] = {
         "title": "考古陷阱：TOF 選項幾乎年年混入「ASD」",
         "body": "!!張老師明示最愛考「下列何者不是法洛氏四重症之一？」——錯誤選項幾乎固定寫成 Atrial septal defect（ASD）或 LVH！請死記 TOF 是「VSD＋RVH＋RVOT 狹窄＋Overriding aorta」。!!"
       }
+    },
+    {
+      "layout": "comparison_table",
+      "title": "先天性心臟病（CHD）血流動力學與關鍵特徵總表",
+      "subtitle": "整合 PPT p.15–23：左→右（非發紺）vs 右→左（發紺）vs 阻塞型——考前 10 秒對照！",
+      "source_ref": "PPT p.15–23｜共筆-1",
+      "headers": [
+        "類別 / 疾病",
+        "佔比 / 關鍵缺陷",
+        "臨床與聽診重點",
+        "併發症 / 處置"
+      ],
+      "rows": [
+        [
+          "**ASD**（L→R）",
+          "Secundum **90%**（另 PFO 佔成人 **20%**）",
+          "多於 **30 歲前無症狀**；右心房／室容量負荷↑",
+          "罕見不可逆肺高壓；手術／導管關閉可逆"
+        ],
+        [
+          "**VSD**（L→R）",
+          "**出生最常見 CHD**；Membranous **90%**",
+          "70–80% 合併其他異常；小肌型 **50% 自癒**",
+          "大 VSD 未治 → **Eisenmenger 逆轉**（不可開刀）"
+        ],
+        [
+          "**PDA**（L→R）",
+          "90% 孤立；出生 1–2 天靠 O₂↑／**PGE₂↓** 關閉",
+          "招牌 **連續性機器樣雜音（machinery murmur）**",
+          "孤立者應儘早關閉（合併發紺 CHD 時反而要維持！）"
+        ],
+        [
+          "**ToF**（R→L 發紺）",
+          "**最常見發紺 CHD**；圓錐中膈前上移",
+          "四大特徵：**VSD、RVOT 肺動脈狹窄、主動脈騎跨、RVH**",
+          "輕度狹窄呈 Pink tetralogy；重度發紺、杵狀指、紅血球增多"
+        ],
+        [
+          "**TGA**（R→L 發紺）",
+          "主／肺動脈平行兩條獨立循環",
+          "出生後**必須靠 PDA/VSD/ASD/PFO 混合血液**",
+          "未治療多數嬰兒數月內死亡"
+        ],
+        [
+          "**CoA**（阻塞型）",
+          "男＝女 × 2；女患者強烈聯想 **Turner syndrome**",
+          "**Preductal（嬰兒）**靠 PDA 存活；**Postductal（成人）**上肢高血壓、下肢低壓跛行",
+          "成人常見肋骨下緣侵蝕（rib notching）"
+        ]
+      ]
     },
     {
       "layout": "narrative_figure",
@@ -406,6 +456,64 @@ window.PATH_MID_LECTURES["05"] = {
     },
     {
       "layout": "comparison_table",
+      "title": "急性心肌梗塞（MI）心肌標記動力學 ＆ 八大併發症總整理",
+      "subtitle": "完整還原 PPT p.32–35：Troponin 升多久？心肌破裂與心室瘤何時出現？",
+      "source_ref": "PPT p.32–35｜共筆-1",
+      "headers": [
+        "項目 / 指標",
+        "時間窗口 / 關鍵數字",
+        "臨床與病理意義"
+      ],
+      "rows": [
+        [
+          "**CK-MB**",
+          "上升 3–12 hr｜高峰 **24 hr**｜恢復正常 **48–72 hr**",
+          "因消退快，最適合用來**偵測近期再梗塞（reinfarction）**"
+        ],
+        [
+          "**cTnI / cTnT**",
+          "上升 3–12 hr｜cTnI 高峰 24 hr｜正常：cTnI **5–10 天**、cTnT **5–14 天**",
+          "專一性與敏感度最高之心肌壞死指標"
+        ],
+        [
+          "**Contractile dysfunction**",
+          "**10–15%** 出現心因性休克（loss **≥40% LV**）",
+          "心室失代償致泵衰竭與低灌流"
+        ],
+        [
+          "**Arrhythmias**",
+          "梗塞早期至晚期皆可能發生",
+          "急性期院外猝死主因（VF/VT）"
+        ],
+        [
+          "**Myocardial rupture**",
+          "好發壞死軟化期（**3–7 天**，巨噬細胞吞噬最弱）",
+          "自由壁破裂（心包填塞）、心室中膈破裂、**乳頭肌破裂（急性 MR）**"
+        ],
+        [
+          "**Mural thrombus**",
+          "附著於無收縮功能之梗塞心內膜",
+          "易脫落引發**腦中風與全身動脈栓塞**"
+        ],
+        [
+          "**Ventricular aneurysm**",
+          "晚期緻密疤痕期（真性動脈瘤）",
+          "心尖部最常見，常伴附壁血栓、心律不整與心衰"
+        ],
+        [
+          "**Pericarditis (Dressler)**",
+          "早期纖維蛋白性（2–3 天）；晚期自體免疫 Dressler（數週）",
+          "心外膜毛糙塗奶油樣滲出（bread-and-butter）"
+        ],
+        [
+          "**Chronic IHD**",
+          "佔心臟移植受贈者 **近 50%**",
+          "切片見心肌肥大、心內膜下空泡化與替換性纖維化"
+        ]
+      ]
+    },
+    {
+      "layout": "comparison_table",
       "title": "高血壓性心臟病（HHD）：全身性左心 vs 肺源性右心",
       "subtitle": "把握一個診斷大原則：必須排除其他瓣膜或冠狀動脈疾病，且合併高血壓對其他器官的證據",
       "source_ref": "PPT p.37–38｜共筆-1 p.26–27",
@@ -468,6 +576,10 @@ window.PATH_MID_LECTURES["05"] = {
         {
           "head": "二尖瓣環形鈣化（MAC）",
           "body": "好發 **>60 歲女性**及 MVP 患者。鈣化位於瓣葉外圍的**纖維環（fibrous annulus）**，通常不影響瓣膜開合，但少數鈣化深入心肌壓迫 AV node 造成傳導阻斷，並略微增加**栓塞性中風**與 **IE** 風險。"
+        },
+        {
+          "head": "鈣化性 AS 失代償三警訊與死亡時間表（PPT p.41）",
+          "body": "一旦出現以下症狀若未換瓣，平均死亡時間為：**Angina（心絞痛）5 年 → Syncope（暈厥）3 年 → CHF（心衰竭）2 年**（記法：`5-3-2`！）。另有 **Bicuspid aortic valve（BAV，佔 1% 人口）** 會讓鈣化提早 **10–20 年**發作。"
         }
       ]
     },
