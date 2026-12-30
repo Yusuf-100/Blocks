@@ -764,6 +764,10 @@ window.CARDIO_ABBR = {
       "en": "Cytomegalovirus",
       "zh": "巨細胞病毒"
     },
+    "CNA": {
+      "en": "Cardio-Neural Ablation",
+      "zh": "導管式心臟神經消融術（消融迷走神經節叢治療難治型心抑制昏厥）"
+    },
     "CNR": {
       "en": "Contrast-to-Noise Ratio",
       "zh": "對比雜訊比"
@@ -807,6 +811,10 @@ window.CARDIO_ABBR = {
     "CP": {
       "en": "Constrictive Pericarditis",
       "zh": "縮窄性心包膜炎"
+    },
+    "CpcPH": {
+      "en": "Combined Post- and Pre-Capillary Pulmonary Hypertension",
+      "zh": "合併毛細血管前後肺高壓（mPAP > 20, PAWP > 15, PVR > 2 WU）"
     },
     "CPET": {
       "en": "Cardiopulmonary Exercise Testing",
@@ -1028,6 +1036,10 @@ window.CARDIO_ABBR = {
       "en": "Duration, Intimal tear, Size, Segment, Extension, Complications, Thrombosis, Intramural hematoma, Outcome, Needs",
       "zh": "主動脈剝離 CT 影像報告結構化檢核表"
     },
+    "DLCO": {
+      "en": "Diffusing Capacity of the Lungs for Carbon Monoxide",
+      "zh": "肺部一氧化碳擴散量（評估 PAH 與 Group 3 肺實質病變重要指標）"
+    },
     "DM": {
       "en": "Diabetes Mellitus",
       "zh": "糖尿病"
@@ -1219,6 +1231,10 @@ window.CARDIO_ABBR = {
     "ENaC": {
       "en": "Epithelial Sodium Channel",
       "zh": "腎集尿管上皮鈉離子通道（受醛固酮活化而留鈉排鉀）"
+    },
+    "EOA": {
+      "en": "Effective Orifice Area",
+      "zh": "有效瓣口面積（計算 PPM 指標：EOA / BSA < 0.85 cm²/m²）"
     },
     "EP": {
       "en": "Electrophysiology",
@@ -1699,6 +1715,10 @@ window.CARDIO_ABBR = {
     "iPAH": {
       "en": "Idiopathic Pulmonary Arterial Hypertension",
       "zh": "特發性肺動脈高壓"
+    },
+    "IpcPH": {
+      "en": "Isolated Post-Capillary Pulmonary Hypertension",
+      "zh": "單純毛細血管後肺高壓（mPAP > 20, PAWP > 15, PVR ≤ 2 WU）"
     },
     "IPF": {
       "en": "Idiopathic Pulmonary Fibrosis",
@@ -2356,6 +2376,10 @@ window.CARDIO_ABBR = {
       "en": "Non-ST-Segment Elevation Myocardial Infarction",
       "zh": "非 ST 段上升型心肌梗塞（心肌酵素升高但無穿壁 STE）"
     },
+    "NSVD": {
+      "en": "Non-Structural Valve Dysfunction",
+      "zh": "非結構性人工瓣膜異常（如瓣周漏 PVL、人工瓣膜體型不匹配 PPM）"
+    },
     "NSVT": {
       "en": "Non-Sustained Ventricular Tachycardia",
       "zh": "非持續性心室頻脈（≥3 跳但持續 <30 秒）"
@@ -2564,6 +2588,10 @@ window.CARDIO_ABBR = {
       "en": "Peak Ejection Rate",
       "zh": "尖峰射血速率（FPRNA/MUGA 容積曲線斜率指標）"
     },
+    "PERC": {
+      "en": "Pulmonary Embolism Rule-out Criteria",
+      "zh": "肺栓塞排除準則（8 項低風險急診指標全陰性可免抽 D-dimer）"
+    },
     "PESI": {
       "en": "Pulmonary Embolism Severity Index",
       "zh": "肺栓塞嚴重度預後評分指數"
@@ -2692,6 +2720,10 @@ window.CARDIO_ABBR = {
       "en": "Permanent Pacemaker / Patient-Prosthesis Mismatch",
       "zh": "永久性心律調節器（TAVI 較高）／人工瓣膜與體型不匹配（EOA/BSA <0.85）"
     },
+    "PPMI": {
+      "en": "Permanent Pacemaker Implantation",
+      "zh": "永久性心律調節器植入術（TAVI 術後常見併發症，因壓迫 His bundle）"
+    },
     "PPS": {
       "en": "Psychogenic Pseudosyncope",
       "zh": "心因性假昏厥（非真正腦灌流不足）"
@@ -2731,6 +2763,10 @@ window.CARDIO_ABBR = {
     "PTA": {
       "en": "Percutaneous Transluminal Angioplasty",
       "zh": "經皮穿腔血管氣球成形術（如洗腎動靜脈瘻管狹窄介入）"
+    },
+    "PTMC": {
+      "en": "Percutaneous Transvenous Mitral Commissurotomy",
+      "zh": "經皮靜脈二尖瓣交界切開氣球擴張術（同 PMBC，治療風濕性 MS）"
     },
     "PTPN11": {
       "en": "Protein Tyrosine Phosphatase Non-Receptor Type 11 Gene",
@@ -3004,6 +3040,10 @@ window.CARDIO_ABBR = {
       "en": "Syncope, Angina, Dyspnea (Heart Failure)",
       "zh": "重度主動脈瓣狹窄三大症狀三聯徵（對應平均餘命約 3 / 5 / 2 年）"
     },
+    "SAECG": {
+      "en": "Signal-Averaged Electrocardiogram",
+      "zh": "訊號平均心電圖（疊加濾波偵測微小心室晚期電位，評估心律不整風險）"
+    },
     "SAH": {
       "en": "Subarachnoid Hemorrhage",
       "zh": "蜘蛛膜下腔出血"
@@ -3260,6 +3300,10 @@ window.CARDIO_ABBR = {
       "en": "Thoracic Aortic Aneurysm",
       "zh": "胸主動脈瘤"
     },
+    "TAAA": {
+      "en": "Thoracoabdominal Aortic Aneurysm",
+      "zh": "胸腹主動脈瘤（橫跨橫膈膜上下，依範圍分 Crawford I–V 型）"
+    },
     "TAC": {
       "en": "Time-Activity Curve",
       "zh": "動態時間活性曲線（核醫依時間記錄 ROI 放射活性算 EF 與分流）"
@@ -3343,6 +3387,10 @@ window.CARDIO_ABBR = {
     "TMLR": {
       "en": "Transmyocardial Laser Revascularization",
       "zh": "經心肌雷射血管重建術"
+    },
+    "TMR": {
+      "en": "Transmyocardial Laser Revascularization",
+      "zh": "經心肌雷射血管重建術（難治型心絞痛且無法做 PCI/CABG 之輔助選項）"
     },
     "TMZ": {
       "en": "Temozolomide",
