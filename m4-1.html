@@ -15,6 +15,10 @@
       --pharm-soft: #eef2ff;
       --pharm-line: #c7d2fe;
       --pharm-text: #4338ca;
+      --path: #a21caf;
+      --path-soft: #fdf4ff;
+      --path-line: #f0abfc;
+      --path-text: #86198f;
       --cardio: #e11d48;
       --cardio-soft: #fff1f2;
       --cardio-line: #fecdd3;
@@ -148,6 +152,7 @@
       transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
     a.block-card.pharm  { --accent: var(--pharm);  --accent-soft: var(--pharm-soft);  --accent-line: var(--pharm-line);  --accent-text: var(--pharm-text); }
+    a.block-card.path   { --accent: var(--path);   --accent-soft: var(--path-soft);   --accent-line: var(--path-line);   --accent-text: var(--path-text); }
     a.block-card.cardio { --accent: var(--cardio); --accent-soft: var(--cardio-soft); --accent-line: var(--cardio-line); --accent-text: var(--cardio-text); }
     a.block-card.pulm   { --accent: var(--pulm);   --accent-soft: var(--pulm-soft);   --accent-line: var(--pulm-line);   --accent-text: var(--pulm-text); }
     a.block-card.endo   { --accent: var(--endo);   --accent-soft: var(--endo-soft);   --accent-line: var(--endo-line);   --accent-text: var(--endo-text); }
@@ -238,6 +243,20 @@
         <div class="foot">
           <span class="progress-pill" id="pharm-prog">已讀完 0 / 26 堂</span>
           <span class="go-link">進入藥理學 →</span>
+        </div>
+      </a>
+
+      <a class="block-card path" href="./pathology/index.html">
+        <div class="block-head-box">
+          <div class="block-head-row">
+            <span class="block-badge">病理學</span>
+            <span class="block-zh">病理學</span>
+          </div>
+          <div class="block-en">Pathology（期中考・期末考）</div>
+        </div>
+        <div class="foot">
+          <span class="progress-pill" id="path-prog">已讀完 0 / 14 堂</span>
+          <span class="go-link">進入病理學 →</span>
         </div>
       </a>
 
@@ -363,6 +382,13 @@
         var pd = Object.values(pm).filter(Boolean).length + Object.values(pf).filter(Boolean).length;
         var pel = document.getElementById("pharm-prog");
         if (pel) pel.textContent = "已讀完 " + pd + " / 26 堂";
+      } catch (e) {}
+      try {
+        var ptm = JSON.parse(localStorage.getItem("m4_path_mid_mastered_v1") || "{}");
+        var ptf = JSON.parse(localStorage.getItem("m4_path_fin_mastered_v1") || "{}");
+        var ptd = Object.values(ptm).filter(Boolean).length + Object.values(ptf).filter(Boolean).length;
+        var ptel = document.getElementById("path-prog");
+        if (ptel) ptel.textContent = "已讀完 " + ptd + " / 14 堂";
       } catch (e) {}
       var blocks = [
         ["m4_cardio_mastered_v1", "cardio-prog", 31, ""],

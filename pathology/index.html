@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NYCU 大四上｜病理學 Pathology</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --mid: #a21caf;
+      --mid-soft: #fdf4ff;
+      --mid-line: #f0abfc;
+      --mid-text: #86198f;
+      --fin: #0f766e;
+      --fin-soft: #f0fdfa;
+      --fin-line: #99f6e4;
+      --fin-text: #0f766e;
+      --radius: 14px;
+      --shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+    }
+    * { box-sizing: border-box; }
+    body, button, input, select, textarea {
+      font-family: "Microsoft JhengHei", "微軟正黑體", sans-serif;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 2px solid var(--border);
+      transition: transform 0.22s ease;
+      will-change: transform;
+    }
+    body.topbar-is-hidden .topbar {
+      transform: translateY(-100%);
+    }
+    .topbar-inner {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-badge {
+      background: linear-gradient(135deg, #1d4ed8, #a21caf);
+      color: #fff;
+      font-weight: 800;
+      padding: 6px 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      letter-spacing: 0.5px;
+    }
+    .brand-title {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .tool-btn {
+      display: inline-block;
+      font-size: 14px;
+      font-weight: 700;
+      padding: 7px 14px;
+      background: #fff;
+      color: var(--text);
+      border: 1.5px solid #cbd5e1;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: background 0.12s, border-color 0.12s;
+    }
+    .tool-btn:hover {
+      background: #f1f5f9;
+      border-color: #94a3b8;
+    }
+    .wrap {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 20px;
+    }
+    .exam-card {
+      --accent: var(--mid);
+      --accent-soft: var(--mid-soft);
+      --accent-line: var(--mid-line);
+      --accent-text: var(--mid-text);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      text-decoration: none;
+      color: inherit;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-top: 5px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      box-shadow: var(--shadow);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .exam-card.fin {
+      --accent: var(--fin);
+      --accent-soft: var(--fin-soft);
+      --accent-line: var(--fin-line);
+      --accent-text: var(--fin-text);
+    }
+    .exam-card.is-empty {
+      opacity: 0.85;
+      cursor: default;
+    }
+    a.exam-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.10);
+    }
+    .head-box {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-line);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 18px;
+    }
+    .pill {
+      display: inline-block;
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 7px;
+      background: #ffffff;
+      border: 1.5px solid var(--accent-line);
+      color: var(--accent-text);
+      margin-bottom: 10px;
+    }
+    .card-title {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1.3;
+      color: var(--text);
+    }
+    .card-sub {
+      margin-top: 6px;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .card-desc {
+      margin: 0 0 18px;
+      font-size: 14.5px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+    .foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      flex-wrap: wrap;
+    }
+    .progress-pill {
+      background: #fdf4ff;
+      color: #86198f;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .empty-pill {
+      background: #f1f5f9;
+      color: var(--muted);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    a.exam-card .go-link {
+      color: var(--accent-text);
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">PATH</span>
+        <h1 class="brand-title">陽明交大醫學系大四上｜病理學 Pathology</h1>
+      </div>
+      <a class="tool-btn" href="../m4-1.html">← 回大四上區段</a>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <main class="grid">
+      <a class="exam-card mid" href="./midterm/index.html">
+        <div>
+          <div class="head-box">
+            <span class="pill">期中範圍｜14 堂課</span>
+            <h2 class="card-title">病理學期中考</h2>
+            <div class="card-sub">Pathology Midterm</div>
+          </div>
+          <p class="card-desc">依上課日期順序編排並分為兩大專區：LECTURE 正課講義（01–10：細胞傷害、腫瘤、血管、血流與血栓休克、心臟 I/II、頭頸 I/II、肺臟 I/II）與 LAB 病理實驗與圖譜跑台（11–14：細胞傷害、心臟、頭頸、肺臟，含完整 2017–2025 歷年實驗圖譜與看圖測驗）。</p>
+        </div>
+        <div class="foot">
+          <span class="progress-pill" id="path-mid-prog">已讀完 0 / 14 堂</span>
+          <span class="go-link">進入病理學期中考 →</span>
+        </div>
+      </a>
+
+      <div class="exam-card fin is-empty">
+        <div>
+          <div class="head-box">
+            <span class="pill">期末範圍｜待收錄</span>
+            <h2 class="card-title">病理學期末考</h2>
+            <div class="card-sub">Pathology Final</div>
+          </div>
+          <p class="card-desc">期末考互動講義與實驗圖譜將於後續製作完成後收錄於此。</p>
+        </div>
+        <div class="foot">
+          <span class="empty-pill">目前尚未收錄</span>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      try {
+        var map = JSON.parse(localStorage.getItem("m4_path_mid_mastered_v1") || "{}");
+        var done = Object.values(map).filter(Boolean).length;
+        var el = document.getElementById("path-mid-prog");
+        if (el) el.textContent = "已讀完 " + done + " / 14 堂";
+      } catch (e) {}
+
+      var ticking = false;
+      function updateTopbarVisibility() {
+        var curY = Math.max(0, window.scrollY || window.pageYOffset || 0);
+        var docEl = document.documentElement;
+        var scrollH = Math.max(docEl ? docEl.scrollHeight : 0, document.body ? document.body.scrollHeight : 0);
+        var viewH = window.innerHeight || (docEl ? docEl.clientHeight : 800);
+        var atTop = curY <= 36;
+        var atBottom = (curY + viewH) >= (scrollH - 64);
+        if (atTop || atBottom) {
+          document.body.classList.remove("topbar-is-hidden");
+        } else {
+          document.body.classList.add("topbar-is-hidden");
+        }
+        ticking = false;
+      }
+      function scheduleTopbarUpdate() {
+        if (!ticking) {
+          ticking = true;
+          if (typeof window.requestAnimationFrame === "function") {
+            window.requestAnimationFrame(updateTopbarVisibility);
+          } else {
+            updateTopbarVisibility();
+          }
+        }
+      }
+      window.addEventListener("scroll", scheduleTopbarUpdate, { passive: true });
+      window.addEventListener("resize", scheduleTopbarUpdate, { passive: true });
+      updateTopbarVisibility();
+    })();
+  </script>
+</body>
+</html>
