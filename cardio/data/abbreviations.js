@@ -20,25 +20,13 @@ window.CARDIO_ABBR = {
       "en": "Carbon-12 Ion",
       "zh": "碳-12 重離子（高 LET、尖銳 Bragg peak 放射治療射線）"
     },
-    "18F-FDG": {
-      "en": "18F-Fluorodeoxyglucose",
-      "zh": "氟-18 去氧葡萄糖（標靶活化巨噬細胞與發炎斑塊之 PET 示蹤劑）"
-    },
-    "18F-FMISO": {
-      "en": "18F-Fluoromisonidazole",
-      "zh": "氟-18 硝基咪唑（偵測組織缺氧之 PET 示蹤劑）"
-    },
-    "18F-NaF": {
-      "en": "18F-Sodium Fluoride",
-      "zh": "氟-18 氟化鈉（偵測冠狀動脈斑塊微鈣化與高風險不穩定斑塊之 PET 示蹤劑）"
-    },
-    "18F-RGD": {
-      "en": "18F-Arginine-Glycine-Aspartic Acid Peptide",
-      "zh": "氟-18 RGD 胜肽（偵測斑塊內新生血管 Integrin αvβ3 之 PET 示蹤劑）"
-    },
     "18F-annexin": {
       "en": "18F-Annexin V",
       "zh": "氟-18 膜聯蛋白 V（偵測斑塊細胞凋亡之 PET 示蹤劑）"
+    },
+    "18F-FDG": {
+      "en": "18F-Fluorodeoxyglucose",
+      "zh": "氟-18 去氧葡萄糖（標靶活化巨噬細胞與發炎斑塊之 PET 示蹤劑）"
     },
     "18F-florbetaben": {
       "en": "18F-Florbetaben",
@@ -51,6 +39,18 @@ window.CARDIO_ABBR = {
     "18F-flutemetamol": {
       "en": "18F-Flutemetamol",
       "zh": "氟-18 類澱粉蛋白正子造影劑"
+    },
+    "18F-FMISO": {
+      "en": "18F-Fluoromisonidazole",
+      "zh": "氟-18 硝基咪唑（偵測組織缺氧之 PET 示蹤劑）"
+    },
+    "18F-NaF": {
+      "en": "18F-Sodium Fluoride",
+      "zh": "氟-18 氟化鈉（偵測冠狀動脈斑塊微鈣化與高風險不穩定斑塊之 PET 示蹤劑）"
+    },
+    "18F-RGD": {
+      "en": "18F-Arginine-Glycine-Aspartic Acid Peptide",
+      "zh": "氟-18 RGD 胜肽（偵測斑塊內新生血管 Integrin αvβ3 之 PET 示蹤劑）"
     },
     "1H": {
       "en": "Proton (Hydrogen-1 Nucleus)",
@@ -143,6 +143,10 @@ window.CARDIO_ABBR = {
     "A-AVRT": {
       "en": "Antidromic Atrioventricular Reentrant Tachycardia",
       "zh": "逆向型房室折返性心搏過速（經副路徑下傳、AV node 逆傳，呈寬 QRS）"
+    },
+    "a-vO₂": {
+      "en": "Arteriovenous Oxygen Difference",
+      "zh": "動靜脈血氧差"
     },
     "AAA": {
       "en": "Abdominal Aortic Aneurysm",
@@ -456,6 +460,14 @@ window.CARDIO_ABBR = {
       "en": "Arteriovenous Fistula",
       "zh": "動靜脈瘻管"
     },
+    "aVF": {
+      "en": "Augmented Vector Foot Lead",
+      "zh": "心電圖左下肢單極加壓導程（與 II, III 同看下壁）"
+    },
+    "aVL": {
+      "en": "Augmented Vector Left Lead",
+      "zh": "心電圖左上肢單極加壓導程（與 I, V5, V6 同看高側壁）"
+    },
     "AVN": {
       "en": "Atrioventricular Node",
       "zh": "房室結"
@@ -467,6 +479,10 @@ window.CARDIO_ABBR = {
     "AVR": {
       "en": "Aortic Valve Replacement",
       "zh": "主動脈瓣膜置換術"
+    },
+    "aVR": {
+      "en": "Augmented Vector Right Lead",
+      "zh": "心電圖右上肢單極加壓導程（ST 上升合併廣泛 STD 警訊左主幹阻塞）"
     },
     "AVRT": {
       "en": "Atrioventricular Reentrant Tachycardia",
@@ -503,6 +519,10 @@ window.CARDIO_ABBR = {
     "BED": {
       "en": "Biologically Effective Dose",
       "zh": "生物有效劑量（LQ Model 比較不同分次放射劑量效應）"
+    },
+    "bFGF": {
+      "en": "Basic Fibroblast Growth Factor",
+      "zh": "鹼性纖維母細胞生長因子"
     },
     "BID": {
       "en": "Bis In Die (Twice Daily)",
@@ -584,6 +604,14 @@ window.CARDIO_ABBR = {
       "en": "Coronary Angiography",
       "zh": "冠狀動脈血管攝影（心導管檢查）"
     },
+    "cAMP": {
+      "en": "Cyclic Adenosine Monophosphate",
+      "zh": "環磷酸腺苷（PGI₂ 途徑促使肺血管舒張第二信使）"
+    },
+    "CaO₂": {
+      "en": "Arterial Oxygen Content",
+      "zh": "動脈血氧含量"
+    },
     "CAST": {
       "en": "Cardiac Arrhythmia Suppression Trial",
       "zh": "心律不整抑制臨床試驗（證明 Class IC 藥物反而提高 MI 後死亡率）"
@@ -639,6 +667,10 @@ window.CARDIO_ABBR = {
     "CFG": {
       "en": "Corrigan pulse, Friction rub, Gallop / Tamponade distractors",
       "zh": "非 IE 特異徵象之考古題干擾縮寫"
+    },
+    "cGy": {
+      "en": "Centigray",
+      "zh": "厘戈瑞（1 cGy = 1 rad；100 cGy = 1 Gy）"
     },
     "CHA2DS2-VA": {
       "en": "CHF, HTN, Age ≥75 (2), DM, Stroke/TIA (2), Vascular disease, Age 65–74",
@@ -712,8 +744,16 @@ window.CARDIO_ABBR = {
       "en": "Contrast Medium",
       "zh": "影像顯影劑／對比劑"
     },
+    "cmH₂O": {
+      "en": "Centimeters of Water",
+      "zh": "公分水柱（壓力單位，JVP/CVP 常用）"
+    },
     "CMR": {
       "en": "Cardiac Magnetic Resonance",
+      "zh": "心臟磁振造影"
+    },
+    "cMRI": {
+      "en": "Cardiac Magnetic Resonance Imaging",
       "zh": "心臟磁振造影"
     },
     "CMS": {
@@ -787,6 +827,10 @@ window.CARDIO_ABBR = {
     "CR": {
       "en": "Cardiac Rehabilitation",
       "zh": "心臟復健"
+    },
+    "Cr": {
+      "en": "Creatinine",
+      "zh": "肌酸酐（顯影劑注射前腎功能安全必看指標，>1.5 mg/dL 須補水減量）"
     },
     "CRBBB": {
       "en": "Complete Right Bundle Branch Block",
@@ -872,6 +916,10 @@ window.CARDIO_ABBR = {
       "en": "Cardiovascular Disease",
       "zh": "心血管疾病"
     },
+    "CvO₂": {
+      "en": "Mixed Venous Oxygen Content",
+      "zh": "混合靜脈血氧含量"
+    },
     "CVP": {
       "en": "Central Venous Pressure",
       "zh": "中心靜脈壓（正常約 0–8 mmHg / <8–10 cmH₂O）"
@@ -892,25 +940,17 @@ window.CARDIO_ABBR = {
       "en": "Aldosterone Synthase (Cytochrome P450 11B2)",
       "zh": "腎上腺合成醛固酮之關鍵酵素（ASI 新藥標靶）"
     },
-    "CaO₂": {
-      "en": "Arterial Oxygen Content",
-      "zh": "動脈血氧含量"
-    },
-    "Cr": {
-      "en": "Creatinine",
-      "zh": "肌酸酐（顯影劑注射前腎功能安全必看指標，>1.5 mg/dL 須補水減量）"
-    },
-    "CvO₂": {
-      "en": "Mixed Venous Oxygen Content",
-      "zh": "混合靜脈血氧含量"
+    "D-dimer": {
+      "en": "Fibrin Degradation Product D-Dimer",
+      "zh": "纖維蛋白原降解產物（高度敏感、低特異度，僅用於排除低／中機率 VTE）"
     },
     "D-TGA": {
       "en": "Dextro-Transposition of the Great Arteries",
       "zh": "右轉位型大血管轉位（主動脈接右心室、肺動脈接左心室）"
     },
-    "D-dimer": {
-      "en": "Fibrin Degradation Product D-Dimer",
-      "zh": "纖維蛋白原降解產物（高度敏感、低特異度，僅用於排除低／中機率 VTE）"
+    "D2B": {
+      "en": "Door-to-Balloon Time",
+      "zh": "到院至氣球擴張時間（STEMI 緊急 PCI 黃金指標，標準 ≤ 90 分鐘）"
     },
     "DAD": {
       "en": "Delayed Afterdepolarization",
@@ -1012,6 +1052,10 @@ window.CARDIO_ABBR = {
       "en": "Double Outlet Right Ventricle",
       "zh": "右心室雙出口"
     },
+    "dp/dt": {
+      "en": "Rate of Change of Pressure over Time",
+      "zh": "單位時間動脈壓力變化率（主動脈剝離剪力驅動關鍵）"
+    },
     "DPAH": {
       "en": "Drug- and Toxin-Induced Pulmonary Arterial Hypertension",
       "zh": "藥物或毒素誘導之肺動脈高壓"
@@ -1096,12 +1140,12 @@ window.CARDIO_ABBR = {
       "en": "Electrocardiogram-Gated",
       "zh": "心電圖門控同步技術（消除心臟跳動動態假影）"
     },
-    "ECG-Gating": {
-      "en": "Electrocardiogram Gating",
-      "zh": "心電圖門控同步技術"
-    },
     "ECG-gated": {
       "en": "Electrocardiogram-Gated",
+      "zh": "心電圖門控同步技術"
+    },
+    "ECG-Gating": {
+      "en": "Electrocardiogram Gating",
       "zh": "心電圖門控同步技術"
     },
     "ECG-gating": {
@@ -1131,6 +1175,10 @@ window.CARDIO_ABBR = {
     "EF": {
       "en": "Ejection Fraction",
       "zh": "射出分率（EF = (EDV − ESV) / EDV）"
+    },
+    "eGFR": {
+      "en": "Estimated Glomerular Filtration Rate",
+      "zh": "估算腎絲球過濾率（<60 施打含碘顯影劑須補水防護）"
     },
     "EGPA": {
       "en": "Eosinophilic Granulomatosis with Polyangiitis",
@@ -1464,6 +1512,10 @@ window.CARDIO_ABBR = {
       "en": "Heart Rate",
       "zh": "心跳速率（心率）"
     },
+    "HRmax": {
+      "en": "Maximum Heart Rate",
+      "zh": "最大心率（傳統估計 220 − 年齡）"
+    },
     "HRP": {
       "en": "High-Risk Plaque",
       "zh": "高風險易損斑塊（CAD-RADS 報告標記）"
@@ -1472,13 +1524,21 @@ window.CARDIO_ABBR = {
       "en": "Heart Rate Reserve",
       "zh": "儲備心率（HRmax − HRrest；Karvonen 運動處方公式核心）"
     },
-    "HRmax": {
-      "en": "Maximum Heart Rate",
-      "zh": "最大心率（傳統估計 220 − 年齡）"
-    },
     "HRrest": {
       "en": "Resting Heart Rate",
       "zh": "靜息心率"
+    },
+    "hs-CRP": {
+      "en": "High-Sensitivity C-Reactive Protein",
+      "zh": "高敏感度 C-反應蛋白（心血管發炎風險指標）"
+    },
+    "hs-cTn": {
+      "en": "High-Sensitivity Cardiac Troponin",
+      "zh": "高敏感度心肌旋轉蛋白（0h/1h–2h 快速排除／診斷 NSTE-ACS）"
+    },
+    "hsCRP": {
+      "en": "High-Sensitivity C-Reactive Protein",
+      "zh": "高敏感度 C-反應蛋白"
     },
     "HTN": {
       "en": "Hypertension",
@@ -1616,19 +1676,27 @@ window.CARDIO_ABBR = {
       "en": "Intensity-Modulated Radiation Therapy",
       "zh": "強度調控放射治療（Inverse planning + MLC）"
     },
-    "INR": {
-      "en": "International Normalized Ratio",
-      "zh": "國際標準化比值（監測 Warfarin 抗凝血目標 2.0–3.0）"
-    },
     "INa": {
       "en": "Sodium Current",
       "zh": "鈉離子通道電流（Late INa 活化參與 EAD 形成）"
+    },
+    "iNO": {
+      "en": "Inhaled Nitric Oxide",
+      "zh": "吸入性一氧化氮（PAH 急性血管反應測試短效擴張劑）"
+    },
+    "INR": {
+      "en": "International Normalized Ratio",
+      "zh": "國際標準化比值（監測 Warfarin 抗凝血目標 2.0–3.0）"
     },
     "IOCM": {
       "en": "Iso-Osmolar Contrast Medium",
       "zh": "等滲透壓非離子雙體含碘顯影劑（290 mOsm/kg，與血液等滲透）"
     },
     "IPAH": {
+      "en": "Idiopathic Pulmonary Arterial Hypertension",
+      "zh": "特發性肺動脈高壓"
+    },
+    "iPAH": {
       "en": "Idiopathic Pulmonary Arterial Hypertension",
       "zh": "特發性肺動脈高壓"
     },
@@ -1643,6 +1711,10 @@ window.CARDIO_ABBR = {
     "IQ": {
       "en": "Intelligence Quotient",
       "zh": "智力商數"
+    },
+    "Ir-192": {
+      "en": "Iridium-192",
+      "zh": "銥-192（近接治療高劑量率常用衰變釋放 γ 射線之射源）"
     },
     "IRBBB": {
       "en": "Incomplete Right Bundle Branch Block",
@@ -1692,10 +1764,6 @@ window.CARDIO_ABBR = {
       "en": "Intravascular Ultrasound",
       "zh": "血管內超音波（可看清冠狀動脈管壁斑塊內部結構）"
     },
-    "Ir-192": {
-      "en": "Iridium-192",
-      "zh": "銥-192（近接治療高劑量率常用衰變釋放 γ 射線之射源）"
-    },
     "JACC": {
       "en": "Journal of the American College of Cardiology",
       "zh": "美國心臟病學會雜誌"
@@ -1719,6 +1787,14 @@ window.CARDIO_ABBR = {
     "KV": {
       "en": "Kilovoltage",
       "zh": "千伏特（直線加速器定位影像用診斷級能量）"
+    },
+    "kV": {
+      "en": "Kilovolt",
+      "zh": "千伏特（X 光管球電壓，決定穿透力與光電/康普頓效應比例）"
+    },
+    "kVp": {
+      "en": "Kilovolt Peak",
+      "zh": "峰值千伏特（決定 X 光束最大能量與穿透品質）"
     },
     "LA": {
       "en": "Left Atrium",
@@ -1764,6 +1840,10 @@ window.CARDIO_ABBR = {
       "en": "Left Circumflex Artery",
       "zh": "左迴旋支冠狀動脈（支配側壁）"
     },
+    "LCx": {
+      "en": "Left Circumflex Artery",
+      "zh": "左迴旋支冠狀動脈"
+    },
     "LCX-dist": {
       "en": "Distal Left Circumflex Artery",
       "zh": "遠端左迴旋支"
@@ -1771,10 +1851,6 @@ window.CARDIO_ABBR = {
     "LCX-prox": {
       "en": "Proximal Left Circumflex Artery",
       "zh": "近端左迴旋支"
-    },
-    "LCx": {
-      "en": "Left Circumflex Artery",
-      "zh": "左迴旋支冠狀動脈"
     },
     "LDCT": {
       "en": "Low-Dose Computed Tomography",
@@ -1868,6 +1944,10 @@ window.CARDIO_ABBR = {
       "en": "Long QT Syndrome",
       "zh": "長 QT 症候群（女性好發，易誘發多形性 VT / Torsades de Pointes）"
     },
+    "LRI": {
+      "en": "Lower Rate Interval",
+      "zh": "節律器最低心率間期（超過此時限未偵測到自身心搏即觸發起搏）"
+    },
     "LSB": {
       "en": "Left Sternal Border",
       "zh": "左胸骨緣"
@@ -1924,13 +2004,17 @@ window.CARDIO_ABBR = {
       "en": "Macrophage Colony-Stimulating Factor",
       "zh": "巨噬細胞群落刺激因子"
     },
+    "M-shell": {
+      "en": "Third Electron Shell (M-Shell)",
+      "zh": "原子第三層電子軌域（診斷光電效應考題干擾選項）"
+    },
     "M-TEER": {
       "en": "Mitral Transcatheter Edge-to-Edge Repair",
       "zh": "經導管二尖瓣緣對緣修補術（MitraClip）"
     },
-    "M-shell": {
-      "en": "Third Electron Shell (M-Shell)",
-      "zh": "原子第三層電子軌域（診斷光電效應考題干擾選項）"
+    "mA": {
+      "en": "Milliampere",
+      "zh": "毫安培（X 光管球電流，決定光子數量）"
     },
     "MACE": {
       "en": "Major Adverse Cardiovascular Events",
@@ -1947,6 +2031,10 @@ window.CARDIO_ABBR = {
     "MAPLE-HCM": {
       "en": "Phase 3 Trial Comparing Aficamten vs Metoprolol in Obstructive HCM",
       "zh": "比較 Aficamten 與 β 阻斷劑治療阻塞型 HCM 之試驗"
+    },
+    "mAs": {
+      "en": "Milliampere-Seconds",
+      "zh": "毫安培秒（mA × 秒，決定總 X 光光子數量與曝露量）"
     },
     "MATTERHORN": {
       "en": "Multicenter Study of MitraClip vs Surgery for Secondary MR",
@@ -1992,6 +2080,10 @@ window.CARDIO_ABBR = {
       "en": "Metabolic Equivalents",
       "zh": "代謝當量（複數）"
     },
+    "MeV/u": {
+      "en": "Mega-Electronvolts per Nucleon",
+      "zh": "每核子百萬電子伏特（重粒子加速器能量單位）"
+    },
     "MG": {
       "en": "Monoclonal Gammopathy",
       "zh": "單株免疫球蛋白血症（排除 AL 型類澱粉之必要檢查）"
@@ -1999,6 +2091,10 @@ window.CARDIO_ABBR = {
     "MGUS": {
       "en": "Monoclonal Gammopathy of Undetermined Significance",
       "zh": "未定性單株丙種球蛋白血症"
+    },
+    "mGy": {
+      "en": "Milligray",
+      "zh": "毫戈瑞（千分之一戈瑞，輻射吸收劑量單位）"
     },
     "MHz": {
       "en": "Megahertz",
@@ -2011,6 +2107,10 @@ window.CARDIO_ABBR = {
     "MIBG": {
       "en": "Metaiodobenzylguanidine",
       "zh": "間碘苄胍（心臟交感神經核醫示蹤劑）"
+    },
+    "mIBG": {
+      "en": "Metaiodobenzylguanidine",
+      "zh": "間碘苄胍（交感神經核醫顯影劑）"
     },
     "MICT": {
       "en": "Moderate-Intensity Continuous Training",
@@ -2027,6 +2127,14 @@ window.CARDIO_ABBR = {
     "MLC": {
       "en": "Multileaf Collimator",
       "zh": "多葉式準直儀（IMRT/VMAT 調節劑量強度之關鍵零件）"
+    },
+    "mmHg": {
+      "en": "Millimeters of Mercury",
+      "zh": "毫米汞柱（血壓與心內壓標準單位）"
+    },
+    "mMLC": {
+      "en": "Micro-Multileaf Collimator",
+      "zh": "微多葉式準直儀（高精準立體定位放療）"
     },
     "MMP": {
       "en": "Matrix Metalloproteinase",
@@ -2047,6 +2155,14 @@ window.CARDIO_ABBR = {
     "MONA": {
       "en": "Morphine, Oxygen, Nitroglycerin, Aspirin",
       "zh": "急性心肌梗塞傳統初步處置口訣"
+    },
+    "mOsm/kg": {
+      "en": "Milliosmoles per Kilogram",
+      "zh": "毫滲透壓濃度（正常血液滲透壓約 290 mOsm/kg）"
+    },
+    "mPAP": {
+      "en": "Mean Pulmonary Artery Pressure",
+      "zh": "平均肺動脈壓（2022 ESC 指引 >20 mmHg 定義為肺高壓）"
     },
     "MPI": {
       "en": "Myocardial Perfusion Imaging",
@@ -2084,6 +2200,10 @@ window.CARDIO_ABBR = {
       "en": "Multiple System Atrophy",
       "zh": "多系統萎縮症（原發性中樞神經性姿態性低血壓病因）"
     },
+    "mSv": {
+      "en": "Millisievert",
+      "zh": "毫西弗（有效輻射劑量單位；台灣自然背景約 1.5–3.0 mSv/yr）"
+    },
     "MUGA": {
       "en": "Multigated Acquisition Scan",
       "zh": "多門控心室血池掃描（使用 Tc-99m 標定自體紅血球測 EF）"
@@ -2116,13 +2236,13 @@ window.CARDIO_ABBR = {
       "en": "Beta-Myosin Heavy Chain Gene",
       "zh": "β-肌球蛋白重鏈基因（HCM 最常見突變基因之一）"
     },
-    "MeV/u": {
-      "en": "Mega-Electronvolts per Nucleon",
-      "zh": "每核子百萬電子伏特（重粒子加速器能量單位）"
-    },
     "N-13": {
       "en": "Nitrogen-13",
       "zh": "氮-13（N-13 NH3 正子心肌灌流示蹤劑）"
+    },
+    "NaHCO₃": {
+      "en": "Sodium Bicarbonate",
+      "zh": "碳酸氫鈉（治療 Tet spell 併發嚴重代謝性酸中毒）"
     },
     "NBG": {
       "en": "NASPE/BPEG Generic Pacemaker Code",
@@ -2160,6 +2280,10 @@ window.CARDIO_ABBR = {
       "en": "Ammonia",
       "zh": "氨（N-13 NH3 核醫正子心肌灌注示蹤劑）"
     },
+    "nHCM": {
+      "en": "Non-obstructive Hypertrophic Cardiomyopathy",
+      "zh": "非阻塞型肥厚性心肌病變（LVOT 壓力差 < 30 mmHg）"
+    },
     "NMR": {
       "en": "Nuclear Magnetic Resonance",
       "zh": "核磁共振"
@@ -2175,6 +2299,10 @@ window.CARDIO_ABBR = {
     "NOACs": {
       "en": "Non-Vitamin K Antagonist Oral Anticoagulants",
       "zh": "非維生素 K 拮抗劑口服抗凝血劑（複數）"
+    },
+    "non-DHP": {
+      "en": "Non-Dihydropyridine Calcium Channel Blocker",
+      "zh": "非二氫吡啶類鈣離子通道阻斷劑（Verapamil / Diltiazem，HFrEF 禁用）"
     },
     "NOTION": {
       "en": "Nordic Aortic Valve Intervention Trial",
@@ -2212,6 +2340,10 @@ window.CARDIO_ABBR = {
       "en": "Nephrogenic Systemic Fibrosis",
       "zh": "腎因性全身纖維化（線性非螯合型釓顯影劑於重度腎衰極罕見風險）"
     },
+    "nsMRA": {
+      "en": "Non-Steroidal Mineralocorticoid Receptor Antagonist",
+      "zh": "非類固醇型礦物皮質素受體拮抗劑（Finerenone，全 EF 心衰竭新焦點）"
+    },
     "NSR": {
       "en": "Normal Sinus Rhythm",
       "zh": "正常竇性心律（60–100 bpm、I/II 正向 P 波、恆定 PR）"
@@ -2243,10 +2375,6 @@ window.CARDIO_ABBR = {
     "NYHA": {
       "en": "New York Heart Association Functional Classification",
       "zh": "紐約心臟學會心臟衰竭功能分級（Class I–IV）"
-    },
-    "NaHCO₃": {
-      "en": "Sodium Bicarbonate",
-      "zh": "碳酸氫鈉（治療 Tet spell 併發嚴重代謝性酸中毒）"
     },
     "O-15": {
       "en": "Oxygen-15",
@@ -2280,6 +2408,10 @@ window.CARDIO_ABBR = {
       "en": "Orthostatic Hypotension",
       "zh": "姿態性低血壓（站立 3 分鐘內 SBP↓ ≥20 或 DBP↓ ≥10 mmHg）"
     },
+    "oHCM": {
+      "en": "Obstructive Hypertrophic Cardiomyopathy",
+      "zh": "阻塞型肥厚性心肌病變（靜止或誘發後 LVOT 壓力差 ≥ 30 mmHg）"
+    },
     "OM": {
       "en": "Obtuse Marginal Branch",
       "zh": "左迴旋支發出之鈍緣分枝"
@@ -2308,6 +2440,10 @@ window.CARDIO_ABBR = {
       "en": "Outflow Tract Ventricular Tachycardia",
       "zh": "心室流出道頻脈（起自 RVOT/LVOT，多屬良性無結構病變）"
     },
+    "ox-LDL": {
+      "en": "Oxidized Low-Density Lipoprotein",
+      "zh": "氧化型低密度脂蛋白（誘發巨噬細胞轉化為泡沫細胞）"
+    },
     "P-P": {
       "en": "P-P Interval",
       "zh": "相鄰兩 P 波起始間距"
@@ -2332,9 +2468,17 @@ window.CARDIO_ABBR = {
       "en": "Pulmonary Arterial Hypertension",
       "zh": "肺動脈高壓（WHO Group 1；mPAP >20, PAWP ≤15, PVR >2 WU）"
     },
+    "PaO2": {
+      "en": "Arterial Partial Pressure of Oxygen",
+      "zh": "動脈血氧分壓"
+    },
     "PAOD": {
       "en": "Peripheral Arterial Occlusive Disease",
       "zh": "周邊動脈阻塞性疾病"
+    },
+    "PaO₂": {
+      "en": "Arterial Partial Pressure of Oxygen",
+      "zh": "動脈血氧分壓"
     },
     "PAP": {
       "en": "Pulmonary Artery Pressure",
@@ -2620,17 +2764,17 @@ window.CARDIO_ABBR = {
       "en": "Tc-99m Pyrophosphate",
       "zh": "鎝-99m 焦磷酸鹽（骨掃描示蹤劑，高度特異診斷 ATTR 心肌類澱粉）"
     },
-    "PaO2": {
-      "en": "Arterial Partial Pressure of Oxygen",
-      "zh": "動脈血氧分壓"
-    },
-    "PaO₂": {
-      "en": "Arterial Partial Pressure of Oxygen",
-      "zh": "動脈血氧分壓"
-    },
     "QD": {
       "en": "Quaque Die (Once Daily)",
       "zh": "每日一次"
+    },
+    "Qp/Qs": {
+      "en": "Pulmonary-to-Systemic Blood Flow Ratio",
+      "zh": "肺循環與體循環血流量比值（>1.5 常為 VSD/ASD 修補適應症）"
+    },
+    "qR": {
+      "en": "Small q, Tall R Wave Complex",
+      "zh": "心電圖小 q 大 R 波型（LAFB 於 I/aVL 典型表現）"
     },
     "QRS": {
       "en": "QRS Complex",
@@ -2644,10 +2788,6 @@ window.CARDIO_ABBR = {
       "en": "Corrected QT Interval",
       "zh": "心跳校正後 QT 間期（Bazett 公式：QT / √RR）"
     },
-    "Qp/Qs": {
-      "en": "Pulmonary-to-Systemic Blood Flow Ratio",
-      "zh": "肺循環與體循環血流量比值（>1.5 常為 VSD/ASD 修補適應症）"
-    },
     "R-R": {
       "en": "R-R Interval",
       "zh": "相鄰兩心室 R 波間距（用於估算心率與判定節律規則性）"
@@ -2655,6 +2795,14 @@ window.CARDIO_ABBR = {
     "R-to-L": {
       "en": "Right-to-Left Shunt",
       "zh": "右向左心內或血管分流（造成缺氧發紺與矛盾性栓塞）"
+    },
+    "r-TPA": {
+      "en": "Recombinant Tissue Plasminogen Activator",
+      "zh": "重組組織胞漿素原活化劑（Alteplase，高風險 PE 血栓溶解劑）"
+    },
+    "r-tPA": {
+      "en": "Recombinant Tissue Plasminogen Activator",
+      "zh": "重組組織胞漿素原活化劑（Alteplase）"
     },
     "RA": {
       "en": "Right Atrium",
@@ -2679,6 +2827,10 @@ window.CARDIO_ABBR = {
     "RAS": {
       "en": "Renal Artery Stenosis",
       "zh": "腎動脈狹窄（續發性高血壓常見血管病因）"
+    },
+    "Rb-82": {
+      "en": "Rubidium-82",
+      "zh": "銣-82（免迴旋加速器之 PET 心肌灌注正子示蹤劑）"
     },
     "RBB": {
       "en": "Right Bundle Branch",
@@ -2800,6 +2952,14 @@ window.CARDIO_ABBR = {
       "en": "R-S Wave Complex",
       "zh": "心電圖 R-S 波複合體（Brugada VT 判讀用）"
     },
+    "rS": {
+      "en": "Small r, Deep S Wave Complex",
+      "zh": "心電圖小 r 深 S 波型"
+    },
+    "rSR": {
+      "en": "rSR' Pattern (Rabbit Ear Sign)",
+      "zh": "心電圖 M 型兔耳波（RBBB 於 V1/V2 經典表現）"
+    },
     "RT": {
       "en": "Radiation Therapy (Radiotherapy)",
       "zh": "放射治療"
@@ -2816,6 +2976,10 @@ window.CARDIO_ABBR = {
       "en": "Right Ventricular Hypertrophy",
       "zh": "右心室肥厚（心軸右偏、V1 高 R 波 >7 mm 且 R/S >1）"
     },
+    "RVol": {
+      "en": "Regurgitant Volume",
+      "zh": "每次心搏瓣膜逆流體積（Primary MR ≥60 mL 為重度）"
+    },
     "RVOT": {
       "en": "Right Ventricular Outflow Tract",
       "zh": "右心室流出道"
@@ -2827,14 +2991,6 @@ window.CARDIO_ABBR = {
     "RVSP": {
       "en": "Right Ventricular Systolic Pressure",
       "zh": "右心室收縮壓（PG + RAP，無 PS 時近似 sPAP）"
-    },
-    "RVol": {
-      "en": "Regurgitant Volume",
-      "zh": "每次心搏瓣膜逆流體積（Primary MR ≥60 mL 為重度）"
-    },
-    "Rb-82": {
-      "en": "Rubidium-82",
-      "zh": "銣-82（免迴旋加速器之 PET 心肌灌注正子示蹤劑）"
     },
     "SA": {
       "en": "Sinoatrial (Node)",
@@ -2855,6 +3011,14 @@ window.CARDIO_ABBR = {
     "SAM": {
       "en": "Systolic Anterior Motion",
       "zh": "二尖瓣前葉收縮期前移（HCM 白努力效應吸貼中隔加重阻塞）"
+    },
+    "SaO2": {
+      "en": "Arterial Oxygen Saturation",
+      "zh": "動脈血氧飽和度"
+    },
+    "SaO₂": {
+      "en": "Arterial Oxygen Saturation",
+      "zh": "動脈血氧飽和度"
     },
     "SAVR": {
       "en": "Surgical Aortic Valve Replacement",
@@ -2896,6 +3060,14 @@ window.CARDIO_ABBR = {
       "en": "Surviving Fraction at 2 Gy",
       "zh": "接受 2 Gy 單次照射後之細胞存活分率"
     },
+    "sGC": {
+      "en": "Soluble Guanylate Cyclase",
+      "zh": "可溶性鳥苷酸環化酶（Riociguat 刺激標的）"
+    },
+    "sGCS": {
+      "en": "Soluble Guanylate Cyclase Stimulator",
+      "zh": "可溶性鳥苷酸環化酶刺激劑（Riociguat，CTEPH 與 PAH 用藥）"
+    },
     "SGLT2": {
       "en": "Sodium-Glucose Cotransporter 2",
       "zh": "第二型鈉-葡萄糖共同轉運蛋白"
@@ -2911,6 +3083,10 @@ window.CARDIO_ABBR = {
     "SI": {
       "en": "International System of Units",
       "zh": "國際單位制（輻射劑量如 Gy, Sv）"
+    },
+    "siRNA": {
+      "en": "Small Interfering RNA",
+      "zh": "小干擾核糖核酸（如降壓新藥 Zilebesiran）"
     },
     "SIT": {
       "en": "Sprint Interval Training",
@@ -2928,6 +3104,10 @@ window.CARDIO_ABBR = {
       "en": "Secondary Mitral Regurgitation",
       "zh": "次發性（功能性）二尖瓣逆流"
     },
+    "sMRA": {
+      "en": "Steroidal Mineralocorticoid Receptor Antagonist",
+      "zh": "傳統類固醇型礦物皮質素受體拮抗劑（Spironolactone / Eplerenone）"
+    },
     "SND": {
       "en": "Sinus Node Dysfunction",
       "zh": "竇房結功能障礙（同 SSS）"
@@ -2944,9 +3124,25 @@ window.CARDIO_ABBR = {
       "en": "Spread-Out Bragg Peak",
       "zh": "展開布拉格峰（疊加不同能量質子／重粒子覆蓋整個腫瘤深度）"
     },
+    "sPAP": {
+      "en": "Systolic Pulmonary Artery Pressure",
+      "zh": "肺動脈收縮壓"
+    },
     "SPECT": {
       "en": "Single-Photon Emission Computed Tomography",
       "zh": "單光子放射電腦斷層掃描"
+    },
+    "sPESI": {
+      "en": "Simplified Pulmonary Embolism Severity Index",
+      "zh": "簡化版肺栓塞嚴重度評分指數（6 項各 1 分）"
+    },
+    "SpO2": {
+      "en": "Peripheral Capillary Oxygen Saturation",
+      "zh": "脈搏血氧飽和度"
+    },
+    "SpO₂": {
+      "en": "Peripheral Capillary Oxygen Saturation",
+      "zh": "脈搏血氧飽和度"
     },
     "SPRINT": {
       "en": "Systolic Blood Pressure Intervention Trial",
@@ -2964,6 +3160,10 @@ window.CARDIO_ABBR = {
       "en": "Stereotactic Radiosurgery",
       "zh": "立體定位放射手術（單次／極少次高劑量精準照射腦病灶）"
     },
+    "SSc": {
+      "en": "Systemic Sclerosis (Scleroderma)",
+      "zh": "系統性硬化症／硬皮症（最常併發 CTD-PAH）"
+    },
     "SSD": {
       "en": "Shaded Surface Display",
       "zh": "陰影表面顯示（3D CT 重組僅呈表層輪廓）"
@@ -2971,10 +3171,6 @@ window.CARDIO_ABBR = {
     "SSS": {
       "en": "Sick Sinus Syndrome",
       "zh": "病竇症候群（竇房結機能障礙造成緩脈或快慢症候群）"
-    },
-    "SSc": {
-      "en": "Systemic Sclerosis (Scleroderma)",
-      "zh": "系統性硬化症／硬皮症（最常併發 CTD-PAH）"
     },
     "ST": {
       "en": "ST Segment",
@@ -3036,6 +3232,14 @@ window.CARDIO_ABBR = {
       "en": "Stroke Volume Index",
       "zh": "心搏指數（SV 除以體表面積）"
     },
+    "SvO2": {
+      "en": "Mixed Venous Oxygen Saturation",
+      "zh": "混合靜脈血氧飽和度（低動力休克↓ vs 高動力敗血休克↑）"
+    },
+    "SvO₂": {
+      "en": "Mixed Venous Oxygen Saturation",
+      "zh": "混合靜脈血氧飽和度（低動力休克↓ vs 高動力敗血休克↑）"
+    },
     "SVR": {
       "en": "Systemic Vascular Resistance",
       "zh": "全身血管阻力（休克分類核心指標；於第 07 堂指 AF 慢速心室反應）"
@@ -3047,30 +3251,6 @@ window.CARDIO_ABBR = {
     "SVT": {
       "en": "Supraventricular Tachycardia",
       "zh": "心室上頻脈（窄 QRS 心搏過速總稱）"
-    },
-    "SaO2": {
-      "en": "Arterial Oxygen Saturation",
-      "zh": "動脈血氧飽和度"
-    },
-    "SaO₂": {
-      "en": "Arterial Oxygen Saturation",
-      "zh": "動脈血氧飽和度"
-    },
-    "SpO2": {
-      "en": "Peripheral Capillary Oxygen Saturation",
-      "zh": "脈搏血氧飽和度"
-    },
-    "SpO₂": {
-      "en": "Peripheral Capillary Oxygen Saturation",
-      "zh": "脈搏血氧飽和度"
-    },
-    "SvO2": {
-      "en": "Mixed Venous Oxygen Saturation",
-      "zh": "混合靜脈血氧飽和度（低動力休克↓ vs 高動力敗血休克↑）"
-    },
-    "SvO₂": {
-      "en": "Mixed Venous Oxygen Saturation",
-      "zh": "混合靜脈血氧飽和度（低動力休克↓ vs 高動力敗血休克↑）"
     },
     "TA": {
       "en": "Tricuspid Atresia",
@@ -3103,6 +3283,10 @@ window.CARDIO_ABBR = {
     "TBR": {
       "en": "Target-to-Background Ratio",
       "zh": "目標與背景比值（核醫靜態定量指標，如 HMR、H/CL）"
+    },
+    "Tc-99m": {
+      "en": "Technetium-99m",
+      "zh": "鎝-99m（核醫最常用單光子同位素，半衰期約 6 小時）"
     },
     "TCPC": {
       "en": "Total Cavopulmonary Connection",
@@ -3148,6 +3332,10 @@ window.CARDIO_ABBR = {
       "en": "Thrombolysis in Myocardial Infarction Risk Score",
       "zh": "急性冠心症危險分層評分系統（7 項指標）"
     },
+    "Tl-201": {
+      "en": "Thallium-201",
+      "zh": "鉈-201（模擬鉀離子進入活心肌細胞之經典灌注示蹤劑）"
+    },
     "TLOC": {
       "en": "Transient Loss of Consciousness",
       "zh": "短暫意識喪失（包含 Syncope 與非低灌流引起之昏厥樣狀態）"
@@ -3172,9 +3360,17 @@ window.CARDIO_ABBR = {
       "en": "Troponin T Gene",
       "zh": "肌鈣蛋白 T 基因（HCM 肌小節突變基因之一）"
     },
+    "TNNT2": {
+      "en": "Troponin T2, Cardiac Type Gene",
+      "zh": "心肌肌鈣蛋白 T 基因（HCM 常見肌節突變基因之一）"
+    },
     "TOF": {
       "en": "Tetralogy of Fallot",
       "zh": "法洛氏四重症"
+    },
+    "tPA": {
+      "en": "Tissue Plasminogen Activator",
+      "zh": "組織胞漿素原活化劑（僅對急性血栓有效，對慢性 CTEPH 無效）"
     },
     "TPD": {
       "en": "Total Perfusion Deficit",
@@ -3195,6 +3391,10 @@ window.CARDIO_ABBR = {
     "TRED-HF": {
       "en": "Therapy Withdrawal in Recovered Dilated Cardiomyopathy Trial",
       "zh": "證實心衰射出分率恢復後停藥極易復發（Recovery ≠ Cured）之試驗"
+    },
+    "Troponin-I": {
+      "en": "Cardiac Troponin I",
+      "zh": "心肌旋轉蛋白 I（急性心肌壞死高度特異性指標）"
     },
     "TS": {
       "en": "Tricuspid Stenosis",
@@ -3220,18 +3420,6 @@ window.CARDIO_ABBR = {
       "en": "Transthyretin",
       "zh": "轉甲狀腺素蛋白（肝臟製造之運輸蛋白，誤摺疊引起 ATTR）"
     },
-    "Tc-99m": {
-      "en": "Technetium-99m",
-      "zh": "鎝-99m（核醫最常用單光子同位素，半衰期約 6 小時）"
-    },
-    "Tl-201": {
-      "en": "Thallium-201",
-      "zh": "鉈-201（模擬鉀離子進入活心肌細胞之經典灌注示蹤劑）"
-    },
-    "Troponin-I": {
-      "en": "Cardiac Troponin I",
-      "zh": "心肌旋轉蛋白 I（急性心肌壞死高度特異性指標）"
-    },
     "UA": {
       "en": "Unstable Angina",
       "zh": "不穩定型心絞痛（無心肌酵素升高之 ACS）"
@@ -3247,6 +3435,18 @@ window.CARDIO_ABBR = {
     "ULP": {
       "en": "Ulcer-Like Projection",
       "zh": "潰瘍樣突出（IMH 內膜破口連通假腔，極易惡化為剝離與破裂）"
+    },
+    "uptake-1": {
+      "en": "Neuronal Norepinephrine Reuptake Transporter (Uptake-1)",
+      "zh": "神經元突觸前正腎上腺素主動回收機制（123I-mIBG 攝取路徑）"
+    },
+    "uptake-2": {
+      "en": "Extraneuronal Monoamine Uptake (Uptake-2)",
+      "zh": "非神經元心肌細胞單胺攝取機制（mIBG 不結合此機制）"
+    },
+    "URI": {
+      "en": "Upper Rate Interval",
+      "zh": "節律器上限心率間期（限制雙腔追蹤心房最快起搏速率，防止心室過快）"
     },
     "V/Q": {
       "en": "Ventilation/Perfusion Scan",
@@ -3328,10 +3528,6 @@ window.CARDIO_ABBR = {
       "en": "Oxygen Uptake (Consumption)",
       "zh": "攝氧量（Fick 公式：VO₂ = CO × a-vO₂ diff）"
     },
-    "VO₂R": {
-      "en": "Oxygen Uptake Reserve",
-      "zh": "儲備攝氧量（VO₂max − 靜息攝氧量）"
-    },
     "VO₂max": {
       "en": "Maximal Oxygen Uptake",
       "zh": "最大攝氧量（運動生理與心肺適能黃金標準）"
@@ -3339,6 +3535,10 @@ window.CARDIO_ABBR = {
     "VO₂peak": {
       "en": "Peak Oxygen Uptake",
       "zh": "峰值攝氧量（臨床受試者實際達到之最高攝氧量）"
+    },
+    "VO₂R": {
+      "en": "Oxygen Uptake Reserve",
+      "zh": "儲備攝氧量（VO₂max − 靜息攝氧量）"
     },
     "VPC": {
       "en": "Ventricular Premature Contraction",
@@ -3435,182 +3635,6 @@ window.CARDIO_ABBR = {
     "X-ray": {
       "en": "X-Radiation (Roentgen Ray)",
       "zh": "X 光（原子軌域電子交互作用產生之游離輻射）"
-    },
-    "a-vO₂": {
-      "en": "Arteriovenous Oxygen Difference",
-      "zh": "動靜脈血氧差"
-    },
-    "aVF": {
-      "en": "Augmented Vector Foot Lead",
-      "zh": "心電圖左下肢單極加壓導程（與 II, III 同看下壁）"
-    },
-    "aVL": {
-      "en": "Augmented Vector Left Lead",
-      "zh": "心電圖左上肢單極加壓導程（與 I, V5, V6 同看高側壁）"
-    },
-    "aVR": {
-      "en": "Augmented Vector Right Lead",
-      "zh": "心電圖右上肢單極加壓導程（ST 上升合併廣泛 STD 警訊左主幹阻塞）"
-    },
-    "bFGF": {
-      "en": "Basic Fibroblast Growth Factor",
-      "zh": "鹼性纖維母細胞生長因子"
-    },
-    "cAMP": {
-      "en": "Cyclic Adenosine Monophosphate",
-      "zh": "環磷酸腺苷（PGI₂ 途徑促使肺血管舒張第二信使）"
-    },
-    "cGy": {
-      "en": "Centigray",
-      "zh": "厘戈瑞（1 cGy = 1 rad；100 cGy = 1 Gy）"
-    },
-    "cMRI": {
-      "en": "Cardiac Magnetic Resonance Imaging",
-      "zh": "心臟磁振造影"
-    },
-    "cmH₂O": {
-      "en": "Centimeters of Water",
-      "zh": "公分水柱（壓力單位，JVP/CVP 常用）"
-    },
-    "dp/dt": {
-      "en": "Rate of Change of Pressure over Time",
-      "zh": "單位時間動脈壓力變化率（主動脈剝離剪力驅動關鍵）"
-    },
-    "eGFR": {
-      "en": "Estimated Glomerular Filtration Rate",
-      "zh": "估算腎絲球過濾率（<60 施打含碘顯影劑須補水防護）"
-    },
-    "hs-CRP": {
-      "en": "High-Sensitivity C-Reactive Protein",
-      "zh": "高敏感度 C-反應蛋白（心血管發炎風險指標）"
-    },
-    "hs-cTn": {
-      "en": "High-Sensitivity Cardiac Troponin",
-      "zh": "高敏感度心肌旋轉蛋白（0h/1h–2h 快速排除／診斷 NSTE-ACS）"
-    },
-    "hsCRP": {
-      "en": "High-Sensitivity C-Reactive Protein",
-      "zh": "高敏感度 C-反應蛋白"
-    },
-    "iNO": {
-      "en": "Inhaled Nitric Oxide",
-      "zh": "吸入性一氧化氮（PAH 急性血管反應測試短效擴張劑）"
-    },
-    "iPAH": {
-      "en": "Idiopathic Pulmonary Arterial Hypertension",
-      "zh": "特發性肺動脈高壓"
-    },
-    "kV": {
-      "en": "Kilovolt",
-      "zh": "千伏特（X 光管球電壓，決定穿透力與光電/康普頓效應比例）"
-    },
-    "kVp": {
-      "en": "Kilovolt Peak",
-      "zh": "峰值千伏特（決定 X 光束最大能量與穿透品質）"
-    },
-    "mA": {
-      "en": "Milliampere",
-      "zh": "毫安培（X 光管球電流，決定光子數量）"
-    },
-    "mAs": {
-      "en": "Milliampere-Seconds",
-      "zh": "毫安培秒（mA × 秒，決定總 X 光光子數量與曝露量）"
-    },
-    "mGy": {
-      "en": "Milligray",
-      "zh": "毫戈瑞（千分之一戈瑞，輻射吸收劑量單位）"
-    },
-    "mIBG": {
-      "en": "Metaiodobenzylguanidine",
-      "zh": "間碘苄胍（交感神經核醫顯影劑）"
-    },
-    "mMLC": {
-      "en": "Micro-Multileaf Collimator",
-      "zh": "微多葉式準直儀（高精準立體定位放療）"
-    },
-    "mOsm/kg": {
-      "en": "Milliosmoles per Kilogram",
-      "zh": "毫滲透壓濃度（正常血液滲透壓約 290 mOsm/kg）"
-    },
-    "mPAP": {
-      "en": "Mean Pulmonary Artery Pressure",
-      "zh": "平均肺動脈壓（2022 ESC 指引 >20 mmHg 定義為肺高壓）"
-    },
-    "mSv": {
-      "en": "Millisievert",
-      "zh": "毫西弗（有效輻射劑量單位；台灣自然背景約 1.5–3.0 mSv/yr）"
-    },
-    "mmHg": {
-      "en": "Millimeters of Mercury",
-      "zh": "毫米汞柱（血壓與心內壓標準單位）"
-    },
-    "non-DHP": {
-      "en": "Non-Dihydropyridine Calcium Channel Blocker",
-      "zh": "非二氫吡啶類鈣離子通道阻斷劑（Verapamil / Diltiazem，HFrEF 禁用）"
-    },
-    "nsMRA": {
-      "en": "Non-Steroidal Mineralocorticoid Receptor Antagonist",
-      "zh": "非類固醇型礦物皮質素受體拮抗劑（Finerenone，全 EF 心衰竭新焦點）"
-    },
-    "ox-LDL": {
-      "en": "Oxidized Low-Density Lipoprotein",
-      "zh": "氧化型低密度脂蛋白（誘發巨噬細胞轉化為泡沫細胞）"
-    },
-    "qR": {
-      "en": "Small q, Tall R Wave Complex",
-      "zh": "心電圖小 q 大 R 波型（LAFB 於 I/aVL 典型表現）"
-    },
-    "r-TPA": {
-      "en": "Recombinant Tissue Plasminogen Activator",
-      "zh": "重組組織胞漿素原活化劑（Alteplase，高風險 PE 血栓溶解劑）"
-    },
-    "r-tPA": {
-      "en": "Recombinant Tissue Plasminogen Activator",
-      "zh": "重組組織胞漿素原活化劑（Alteplase）"
-    },
-    "rS": {
-      "en": "Small r, Deep S Wave Complex",
-      "zh": "心電圖小 r 深 S 波型"
-    },
-    "rSR": {
-      "en": "rSR' Pattern (Rabbit Ear Sign)",
-      "zh": "心電圖 M 型兔耳波（RBBB 於 V1/V2 經典表現）"
-    },
-    "sGC": {
-      "en": "Soluble Guanylate Cyclase",
-      "zh": "可溶性鳥苷酸環化酶（Riociguat 刺激標的）"
-    },
-    "sGCS": {
-      "en": "Soluble Guanylate Cyclase Stimulator",
-      "zh": "可溶性鳥苷酸環化酶刺激劑（Riociguat，CTEPH 與 PAH 用藥）"
-    },
-    "sMRA": {
-      "en": "Steroidal Mineralocorticoid Receptor Antagonist",
-      "zh": "傳統類固醇型礦物皮質素受體拮抗劑（Spironolactone / Eplerenone）"
-    },
-    "sPAP": {
-      "en": "Systolic Pulmonary Artery Pressure",
-      "zh": "肺動脈收縮壓"
-    },
-    "sPESI": {
-      "en": "Simplified Pulmonary Embolism Severity Index",
-      "zh": "簡化版肺栓塞嚴重度評分指數（6 項各 1 分）"
-    },
-    "siRNA": {
-      "en": "Small Interfering RNA",
-      "zh": "小干擾核糖核酸（如降壓新藥 Zilebesiran）"
-    },
-    "tPA": {
-      "en": "Tissue Plasminogen Activator",
-      "zh": "組織胞漿素原活化劑（僅對急性血栓有效，對慢性 CTEPH 無效）"
-    },
-    "uptake-1": {
-      "en": "Neuronal Norepinephrine Reuptake Transporter (Uptake-1)",
-      "zh": "神經元突觸前正腎上腺素主動回收機制（123I-mIBG 攝取路徑）"
-    },
-    "uptake-2": {
-      "en": "Extraneuronal Monoamine Uptake (Uptake-2)",
-      "zh": "非神經元心肌細胞單胺攝取機制（mIBG 不結合此機制）"
     },
     "α/β": {
       "en": "Alpha/Beta Ratio (LQ Model)",

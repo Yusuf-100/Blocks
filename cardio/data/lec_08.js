@@ -40,7 +40,7 @@ window.CARDIO_LECTURES["08"] = {
       ],
       "exam_focus": "==余文鍾老師課堂親點與歷屆讀圖核心==：① ==Complete LBBB（無 Q 波、I/V5/V6 單相 R 波、次發性 ST-T 倒置）與 RBBB（V1 RSR'）==、==LAFB vs LPFB 心軸與導極波形==；② ==2° Mobitz Type I vs II 與 3° Complete AVB（或 AF + Complete AVB）實戰 ECG 判讀==；③ ==下壁與前壁 STEMI 定位、V4R 右心室梗塞處置禁忌（禁用 Nitrates、應補液）、Tombstone 與 De Winter==；④ ==非 MI 之 ST 上升鑑別（紅框：心包/心肌炎、Prinzmetal、PE、低體溫、高血鉀/高血鈣）==。",
       "skip_scope": "!!老師課堂快速帶過或明示參考即可!!：① AV Block 龐雜病因表（僅須知 Digoxin、β-blocker、Amiodarone 等藥物可誘發 AVB）；② Infarction 位置詳表中的「四位置大圖右半部」（共筆明示老師僅挑典型下壁與前壁）；③ 損傷電流電生理推導細目（有助理解但老師課堂未細講）。",
-      "study_route": "先讀第 3–7 頁（p.3-7）打通 LAFB/LPFB 心軸邏輯與 RBBB/LBBB/Bi-Trifascicular 診斷標準 → 第 8–9 頁（p.8-9）配合 ECG 圖熟練 1°、2° Mobitz I/II 與 3° Complete AV Block → 第 10–14 頁（p.10-14）掌握缺血機轉、下壁/V4R、前壁 Tombstone/De Winter 與非 MI 之 STE 鑑別表 → 最後第 15 頁（p.15）考前總檢核並實戰 12 題歷屆讀圖。"
+      "study_route": "先讀第 3–7 頁（p.3-7）打通 LAFB/LPFB 心軸邏輯與 RBBB/LBBB/Bi-Trifascicular 診斷標準 → 第 8–9 頁（p.8-9）配合 ECG 圖熟練 1°、2° Mobitz I/II 與 3° Complete AV Block → 第 10–14 頁（p.10-14）掌握缺血機轉、下壁/V4R、前壁 Tombstone/De Winter 與非 MI 之 STE 鑑別表 → 搭配第 15–19 頁（p.15-19）傳導向量、AVB 病因與 MI 定位補充圖譜強化看圖 → 最後第 20 頁（p.20）考前總檢核並實戰 12 題歷屆讀圖。"
     },
     {
       "layout": "figure_study",
@@ -168,14 +168,49 @@ window.CARDIO_LECTURES["08"] = {
       "title": "心室內傳導阻斷總覽與 Bi-fascicular / Tri-fascicular Block",
       "subtitle": "考場速查：QRS 寬度、心軸偏移與雙／三分支阻斷組合",
       "source_ref": "PPT p.22｜共筆 p.7–8, 21",
-      "headers": ["傳導阻斷類型", "QRS 時間", "心軸 / 關鍵導極特徵", "備註與臨床意義"],
+      "headers": [
+        "傳導阻斷類型",
+        "QRS 時間",
+        "心軸 / 關鍵導極特徵",
+        "備註與臨床意義"
+      ],
       "rows": [
-        ["LAFB（左前分支）", "正常或微延長", "心軸左偏（-30° to -90°）；I/aVL 呈 qR、II/III/aVF 呈 rS", "較常見（LAF 單一供血）"],
-        ["LPFB（左後分支）", "正常或微延長", "心軸右偏（+90° to +180°）；I/aVL 呈 rS、II/III/aVF 呈 qR", "較少見，須先排除 RVH 與側壁 MI"],
-        ["Complete RBBB", "==> 0.12 秒==", "==V1/V2 呈 RSR'（兔耳）==；I/V5/V6 見寬深 slurred S 波", "VAT in V1 > 0.05s；IRBBB 為 0.08–0.11s"],
-        ["Complete LBBB", "==> 0.12 秒==", "==I/V5/V6 單相寬 R 波且無 Q 波==；次發性 ST-T 相反", "ILBBB 為 0.10–0.11s（VAT > 0.06s）"],
-        ["Bi-fascicular Block", "> 0.12 秒", "① ==RBBB + LAFB==（兔耳＋心軸左偏）\n② ==RBBB + LPFB==（兔耳＋心軸右偏）", "右束支＋左束支其中一條分支同時阻斷"],
-        ["Tri-fascicular Block", "> 0.12 秒", "① ==1° AV block + Bi-fascicular block==\n② ==RBBB 與 LBBB 交替出現==", "並非三條全斷（全斷即無心室傳導而死亡），意指殘存分支亦受損"]
+        [
+          "LAFB（左前分支）",
+          "正常或微延長",
+          "心軸左偏（-30° to -90°）；I/aVL 呈 qR、II/III/aVF 呈 rS",
+          "較常見（LAF 單一供血）"
+        ],
+        [
+          "LPFB（左後分支）",
+          "正常或微延長",
+          "心軸右偏（+90° to +180°）；I/aVL 呈 rS、II/III/aVF 呈 qR",
+          "較少見，須先排除 RVH 與側壁 MI"
+        ],
+        [
+          "Complete RBBB",
+          "==> 0.12 秒==",
+          "==V1/V2 呈 RSR'（兔耳）==；I/V5/V6 見寬深 slurred S 波",
+          "VAT in V1 > 0.05s；IRBBB 為 0.08–0.11s"
+        ],
+        [
+          "Complete LBBB",
+          "==> 0.12 秒==",
+          "==I/V5/V6 單相寬 R 波且無 Q 波==；次發性 ST-T 相反",
+          "ILBBB 為 0.10–0.11s（VAT > 0.06s）"
+        ],
+        [
+          "Bi-fascicular Block",
+          "> 0.12 秒",
+          "① ==RBBB + LAFB==（兔耳＋心軸左偏）\n② ==RBBB + LPFB==（兔耳＋心軸右偏）",
+          "右束支＋左束支其中一條分支同時阻斷"
+        ],
+        [
+          "Tri-fascicular Block",
+          "> 0.12 秒",
+          "① ==1° AV block + Bi-fascicular block==\n② ==RBBB 與 LBBB 交替出現==",
+          "並非三條全斷（全斷即無心室傳導而死亡），意指殘存分支亦受損"
+        ]
       ]
     },
     {
@@ -345,16 +380,128 @@ window.CARDIO_LECTURES["08"] = {
       "title": "==ST 段上升（ST Elevation）的非心肌梗塞鑑別診斷==",
       "subtitle": "113-21 / 116-5 必考題：注意高血鉀（Hyperkalemia）會讓 ST 上升，但低血鉀（Hypokalemia）不會！",
       "source_ref": "PPT p.43｜共筆 p.19–20, 23",
-      "headers": ["診斷（★ 為 PPT 紅圈／老師強調）", "心電圖 ST-T 特徵", "臨床與生理機轉關鍵"],
+      "headers": [
+        "診斷（★ 為 PPT 紅圈／老師強調）",
+        "心電圖 ST-T 特徵",
+        "臨床與生理機轉關鍵"
+      ],
       "rows": [
-        ["★ STEMI", "對應冠狀動脈區域之局部 STE + 對側鏡像 STD", "合併急性胸痛，須緊急打通血管"],
-        ["★ Myocarditis / Pericarditis", "==廣泛多導極（Diffused）凹面向上 STE==（常伴 PR depression）", "不局限於單一冠狀動脈分佈區"],
-        ["★ Prinzmetal's (variant) angina", "短暫性全層心肌缺血之 STE", "冠狀動脈嚴重痙攣所致，休息發作、==可逆且可用硝化甘油（NTG）緩解==，通常不留永久壞死"],
-        ["★ {{past:Pulmonary embolism（PE）}}", "嚴重時 V1–V3 出現 STE（亦可伴 S1Q3T3、心搏過速）", "突發呼吸困難、胸膜性胸痛；因 RV 負荷大增與壓迫微血管造成相對缺血"],
-        ["★ Hypothermia（低體溫）", "類似 STE 變化（常伴 Osborn / J wave）", "核心體溫過低所致，體溫越低越明顯"],
-        ["★ {{past:Hyperkalemia}} / Hypercalcemia", "高血鉀為==高尖對稱 T 波==（非寬胖墓碑狀）與 STE；嚴重高血鈣亦可見 STE", "心外膜對高血鉀較敏感，動作電位縮短較快產生跨壁電位差（!!Hypokalemia 不會引起 STE!!）"],
-        ["{{past:Ventricular aneurysm}} / Takotsubo", "心肌梗塞後殘留持續性 STE（Aneurysm）；Takotsubo 呈局部或廣泛 STE", "113-21 考點：Aneurysm 屬標準 STE 鑑別之一（共筆總整理收錄）"],
-        ["其他（Benign early repolarization / LBBB / Brugada）", "正常變異、次發性變化或 V1–V2 穹頂型抬高", "老師課堂主要圈選上述紅框項目，其餘作鑑別參考"]
+        [
+          "★ STEMI",
+          "對應冠狀動脈區域之局部 STE + 對側鏡像 STD",
+          "合併急性胸痛，須緊急打通血管"
+        ],
+        [
+          "★ Myocarditis / Pericarditis",
+          "==廣泛多導極（Diffused）凹面向上 STE==（常伴 PR depression）",
+          "不局限於單一冠狀動脈分佈區"
+        ],
+        [
+          "★ Prinzmetal's (variant) angina",
+          "短暫性全層心肌缺血之 STE",
+          "冠狀動脈嚴重痙攣所致，休息發作、==可逆且可用硝化甘油（NTG）緩解==，通常不留永久壞死"
+        ],
+        [
+          "★ {{past:Pulmonary embolism（PE）}}",
+          "嚴重時 V1–V3 出現 STE（亦可伴 S1Q3T3、心搏過速）",
+          "突發呼吸困難、胸膜性胸痛；因 RV 負荷大增與壓迫微血管造成相對缺血"
+        ],
+        [
+          "★ Hypothermia（低體溫）",
+          "類似 STE 變化（常伴 Osborn / J wave）",
+          "核心體溫過低所致，體溫越低越明顯"
+        ],
+        [
+          "★ {{past:Hyperkalemia}} / Hypercalcemia",
+          "高血鉀為==高尖對稱 T 波==（非寬胖墓碑狀）與 STE；嚴重高血鈣亦可見 STE",
+          "心外膜對高血鉀較敏感，動作電位縮短較快產生跨壁電位差（!!Hypokalemia 不會引起 STE!!）"
+        ],
+        [
+          "{{past:Ventricular aneurysm}} / Takotsubo",
+          "心肌梗塞後殘留持續性 STE（Aneurysm）；Takotsubo 呈局部或廣泛 STE",
+          "113-21 考點：Aneurysm 屬標準 STE 鑑別之一（共筆總整理收錄）"
+        ],
+        [
+          "其他（Benign early repolarization / LBBB / Brugada）",
+          "正常變異、次發性變化或 V1–V2 穹頂型抬高",
+          "老師課堂主要圈選上述紅框項目，其餘作鑑別參考"
+        ]
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【傳導向量補充圖譜 1/2】心室內傳導與 LAFB / LPFB 電軸向量",
+      "subtitle": "完整保留 PPT p.4–5, 8 原圖——一眼看懂左前／左後分支阻斷為何造成極端電軸偏移",
+      "source_ref": "PPT p.4–5, 8",
+      "figures": [
+        {
+          "image": "lec_08_fig_31.jpg",
+          "caption": "正常心室內傳導與去極化向量（PPT p.4）：左右束支與左前（LAF）、左後（LPF）兩分支在六軸座標系中的投影方向。"
+        },
+        {
+          "image": "lec_08_fig_32.jpg",
+          "caption": "左前分支阻斷（LAFB）向量圖（PPT p.5）：電流先往下後走左後分支再繞向上左，造成顯著左軸偏移（−30° 至 −90°），I/aVL 呈 qR、II/III/aVF 呈 rS。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【傳導向量補充圖譜 2/2】LPFB、RBBB 與 LBBB 去極化順序",
+      "subtitle": "完整保留 PPT p.8, 11, 17 原圖",
+      "source_ref": "PPT p.8, 11, 17",
+      "figures": [
+        {
+          "image": "lec_08_fig_33.jpg",
+          "caption": "左後分支阻斷（LPFB）向量圖（PPT p.8）：電流改由左前分支先向上左再衝向右下，造成右軸偏移（+90° 至 +180°），I/aVL 呈 rS、II/III/aVF 呈 qR。"
+        },
+        {
+          "image": "lec_08_fig_34.jpg",
+          "caption": "右束支傳導阻斷（RBBB）去極化向量（PPT p.11）：左心室先正常去極化，最後才由心肌慢速傳向右心室，在 V1 形成第二個向上尖峰（兔耳 RSR'）。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【AVB 病因與梗塞定位總表】LBBB 向量與房室阻斷病因全覽",
+      "subtitle": "完整保留 PPT p.17, 24 原表",
+      "source_ref": "PPT p.17, 24",
+      "figures": [
+        {
+          "image": "lec_08_fig_35.jpg",
+          "caption": "左束支傳導阻斷（LBBB）去極化向量（PPT p.17）：失去正常由左向右的室中隔初始向量，故 I/V5/V6 沒有正常 septal q 波，取而代之是寬大單相 R 波。"
+        },
+        {
+          "image": "lec_08_fig_36.jpg",
+          "caption": "AV Block 完整病因表（PPT p.24）：含先天性、冠心病、藥物（Digoxin/BB/CCB/Amiodarone/Class IC）、浸潤性疾病（Amyloid/Sarcoid/血色素沉著）、自體免疫（SLE/RA）與感染（Lyme/風濕熱/心肌炎）。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【MI 定位與危急圖譜】心肌梗塞導極總表、De Winter 與非 MI ST 上升鑑別",
+      "subtitle": "完整保留 PPT p.38, 42–43 原表與 ECG",
+      "source_ref": "PPT p.38, 42–43",
+      "figures": [
+        {
+          "image": "lec_08_fig_37.jpg",
+          "caption": "心肌梗塞解剖位置與原發導極總表（PPT p.38）：前壁 V1–V3、前側 V4–V6/aVL、廣泛前壁 V1–V6/I/aVL、高側 I/aVL、下壁 II/III/aVF、後壁 V1–V2 鏡像變化。"
+        },
+        {
+          "image": "lec_08_fig_38.jpg",
+          "caption": "De Winter Syndrome 高危 ECG（PPT p.42）：V2–V6 出現上斜型 ST 壓低（> 1 mm）接高尖對稱 T 波，合併 aVR 輕微上升（> 0.5 mm），等同急性近端 LAD 阻塞之 STEMI 等價症！"
+        }
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【鑑別總表】非心肌梗塞 ST 段上升（ST Elevation）鑑別清單",
+      "subtitle": "完整保留 PPT p.43 原表",
+      "source_ref": "PPT p.43",
+      "figures": [
+        {
+          "image": "lec_08_fig_30.jpg",
+          "caption": "ST 段上升之非 MI 鑑別總表（PPT p.43）：心室瘤、心肌心包膜炎、Takotsubo、SCAD、Prinzmetal 變異型心絞痛、良性早期再極化、LBBB/RBBB、肺栓塞、Brugada、低體溫、高血鉀／高血鈣。"
+        }
       ]
     },
     {

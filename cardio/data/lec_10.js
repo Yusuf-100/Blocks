@@ -40,7 +40,7 @@ window.CARDIO_LECTURES["10"] = {
       ],
       "exam_focus": "==張俊欽老師明示參考過去考題之高頻必考區==：① ==ECG 基礎規格（走速 25 mm/s、6 個胸前導極、P/Q/R/S/T/U 波型、Lead I＝RA/LA）==；② ==心跳速率與心軸判讀（RAD: Lead I 負、aVF 正）==；③ ==投影片紅字 Criteria（P wave 數值、QRS 振幅上限、Sokolow-Lyon > 35 mm、Romhilt-Estes 計分門檻、RVH 前三大準則）==；④ ==12 導程實戰看圖辨識 LVH、RVH 與 LAE==。",
       "skip_scope": "!!細節與非紅字數字僅作輔助理解!!：① Romhilt-Estes 細項分數分配（老師紅字主要標註總分 ≥ 5 definite、4 probable）；② 正常 QRS 各導極全套振幅細表（僅須記熟老師標紅的 II/III/aVF < 19、V5/V6 < 25、V2 < 26 mm）；③ 歷屆少數超出本堂範圍之舊題（如 117-32 LBBB 與 117-33 1° AVB 屬第 08 堂 ECG II 延伸，已於題庫保留並註明）。",
-      "study_route": "先讀第 3–4 頁（p.3-4）打穩格線換算、波形向量與 12 導程擺位 → 第 5–6 頁（p.5-6）掌握正常 P/QRS/QTc 紅字數值與 Transitional zone → 第 7–8 頁（p.7-8）練熟心跳計算與 Normal/LAD/RAD 心軸看圖 → 第 9–11 頁（p.9-11）攻克 RAE、LAE 與 LVH/RVH 紅字標準及典型圖譜 → 第 12 頁（p.12）速查總表、第 13 頁（p.13）考前總檢核並實作 21 題考古。"
+      "study_route": "先讀第 3–4 頁（p.3-4）打穩格線換算、波形向量與 12 導程擺位 → 第 5–6 頁（p.5-6）掌握正常 P/QRS/QTc 紅字數值與 Transitional zone → 第 7–8 頁（p.7-8）練熟心跳計算與 Normal/LAD/RAD 心軸看圖 → 第 9–11 頁（p.9-11）攻克 RAE、LAE 與 LVH/RVH 紅字標準及典型圖譜 → 第 12 頁（p.12）速查總表，再看第 13–16 頁（p.13-16）ECG 基礎與進階補充圖譜（含 Romhilt-Estes 評分） → 第 17 頁（p.17）考前總檢核並實作 21 題考古。"
     },
     {
       "layout": "figure_study",
@@ -297,12 +297,101 @@ window.CARDIO_LECTURES["10"] = {
       "title": "==四大腔室擴大與肥厚（RAE / LAE / LVH / RVH）速查總表==",
       "subtitle": "第一步先看心軸（I & aVF），心房擴大看 P 波（Lead II & V1），心室肥厚看 QRS（V1 & V5/V6）",
       "source_ref": "共筆 p.13–14",
-      "headers": ["病名", "重點觀察導極", "P 波／心軸特徵", "QRS 波群紅字診斷標準"],
+      "headers": [
+        "病名",
+        "重點觀察導極",
+        "P 波／心軸特徵",
+        "QRS 波群紅字診斷標準"
+      ],
       "rows": [
-        ["右心房擴大（RAE）", "Lead II, III, aVF（V1, V2 輔）", "==P pulmonale：II/III/aVF P 波尖高 > 2.5 mm（2.5 小格）==；P 軸右偏", "QRS 正常"],
-        ["左心房擴大（LAE）", "Lead V1 ＆ Lead II", "==V1 P 波負向終末面積 > 0.04 mm-s（> 1 小格）==；==II 見 M 型切跡 > 0.12s（> 3 小格）==", "QRS 正常"],
-        ["左心室肥大（LVH）", "V1 ＆ V5 / V6", "心軸正常或左偏（有時伴 LAE 或 ST-T strain）", "==R (V5 or V6) + S (V1) > 35 mm（35 小格）=="],
-        ["右心室肥大（RVH）", "Lead I, aVF ＆ V1", "==心軸右偏 ≥ +110°（Lead I 負、aVF 正）==", "==V1 R/S > 1 且 V1 R 波 > 7 mm==（Early transition）"]
+        [
+          "右心房擴大（RAE）",
+          "Lead II, III, aVF（V1, V2 輔）",
+          "==P pulmonale：II/III/aVF P 波尖高 > 2.5 mm（2.5 小格）==；P 軸右偏",
+          "QRS 正常"
+        ],
+        [
+          "左心房擴大（LAE）",
+          "Lead V1 ＆ Lead II",
+          "==V1 P 波負向終末面積 > 0.04 mm-s（> 1 小格）==；==II 見 M 型切跡 > 0.12s（> 3 小格）==",
+          "QRS 正常"
+        ],
+        [
+          "左心室肥大（LVH）",
+          "V1 ＆ V5 / V6",
+          "心軸正常或左偏（有時伴 LAE 或 ST-T strain）",
+          "==R (V5 or V6) + S (V1) > 35 mm（35 小格）=="
+        ],
+        [
+          "右心室肥大（RVH）",
+          "Lead I, aVF ＆ V1",
+          "==心軸右偏 ≥ +110°（Lead I 負、aVF 正）==",
+          "==V1 R/S > 1 且 V1 R 波 > 7 mm==（Early transition）"
+        ]
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【ECG 基礎圖譜 1/4】走紙校正規格 ＆ 標準 12 導程電極擺位",
+      "subtitle": "完整保留 PPT p.4, 6 原圖——25 mm/s（小格 0.04 s）、10 mm/mV（小格 0.1 mV）",
+      "source_ref": "PPT p.4, 6",
+      "figures": [
+        {
+          "image": "lec_10_fig_33.jpg",
+          "caption": "標準心電圖格線校正（PPT p.4）：走紙速度 25 mm/s（橫向 1 小格 = 40 ms、1 大格 = 200 ms）；增益 10 mm/mV（縱向 1 小格 = 0.1 mV、1 大格 = 0.5 mV）。"
+        },
+        {
+          "image": "lec_10_fig_34.jpg",
+          "caption": "12 導程心電圖導極擺位（PPT p.6）：6 個肢體導程（Lead I、II、III、aVR、aVL、aVF）＋ 6 個胸前導程（V1–V6），Lead I 為 RA(-) 至 LA(+) 電位差。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【ECG 基礎圖譜 2/4】波形間期總覽 ＆ 胸前 R 波遞增／過渡區",
+      "subtitle": "完整保留 PPT p.9, 18 原圖",
+      "source_ref": "PPT p.9, 18",
+      "figures": [
+        {
+          "image": "lec_10_fig_35.jpg",
+          "caption": "P-QRS-T-U 波形與間期總覽（PPT p.9）：清晰標示 PR interval、QRS duration、ST segment 與 QT interval 量測起迄點。"
+        },
+        {
+          "image": "lec_10_fig_36.jpg",
+          "caption": "胸前導程 R 波遞增與過渡區（Transitional zone，PPT p.18）：正常自 V1（rS）向 V6（qR）平滑遞增，R = S 之過渡區多位於 V3–V4。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【ECG 基礎圖譜 3/4】心率估算口訣 ＆ 正常心軸 12 導程實例",
+      "subtitle": "完整保留 PPT p.23, 27 原圖——300/大格數、1500/小格數",
+      "source_ref": "PPT p.23, 27",
+      "figures": [
+        {
+          "image": "lec_10_fig_37.jpg",
+          "caption": "心率計算原理（PPT p.23）：1 小格 = 40 ms、1 大格 = 200 ms（1 分鐘 = 300 大格 = 1500 小格）；規則心律用 300/大格數或 1500/小格數，不規則心律數 10 秒 QRS × 6。"
+        },
+        {
+          "image": "lec_10_fig_38.jpg",
+          "caption": "正常心軸（Normal axis）實例 ECG（PPT p.27）：Lead I 正向（+）且 aVF 正向（+），心軸位於 −30° 至 +90°。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【ECG 進階圖譜 4/4】左軸偏移（LAD）實例 ＆ Romhilt-Estes LVH 評分系統",
+      "subtitle": "完整保留 PPT p.28, 38 原圖——總分 ≥ 5 為 Definite LVH、4 分為 Probable LVH",
+      "source_ref": "PPT p.28, 38",
+      "figures": [
+        {
+          "image": "lec_10_fig_39.jpg",
+          "caption": "左軸偏移（LAD）實例 ECG（PPT p.28）：Lead I 正向（+）且 aVF 負向（−），須進一步看 Lead II 判斷是否超過 −30°（如 LAFB、下壁 MI、LVH）。"
+        },
+        {
+          "image": "lec_10_fig_40.jpg",
+          "caption": "Romhilt-Estes LVH 計分表（PPT p.38，補充參考）：振幅（3 分）、ST-T strain 變化（3 分）、左心房異常（3 分）、LAD −30° 以上（2 分）、QRS ≥ 0.09 s（1 分）、V5/V6 intrinsicoid ≥ 0.05 s（1 分）。"
+        }
       ]
     },
     {

@@ -40,7 +40,7 @@ window.CARDIO_LECTURES["07"] = {
       ],
       "exam_focus": "==四大萬年考點（請配合第 2–13 頁精讀）==：① 給你 5 張 12 導程或 Holter ECG 挑出「最不需裝 Pacemaker」或「AAIR 誤用」者；② ==電池壽命因子（Capacity↑、Impedance↑、Output↓、功能越少越長；鋰碘電池不可充電須整組換）==與 ==Impedance < 200 Ω 絕緣層破損 / > 3000 Ω 導線斷裂==；③ ==Unipolar（spike 大、易 pocket stimulation/EMI、禁與 ICD 並用）vs Bipolar（spike 小、抗干擾）== 與 ==VVI 增加 AF 與心衰再住院==；④ ==NBG 代碼讀寫（勿中「double」或「rapid pacing」文字陷阱）==。",
       "skip_scope": "!!老師課堂未細講或僅作背景補充!!：① 2021 ESC 初始評估流程細項（PPT p.4–5）；② Silicone vs Polyurethane 絕緣體細部化學特性（近年無單獨考題）；③ 過去共筆補充之 Junctional / Ventricular escape rhythm 生理機轉細節（仍須知其常見於 Complete AVB）。",
-      "study_route": "先用第 3–4 頁（p.3-4）練熟 SSS 五型與心電圖格數換算 → 第 5–8 頁（p.5-8）徹底分清 1°/2°/High-degree/3° AV block、裝機適應症與五大緩脈鑑別表 → 第 9–11 頁（p.9-11）掌握 IPG 鋰碘電池壽命、導線固定與單雙極／單雙腔優缺比較 → 第 12–13 頁（p.12-13）破解 NBG 代碼與 ESC 選機指引（AVB+AF 選 VVIR） → 最後第 14 頁（p.14）總檢核並實戰 39 題考古讀圖。"
+      "study_route": "先用第 3–4 頁（p.3-4）練熟 SSS 五型與心電圖格數換算 → 第 5–8 頁（p.5-8）徹底分清 1°/2°/High-degree/3° AV block、裝機適應症與五大緩脈鑑別表 → 第 9–11 頁（p.9-11）掌握 IPG 鋰碘電池壽命、導線固定與單雙極／單雙腔優缺比較 → 第 12–13 頁（p.12-13）破解 NBG 代碼與 ESC 選機指引（AVB+AF 選 VVIR） → 精讀第 14–20 頁（p.14-20）ESC 原圖、ECG 實例與共筆完整補齊（Passive/Active 導線、Silicone/Polyurethane 絕緣、計時器邏輯） → 最後第 21 頁（p.21）考前總檢核並實戰 39 題考古讀圖。"
     },
     {
       "layout": "narrative_figure",
@@ -150,17 +150,67 @@ window.CARDIO_LECTURES["07"] = {
       "title": "緩脈五大心電圖鑑別速查表（AVB vs SA Block vs Sinus Arrest）",
       "subtitle": "考場 5 秒鎖定 ECG 診斷：先找 P 波有沒有孤立、再量 PR 是否固定、最後算 P-P 倍數",
       "source_ref": "共筆 p.8, 18–19",
-      "headers": ["類別與病名", "P 波與孤立 P 波", "PR / PP Interval 特徵", "心跳／停頓與裝機原則"],
+      "headers": [
+        "類別與病名",
+        "P 波與孤立 P 波",
+        "PR / PP Interval 特徵",
+        "心跳／停頓與裝機原則"
+      ],
       "rows": [
-        ["Sinus Bradycardia", "每個 P 後皆有 QRS", "PR 正常（0.12–0.20s），PP 規律", "HR < 60 bpm（RR > 5 大格）；無症狀通常不裝"],
-        ["SA Exit Block", "漏拍處無 P 波", "異常 PP 為正常 PP 的「整數倍」", "衝動傳不出竇房結；有症狀考慮裝"],
-        ["Sinus Arrest / Pause", "漏拍處無 P 波", "異常 PP「非」正常 PP 整數倍", "停頓常 > 3 秒（15 大格）；有症狀常需裝"],
-        ["AF with SVR", "無 P 波，基線呈顫動波", "R-R 不規則（除非合併 3° AVB）", "HR < 60；停頓 > 3s 有症狀或 > 5s 無症狀須裝"],
-        ["1° AV Block", "每個 P 後皆有 QRS", "==PR > 0.20 秒（> 1 大格）==且固定", "通常無症狀，==不需裝 Pacemaker=="],
-        ["2° Mobitz Type I", "偶見孤立 P 波無 QRS", "==PR 漸長後漏拍，恢復後較短==", "運動員／無症狀不裝；有症狀考慮"],
-        ["2° Mobitz Type II", "偶見孤立 P 波無 QRS", "==PR 固定不變，突然漏拍==", "易惡化為完全阻斷，==通常都要裝=="],
-        ["High-Degree AVB", "==連續 ≥ 3 個 P 波無 QRS==", "傳導跳的 PR 固定（ratio ≥ 3:1）", "極易停跳昏厥，==必須裝 Pacemaker=="],
-        ["3° Complete AVB", "P 與 QRS 各自獨立存在", "==PR 毫無規則（AV dissociation）==", "心房 60–100 > 心室 30–40 bpm；==一律須裝=="]
+        [
+          "Sinus Bradycardia",
+          "每個 P 後皆有 QRS",
+          "PR 正常（0.12–0.20s），PP 規律",
+          "HR < 60 bpm（RR > 5 大格）；無症狀通常不裝"
+        ],
+        [
+          "SA Exit Block",
+          "漏拍處無 P 波",
+          "異常 PP 為正常 PP 的「整數倍」",
+          "衝動傳不出竇房結；有症狀考慮裝"
+        ],
+        [
+          "Sinus Arrest / Pause",
+          "漏拍處無 P 波",
+          "異常 PP「非」正常 PP 整數倍",
+          "停頓常 > 3 秒（15 大格）；有症狀常需裝"
+        ],
+        [
+          "AF with SVR",
+          "無 P 波，基線呈顫動波",
+          "R-R 不規則（除非合併 3° AVB）",
+          "HR < 60；停頓 > 3s 有症狀或 > 5s 無症狀須裝"
+        ],
+        [
+          "1° AV Block",
+          "每個 P 後皆有 QRS",
+          "==PR > 0.20 秒（> 1 大格）==且固定",
+          "通常無症狀，==不需裝 Pacemaker=="
+        ],
+        [
+          "2° Mobitz Type I",
+          "偶見孤立 P 波無 QRS",
+          "==PR 漸長後漏拍，恢復後較短==",
+          "運動員／無症狀不裝；有症狀考慮"
+        ],
+        [
+          "2° Mobitz Type II",
+          "偶見孤立 P 波無 QRS",
+          "==PR 固定不變，突然漏拍==",
+          "易惡化為完全阻斷，==通常都要裝=="
+        ],
+        [
+          "High-Degree AVB",
+          "==連續 ≥ 3 個 P 波無 QRS==",
+          "傳導跳的 PR 固定（ratio ≥ 3:1）",
+          "極易停跳昏厥，==必須裝 Pacemaker=="
+        ],
+        [
+          "3° Complete AVB",
+          "P 與 QRS 各自獨立存在",
+          "==PR 毫無規則（AV dissociation）==",
+          "心房 60–100 > 心室 30–40 bpm；==一律須裝=="
+        ]
       ]
     },
     {
@@ -320,6 +370,149 @@ window.CARDIO_LECTURES["07"] = {
           "head": "看到 ECG 問「不能裝哪個模式」的秒殺法",
           "body": "只要考題給的 ECG 出現==任何形式的 AV block（包括 2° Mobitz I、2° Mobitz II、High-degree ≥ 3:1 或 3° Complete AVB）==，就=={{past:絕對不可選 AAIR / AAI}}==（因為導線只刺激心房，訊號卡在 AV node 下不去心室，病人一樣會心跳停頓昏倒！）。",
           "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【ESC 指引原圖】緩脈初步評估流程與緩脈性心律不整分類",
+      "subtitle": "完整保留 PPT p.4–5 原圖——系統化區分 SA node 異常（SSS）與房室傳導阻斷（AVB）",
+      "source_ref": "PPT p.4–5",
+      "figures": [
+        {
+          "image": "lec_07_fig_28.jpg",
+          "caption": "ESC 疑似緩脈症狀病人初步評估（PPT p.4）：病史（心血管風險、用藥）→ 理學檢查 → 心電圖（ECG）→ 心臟影像（Cardiac imaging）評估結構異常。"
+        },
+        {
+          "image": "lec_07_fig_29.jpg",
+          "caption": "ESC 緩脈分類架構（PPT p.5）：依持續性（Persistent）與陣發性（Paroxysmal）區分，並分層為 SND（竇房結功能異常）、AVB（房室傳導阻斷）與束支阻斷（BBB）。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【ECG 實例】竇性緩脈（Sinus Bradycardia）與 2:1 AV Block",
+      "subtitle": "完整保留 PPT p.10, 18 原圖——看懂「每 P 必跟 QRS」vs「隔一個 P 掉一個 QRS」",
+      "source_ref": "PPT p.10, 18",
+      "figures": [
+        {
+          "image": "lec_07_fig_30.jpg",
+          "caption": "Sinus Bradycardia 心電圖（PPT p.10）：正常 P 波向量、心率 < 60 bpm，每一個 P 波後面都規則跟著 QRS 波。"
+        },
+        {
+          "image": "lec_07_fig_31.jpg",
+          "caption": "2:1 AV Block 心電圖（PPT p.18）：每兩個 P 波只有一個成功下傳至心室（單靠單次條帶無法區分 Mobitz I 或 II，需視 QRS 寬度與其他節段／電生理判斷）。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "【共筆完整補齊】Pacemaker 導線固定方式：Passive（Tined）vs Active（Screw-in）",
+      "subtitle": "兒童為何用 Epicardial lead？螺絲長僅 1–2 mm 為何不容易刺穿 6–10 mm 心肌？",
+      "source_ref": "PPT p.27–29｜共筆 p.12",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_07_fig_32.jpg",
+          "caption": "被動固定導線（Passive fixation / Tined lead，PPT p.28）：前端具倒鉤（tines），卡在右心室肌小樑（trabeculae carneae）中，靠外來異物發炎纖維化固定（術後 3–6 個月內須避免大幅度舉手拉扯防脫落）。"
+        },
+        {
+          "image": "lec_07_fig_33.jpg",
+          "caption": "主動固定導線（Active fixation / Screw-in / Helix lead，PPT p.29）：前端為平滑螺旋螺絲（helix），可轉入心臟腔室「任何位置」，近期臨床大多採用主動固定。"
+        }
+      ],
+      "panel_title": "Epicardial vs Endocardial 與穿孔安全性",
+      "prose": "共筆 p.12 完整比較外科心外膜導線與內科經靜脈心內膜導線：",
+      "bullets": [
+        {
+          "head": "Epicardial lead（心外膜，外科開胸／內視鏡）",
+          "body": "固定方式為 Suture-on、Epicardial stab-in 或 Myocardial screw-in；缺點是只能做 ==unipolar==、耗電量高（刺激閾值高）；主要用於 ==嬰幼兒（靜脈太細且會隨生長拉長預留的捲線）==。"
+        },
+        {
+          "head": "Active fixation（螺絲）穿孔風險迷思",
+          "body": "正常心肌厚度為 ==6–7 mm（老人可達 9–10 mm）==，早期螺絲約 2–3 mm，現行設計更縮短至 ==1–2 mm==，安全性極高（僅心肌梗塞薄壁或長期類固醇使用者須額外留意）。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "【共筆完整補齊】導線絕緣材質（Silicone vs Polyurethane）與電池阻抗判讀",
+      "subtitle": "阻抗 > 3000 Ω＝斷線、< 200 Ω＝漏電！比較 Silicone 可修補性與 Polyurethane 低摩擦優勢",
+      "source_ref": "PPT p.23–24, 34｜共筆 p.11, 13",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_07_fig_34.jpg",
+          "caption": "Silicone vs Polyurethane 絕緣導線比較（PPT p.34）：Silicone 具生物相容／穩定性且可用醫療膠修補，但較硬不易過彎；Polyurethane 管徑小、光滑、高抗撕裂，但長期易與血氧接觸氧化衰變（decay）。"
+        }
+      ],
+      "panel_title": "導線絕緣與壽命關鍵數值",
+      "prose": "電池（鋰碘電池，約 3V 以上，真空封裝不可充電須整組更換）壽命取決於容量、電路效率、輸出電量、電流消耗與導線阻抗：",
+      "bullets": [
+        {
+          "head": "==導線阻抗（Impedance）三大異常判讀（共筆 p.11）==",
+          "body": "- 正常範圍：==200–1200 Ω==。\n- ==> 3000 Ω==：電阻無限大，代表 ==導線斷裂（lead fracture）==。\n- ==< 200 Ω==：電阻過低，代表 ==絕緣體破損漏電（insulation break）==。"
+        },
+        {
+          "head": "絕緣體壽命與沾黏風險",
+          "body": "理想導線壽命（平均 ≥ 20 年，甚至達 40–50 年）應遠長於主機電池（約 10 年）；若 Polyurethane 因氧化衰變必須抽出更換，常因長期纖維化沾黏在血管與心臟內而大幅增加手術風險，故近年較少單獨使用。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【ECG 實例】VVI / AAI / DDD 節律器心電圖判讀與活動感應器",
+      "subtitle": "完整保留 PPT p.43–44, 46, 49 原圖——辨認 pacing spike 後緊跟的 P 波或寬大 QRS",
+      "source_ref": "PPT p.43–44, 46, 49",
+      "figures": [
+        {
+          "image": "lec_07_fig_24.jpg",
+          "caption": "VVI 模式心電圖（PPT p.43）：只刺激與感應心室（V），偵測到自體 QRS 即抑制（Inhibited）；注意缺乏房室同步，可能損失約 10–15% 心輸出量並誘發 Pacemaker syndrome。"
+        },
+        {
+          "image": "lec_07_fig_25.jpg",
+          "caption": "AAI 模式心電圖（PPT p.44）：只刺激與感應心房（A）；雖保留房室同步，但每年約有 1–1.5% 進展為 AV block（十年累積達 10%），故 AVB 患者絕對不可單放 AAI。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【ECG 實例】DDD 雙腔同步波形 ＆ Rate Responsive 活動感應器",
+      "subtitle": "完整保留 PPT p.46, 49 原圖",
+      "source_ref": "PPT p.46, 49",
+      "figures": [
+        {
+          "image": "lec_07_fig_26.jpg",
+          "caption": "DDD 雙腔心律調節器心電圖（PPT p.46）：能分別於心房與心室進行刺激與感應（A & V），具雙向抑制／追蹤觸發功能，完整維持房室同步（AV synchrony）。"
+        },
+        {
+          "image": "lec_07_fig_27.jpg",
+          "caption": "變時性功能不全之活動感應器（Activity Sensor，PPT p.49）：當病人靜坐、步行到跑步時，感應器依體能負荷自動調高起搏速率（VVIR / DDDR）。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "【共筆完整補齊】節律器計時器邏輯（Low Rate Rule & AV Delay）與 2021 ESC 選機指引",
+      "subtitle": "完整解釋「沒 P 波怎麼觸發？」與「AV delay 為何設 0.15–0.25 秒？」",
+      "source_ref": "PPT p.53｜共筆 p.14–15",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_07_fig_35.jpg",
+          "caption": "2021 ESC 最適節律器模式選擇流程圖（PPT p.53）：區分竇房結功能異常（SND，無變時不全選 DDD / 有則 DDDR）與 AV block（合併持續 AF 選 VVIR / 竇律選 DDD 或 DDDR）。"
+        }
+      ],
+      "panel_title": "兩套計時器與單腔風險數字",
+      "prose": "NBG Code 第 III 碼的運作背後靠兩套互鎖計時器：",
+      "bullets": [
+        {
+          "head": "Low Rate Rule 與 AV Delay",
+          "body": "- @@Low rate rule@@：每次心室去極化後啟動計時，預期時間內若無出現 P 波，則不再抑制而由心房導線放電並重置計時器。\n- @@AV delay（0.15–0.25 秒）@@：模擬正常 PR interval（0.12–0.20 s，略長以優先給自體傳導機會）；若時間內無自體 QRS，即觸發（Trigger）心室電極放電。"
+        },
+        {
+          "head": "單腔系統長期風險提醒（共筆 p.14）",
+          "body": "- 純心室起搏（VVI）：失去心房貢獻（==約 10–15% 心輸出量==），年輕／敏感者易生 ==Pacemaker syndrome==（頭暈不適），長期增加 ==AF 與心衰竭住院風險==。\n- 純心房起搏（AAI）：AV block 風險 ==年增 1–1.5%（10 年累積 ≥ 10%）==。"
         }
       ]
     },

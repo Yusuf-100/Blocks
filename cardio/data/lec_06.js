@@ -40,7 +40,7 @@ window.CARDIO_LECTURES["06"] = {
       ],
       "exam_focus": "==老師親點與歷年超高頻必考題==：① ==下壁（II/III/aVF）與前壁（V1–V6）STEMI ECG 讀圖及處置禁忌==（不可做運動心電圖／心肌灌注掃描，不可單給 warfarin 或隨意在昏厥/AVB 時急給 β-blocker）；② ==UA vs NSTEMI 以 Troponin-I 區分==、==Non-MI Troponin 升高原因（共筆黃色螢光筆標示）==；③ ==ESC 2026 NSTEMI 0h/1h–2h hs-cTn 流程與 Very high-risk 條件==；④ ==支架再狹窄機轉（Elastic recoil、Negative remodeling、Neointimal proliferation，注意 Stent thrombosis 不是再狹窄）==。",
       "skip_scope": "!!老師課堂快速帶過或今年未講（仍附 116/117 補充供參）!!：① GRACE 與 TIMI risk score 細項分數（老師明示連自己都背不住，僅須認得 UA/NSTEMI 七項指標以防國考/舊題）；② ECG 細部判讀基礎（Topic Two 前兩節今年未細講，但考古題必考）；③ PCI 實例影片細節與歷年統計百分比數字。",
-      "study_route": "先讀第 3–6 頁（p.3-6）掌握 ACS 分類、2026 ESC 新定義與 hs-cTn 酵素判讀 → 第 7–8 頁（p.7-8）練熟 STEMI 心電圖演進與前壁／下壁定位 → 第 9–12 頁（p.9-12）打通風險分層、機械併發症與抗血栓用藥 → 第 13–14 頁（p.13-14）攻克心導管、Seldinger 技術與 POBA/BMS/DES 演進 → 最後第 15 頁（p.15）總檢核並實作 19 題歷屆考古。"
+      "study_route": "先讀第 3–6 頁（p.3-6）掌握 ACS 分類、2026 ESC 新定義與 hs-cTn 酵素判讀 → 第 7–8 頁（p.7-8）練熟 STEMI 心電圖演進與前壁／下壁定位 → 第 9–12 頁（p.9-12）打通風險分層、機械併發症與抗血栓用藥 → 第 13–14 頁（p.13-14）攻克心導管、Seldinger 技術與 POBA/BMS/DES 演進 → 搭配第 15–23 頁（p.15-23）完整補充圖譜（ECG 實例、TIMI 分數、支架結構）逐張對照 → 最後第 24 頁（p.24）考前總檢核並實作 19 題歷屆考古。"
     },
     {
       "layout": "narrative_figure",
@@ -454,6 +454,161 @@ window.CARDIO_LECTURES["06"] = {
         {
           "head": "血管打通（Reperfusion）成功之 ECG 三大指標",
           "body": "成功打通血管（如影片中 RCA 血栓抽吸＋DES 置放）後可見：① ==ST segment resolution（STE 下降 > 70% 預後最佳）==；② ==4 小時內出現 T wave inversion==；③ ==加速性心室自主心律（AIVR）==。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【補充圖譜 1/4】ACS 臨床光譜、診斷分流與前壁／下壁 STEMI 心電圖",
+      "subtitle": "完整保留 PPT p.6, 8, 13–14 原圖——對照 UA / NSTEMI / STEMI 與經典導極定位",
+      "source_ref": "PPT p.6, 8, 13–14",
+      "figures": [
+        {
+          "image": "lec_06_fig_34.jpg",
+          "caption": "ACS 完整臨床光譜（PPT p.6）：從寡症狀／胸痛表現、ECG 變化（正常／ST 壓低／ST 上升／Wellens）、初步診斷（NSTE-ACS vs STEMI）到 hs-cTn 結果決定最終分類（UA / NSTEMI / STEMI）。"
+        },
+        {
+          "image": "lec_06_fig_19.jpg",
+          "caption": "缺血性胸痛分診流程（PPT p.8）：依 ECG 有無 ST 上升與心肌標記（Troponin）是否升高區分 UA、NSTEMI（Non-Q wave MI）與 STEMI（Q wave MI）。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【補充圖譜 2/4】真實 STEMI 心電圖：下壁（RCA）vs 前壁（LAD）",
+      "subtitle": "急診第一眼辨認導極上升範圍與鏡像 ST 壓低",
+      "source_ref": "PPT p.13–14",
+      "figures": [
+        {
+          "image": "lec_06_fig_35.jpg",
+          "caption": "下壁心肌梗塞（Inferior MI）12 導程 ECG（PPT p.13）：II、III、aVF 出現明顯 ST 段上升（多對應 RCA 阻塞），合併 I、aVL 鏡像 ST 壓低。"
+        },
+        {
+          "image": "lec_06_fig_36.jpg",
+          "caption": "前壁心肌梗塞（Anterior MI）12 導程 ECG（PPT p.14）：胸前導程 V1–V4 明顯 ST 段上升（對應 LAD 阻塞），範圍大者易併發心因性休克與左心衰竭。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "【補充圖譜 3/4】hs-cTn 0h/1h 快速分流、非 MI 升高原因與 TIMI 風險評分",
+      "subtitle": "ESC 0h/1h 排除與確診演算法；辨別非缺血性肌鈣蛋白升高",
+      "source_ref": "PPT p.18–21",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_06_fig_22.jpg",
+          "caption": "ESC 0h/1h 高敏感肌鈣蛋白（hs-cTn）快速流程（PPT p.18）：結合 0h 基值與 1h 變化量，分為 Rule-out（安全排除）、Observe（觀察複檢）與 Rule-in（高度懷疑 NSTEMI）三途徑。"
+        },
+        {
+          "image": "lec_06_fig_23.jpg",
+          "caption": "非心肌梗塞導致 Troponin 升高的原因總表（PPT p.19）：左側心因性（心衰、心肌炎、Takotsubo、電擊、消融、外傷）；右側系統性（肺栓塞、化療藥、腎衰竭、敗血症、中風、SAH）。"
+        }
+      ],
+      "panel_title": "TIMI Risk Score 雙版本重點",
+      "prose": "盧醫師 PPT p.20–21 列出兩套 TIMI 評分工具：",
+      "bullets": [
+        {
+          "head": "STEMI（0–14 分）vs UA/NSTEMI（0–7 分）",
+          "body": "- @@STEMI（預測 30 天死亡率）@@：年齡 65–74/≥75、SBP<100、HR>100、Killip II–IV、前壁 STE 或 LBBB、DM/HTN/angina、體重<67 kg、就醫>4h。\n- @@UA/NSTEMI（預測 14 天死亡／再梗塞／緊急血運重建）@@：年齡≥65、≥3 危險因子、已知狹窄≥50%、7 天內用 Aspirin、24h≥2 次心絞痛、ST 偏移≥0.5 mm、心肌酵素升高。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【補充圖譜 4/4】TIMI 風險分數柱狀圖原表",
+      "subtitle": "完整保留 PPT p.20–21 分數與死亡／事件率階梯",
+      "source_ref": "PPT p.20–21",
+      "figures": [
+        {
+          "image": "lec_06_fig_24.jpg",
+          "caption": "TIMI Risk Score for STEMI（PPT p.20）：隨分數由 0 升至 > 8 分，30 天死亡率由 0.8% 攀升至 35.9%。"
+        },
+        {
+          "image": "lec_06_fig_25.jpg",
+          "caption": "TIMI Risk Score for UA/NSTEMI（PPT p.21）：隨分數由 0/1 升至 6/7 分，14 天不良事件率由 4.7% 升至 40.9%。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "NSTE-ACS 分流策略 ＆ 血小板活化與抗血栓藥物標靶",
+      "subtitle": "完整保留 PPT p.24, 29 原圖——理解為何同時需要抗血小板（DAPT）與抗凝血劑",
+      "source_ref": "PPT p.24, 29",
+      "figures": [
+        {
+          "image": "lec_06_fig_26.jpg",
+          "caption": "NSTE-ACS 臨床分流圖（PPT p.24）：低風險先行 UFH/LMWH 觀察並做壓力測試；高風險（Troponin↑、動態 ECG 變化、不穩定特徵）須積極抗血栓並安排早期心導管（Catheter lab）。"
+        },
+        {
+          "image": "lec_06_fig_27.jpg",
+          "caption": "斑塊破裂後血小板活化與抗血栓藥物作用點（PPT p.29）：Aspirin 抑制 TXA2；Clopidogrel/Ticagrelor/Prasugrel 阻斷 P2Y12；GP IIb/IIIa 抑制劑阻斷纖維蛋白原橋接。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "再灌流證據：Primary PCI vs 血栓溶解劑 ＆ Door-to-Balloon 時間與死亡率",
+      "subtitle": "Time is Muscle！每延遲 30 分鐘，1 年死亡相對風險增加 7.5%",
+      "source_ref": "PPT p.30–32",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_06_fig_28.jpg",
+          "caption": "PAMI 23 項 RCT 統合分析（n = 7,739，PPT p.30）：Primary PCI 相較於血栓溶解治療（Lysis），顯著降低死亡（7.0% vs 9.3%）、再梗塞（2.5% vs 6.8%）、出血性腦中風（0.1% vs 1.0%）與總中風（1.0% vs 2.0%）。"
+        },
+        {
+          "image": "lec_06_fig_29.jpg",
+          "caption": "NRMI-3/4 統計（n = 29,222，PPT p.31）：Door-to-Balloon 時間從 < 90 分鐘延後至 > 150 分鐘，院內死亡率由 3.0% 飆升至 7.4%（p < 0.0001）。"
+        }
+      ],
+      "panel_title": "臨床時間指標提醒",
+      "prose": "STEMI 搶救原則是「==愈快打通，存活心肌愈多==」：標準目標為 Door-to-Balloon < 90 分鐘（跨院轉診 < 120 分鐘）。"
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "心導管實務：Seldinger 穿刺技術 ＆ 正常左右冠狀動脈造影解剖",
+      "subtitle": "完整保留 PPT p.37–38 原圖——看懂左主幹/LAD/LCX 與 RCA 的典型攝影輪廓",
+      "source_ref": "PPT p.37–38",
+      "figures": [
+        {
+          "image": "lec_06_fig_30.jpg",
+          "caption": "Seldinger 經皮血管穿刺技術（PPT p.38）：穿刺動脈 → 送入軟導絲（guidewire） → 拔針留線 → 套入動脈鞘管（sheath）建立安全通路。"
+        },
+        {
+          "image": "lec_06_fig_37.jpg",
+          "caption": "正常左／右冠狀動脈血管攝影與解剖對照（PPT p.37）：左圖為 LCA（左主幹分出 LAD 與 LCX 及對角枝／鈍緣枝）；右圖為 RCA（分出銳緣枝與後降枝 PDA）。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "PCI 介入治療演進史：POBA → BMS → DES → BRS 支架對照",
+      "subtitle": "為何氣球擴張容易再狹窄？比較裸金屬支架（BMS）與塗藥支架（DES）機轉差異",
+      "source_ref": "PPT p.45, 47–48",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_06_fig_31.jpg",
+          "caption": "PCI 演進時間軸（PPT p.45）：1977 年氣球擴張術（POBA）→ 1994 年裸金屬支架（BMS）→ 2003 年塗藥支架（DES），再狹窄與緊急繞道手術率大幅下降。"
+        },
+        {
+          "image": "lec_06_fig_32.jpg",
+          "caption": "裸金屬支架（BMS，PPT p.47）：剛性金屬架避免彈性回縮（recoil）與負向重塑，但支架內再狹窄（約 30%）主因是平滑肌／內膜過度增生（intimal proliferation）。"
+        }
+      ],
+      "panel_title": "塗藥支架（DES）如何克服再狹窄？",
+      "prose": "BMS 雖解決了氣球擴張後的彈性回縮，卻引發內膜過度增生；==DES 在金屬骨架外包覆聚合物與抗增生藥物（如 Sirolimus／Everolimus）==，緩慢釋放抑制血管平滑肌增生，大幅降低再狹窄率（但需配合較完整之雙抗血小板治療 DAPT 防支架血栓）。"
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "塗藥支架（DES）與生物可吸收支架（BRS）結構圖",
+      "subtitle": "完整保留 PPT p.48 原圖",
+      "source_ref": "PPT p.48",
+      "figures": [
+        {
+          "image": "lec_06_fig_33.jpg",
+          "caption": "塗藥支架（DES）與生物可吸收支架（BRS）構成（PPT p.48）：包含金屬或可降解骨架、輸送系統（delivery system）、藥物塗層與聚合物緩釋層。"
         }
       ]
     },

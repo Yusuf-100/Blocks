@@ -45,7 +45,7 @@ window.CARDIO_LECTURES["09"] = {
       ],
       "exam_focus": "==余文鍾老師親圈與 113–117 高頻必考題==：① ==HCM 定義（排除高血壓/瓣膜病）、遺傳模式（AD + sarcomere）、ASH/SAM 機轉（白努力定律）、LVOTO 預後較差、SCD 危險因子（記得余師點名共識四項，LVOTO 非該共識單選項目）與禁用 DHP-CCB==；② ==DCM 不良預後紅圈指標（是 Low LVEF，不是 High LVEF；Na+ 下降、尿酸上升、BNP 上升）==；③ ==Myocarditis 預後最佳指標＝Cardiac MRI delayed enhancement（LGE）==；④ ==RCM（Amyloidosis）vs CP（Dip and plateau / Square root sign）==。",
       "skip_scope": "!!今年新增藥物試驗細目與部分舊資料僅作脈絡參考!!：① MAPLE-HCM（Aficamten vs β-blocker）與 ACACIA-HCM（2026 非阻塞型研究）共筆明示不重要；② Dallas Criteria 病理分類細則（老師快速帶過）；③ 心肌炎抗病毒與免疫抑制劑療效細節（112 舊共筆註記，今年未強調）。",
-      "study_route": "先讀第 3–7 頁（p.3-7）一次打通心肌病變分類與 HCM 的病理、ASH/SAM、Apical 型、SCD 風險與治療禁忌 → 第 8–9 頁（p.8-9）記熟 DCM 病因存活率與 11 項紅圈不良預後因子 → 第 10–12 頁（p.10-12）掌握 RCM/Amyloidosis 與 RCM vs CP 血流動力差異表 → 第 13–14 頁（p.13-14）攻克 Myocarditis 病程、Biopsy vs LGE 預後指標 → 第 15 頁（p.15）總表對照、第 16 頁（p.16）最終檢核並實作 20 題考古。"
+      "study_route": "先讀第 3–7 頁（p.3-7）一次打通心肌病變分類與 HCM 的病理、ASH/SAM、Apical 型、SCD 風險與治療禁忌 → 第 8–9 頁（p.8-9）記熟 DCM 病因存活率與 11 項紅圈不良預後因子 → 第 10–12 頁（p.10-12）掌握 RCM/Amyloidosis 與 RCM vs CP 血流動力差異表 → 第 13–14 頁（p.13-14）攻克 Myocarditis 病程、Biopsy vs LGE 預後指標 → 第 15 頁（p.15）總表對照，搭配第 16–21 頁（p.16-21）完整補充圖譜（病理、2024 HCM 新藥試驗、DCM 存活曲線、RCM 類澱粉實圖） → 第 22 頁（p.22）最終檢核並實作 20 題考古。"
     },
     {
       "layout": "narrative_figure",
@@ -315,15 +315,47 @@ window.CARDIO_LECTURES["09"] = {
       "title": "==必考鑑別：Restrictive Cardiomyopathy (RCM) vs Constrictive Pericarditis (CP)==",
       "subtitle": "考場常問「何者較容易出現在 CP」或「兩者有何不同」——抓緊鈣化、心導管壓與肺動脈壓三大差異",
       "source_ref": "PPT p.39–40｜共筆 p.15, 23",
-      "headers": ["比較項目", "Restrictive Cardiomyopathy (RCM)", "Constrictive Pericarditis (CP)"],
+      "headers": [
+        "比較項目",
+        "Restrictive Cardiomyopathy (RCM)",
+        "Constrictive Pericarditis (CP)"
+      ],
       "rows": [
-        ["病變位置與病因", "==心肌本身硬==（Amyloidosis 最常見、浸潤病、心臟移植後）", "==心包膜外殼硬==（急性心包膜炎後遺症、心臟手術、胸部創傷／放療）"],
-        ["胸部 X 光（CXR）", "無心包鈣化；心房極度擴大", "==明顯心包膜鈣化（Calcification）==；心房中度擴大"],
-        ["心電圖（ECG）", "低電壓、Pseudo-infarction、BBBs 或 AV block", "非特異性 ST-T／再極化異常（T 波小或倒置），傳導阻斷較少"],
-        ["CT / MRI", "心包膜厚度正常", "==心包膜增厚（> 4 mm）與鈣化=="],
-        ["心導管血流動力", "整個舒張期皆受限；==肺動脈壓常較高==且左右室舒張末壓不同", "==Dip and plateau（Square root sign）==；==Diastolic equilibration==（左右心舒張壓幾乎相同）與心室相互推擠"],
-        ["心肌切片", "心肌纖維化、排列異常或物質浸潤", "心肌本身正常，病變僅在心包膜"],
-        ["共同點", "心室未擴張、心房擴大、舒張功能異常、喘、疲倦、水腫、JVD", "同左"]
+        [
+          "病變位置與病因",
+          "==心肌本身硬==（Amyloidosis 最常見、浸潤病、心臟移植後）",
+          "==心包膜外殼硬==（急性心包膜炎後遺症、心臟手術、胸部創傷／放療）"
+        ],
+        [
+          "胸部 X 光（CXR）",
+          "無心包鈣化；心房極度擴大",
+          "==明顯心包膜鈣化（Calcification）==；心房中度擴大"
+        ],
+        [
+          "心電圖（ECG）",
+          "低電壓、Pseudo-infarction、BBBs 或 AV block",
+          "非特異性 ST-T／再極化異常（T 波小或倒置），傳導阻斷較少"
+        ],
+        [
+          "CT / MRI",
+          "心包膜厚度正常",
+          "==心包膜增厚（> 4 mm）與鈣化=="
+        ],
+        [
+          "心導管血流動力",
+          "整個舒張期皆受限；==肺動脈壓常較高==且左右室舒張末壓不同",
+          "==Dip and plateau（Square root sign）==；==Diastolic equilibration==（左右心舒張壓幾乎相同）與心室相互推擠"
+        ],
+        [
+          "心肌切片",
+          "心肌纖維化、排列異常或物質浸潤",
+          "心肌本身正常，病變僅在心包膜"
+        ],
+        [
+          "共同點",
+          "心室未擴張、心房擴大、舒張功能異常、喘、疲倦、水腫、JVD",
+          "同左"
+        ]
       ]
     },
     {
@@ -397,13 +429,148 @@ window.CARDIO_LECTURES["09"] = {
       "title": "三大心肌病變（HCM / DCM / RCM）與心肌炎總整理對照表",
       "subtitle": "考前橫向對照：形態、常見病因、理學與 ECG/超音波關鍵特徵",
       "source_ref": "共筆 p.21–22",
-      "headers": ["項目", "HCM（肥厚型）", "DCM（擴張型）", "RCM（限制型）", "Myocarditis（心肌炎）"],
+      "headers": [
+        "項目",
+        "HCM（肥厚型）",
+        "DCM（擴張型）",
+        "RCM（限制型）",
+        "Myocarditis（心肌炎）"
+      ],
       "rows": [
-        ["心室形態與 EF", "左室肥厚 >1.5 cm、腔室小；EF 正常或高", "==心室擴大、壁薄、EF 明顯下降==", "室壁正常或微厚、腔室不擴大；==EF 正常、舒張差==", "急性期可正常或局部運動不良；重症 EF < 35%"],
-        ["核心病因", "==AD 遺傳（Sarcomere: MYH7/MYBPC3/TNNT）==；須排除高血壓/AS", "約 50% 特發性；圍產期預後最好、HIV/浸潤最差", "Secondary 主流：==Amyloidosis 最常見==、類肉瘤、血鐵沉積", "==病毒最常見==（Parvovirus B19, Coxsackie B, COVID-19）"],
-        ["理學／代表徵象", "雙峰脈、==LLSB 收縮期雜音（Valsalva 變大）==、S4", "S3 奔馬律、肺/周邊水腫", "頸靜脈怒張、水腫、S3、AF（較無胸痛）", "前驅感冒/腸胃炎、類 ACS 胸痛（但 CAG 正常）"],
-        ["ECG / 檢查", "V4–V6 深 T 倒置（Apical）；Echo 見 ASH + SAM", "低電壓或非特異 ST-T；Echo 收縮壁不增厚", "Amyloidosis 見 ==Low voltage + 假性 Q 波==", "Diffuse T inversion；==切片金標準；MRI LGE 看預後=="],
-        ["治療與預後重點", "β-blocker、==non-DHP CCB==、Mavacamten；無阻塞優於有阻塞", "心衰標準治療；紅圈指標越多（Low LVEF/Na↓/BNP↑）預後越差", "治療潛在浸潤病因與利尿減輕充血；兒童預後差", "80% 自癒；重症用 LVAD/ECMO；可進展為 ==DCM=="]
+        [
+          "心室形態與 EF",
+          "左室肥厚 >1.5 cm、腔室小；EF 正常或高",
+          "==心室擴大、壁薄、EF 明顯下降==",
+          "室壁正常或微厚、腔室不擴大；==EF 正常、舒張差==",
+          "急性期可正常或局部運動不良；重症 EF < 35%"
+        ],
+        [
+          "核心病因",
+          "==AD 遺傳（Sarcomere: MYH7/MYBPC3/TNNT）==；須排除高血壓/AS",
+          "約 50% 特發性；圍產期預後最好、HIV/浸潤最差",
+          "Secondary 主流：==Amyloidosis 最常見==、類肉瘤、血鐵沉積",
+          "==病毒最常見==（Parvovirus B19, Coxsackie B, COVID-19）"
+        ],
+        [
+          "理學／代表徵象",
+          "雙峰脈、==LLSB 收縮期雜音（Valsalva 變大）==、S4",
+          "S3 奔馬律、肺/周邊水腫",
+          "頸靜脈怒張、水腫、S3、AF（較無胸痛）",
+          "前驅感冒/腸胃炎、類 ACS 胸痛（但 CAG 正常）"
+        ],
+        [
+          "ECG / 檢查",
+          "V4–V6 深 T 倒置（Apical）；Echo 見 ASH + SAM",
+          "低電壓或非特異 ST-T；Echo 收縮壁不增厚",
+          "Amyloidosis 見 ==Low voltage + 假性 Q 波==",
+          "Diffuse T inversion；==切片金標準；MRI LGE 看預後=="
+        ],
+        [
+          "治療與預後重點",
+          "β-blocker、==non-DHP CCB==、Mavacamten；無阻塞優於有阻塞",
+          "心衰標準治療；紅圈指標越多（Low LVEF/Na↓/BNP↑）預後越差",
+          "治療潛在浸潤病因與利尿減輕充血；兒童預後差",
+          "80% 自癒；重症用 LVAD/ECMO；可進展為 ==DCM=="
+        ]
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【補充圖譜 1/6】Braunwald 心肌病變分類 ＆ HCM 肌節基因突變",
+      "subtitle": "完整保留 PPT p.5, 7 原圖",
+      "source_ref": "PPT p.5, 7",
+      "figures": [
+        {
+          "image": "lec_09_fig_21.jpg",
+          "caption": "Braunwald 12th 心肌病變分類總表（PPT p.5）：比較 HCM、DCM、RCM 等形態與基因／非基因病因。"
+        },
+        {
+          "image": "lec_09_fig_22.jpg",
+          "caption": "HCM 肌節蛋白（Sarcomere）基因突變圖（PPT p.7）：約 50% 為自體顯性致病突變，最常見為 MYH7（β-肌球蛋白重鏈）、MYBPC3（結合蛋白 C）與 TNNT2（心肌肌鈣蛋白 T）。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【補充圖譜 2/6】HCM 肉眼病理與顯微鏡心肌紊亂（Disarray）＆ 預後曲線",
+      "subtitle": "完整保留 PPT p.8, 14 原圖",
+      "source_ref": "PPT p.8, 14",
+      "figures": [
+        {
+          "image": "lec_09_fig_23.jpg",
+          "caption": "HCM 病理實圖（PPT p.8）：肉眼見不對稱室中隔肥厚（ASH）與窄小左心室腔；顯微切片見心肌纖維雜亂排列（myocyte disarray）與間質纖維化。"
+        },
+        {
+          "image": "lec_09_fig_24.jpg",
+          "caption": "HCM 預後預測曲線（JACC 2005，PPT p.14）：存在左心室流出道（LVOT）阻塞者無事件存活率顯著較差，接受手術心肌切除（myectomy）可改善預後。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "【補充圖譜 3/6】2024 AHA/ACC HCM 猝死預防（ICD）與新藥 Aficamten 試驗",
+      "subtitle": "完整收錄 SEQUOIA-HCM、MAPLE-HCM 與 ACACIA-HCM 三大最新 NEJM 試驗證據",
+      "source_ref": "PPT p.18, 21, 23, 27",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_09_fig_25.jpg",
+          "caption": "2024 AHA/ACC HCM ICD 植入決策流程（PPT p.18）：考量猝死家族史、壁厚 > 30 mm、不明昏厥、NSVT、LVEF < 50%、心尖室壁瘤與廣泛 LGE。"
+        },
+        {
+          "image": "lec_09_fig_26.jpg",
+          "caption": "SEQUOIA-HCM 試驗（NEJM 2024，PPT p.21）：新一代心肌肌球蛋白抑制劑 Aficamten 顯著提升阻塞性 HCM（oHCM）患者之峰值攝氧量（peak VO2）。"
+        }
+      ],
+      "panel_title": "心肌肌球蛋白抑制劑（Mavacamten / Aficamten）新進展",
+      "prose": "繼 Mavacamten（EXPLORER-HCM）後，Aficamten 在 2024–2025 年多項研究進一步驗證療效（下頁附原圖）。"
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【補充圖譜 4/6】MAPLE-HCM（單藥對決 β-blocker）＆ ACACIA-HCM（非阻塞型）",
+      "subtitle": "完整保留 PPT p.23, 27 最新 NEJM 臨床試驗原圖",
+      "source_ref": "PPT p.23, 27",
+      "figures": [
+        {
+          "image": "lec_09_fig_27.jpg",
+          "caption": "MAPLE-HCM 研究（NEJM 2025，PPT p.23）：頭對頭比較 Aficamten 與 Metoprolol 治療 oHCM，Aficamten 對運動耐受與峰值攝氧量改善更為顯著。"
+        },
+        {
+          "image": "lec_09_fig_28.jpg",
+          "caption": "ACACIA-HCM 研究（NEJM 2025，PPT p.27）：探討 Aficamten 用於「非阻塞性」HCM（nHCM）之症狀與心功能指標變化。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【補充圖譜 5/6】DCM 各病因存活曲線 ＆ 11 項不良預後紅圈指標表",
+      "subtitle": "完整保留 PPT p.31–32 原圖——HIV 心肌病變與浸潤性預後最差、周產期最佳",
+      "source_ref": "PPT p.31–32",
+      "figures": [
+        {
+          "image": "lec_09_fig_29.jpg",
+          "caption": "DCM 各病因長期存活率曲線（PPT p.31）：周產期心肌病變（Peripartum）預後最佳；HIV 相關、浸潤性與 Doxorubicin 化療毒性心肌病變存活率較差。"
+        },
+        {
+          "image": "lec_09_fig_30.jpg",
+          "caption": "DCM 不良預後因子總表（PPT p.32）：紅圈標記包含 NYHA III/IV、低 LVEF、顯著左室擴大、複雜心室心律不整、昏厥、高 BNP、低血鈉、高尿酸與高充填壓等。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_gallery",
+      "title": "【補充圖譜 6/6】RCM 類澱粉病理實圖 ＆ 心肌炎臨床光譜",
+      "subtitle": "完整保留 PPT p.35, 44 原圖",
+      "source_ref": "PPT p.35, 44",
+      "figures": [
+        {
+          "image": "lec_09_fig_31.jpg",
+          "caption": "限制性心肌病變（RCM）肉眼與組織病理（PPT p.35）：心室腔未擴大但雙心房明顯擴大、室壁僵硬增厚，顯微可見細胞外無定形浸潤物（如 Amyloidosis）。"
+        },
+        {
+          "image": "lec_09_fig_32.jpg",
+          "caption": "ESC 心肌炎臨床表現與預後光譜（PPT p.44）：從寡症狀／胸痛／心律不整到急性心衰、猛爆性心因性休克與心因性猝死；預後涵蓋完全康復、殘留心功能不全或演變為 DCM。"
+        }
       ]
     },
     {
