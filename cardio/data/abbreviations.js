@@ -296,6 +296,10 @@ window.CARDIO_ABBR = {
       "en": "Acute Myocardial Infarction",
       "zh": "急性心肌梗塞"
     },
+    "AMT": {
+      "en": "Adjusted Medical Therapy",
+      "zh": "調整性藥物治療（心衰竭指引名詞）"
+    },
     "ANA": {
       "en": "Antinuclear Antibody",
       "zh": "抗核抗體（自體免疫結締組織疾病篩檢指標）"
@@ -620,6 +624,10 @@ window.CARDIO_ABBR = {
       "en": "Coronary Computed Tomography Angiography",
       "zh": "冠狀動脈電腦斷層血管攝影"
     },
+    "CCWR": {
+      "en": "Counterclockwise Rotation",
+      "zh": "逆時針旋轉（Typical atrial flutter 繞三尖瓣環傳導方向）"
+    },
     "CDSS": {
       "en": "Clinical Decision Support System",
       "zh": "臨床決策輔助系統"
@@ -652,6 +660,10 @@ window.CARDIO_ABBR = {
       "en": "CHF, HTN, Age ≥75, DM, Stroke/TIA (2)",
       "zh": "初代心房顫動中風風險評分"
     },
+    "CHARM-Preserved": {
+      "en": "Candesartan in Heart Failure Assessment of Reduction in Mortality and Morbidity",
+      "zh": "評估 ARB 用於 HFmrEF/HFpEF 之經典臨床試驗"
+    },
     "CHA₂DS₂-VA": {
       "en": "CHF, HTN, Age ≥75 (2), DM, Stroke/TIA (2), Vascular disease, Age 65–74",
       "zh": "2024 ESC 最新心房顫動中風風險評分（已移除性別因子，最高 8 分）"
@@ -659,10 +671,6 @@ window.CARDIO_ABBR = {
     "CHA₂DS₂-VASc": {
       "en": "CHA2DS2-VA + Sex category (Female)",
       "zh": "舊版心房顫動中風風險評分（含女性加分，最高 9 分）"
-    },
-    "CHARM-Preserved": {
-      "en": "Candesartan in Heart Failure Assessment of Reduction in Mortality and Morbidity",
-      "zh": "評估 ARB 用於 HFmrEF/HFpEF 之經典臨床試驗"
     },
     "CHD": {
       "en": "Congenital Heart Disease",
@@ -867,6 +875,10 @@ window.CARDIO_ABBR = {
     "CVP": {
       "en": "Central Venous Pressure",
       "zh": "中心靜脈壓（正常約 0–8 mmHg / <8–10 cmH₂O）"
+    },
+    "CWR": {
+      "en": "Clockwise Rotation",
+      "zh": "順時針旋轉（Reverse typical atrial flutter 繞三尖瓣環傳導方向）"
     },
     "CXR": {
       "en": "Chest X-Ray (Chest Radiograph)",
@@ -1120,6 +1132,10 @@ window.CARDIO_ABBR = {
       "en": "Ejection Fraction",
       "zh": "射出分率（EF = (EDV − ESV) / EDV）"
     },
+    "EGPA": {
+      "en": "Eosinophilic Granulomatosis with Polyangiitis",
+      "zh": "嗜伊紅性肉芽腫併多發性血管炎（原 Churg-Strauss syndrome）"
+    },
     "EHJ": {
       "en": "European Heart Journal",
       "zh": "歐洲心臟學雜誌"
@@ -1280,6 +1296,10 @@ window.CARDIO_ABBR = {
       "en": "Fugl-Meyer Assessment",
       "zh": "傅格-梅爾動作功能評量表（中風後動作恢復標準評估）"
     },
+    "FMF": {
+      "en": "Familial Mediterranean Fever",
+      "zh": "家族性地中海熱（遺傳性自體發炎疾病，易引起心包膜炎）"
+    },
     "FMT": {
       "en": "Fast-Track Medication Titration",
       "zh": "心衰竭住院期間至出院前快速藥物劑量調升"
@@ -1299,6 +1319,10 @@ window.CARDIO_ABBR = {
     "GBM": {
       "en": "Glioblastoma Multiforme",
       "zh": "多形性膠質母細胞瘤（需手術搭配 CCRT + TMZ）"
+    },
+    "GDIT": {
+      "en": "Guideline-Directed Interventions and Therapies",
+      "zh": "指引導向介入與治療"
     },
     "GDMT": {
       "en": "Guideline-Directed Medical Therapy",
@@ -1339,6 +1363,10 @@ window.CARDIO_ABBR = {
     "Gy": {
       "en": "Gray",
       "zh": "戈瑞（輻射吸收劑量 SI 單位：1 Gy = 1 J/kg = 100 cGy）"
+    },
+    "H-ISDN": {
+      "en": "Hydralazine and Isosorbide Dinitrate",
+      "zh": "Hydralazine 併 Isosorbide dinitrate（A-HeFT 試驗特定族群心衰用藥）"
     },
     "H/CL": {
       "en": "Heart-to-Contralateral Lung Ratio",
@@ -1848,6 +1876,10 @@ window.CARDIO_ABBR = {
       "en": "Left Subclavian Artery",
       "zh": "左鎖骨下動脈"
     },
+    "LUS": {
+      "en": "Lung Ultrasound",
+      "zh": "肺部超音波（以 B-line 評估急性肺水腫）"
+    },
     "LUSB": {
       "en": "Left Upper Sternal Border",
       "zh": "左上胸骨緣（肺動脈瓣聽診區）"
@@ -1931,6 +1963,10 @@ window.CARDIO_ABBR = {
     "MCP-1": {
       "en": "Monocyte Chemoattractant Protein-1",
       "zh": "單核球趨化蛋白-1"
+    },
+    "MCTD": {
+      "en": "Mixed Connective Tissue Disease",
+      "zh": "混合性結締組織疾病"
     },
     "MCV": {
       "en": "Mean Corpuscular Volume",
@@ -2844,6 +2880,10 @@ window.CARDIO_ABBR = {
       "en": "Sudden Cardiac Death",
       "zh": "心因性猝死"
     },
+    "SCORE2": {
+      "en": "Systematic Coronary Risk Evaluation 2",
+      "zh": "歐洲 10 年心血管事件風險評估系統（2024 ESC 高血壓指引採用）"
+    },
     "SDH": {
       "en": "Systolic-Diastolic Hypertension",
       "zh": "收縮舒張混合型高血壓"
@@ -3148,6 +3188,10 @@ window.CARDIO_ABBR = {
       "en": "Tricuspid Regurgitation",
       "zh": "三尖瓣逆流（全收縮期雜音伴隨吸氣增強 Carvallo 徵與 JVP 大 V 波）"
     },
+    "TRAPS": {
+      "en": "Tumor Necrosis Factor Receptor-1 Associated Periodic Syndrome",
+      "zh": "腫瘤壞死因子受體相關週期性症候群"
+    },
     "TRED-HF": {
       "en": "Therapy Withdrawal in Recovered Dilated Cardiomyopathy Trial",
       "zh": "證實心衰射出分率恢復後停藥極易復發（Recovery ≠ Cured）之試驗"
@@ -3155,6 +3199,10 @@ window.CARDIO_ABBR = {
     "TS": {
       "en": "Tricuspid Stenosis",
       "zh": "三尖瓣狹窄（舒張期隆隆雜音）"
+    },
+    "TSAT": {
+      "en": "Transferrin Saturation",
+      "zh": "轉鐵蛋白飽和度（Serum iron / TIBC，< 20% 提示缺鐵）"
     },
     "TSH": {
       "en": "Thyroid-Stimulating Hormone",
@@ -3199,6 +3247,10 @@ window.CARDIO_ABBR = {
     "ULP": {
       "en": "Ulcer-Like Projection",
       "zh": "潰瘍樣突出（IMH 內膜破口連通假腔，極易惡化為剝離與破裂）"
+    },
+    "V/Q": {
+      "en": "Ventilation/Perfusion Scan",
+      "zh": "肺部通氣與灌注核醫掃描（唯一可排除高機率 PE、診斷 CTEPH 必備）"
     },
     "VA": {
       "en": "Ventricular Arrhythmia",
@@ -3347,10 +3399,6 @@ window.CARDIO_ABBR = {
     "VVS": {
       "en": "Vasovagal Syncope",
       "zh": "血管迷走神經性昏厥（最常見的反射性昏厥）"
-    },
-    "V/Q": {
-      "en": "Ventilation/Perfusion Scan",
-      "zh": "肺部通氣與灌注核醫掃描（唯一可排除高機率 PE、診斷 CTEPH 必備）"
     },
     "WBRT": {
       "en": "Whole-Brain Radiation Therapy",
