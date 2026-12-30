@@ -1,3 +1,4 @@
+window.CARDIO_LECTURES = window.CARDIO_LECTURES || {};
 window.CARDIO_LECTURES["28"] = {
   "meta": {
     "id": "28",
@@ -40,7 +41,7 @@ window.CARDIO_LECTURES["28"] = {
       ],
       "exam_focus": "本堂投影片黃底／紅字標記與 Part 1 歷屆高頻考點：\n1. {{past:放射科醫師角色}}：為影像判讀專家、支援臨床決策、可設介入治療門診（如洗腎瘻管照護），且在間質性肺病或骨腫瘤與病理科同等重要；@@並非隱形角色、非 primary physician，也不會被 AI 取代@@。\n2. {{past:Photoelectric absorption}}：發生於 K-shell，用於@@低對比組織（如乳房）@@、可提供高軟組織對比，但低能光子=={{prof:完全被病人吸收}}==（劑量較高；plain film 與 CT 皆會發生）。\n3. {{past:Compton scattering}}：高 kV、散射光子造成對比差，對@@血管攝影室醫療人員@@散射傷害最大。\n4. 劑量與單位：有效劑量 SI 單位為 =={{past:Sievert}}（Sv）==；組織加權因子 =={{past:Brain}} 0.001（最小）== < @@Lung/Breast 0.012 < Gonad 0.020@@；台灣背景輻射 {{past:1.5–3.0 mSv/yr}}、CXR {{past:0.02 mSv}}、LDCT {{past:< 1.5 mSv}}。\n5. 顯影劑：Iodine 因高原子序與低成本被選用，同時提高 =={{past:SNR}} 與 {{past:CNR}}==；{{past:LOCM}} 滲透壓仍高於血液；打藥後觀察 ==15 分鐘==；腎不良採前後補水與減量，@@不必禁食 8 小時@@。",
       "skip_scope": "投影片中部分純歷史細節（如 Clarence Dally 事蹟年份、各年度醫療輻射統計細表）與國外網站介紹截圖（STATdx YouTube 連結頁面），了解大意即可；重點請集中於兩大光子效應、劑量單位換算表與顯影劑臨床安全規範。",
-      "study_route": "先讀第 3 頁（p.3）建立放射科醫師定位與推薦網站 → 第 4 頁（p.4）掌握 X-ray 發現史與物理產生機制 → 第 5–7 頁（p.5-7）徹底分清 X 光衰減 HU 值、光電效應 vs 康普頓散射與乳房／胸腔攝影差異 → 第 8–9 頁（p.8-9）記牢 Sievert 單位、ALARA 與常見檢查劑量 → 第 10–11 頁（p.10-11）吃透顯影劑分類、動態顯影與腎毒性防護 → 最後用第 12 頁（p.12）總結並刷完 27 題考古題。"
+      "study_route": "先讀第 3–5 頁（p.3-5）了解放射科角色類比、Imaging 3.0、AP vs PA 放大與侖琴發現史 → 第 6–10 頁（p.6-10）吃透 X 光管、mAs/kVp、光電吸收（乳攝）vs 康普頓散射（CXR） → 第 11–14 頁（p.11-14）掌握 Sv 劑量單位、ALARA、折壽對照與癌死風險曲線 → 第 15–17 頁（p.15-17）LDCT（0.5 mSv）、肝癌動態顯影（快進快出）與顯影劑滲透壓／腎保護 → 第 18 頁（p.18）總檢核＋27 題考古。"
     },
     {
       "layout": "narrative_figure",
@@ -64,6 +65,54 @@ window.CARDIO_LECTURES["28"] = {
         {
           "head": "{{past:推薦 vs 不推薦之放射線學參考資源}}",
           "body": "• **推薦資源**：@@Radiopaedia.org@@（2005 年 12 月成立，免費瀏覽、開放編輯並由編輯審核的全球影像百科）、@@Learning Radiology@@、@@Radiology Assistant@@（radiologyassistant.nl）、@@STATdx@@（陽明交大圖書館電子資料庫）。\n• **考題陷阱（109-30）**：{{past:UpToDate}} 因影像學更新相對較慢且非專科影像圖譜庫，被吳醫師列為非放射線學首選推薦資源。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "影像醫學定位（檢察官類比）與 Imaging 3.0 價值轉型",
+      "subtitle": "臨床醫師＝警察、影像醫師＝檢察官、病理醫師＝法官；從「衝量」轉向「價值照護」",
+      "source_ref": "PPT p.4–7, 10｜共筆 Part 1 p.3–5",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_28_fig_14.jpg",
+          "caption": "經典角色類比：臨床醫師（警察，抓線索）↔ 影像醫學（檢察官，用非侵入證據還原解剖與功能）↔ 病理醫師（法官，切片最終判決）。"
+        },
+        {
+          "image": "lec_28_fig_15.jpg",
+          "caption": "Imaging 2.0 → 3.0 範式轉移：從以「量」為中心、被動判讀，轉變為以「病人與結果價值」為核心的顧問式跨專科團隊。"
+        }
+      ],
+      "prose": "吳銘庭醫師特別推薦三個醫學系學生必收藏的免費／校內權威資源：**STATdx**（影像百科，涵蓋 4,700+ 診斷）、**Radiopaedia.org**（全球最大免費病例庫）與 **Radiology Assistant**（荷蘭放射學會超清楚教學圖解）。同時強調法律已賦予開立游離輻射檢查之臨床醫師新責任——必須具備「正當性評估（justification）」能力。",
+      "bullets": [
+        {
+          "head": "胸部 X 光 AP vs PA View 判讀關鍵",
+          "body": "標準站姿 ==PA view（後前位）==：心臟靠近底片，放大率最小，可準確量測心胸比（CT ratio < 0.5）；臥床行動式 ==AP view（前後位）==：心臟遠離底片，**心影會被假性放大**，切勿直接診斷心臟擴大！"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "AP vs PA 放大效應與侖琴發現 X 光（1895）",
+      "subtitle": "第一張人類活體骨骼影像：侖琴夫人的手（1901 首屆諾貝爾物理獎）",
+      "source_ref": "PPT p.10, 14–15｜共筆 Part 1 p.5–6",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_28_fig_16.jpg",
+          "caption": "AP vs PA 投射幾何：射源在前方（AP）時，靠前的心臟離接收板遠而放大；射源在後方（PA）時心臟貼近接收板，大小最貼近真實解剖。"
+        },
+        {
+          "image": "lec_28_fig_17.jpg",
+          "caption": "1895/11/8 侖琴（Röntgen）於德國烏茲堡大學研究陰極射線時發現能穿透軟組織的「X 光」，成為第一屆諾貝爾物理獎得主。"
+        }
+      ],
+      "prose": "現代 X 光管的核心構造是「真空玻璃管＋陰極燈絲（加熱釋放電子）＋高速旋轉陽極鎢靶（散熱防熔化）」。當高速電子撞擊原子序高的鎢靶原子核減速時，動能轉化為連續能量分布的 ==制動輻射（Bremsstrahlung X-ray）==；這也是為什麼你調高 kVp（管電壓）能增加穿透力與能量上限。",
+      "bullets": [
+        {
+          "head": "必記電學公式（PPT p.17）",
+          "body": "• **Quantity（數量）**：mA × sec ＝ **mAs**（控制光子總量）。\n• **Quality（品質／穿透力）**：**kVp**（越高穿透越強，但總數量不變）。\n• **功率（kW）**：mA × kVp（於 0.1 ms）。"
         }
       ]
     },
@@ -92,6 +141,30 @@ window.CARDIO_LECTURES["28"] = {
         {
           "head": "{{past:Quantity（mAs）vs Quality（kVp）}}",
           "body": "• **Quantity（X 光光子數量）**：由 `電流 (mA) × 曝光時間 (s) = mAs` 決定，不改變單顆光子穿透力。\n• **Quality（X 光品質／穿透力）**：由 ==管電壓（kVp）== 決定。kVp 越高 → 電子動能越高 → 產生能量越高、波長越短、==穿透性越強的 X 光光子==，但光子總數量概念上不因電壓而倍增。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "X 光管構造與物理特性（mAs 數量 vs kVp 穿透品質）",
+      "subtitle": "X 光波長僅約 1 Å（10⁻¹⁰ m，與原子同級），足以把電子打飛形成游離輻射",
+      "source_ref": "PPT p.15, 17｜共筆 Part 1 p.6–8",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_28_fig_18.jpg",
+          "caption": "高壓 X 光管構造：陰極燈絲放出電子流 → 經高壓電場加速撞擊旋轉陽極鎢靶 → 透過管壁窗口射出 X 光束。"
+        },
+        {
+          "image": "lec_28_fig_19.jpg",
+          "caption": "X 光物理總結：波長約 1 Å（埃），只有 X-ray 與 γ-ray 具足夠能量使軌道電子游離；記熟 mAs＝數量、kVp＝穿透力／品質。"
+        }
+      ],
+      "prose": "把這組物理觀念套回兩大臨床情境就會豁然開朗：**乳房攝影（Mammography）**裡的脂肪與腺體原子序超接近，所以必須用 ==低 kVp（20–30 kVp）最大化「光電效應」== 來放大微小對比（代價是吸收劑量較高）；**胸部 X 光（CXR）**肺部充滿空氣本來對比就超大，所以改用 ==高 kVp（115 kVp）＋低 mAs（主為康普頓散射）==，穿透力強、病人吸收劑量反而低！",
+      "bullets": [
+        {
+          "head": "光電效應 vs 康普頓散射速查",
+          "body": "• **光電吸收（low kV）**：與 (Z/E)³ 成正比 → 組織對比極佳，但**全部被病人吸收（劑量高）**。\n• **康普頓散射（high kV）**：產生隨機散射光子 → 對比差，但**散射出體外（放射師須防職業暴露）**。"
         }
       ]
     },
@@ -209,6 +282,54 @@ window.CARDIO_LECTURES["28"] = {
       ]
     },
     {
+      "layout": "figure_study",
+      "title": "輻射防護血淚史與各心血管影像輻射劑量表",
+      "subtitle": "1931 成立 NCRP；比較 CXR（0.02 mSv）、LDCT（0.5 mSv）與 CTA（~13 mSv）",
+      "source_ref": "PPT p.24, 28, 30–33｜共筆 Part 1 p.9–12",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_28_fig_20.jpg",
+          "caption": "輻射防護歷史：1895 發現 X 光後隔年即出現 23 例放射性皮膚炎，1904 愛迪生助理死於癌變，1911–14 累計 54 例癌症死亡，催生 1931 年 NCRP。"
+        },
+        {
+          "image": "lec_28_fig_21.jpg",
+          "caption": "心血管各項影像有效劑量（Effective Dose, mSv）橫向對比：自然背景 ~3 mSv/yr、CXR 0.02、前瞻心電圖同步 CTA 1–3、回溯 CTA 10–15、核醫雙同位素可達 20+ mSv。"
+        }
+      ],
+      "prose": "有效劑量（Effective dose）單位是 ==Sievert（Sv，毫西弗 mSv）==，把不同器官的輻射敏感權重因子（k factor）納入計算（如 ==生殖腺 gonad = 0.020、肺／乳房 = 0.012、腦 = 0.001==）。而核心防護精神就是 ==ALARA（As Low As Reasonably Achievable）==：在能達到診斷品質的前提下，盡一切合理努力壓低劑量。",
+      "bullets": [
+        {
+          "head": "如何向焦慮病人溝通輻射風險？（PPT p.30–31）",
+          "body": "30 mSv 在 40 歲或 75 歲成人幾乎只增加極微小的終生癌死風險；但 ==5 歲幼兒接受 30 mSv 影響相對明顯==（因細胞分裂快且餘命長），因此兒科檢查更應優先考慮超音波或 MRI！"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "日常健康風險折壽對照與癌死風險曲線",
+      "subtitle": "每年 1.5 mSv 輻射平均折壽僅 7 天，遠低於每天 2 包菸（6 年）或酗酒（1 年）",
+      "source_ref": "PPT p.30–31｜共筆 Part 1 p.11–12",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_28_fig_22.jpg",
+          "caption": "健康風險折壽對照表：抽菸 2 PPD 損失 6 年、過重 15% 損失 2 年、酗酒 1 年、各類意外 207 天、1.5 mSv/yr 輻射僅 7 天。"
+        },
+        {
+          "image": "lec_28_fig_23.jpg",
+          "caption": "不同年齡接受輻射後的額外癌死風險曲線（Radiographics 2008）：5 歲接受 30 mSv 至 40 歲風險從 1.65%→1.70%、至 75 歲從 22.8%→23.5%。"
+        }
+      ],
+      "prose": "透過現代==前瞻性低劑量技術==，台灣肺癌篩檢 ==LDCT（法規上限 < 1.5 mSv）實務僅約 0.5 mSv==，而最佳化心率控制（59–75 bpm）的 ==低劑量心臟 CTA 甚至可壓到 0.85 mSv==（相較傳統回溯 CTA 13.5 mSv 大降超過 90%）！",
+      "bullets": [
+        {
+          "head": "診斷參考水準（DRL）概念",
+          "body": "用以消除不同醫院與設備間不合理的劑量落差，確保每項常規檢查都在最適化的劑量區間內。"
+        }
+      ]
+    },
+    {
       "layout": "narrative_figure",
       "title": "輻射劑量實務數據、健康風險比較與 ALARA 防護原則",
       "subtitle": "台灣的天然背景輻射是多少？做一次低劑量肺部電腦斷層（LDCT）其實比你想像的還安全",
@@ -230,6 +351,30 @@ window.CARDIO_LECTURES["28"] = {
         {
           "head": "ALARA 原則與開單醫師的法定義務",
           "body": "輻射防護奉行 ==ALARA（As Low As Reasonable Achievable，合理抑低）==，並落實兩大核心：\n1. {{prof:Justification（正當化）}}：檢查的臨床益處必須大於輻射風險，遏止無根據的檢查濫用（unjustified explosion）。\n2. {{prof:Optimization（最適化）}}：運用診斷參考水平（DRLs）與低劑量技術（如 Prospective ECG-gating、high kV）把劑量壓到最低。最新法規明訂「開立含游離輻射檢查單的臨床醫師」負有法定風險告知與把關責任。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "低劑量肺癌篩檢（LDCT）與動態顯影肝癌（HCC）判讀",
+      "subtitle": "理想顯影劑＝高對比效能＋生物惰性；用肝動脈快進快出秒殺典型 HCC",
+      "source_ref": "PPT p.33, 40–41｜共筆 Part 1 p.12–14",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_28_fig_24.jpg",
+          "caption": "真實世界肺癌篩檢 LDCT 劑量報表：僅約 0.25–0.5 mSv（遠低於法規上限 1.5 mSv）。"
+        },
+        {
+          "image": "lec_28_fig_25.jpg",
+          "caption": "靜脈推注含碘顯影劑動態掃描（HCC 肝細胞癌典型表現）：因腫瘤新生血管豐富且主要由肝動脈供應，呈現「快進快出（fast wash-in, fast wash-out）」。"
+        }
+      ],
+      "prose": "對比肝臟兩大常見病灶的動態強化特徵：**HCC（肝癌）**是==動脈期快速亮起、門脈／延遲期快速暗掉（fast wash-in, fast wash-out）==；**Hemangioma（血管瘤）** 則是==從邊緣慢慢往中心填滿（slow peripheral filling-in）==！",
+      "bullets": [
+        {
+          "head": "含碘顯影劑滲透壓與腎保護標準",
+          "body": "血漿約 **290 mOsm/kg**；==HOCM（離子型高滲壓 1870–2130+）== 副作用最大，現臨床常規改用 ==LOCM（非離子低滲壓單體 521–915）== 或 ==IOCM（非離子等滲壓雙體 ~290）==。腎毒性防護目標：原則 ==Cr < 1.5、eGFR > 60==；高風險者須檢查前補水（IV 或口服）、限量給藥與檢查後補水（2L）。"
         }
       ]
     },
@@ -326,10 +471,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "114-14、112-15",
       "stem": "About the ionic radiation exposure dosage range, which is CORRECT?",
       "options": [
-        { "label": "(A)", text: "Natural background dose is about 1.5–3.0 mSv in Taiwan.", correct: true, explain: "正確。台灣天然背景輻射年劑量約為 1.5–3.0 mSv（投影片數值約 1.6 mSv/yr）。" },
-        { "label": "(B)", text: "A chest X-ray film is about 0.1 mSv.", correct: false, explain: "一張標準胸部 X 光片（CXR）有效劑量僅約 0.02 mSv。" },
-        { "label": "(C)", text: "A CT of abdomen or chest is about 25 mSv.", correct: false, explain: "常規胸部或腹部 CT 劑量約為 7 mSv（約 7–10 mSv），遠低於 25 mSv。" },
-        { "label": "(D)", text: "A bone scan by nuclear medicine is about 3 mSv.", correct: false, explain: "投影片表列核醫骨骼掃描（Tc-99m bone scan）劑量約為 4.4 mSv。" }
+        {
+          "label": "(A)",
+          "text": "Natural background dose is about 1.5–3.0 mSv in Taiwan.",
+          "correct": true,
+          "explain": "正確。台灣天然背景輻射年劑量約為 1.5–3.0 mSv（投影片數值約 1.6 mSv/yr）。"
+        },
+        {
+          "label": "(B)",
+          "text": "A chest X-ray film is about 0.1 mSv.",
+          "correct": false,
+          "explain": "一張標準胸部 X 光片（CXR）有效劑量僅約 0.02 mSv。"
+        },
+        {
+          "label": "(C)",
+          "text": "A CT of abdomen or chest is about 25 mSv.",
+          "correct": false,
+          "explain": "常規胸部或腹部 CT 劑量約為 7 mSv（約 7–10 mSv），遠低於 25 mSv。"
+        },
+        {
+          "label": "(D)",
+          "text": "A bone scan by nuclear medicine is about 3 mSv.",
+          "correct": false,
+          "explain": "投影片表列核醫骨骼掃描（Tc-99m bone scan）劑量約為 4.4 mSv。"
+        }
       ],
       "takeaway": "必背台灣天然背景輻射 1.5–3.0 mSv/yr，CXR 僅 0.02 mSv，胸部/腹部 CT 約 7 mSv。"
     },
@@ -337,10 +502,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "114-12",
       "stem": "About X-ray contrast medium, which one is WRONG?",
       "options": [
-        { "label": "(A)", text: "Iodine is good because of high atom number.", correct: false, explain: "正確敘述。碘原子序 Z=53 高，能有效衰減 X 光並兼具生物惰性與低成本。" },
-        { "label": "(B)", text: "Iodine contrast agent can increase contrast-noise ratio, but NOT signal-noise ratio.", correct: true, explain: "正確（本題選非）。含碘顯影劑能「同時提高 SNR（訊噪比）與 CNR（對比噪比）」，而非只增加其中一項。" },
-        { "label": "(C)", text: "Air is a good contrast medium in GI track examination.", correct: false, explain: "正確敘述。空氣（或 CO₂）搭配硫酸鋇用於消化道雙重對比攝影，是良好的負性對比劑。" },
-        { "label": "(D)", text: "Iodine is good for intravascular contrast agent.", correct: false, explain: "正確敘述。水溶性含碘顯影劑為靜脈及動脈血管攝影（含 CTA）的標準靜脈內顯影劑。" }
+        {
+          "label": "(A)",
+          "text": "Iodine is good because of high atom number.",
+          "correct": false,
+          "explain": "正確敘述。碘原子序 Z=53 高，能有效衰減 X 光並兼具生物惰性與低成本。"
+        },
+        {
+          "label": "(B)",
+          "text": "Iodine contrast agent can increase contrast-noise ratio, but NOT signal-noise ratio.",
+          "correct": true,
+          "explain": "正確（本題選非）。含碘顯影劑能「同時提高 SNR（訊噪比）與 CNR（對比噪比）」，而非只增加其中一項。"
+        },
+        {
+          "label": "(C)",
+          "text": "Air is a good contrast medium in GI track examination.",
+          "correct": false,
+          "explain": "正確敘述。空氣（或 CO₂）搭配硫酸鋇用於消化道雙重對比攝影，是良好的負性對比劑。"
+        },
+        {
+          "label": "(D)",
+          "text": "Iodine is good for intravascular contrast agent.",
+          "correct": false,
+          "explain": "正確敘述。水溶性含碘顯影劑為靜脈及動脈血管攝影（含 CTA）的標準靜脈內顯影劑。"
+        }
       ],
       "takeaway": "含碘顯影劑同時提高 SNR 與 CNR；消化道雙重對比可用空氣（Air）或 CO₂。"
     },
@@ -348,10 +533,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "114-9、112-10",
       "stem": "Which organ's tissue converting factor of radiation sensitivity is the smallest?",
       "options": [
-        { "label": "(A)", text: "Breast.", correct: false, explain: "乳房（Breast）與肺臟的轉換因子皆為 0.012，對輻射敏感度高於腦部。" },
-        { "label": "(B)", text: "Brain.", correct: true, explain: "正確。投影片明示 Brain 的組織加權／轉換因子僅 0.001，為選項中最小（最不具輻射隨機致癌敏感性）。" },
-        { "label": "(C)", text: "Lung.", correct: false, explain: "肺臟（Lung）轉換因子為 0.012。" },
-        { "label": "(D)", text: "Lens.", correct: false, explain: "水晶體雖有白內障確定效應風險，但在投影片列舉的隨機效應 k-factor 考題中，標準最小值考點為 Brain（0.001）。" }
+        {
+          "label": "(A)",
+          "text": "Breast.",
+          "correct": false,
+          "explain": "乳房（Breast）與肺臟的轉換因子皆為 0.012，對輻射敏感度高於腦部。"
+        },
+        {
+          "label": "(B)",
+          "text": "Brain.",
+          "correct": true,
+          "explain": "正確。投影片明示 Brain 的組織加權／轉換因子僅 0.001，為選項中最小（最不具輻射隨機致癌敏感性）。"
+        },
+        {
+          "label": "(C)",
+          "text": "Lung.",
+          "correct": false,
+          "explain": "肺臟（Lung）轉換因子為 0.012。"
+        },
+        {
+          "label": "(D)",
+          "text": "Lens.",
+          "correct": false,
+          "explain": "水晶體雖有白內障確定效應風險，但在投影片列舉的隨機效應 k-factor 考題中，標準最小值考點為 Brain（0.001）。"
+        }
       ],
       "takeaway": "k-factor 大小：Brain (0.001) < Lung / Breast (0.012) < Gonad (0.020)。"
     },
@@ -359,10 +564,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "114-8、113-11、110-28、108s-28、108-53",
       "stem": "What is the international unit of radiation effective dose?",
       "options": [
-        { "label": "(A)", text: "Rad", correct: false, explain: "Rad 為吸收劑量（Absorbed dose）的傳統舊單位（1 Gy = 100 rad）。" },
-        { "label": "(B)", text: "Rem", correct: false, explain: "Rem 為等價劑量（Equivalent dose）的傳統舊單位（1 Sv = 100 rem）。" },
-        { "label": "(C)", text: "Sievert", correct: true, explain: "正確。有效劑量（Effective dose）與等價劑量的國際標準制（SI）單位皆為 Sievert（Sv）。" },
-        { "label": "(D)", text: "Gray", correct: false, explain: "Gray（Gy）為吸收劑量（Absorbed dose）的國際標準單位。" }
+        {
+          "label": "(A)",
+          "text": "Rad",
+          "correct": false,
+          "explain": "Rad 為吸收劑量（Absorbed dose）的傳統舊單位（1 Gy = 100 rad）。"
+        },
+        {
+          "label": "(B)",
+          "text": "Rem",
+          "correct": false,
+          "explain": "Rem 為等價劑量（Equivalent dose）的傳統舊單位（1 Sv = 100 rem）。"
+        },
+        {
+          "label": "(C)",
+          "text": "Sievert",
+          "correct": true,
+          "explain": "正確。有效劑量（Effective dose）與等價劑量的國際標準制（SI）單位皆為 Sievert（Sv）。"
+        },
+        {
+          "label": "(D)",
+          "text": "Gray",
+          "correct": false,
+          "explain": "Gray（Gy）為吸收劑量（Absorbed dose）的國際標準單位。"
+        }
       ],
       "takeaway": "Absorbed dose → Gray (rad)；Effective dose → Sievert (Sv)。"
     },
@@ -370,10 +595,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "114-7、113-9、112-8",
       "stem": "About photoelectronic absorption, which is wrong?",
       "options": [
-        { "label": "(A)", text: "Has K-shell energy.", correct: false, explain: "正確敘述。光電效應主要是入射低能 X 光擊出原子內層（K-shell）電子並伴隨特徵輻射。" },
-        { "label": "(B)", text: "Used for tissue with low contrast composition, such as breast.", correct: false, explain: "正確敘述。乳房各組織密度接近、對比低，最適合用低 kV 光電效應放大對比。" },
-        { "label": "(C)", text: "Only occurred in plain film X-ray, not CT scan.", correct: true, explain: "正確（本題選非）。CT 掃描本質上就是多角度 X 光衰減重建，因此光電效應在平面 X 光與 CT 中同樣都會發生。" },
-        { "label": "(D)", text: "Produce by low energy X-ray, higher harmful effect to patient.", correct: false, explain: "正確敘述。低能量 X 光容易被病人組織完全吸收，因此對病人造成的吸收劑量與傷害較高。" }
+        {
+          "label": "(A)",
+          "text": "Has K-shell energy.",
+          "correct": false,
+          "explain": "正確敘述。光電效應主要是入射低能 X 光擊出原子內層（K-shell）電子並伴隨特徵輻射。"
+        },
+        {
+          "label": "(B)",
+          "text": "Used for tissue with low contrast composition, such as breast.",
+          "correct": false,
+          "explain": "正確敘述。乳房各組織密度接近、對比低，最適合用低 kV 光電效應放大對比。"
+        },
+        {
+          "label": "(C)",
+          "text": "Only occurred in plain film X-ray, not CT scan.",
+          "correct": true,
+          "explain": "正確（本題選非）。CT 掃描本質上就是多角度 X 光衰減重建，因此光電效應在平面 X 光與 CT 中同樣都會發生。"
+        },
+        {
+          "label": "(D)",
+          "text": "Produce by low energy X-ray, higher harmful effect to patient.",
+          "correct": false,
+          "explain": "正確敘述。低能量 X 光容易被病人組織完全吸收，因此對病人造成的吸收劑量與傷害較高。"
+        }
       ],
       "takeaway": "光電效應發生於 K-shell、適低對比乳房攝影、對病人傷害較大，且 plain film 與 CT 皆會發生！"
     },
@@ -381,10 +626,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "114-6",
       "stem": "About the role of a radiologist, which is WRONG?",
       "options": [
-        { "label": "(A)", text: "An expert image interpreter", correct: false, explain: "正確敘述。放射科醫師是專業影像判讀專家。" },
-        { "label": "(B)", text: "A primary physician", correct: true, explain: "正確（本題選非）。Primary physician 指病人到醫院最先接觸的基層／初診醫師（如家醫科醫師）；放射科醫師屬於專科顧問與介入治療醫師，並非 primary physician。" },
-        { "label": "(C)", text: "Can have outpatient clinics for interventional therapy such as AV fistula care for uremic patients", correct: false, explain: "正確敘述。現代介入放射科醫師可設門診追蹤並執行微創血管介入（如尿毒症患者動靜脈瘻管 PTA 照護）。" },
-        { "label": "(D)", text: "Can play equal role as pathologist in certain disease, such as bone tumor", correct: false, explain: "正確敘述。在骨腫瘤、間質性肺病等疾病診斷中，放射影像表現常與病理切片同等關鍵。" }
+        {
+          "label": "(A)",
+          "text": "An expert image interpreter",
+          "correct": false,
+          "explain": "正確敘述。放射科醫師是專業影像判讀專家。"
+        },
+        {
+          "label": "(B)",
+          "text": "A primary physician",
+          "correct": true,
+          "explain": "正確（本題選非）。Primary physician 指病人到醫院最先接觸的基層／初診醫師（如家醫科醫師）；放射科醫師屬於專科顧問與介入治療醫師，並非 primary physician。"
+        },
+        {
+          "label": "(C)",
+          "text": "Can have outpatient clinics for interventional therapy such as AV fistula care for uremic patients",
+          "correct": false,
+          "explain": "正確敘述。現代介入放射科醫師可設門診追蹤並執行微創血管介入（如尿毒症患者動靜脈瘻管 PTA 照護）。"
+        },
+        {
+          "label": "(D)",
+          "text": "Can play equal role as pathologist in certain disease, such as bone tumor",
+          "correct": false,
+          "explain": "正確敘述。在骨腫瘤、間質性肺病等疾病診斷中，放射影像表現常與病理切片同等關鍵。"
+        }
       ],
       "takeaway": "放射科醫師不是 primary physician、不是隱形人，也不會被 AI 取代。"
     },
@@ -392,10 +657,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "113-15",
       "stem": "About X-ray contrast medium, which one is WRONG?",
       "options": [
-        { "label": "(A)", text: "Iodine is good candidate because of high atom number and low cost", correct: false, explain: "正確敘述。碘具備高原子序與低成本優勢。" },
-        { "label": "(B)", text: "Iodine-based contrast agent can increase signal-noise ratio and contrast-noise ratio.", correct: false, explain: "正確敘述。含碘顯影劑可同時提升 SNR 與 CNR。" },
-        { "label": "(C)", text: "Air is a good contrast medium in upper and lower GI tract examination", correct: false, explain: "正確敘述。空氣可用於消化道雙重對比攝影。" },
-        { "label": "(D)", text: "The osmolality of low-osmolality iodine contrast medium is lower than that of blood", correct: true, explain: "正確（本題選非）。LOCM 滲透壓約 521–915 mOsm/kg，仍「高於（higher than）」血液滲透壓 290 mOsm/kg！只有 IOCM（290 mOsm/kg）才與血液等滲透壓。" }
+        {
+          "label": "(A)",
+          "text": "Iodine is good candidate because of high atom number and low cost",
+          "correct": false,
+          "explain": "正確敘述。碘具備高原子序與低成本優勢。"
+        },
+        {
+          "label": "(B)",
+          "text": "Iodine-based contrast agent can increase signal-noise ratio and contrast-noise ratio.",
+          "correct": false,
+          "explain": "正確敘述。含碘顯影劑可同時提升 SNR 與 CNR。"
+        },
+        {
+          "label": "(C)",
+          "text": "Air is a good contrast medium in upper and lower GI tract examination",
+          "correct": false,
+          "explain": "正確敘述。空氣可用於消化道雙重對比攝影。"
+        },
+        {
+          "label": "(D)",
+          "text": "The osmolality of low-osmolality iodine contrast medium is lower than that of blood",
+          "correct": true,
+          "explain": "正確（本題選非）。LOCM 滲透壓約 521–915 mOsm/kg，仍「高於（higher than）」血液滲透壓 290 mOsm/kg！只有 IOCM（290 mOsm/kg）才與血液等滲透壓。"
+        }
       ],
       "takeaway": "經典數字陷阱：LOCM 滲透壓（521–915）仍高於血液（290）！"
     },
@@ -403,11 +688,36 @@ window.CARDIO_LECTURES["28"] = {
       "year": "113-12、110-29、108s-29、108-54",
       "stem": "Which organ's tissue converting factor of radiation sensitivity is lower?",
       "options": [
-        { "label": "(A)", text: "breast", correct: false, explain: "Breast 轉換因子為 0.012。" },
-        { "label": "(B)", text: "ovary", correct: false, explain: "Ovary（gonad）轉換因子高達 0.020。" },
-        { "label": "(C)", text: "lung", correct: false, explain: "Lung 轉換因子為 0.012。" },
-        { "label": "(D)", text: "brain", correct: true, explain: "正確。Brain 的組織轉換因子為 0.001，遠低於肺、乳房（0.012）與卵巢（0.020）。" },
-        { "label": "(E)", text: "kidney", correct: false, explain: "腎臟屬於一般內臟軟組織，在本題講義表列指標中最低者為 Brain（0.001）。" }
+        {
+          "label": "(A)",
+          "text": "breast",
+          "correct": false,
+          "explain": "Breast 轉換因子為 0.012。"
+        },
+        {
+          "label": "(B)",
+          "text": "ovary",
+          "correct": false,
+          "explain": "Ovary（gonad）轉換因子高達 0.020。"
+        },
+        {
+          "label": "(C)",
+          "text": "lung",
+          "correct": false,
+          "explain": "Lung 轉換因子為 0.012。"
+        },
+        {
+          "label": "(D)",
+          "text": "brain",
+          "correct": true,
+          "explain": "正確。Brain 的組織轉換因子為 0.001，遠低於肺、乳房（0.012）與卵巢（0.020）。"
+        },
+        {
+          "label": "(E)",
+          "text": "kidney",
+          "correct": false,
+          "explain": "腎臟屬於一般內臟軟組織，在本題講義表列指標中最低者為 Brain（0.001）。"
+        }
       ],
       "takeaway": "看到「tissue converting factor 最小／最低」直接選 Brain（0.001）。"
     },
@@ -415,10 +725,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "113-10",
       "stem": "若病患腎功能不佳（Cr > 1.5, eGFR < 60），下列何者不是注射顯影劑時應採取的預防措施？",
       "options": [
-        { "label": "(A)", text: "檢查前透過靜脈注射或口服途徑補充水份", correct: false, explain: "正確預防措施（Pre-hydration）。" },
-        { "label": "(B)", text: "減少顯影劑使用的劑量", correct: false, explain: "正確預防措施（Limit contrast dose）。" },
-        { "label": "(C)", text: "檢查結束後補充水份 2 公升", correct: false, explain: "正確預防措施（Post-hydration 2L，促進顯影劑排出）。" },
-        { "label": "(D)", text: "檢查前禁食 8 小時以上", correct: true, explain: "正確（本題選非）。防範顯影劑腎病變（CIN）最重要的是充分水合（hydration）與減量，過度禁食禁水超過 8 小時反而會造成脫水、惡化腎血流灌注。" }
+        {
+          "label": "(A)",
+          "text": "檢查前透過靜脈注射或口服途徑補充水份",
+          "correct": false,
+          "explain": "正確預防措施（Pre-hydration）。"
+        },
+        {
+          "label": "(B)",
+          "text": "減少顯影劑使用的劑量",
+          "correct": false,
+          "explain": "正確預防措施（Limit contrast dose）。"
+        },
+        {
+          "label": "(C)",
+          "text": "檢查結束後補充水份 2 公升",
+          "correct": false,
+          "explain": "正確預防措施（Post-hydration 2L，促進顯影劑排出）。"
+        },
+        {
+          "label": "(D)",
+          "text": "檢查前禁食 8 小時以上",
+          "correct": true,
+          "explain": "正確（本題選非）。防範顯影劑腎病變（CIN）最重要的是充分水合（hydration）與減量，過度禁食禁水超過 8 小時反而會造成脫水、惡化腎血流灌注。"
+        }
       ],
       "takeaway": "Cr > 1.5 或 eGFR < 60 三原則：Pre-hydration、Limit dose、Post-hydration 2L（非禁食 8 小時）。"
     },
@@ -426,10 +756,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "113-8",
       "stem": "Which is wrong about Radiopaedia.org?",
       "options": [
-        { "label": "(A)", text: "Has a history of 10 years", correct: true, explain: "正確（本題選非）。Radiopaedia 由澳洲神經放射科醫師 Frank Gaillard 於 2005 年 12 月創立，至今歷史已將近或超過 20 年，而非僅 10 年。" },
-        { "label": "(B)", text: "Has article about 15000, cases 44000", correct: false, explain: "符合當時投影片介紹之龐大病例與條目規模（約 15,000+ 篇文章與 44,000+ 病例）。" },
-        { "label": "(C)", text: "It is free for visitors", correct: false, explain: "正確敘述。Radiopaedia 對一般瀏覽訪客免費開放查閱。" },
-        { "label": "(D)", text: "Everyone can edit and contribute cases, but will be reviewed by editors", correct: false, explain: "正確敘述。採用維基協作模式，任何人皆可投稿編輯但需經編輯團隊審核。" }
+        {
+          "label": "(A)",
+          "text": "Has a history of 10 years",
+          "correct": true,
+          "explain": "正確（本題選非）。Radiopaedia 由澳洲神經放射科醫師 Frank Gaillard 於 2005 年 12 月創立，至今歷史已將近或超過 20 年，而非僅 10 年。"
+        },
+        {
+          "label": "(B)",
+          "text": "Has article about 15000, cases 44000",
+          "correct": false,
+          "explain": "符合當時投影片介紹之龐大病例與條目規模（約 15,000+ 篇文章與 44,000+ 病例）。"
+        },
+        {
+          "label": "(C)",
+          "text": "It is free for visitors",
+          "correct": false,
+          "explain": "正確敘述。Radiopaedia 對一般瀏覽訪客免費開放查閱。"
+        },
+        {
+          "label": "(D)",
+          "text": "Everyone can edit and contribute cases, but will be reviewed by editors",
+          "correct": false,
+          "explain": "正確敘述。採用維基協作模式，任何人皆可投稿編輯但需經編輯團隊審核。"
+        }
       ],
       "takeaway": "Radiopaedia.org 創立於 2005 年，免費瀏覽且採同儕／編輯審核機制。"
     },
@@ -437,10 +787,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "113-6",
       "stem": "About Dr. Roentgen, which is wrong?",
       "options": [
-        { "label": "(A)", text: "Discovered X-ray in 1895", correct: false, explain: "正確敘述。倫琴於 1895 年 11 月 8 日發現 X 光。" },
-        { "label": "(B)", text: "Received Nobel prize in 1901", correct: false, explain: "正確敘述。獲得 1901 年史上第一屆諾貝爾物理學獎。" },
-        { "label": "(C)", text: "Have a X-ray image of the right hand of her wife", correct: true, explain: "正確（本題選非）。人類第一張醫學 X 光片拍攝的是他妻子 Anna Bertha 的「左手（left hand）」（戴著婚戒），而非右手！" },
-        { "label": "(D)", text: "Radiology was called Roentgenology in the early days", correct: false, explain: "正確敘述。早期放射線學常直接以倫琴姓氏稱為 Roentgenology。" }
+        {
+          "label": "(A)",
+          "text": "Discovered X-ray in 1895",
+          "correct": false,
+          "explain": "正確敘述。倫琴於 1895 年 11 月 8 日發現 X 光。"
+        },
+        {
+          "label": "(B)",
+          "text": "Received Nobel prize in 1901",
+          "correct": false,
+          "explain": "正確敘述。獲得 1901 年史上第一屆諾貝爾物理學獎。"
+        },
+        {
+          "label": "(C)",
+          "text": "Have a X-ray image of the right hand of her wife",
+          "correct": true,
+          "explain": "正確（本題選非）。人類第一張醫學 X 光片拍攝的是他妻子 Anna Bertha 的「左手（left hand）」（戴著婚戒），而非右手！"
+        },
+        {
+          "label": "(D)",
+          "text": "Radiology was called Roentgenology in the early days",
+          "correct": false,
+          "explain": "正確敘述。早期放射線學常直接以倫琴姓氏稱為 Roentgenology。"
+        }
       ],
       "takeaway": "倫琴 1895 發現 X 光、1901 首屆諾貝爾物理獎，拍的是太太的「左手」。"
     },
@@ -448,10 +818,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "112-13",
       "stem": "About X-ray contrast medium, which one is WRONG?",
       "options": [
-        { "label": "(A)", text: "Iodine is good candidate because of high atom number and low cost", correct: false, explain: "正確敘述。" },
-        { "label": "(B)", text: "Iodine-based contrast agent can increase signal-noise ratio but no change of contrast-noise ratio", correct: true, explain: "正確（本題選非）。含碘顯影劑會同時提高 SNR 與 CNR。" },
-        { "label": "(C)", text: "Air is a good contrast medium in upper and lower GI tract examination", correct: false, explain: "正確敘述。" },
-        { "label": "(D)", text: "The osmolality of iso-osmolality iodine contrast medium is equal to that of blood", correct: false, explain: "正確敘述。Iso-osmolar CM（IOCM）滲透壓為 290 mOsm/kg，與血液相等。" }
+        {
+          "label": "(A)",
+          "text": "Iodine is good candidate because of high atom number and low cost",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "Iodine-based contrast agent can increase signal-noise ratio but no change of contrast-noise ratio",
+          "correct": true,
+          "explain": "正確（本題選非）。含碘顯影劑會同時提高 SNR 與 CNR。"
+        },
+        {
+          "label": "(C)",
+          "text": "Air is a good contrast medium in upper and lower GI tract examination",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(D)",
+          "text": "The osmolality of iso-osmolality iodine contrast medium is equal to that of blood",
+          "correct": false,
+          "explain": "正確敘述。Iso-osmolar CM（IOCM）滲透壓為 290 mOsm/kg，與血液相等。"
+        }
       ],
       "takeaway": "IOCM = 血液滲透壓（290）；Iodine 同時增加 SNR 與 CNR。"
     },
@@ -459,10 +849,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "112-9",
       "stem": "What is the international unit of radiation effective dose for clinical diagnostic radiology?",
       "options": [
-        { "label": "(A)", text: "Rad.", correct: false, explain: "Rad 為舊式吸收劑量單位。" },
-        { "label": "(B)", text: "mSievert.", correct: true, explain: "正確（本題釋疑 B 與 C 皆給對）。臨床診斷影像的劑量極低，實務上最常以毫西弗（mSv）呈現數值。" },
-        { "label": "(C)", text: "Sievert.", correct: true, explain: "正確（本題釋疑 B 與 C 皆給對）。Sievert（Sv）為有效劑量的標準國際單位（SI unit）。" },
-        { "label": "(D)", text: "Gray.", correct: false, explain: "Gray 為吸收劑量單位。" }
+        {
+          "label": "(A)",
+          "text": "Rad.",
+          "correct": false,
+          "explain": "Rad 為舊式吸收劑量單位。"
+        },
+        {
+          "label": "(B)",
+          "text": "mSievert.",
+          "correct": true,
+          "explain": "正確（本題釋疑 B 與 C 皆給對）。臨床診斷影像的劑量極低，實務上最常以毫西弗（mSv）呈現數值。"
+        },
+        {
+          "label": "(C)",
+          "text": "Sievert.",
+          "correct": true,
+          "explain": "正確（本題釋疑 B 與 C 皆給對）。Sievert（Sv）為有效劑量的標準國際單位（SI unit）。"
+        },
+        {
+          "label": "(D)",
+          "text": "Gray.",
+          "correct": false,
+          "explain": "Gray 為吸收劑量單位。"
+        }
       ],
       "takeaway": "有效劑量國際單位為 Sievert (Sv)，臨床診斷實務常用毫西弗 (mSv)。"
     },
@@ -470,10 +880,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "112-7",
       "stem": "About X-ray, which is wrong?",
       "options": [
-        { "label": "(A)", text: "Discovered in 1895.", correct: false, explain: "正確敘述。發現於 1895 年。" },
-        { "label": "(B)", text: "Nature unknown, so called X.", correct: false, explain: "正確敘述。因未知射線性質而以數學未知數 X 命名。" },
-        { "label": "(C)", text: "First X-ray film is Roentgen’s hand.", correct: true, explain: "正確（本題選非）。第一張 X 光片拍的是倫琴「妻子的左手」，而不是倫琴自己的手。" },
-        { "label": "(D)", text: "Roentgen won the first physics Nobel prize.", correct: false, explain: "正確敘述。1901 年首屆諾貝爾物理獎。" }
+        {
+          "label": "(A)",
+          "text": "Discovered in 1895.",
+          "correct": false,
+          "explain": "正確敘述。發現於 1895 年。"
+        },
+        {
+          "label": "(B)",
+          "text": "Nature unknown, so called X.",
+          "correct": false,
+          "explain": "正確敘述。因未知射線性質而以數學未知數 X 命名。"
+        },
+        {
+          "label": "(C)",
+          "text": "First X-ray film is Roentgen’s hand.",
+          "correct": true,
+          "explain": "正確（本題選非）。第一張 X 光片拍的是倫琴「妻子的左手」，而不是倫琴自己的手。"
+        },
+        {
+          "label": "(D)",
+          "text": "Roentgen won the first physics Nobel prize.",
+          "correct": false,
+          "explain": "正確敘述。1901 年首屆諾貝爾物理獎。"
+        }
       ],
       "takeaway": "第一張 X 光片是倫琴太太的左手，不是倫琴本人的手。"
     },
@@ -481,11 +911,36 @@ window.CARDIO_LECTURES["28"] = {
       "year": "112-6",
       "stem": "About the role of a radiologist, which is WRONG?",
       "options": [
-        { "label": "(A)", text: "An expert image interpreter", correct: false, explain: "正確敘述。" },
-        { "label": "(B)", text: "Support clinical decision system", correct: false, explain: "正確敘述。" },
-        { "label": "(C)", text: "Will be replaced by AI", correct: true, explain: "正確（本題選非）。放射科醫師強調人與人互動及整合臨床脈絡，AI 主要是輔助提升影像品質與流程，不會取代放射科醫師。" },
-        { "label": "(D)", text: "Can have outpatient clinics for interventional radiologic therapy", correct: false, explain: "正確敘述。" },
-        { "label": "(E)", text: "May play equal role as pathologist in certain disease, such as bone tumor", correct: false, explain: "正確敘述。" }
+        {
+          "label": "(A)",
+          "text": "An expert image interpreter",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "Support clinical decision system",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(C)",
+          "text": "Will be replaced by AI",
+          "correct": true,
+          "explain": "正確（本題選非）。放射科醫師強調人與人互動及整合臨床脈絡，AI 主要是輔助提升影像品質與流程，不會取代放射科醫師。"
+        },
+        {
+          "label": "(D)",
+          "text": "Can have outpatient clinics for interventional radiologic therapy",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(E)",
+          "text": "May play equal role as pathologist in certain disease, such as bone tumor",
+          "correct": false,
+          "explain": "正確敘述。"
+        }
       ],
       "takeaway": "AI 會取代不用 AI 的放射科醫師，但不會取代放射科醫師本身。"
     },
@@ -493,10 +948,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "111-13",
       "stem": "About photoelectric absorption, which is CORRECT?",
       "options": [
-        { "label": "(A)", text: "Has M-shell energy", correct: false, explain: "光電效應主要是擊出最內層的 K-shell 電子，產生 K-shell characteristic X-ray。" },
-        { "label": "(B)", text: "Can improve image quality such as breast for tissue characteristics", correct: true, explain: "正確。光電效應利用低 kV 放大脂肪與乳腺間微小原子序差異，是乳房攝影（mammography）取得高對比清晰影像的核心機制。" },
-        { "label": "(C)", text: "Produce by low energy X-ray, less harmful effect to patient", correct: false, explain: "低能量 X 光容易被病人組織完全吸收，對病人造成的吸收劑量與傷害反而較大。" },
-        { "label": "(D)", text: "Used for tissue with low contrast composition, such as lung", correct: false, explain: "肺部是充滿空氣與軟組織的「高對比」器官，不需用光電效應，應用高 kV（康普頓為主）；「乳房」才是低對比組織。" }
+        {
+          "label": "(A)",
+          "text": "Has M-shell energy",
+          "correct": false,
+          "explain": "光電效應主要是擊出最內層的 K-shell 電子，產生 K-shell characteristic X-ray。"
+        },
+        {
+          "label": "(B)",
+          "text": "Can improve image quality such as breast for tissue characteristics",
+          "correct": true,
+          "explain": "正確。光電效應利用低 kV 放大脂肪與乳腺間微小原子序差異，是乳房攝影（mammography）取得高對比清晰影像的核心機制。"
+        },
+        {
+          "label": "(C)",
+          "text": "Produce by low energy X-ray, less harmful effect to patient",
+          "correct": false,
+          "explain": "低能量 X 光容易被病人組織完全吸收，對病人造成的吸收劑量與傷害反而較大。"
+        },
+        {
+          "label": "(D)",
+          "text": "Used for tissue with low contrast composition, such as lung",
+          "correct": false,
+          "explain": "肺部是充滿空氣與軟組織的「高對比」器官，不需用光電效應，應用高 kV（康普頓為主）；「乳房」才是低對比組織。"
+        }
       ],
       "takeaway": "光電效應：K-shell、低 kV、高軟組織對比（乳房）、病人完全吸收較傷身。"
     },
@@ -504,11 +979,36 @@ window.CARDIO_LECTURES["28"] = {
       "year": "111-12",
       "stem": "About the role of a radiologist, which is WRONG?",
       "options": [
-        { "label": "(A)", text: "An expert image interpreter", correct: false, explain: "正確敘述。" },
-        { "label": "(B)", text: "Support clinical decision system", correct: false, explain: "正確敘述。" },
-        { "label": "(C)", text: "Can have outpatient clinics for interventional therapy", correct: false, explain: "正確敘述。" },
-        { "label": "(D)", text: "Can play equal role as pathologist in certain disease, such as interstitial lung disease", correct: false, explain: "正確敘述。" },
-        { "label": "(E)", text: "Will be replaced by AI", correct: true, explain: "正確（本題選非）。放射科醫師不會被 AI 取代。" }
+        {
+          "label": "(A)",
+          "text": "An expert image interpreter",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "Support clinical decision system",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(C)",
+          "text": "Can have outpatient clinics for interventional therapy",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(D)",
+          "text": "Can play equal role as pathologist in certain disease, such as interstitial lung disease",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(E)",
+          "text": "Will be replaced by AI",
+          "correct": true,
+          "explain": "正確（本題選非）。放射科醫師不會被 AI 取代。"
+        }
       ],
       "takeaway": "「Will be replaced by AI」為吳銘庭醫師經典反覆出題之錯誤選項。"
     },
@@ -516,10 +1016,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "111（輻射劑量範圍）",
       "stem": "About the ionic radiation exposure dosage range, which is CORRECT?",
       "options": [
-        { "label": "(A)", text: "Natural background dose is about 3.0–6.0 mSv in Taiwan", correct: false, explain: "台灣天然背景輻射年劑量約為 1.5–3.0 mSv（非 3.0–6.0 mSv）。" },
-        { "label": "(B)", text: "A chest X-ray film is about 0.2 mSv", correct: false, explain: "一張胸部 X 光約 0.02 mSv（題目多寫了一個 0.2）。" },
-        { "label": "(C)", text: "A so-called \"low-dose CT\" for lung screen is less than 1.5 mSv", correct: true, explain: "正確。肺癌篩檢低劑量電腦斷層（LDCT）法規標準即為有效劑量 < 1.5 mSv（實務可低至 0.25–0.5 mSv）。" },
-        { "label": "(D)", text: "A bone scan by nuclear medicine is about 0.5 mSv", correct: false, explain: "核醫骨骼掃描有效劑量約為 4.4 mSv，非 0.5 mSv。" }
+        {
+          "label": "(A)",
+          "text": "Natural background dose is about 3.0–6.0 mSv in Taiwan",
+          "correct": false,
+          "explain": "台灣天然背景輻射年劑量約為 1.5–3.0 mSv（非 3.0–6.0 mSv）。"
+        },
+        {
+          "label": "(B)",
+          "text": "A chest X-ray film is about 0.2 mSv",
+          "correct": false,
+          "explain": "一張胸部 X 光約 0.02 mSv（題目多寫了一個 0.2）。"
+        },
+        {
+          "label": "(C)",
+          "text": "A so-called \"low-dose CT\" for lung screen is less than 1.5 mSv",
+          "correct": true,
+          "explain": "正確。肺癌篩檢低劑量電腦斷層（LDCT）法規標準即為有效劑量 < 1.5 mSv（實務可低至 0.25–0.5 mSv）。"
+        },
+        {
+          "label": "(D)",
+          "text": "A bone scan by nuclear medicine is about 0.5 mSv",
+          "correct": false,
+          "explain": "核醫骨骼掃描有效劑量約為 4.4 mSv，非 0.5 mSv。"
+        }
       ],
       "takeaway": "記住兩大數字：LDCT < 1.5 mSv、CXR = 0.02 mSv、Bone scan = 4.4 mSv。"
     },
@@ -527,10 +1047,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "111（顯影劑特性）",
       "stem": "About X-ray contrast medium, which one is CORRECT?",
       "options": [
-        { "label": "(A)", text: "Iodine-based contrast agent can increase signal-noise ratio but no effect of contrast noise ratio.", correct: false, explain: "含碘顯影劑同時提高 SNR 與 CNR。" },
-        { "label": "(B)", text: "Iodine is a good candidate because of the high atom number and the low cost.", correct: true, explain: "正確。碘具高原子序（Z=53）提供優良 X 光衰減對比，且成本低廉適合臨床普及。" },
-        { "label": "(C)", text: "It needs to use CO2, not air, as the contrast medium for upper and lower GI tract examination", correct: false, explain: "上下消化道雙重對比攝影中，Air 亦是良好對比劑，並非只能使用 CO₂。" },
-        { "label": "(D)", text: "The osmolarity of low osmolality iodine contrast medium is lower than that of blood", correct: false, explain: "LOCM 滲透壓（521–915）仍高於血液（290）。" }
+        {
+          "label": "(A)",
+          "text": "Iodine-based contrast agent can increase signal-noise ratio but no effect of contrast noise ratio.",
+          "correct": false,
+          "explain": "含碘顯影劑同時提高 SNR 與 CNR。"
+        },
+        {
+          "label": "(B)",
+          "text": "Iodine is a good candidate because of the high atom number and the low cost.",
+          "correct": true,
+          "explain": "正確。碘具高原子序（Z=53）提供優良 X 光衰減對比，且成本低廉適合臨床普及。"
+        },
+        {
+          "label": "(C)",
+          "text": "It needs to use CO2, not air, as the contrast medium for upper and lower GI tract examination",
+          "correct": false,
+          "explain": "上下消化道雙重對比攝影中，Air 亦是良好對比劑，並非只能使用 CO₂。"
+        },
+        {
+          "label": "(D)",
+          "text": "The osmolarity of low osmolality iodine contrast medium is lower than that of blood",
+          "correct": false,
+          "explain": "LOCM 滲透壓（521–915）仍高於血液（290）。"
+        }
       ],
       "takeaway": "Iodine 具高原子序與低成本；LOCM 滲透壓仍高於血液。"
     },
@@ -538,10 +1078,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "110-27、108s-27、108-52",
       "stem": "About photoelectric absorption, which is WRONG?",
       "options": [
-        { "label": "(A)", text: "Has K-shell energy", correct: false, explain: "正確敘述。涉及內層 K-shell 電子游離與特徵輻射。" },
-        { "label": "(B)", text: "Produce by low energy X-ray, less harmful effect to patient", correct: true, explain: "正確（本題選非）。光電效應確實由低能量 X 光產生，但因為光子能量會「完全被組織吸收」，對病人造成的吸收劑量與生物傷害反而較大，絕非 less harmful！" },
-        { "label": "(C)", text: "Used for tissue with low contrast composition, such as breast", correct: false, explain: "正確敘述。用於乳房等低天然對比組織。" },
-        { "label": "(D)", text: "Should be used as little as possible", correct: false, explain: "正確敘述。因病人吸收劑量高，非必要追求軟組織細節時應盡量減少（例如胸腔改用高 kV）。" }
+        {
+          "label": "(A)",
+          "text": "Has K-shell energy",
+          "correct": false,
+          "explain": "正確敘述。涉及內層 K-shell 電子游離與特徵輻射。"
+        },
+        {
+          "label": "(B)",
+          "text": "Produce by low energy X-ray, less harmful effect to patient",
+          "correct": true,
+          "explain": "正確（本題選非）。光電效應確實由低能量 X 光產生，但因為光子能量會「完全被組織吸收」，對病人造成的吸收劑量與生物傷害反而較大，絕非 less harmful！"
+        },
+        {
+          "label": "(C)",
+          "text": "Used for tissue with low contrast composition, such as breast",
+          "correct": false,
+          "explain": "正確敘述。用於乳房等低天然對比組織。"
+        },
+        {
+          "label": "(D)",
+          "text": "Should be used as little as possible",
+          "correct": false,
+          "explain": "正確敘述。因病人吸收劑量高，非必要追求軟組織細節時應盡量減少（例如胸腔改用高 kV）。"
+        }
       ],
       "takeaway": "低能量 X 光（光電效應）穿透力弱、完全被病人吸收 → 病人劑量與傷害較大！"
     },
@@ -549,11 +1109,36 @@ window.CARDIO_LECTURES["28"] = {
       "year": "110-26、108s-26",
       "stem": "About the role of a radiologist, which is WRONG?",
       "options": [
-        { "label": "(A)", text: "An expert image interpreter", correct: false, explain: "正確敘述。" },
-        { "label": "(B)", text: "Support clinical decision system", correct: false, explain: "正確敘述。" },
-        { "label": "(C)", text: "Can have outpatient clinics（門診部）for interventional therapy", correct: false, explain: "正確敘述。" },
-        { "label": "(D)", text: "Can play equal role as pathologist in certain disease, such as interstitial lung disease", correct: false, explain: "正確敘述。" },
-        { "label": "(E)", text: "Usually invisible in medical care system", correct: true, explain: "正確（本題選非）。現代放射線科醫師積極參與多專科團隊討論並開設介入門診，絕非醫療體系中的隱形人。" }
+        {
+          "label": "(A)",
+          "text": "An expert image interpreter",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "Support clinical decision system",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(C)",
+          "text": "Can have outpatient clinics（門診部）for interventional therapy",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(D)",
+          "text": "Can play equal role as pathologist in certain disease, such as interstitial lung disease",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(E)",
+          "text": "Usually invisible in medical care system",
+          "correct": true,
+          "explain": "正確（本題選非）。現代放射線科醫師積極參與多專科團隊討論並開設介入門診，絕非醫療體系中的隱形人。"
+        }
       ],
       "takeaway": "放射科醫師是臨床決策核心成員，並非 invisible。"
     },
@@ -561,10 +1146,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "110（顯影劑比較）",
       "stem": "About X-ray contrast medium, which one is WRONG?",
       "options": [
-        { "label": "(A)", text: "Iodine is good candidate because of high atom number and low cost", correct: false, explain: "正確敘述。" },
-        { "label": "(B)", text: "Iodine-based contrast agent can increase signal-noise ratio and also contrast-noise ratio.", correct: false, explain: "正確敘述。" },
-        { "label": "(C)", text: "Air is a good contrast medium in upper and lower GI track examination", correct: false, explain: "正確敘述。" },
-        { "label": "(D)", text: "The osmolality of low osmolality iodine contrast medium is lower than that of blood", correct: true, explain: "正確（本題選非）。LOCM 滲透壓（521–915 mOsm/kg）高於血液（290 mOsm/kg）。" }
+        {
+          "label": "(A)",
+          "text": "Iodine is good candidate because of high atom number and low cost",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "Iodine-based contrast agent can increase signal-noise ratio and also contrast-noise ratio.",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(C)",
+          "text": "Air is a good contrast medium in upper and lower GI track examination",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(D)",
+          "text": "The osmolality of low osmolality iodine contrast medium is lower than that of blood",
+          "correct": true,
+          "explain": "正確（本題選非）。LOCM 滲透壓（521–915 mOsm/kg）高於血液（290 mOsm/kg）。"
+        }
       ],
       "takeaway": "同 113-15：LOCM 滲透壓高於血液，IOCM 才等於血液（290 mOsm/kg）。"
     },
@@ -572,10 +1177,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "109-30",
       "stem": "Which one is not a recommended resource for Radiology reference?",
       "options": [
-        { "label": "(A)", text: "Radiopedia", correct: false, explain: "Radiopaedia.org 為吳醫師推薦的影像學習網站。" },
-        { "label": "(B)", text: "Learning Radiology", correct: false, explain: "Learning Radiology 為吳醫師推薦的醫學生入門資源。" },
-        { "label": "(C)", text: "UpToDate", correct: true, explain: "正確（本題選非）。UpToDate 非專科放射影像圖譜庫（老師課堂亦幽默提醒其影像學內容非最新專科參考）。" },
-        { "label": "(D)", text: "Radiological Assistant", correct: false, explain: "Radiology Assistant（radiologyassistant.nl）為荷蘭放射學會製作、吳醫師力推的優質教學網站。" }
+        {
+          "label": "(A)",
+          "text": "Radiopedia",
+          "correct": false,
+          "explain": "Radiopaedia.org 為吳醫師推薦的影像學習網站。"
+        },
+        {
+          "label": "(B)",
+          "text": "Learning Radiology",
+          "correct": false,
+          "explain": "Learning Radiology 為吳醫師推薦的醫學生入門資源。"
+        },
+        {
+          "label": "(C)",
+          "text": "UpToDate",
+          "correct": true,
+          "explain": "正確（本題選非）。UpToDate 非專科放射影像圖譜庫（老師課堂亦幽默提醒其影像學內容非最新專科參考）。"
+        },
+        {
+          "label": "(D)",
+          "text": "Radiological Assistant",
+          "correct": false,
+          "explain": "Radiology Assistant（radiologyassistant.nl）為荷蘭放射學會製作、吳醫師力推的優質教學網站。"
+        }
       ],
       "takeaway": "三大推薦影像網站：Radiopaedia、Learning Radiology、Radiology Assistant（加 STATdx）；不推 UpToDate。"
     },
@@ -583,10 +1208,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "109-27",
       "stem": "Which kind of X-ray is more scattering to medical staff in the angiography room（血管攝影室）?",
       "options": [
-        { "label": "(A)", text: "Compton effect", correct: true, explain: "正確。高 kV 下主導的康普頓效應會產生隨機角度偏轉的散射光子（scattered photon），不會完全被病人吸收，而是彈射至血管攝影室內的醫師與醫護人員。" },
-        { "label": "(B)", text: "Photoelectric effect", correct: false, explain: "光電效應的能量幾乎完全被病人組織吸收，較不會大量向外散射傷及醫護。" },
-        { "label": "(C)", text: "Bremsstrahlung X-ray", correct: false, explain: "制動輻射是 X 光管「產生」X 光的物理機制，並非 X 光打到人體後「散射給醫護」的交互作用。" },
-        { "label": "(D)", text: "All", correct: false, explain: "主要散射來源為 Compton effect。" }
+        {
+          "label": "(A)",
+          "text": "Compton effect",
+          "correct": true,
+          "explain": "正確。高 kV 下主導的康普頓效應會產生隨機角度偏轉的散射光子（scattered photon），不會完全被病人吸收，而是彈射至血管攝影室內的醫師與醫護人員。"
+        },
+        {
+          "label": "(B)",
+          "text": "Photoelectric effect",
+          "correct": false,
+          "explain": "光電效應的能量幾乎完全被病人組織吸收，較不會大量向外散射傷及醫護。"
+        },
+        {
+          "label": "(C)",
+          "text": "Bremsstrahlung X-ray",
+          "correct": false,
+          "explain": "制動輻射是 X 光管「產生」X 光的物理機制，並非 X 光打到人體後「散射給醫護」的交互作用。"
+        },
+        {
+          "label": "(D)",
+          "text": "All",
+          "correct": false,
+          "explain": "主要散射來源為 Compton effect。"
+        }
       ],
       "takeaway": "光電效應傷病人；康普頓散射（Compton effect）散射出體外傷及血管攝影室醫療人員！"
     },
@@ -594,10 +1239,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "109-26",
       "stem": "How to obtain characteristic energy of X-ray for high quality soft tissue contrast?",
       "options": [
-        { "label": "(A)", text: "High kVp, 120 kVp", correct: false, explain: "高 kVp（如 115–120 kVp）以康普頓散射為主，適合肺部胸腔，軟組織對比差。" },
-        { "label": "(B)", text: "Low kVp, 30 kVp", correct: true, explain: "正確。低 kVp（如乳房攝影 20–30 kVp）可最大化光電效應 `(Z/E)³`，大幅放大微小原子序差異以取得高軟組織對比。" },
-        { "label": "(C)", text: "High mA, 400 mA", correct: false, explain: "mA 控制 X 光光子「數量（Quantity）」，不改變光子能量與組織交互作用對比本質。" },
-        { "label": "(D)", text: "Low mA, 20 mA", correct: false, explain: "mA 改變的是光子數量而非決定光電／康普頓比例的能量品質。" }
+        {
+          "label": "(A)",
+          "text": "High kVp, 120 kVp",
+          "correct": false,
+          "explain": "高 kVp（如 115–120 kVp）以康普頓散射為主，適合肺部胸腔，軟組織對比差。"
+        },
+        {
+          "label": "(B)",
+          "text": "Low kVp, 30 kVp",
+          "correct": true,
+          "explain": "正確。低 kVp（如乳房攝影 20–30 kVp）可最大化光電效應 `(Z/E)³`，大幅放大微小原子序差異以取得高軟組織對比。"
+        },
+        {
+          "label": "(C)",
+          "text": "High mA, 400 mA",
+          "correct": false,
+          "explain": "mA 控制 X 光光子「數量（Quantity）」，不改變光子能量與組織交互作用對比本質。"
+        },
+        {
+          "label": "(D)",
+          "text": "Low mA, 20 mA",
+          "correct": false,
+          "explain": "mA 改變的是光子數量而非決定光電／康普頓比例的能量品質。"
+        }
       ],
       "takeaway": "高軟組織對比（如乳房攝影）→ Low kVp（~30 kVp）增加光電效應。"
     },
@@ -605,10 +1270,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "109（顯影劑不良反應）",
       "stem": "Which is wrong about iodine contrast medium non-anaphylactic reaction?",
       "options": [
-        { "label": "(A)", text: "Usually about GI, skin symptoms.", correct: false, explain: "正確敘述。非類過敏反應常見噁心嘔吐等腸胃症狀、發熱及皮膚反應。" },
-        { "label": "(B)", text: "Renal function injury is a great concern.", correct: false, explain: "正確敘述。顯影劑引發之急性腎損傷（CIN）是臨床最重要的非過敏考量。" },
-        { "label": "(C)", text: "Oral hydration should be performed before and after the IV contrast medium.", correct: false, explain: "正確敘述。注射前後皆可透過口服或靜脈補充水分保護腎臟。" },
-        { "label": "(D)", text: "If no reaction in 5 min after injection, patients can leave.", correct: true, explain: "正確（本題選非）。注射含碘顯影劑後至少須觀察 15 分鐘（而非僅 5 分鐘），以免發生延遲性休克或急性不良反應。" }
+        {
+          "label": "(A)",
+          "text": "Usually about GI, skin symptoms.",
+          "correct": false,
+          "explain": "正確敘述。非類過敏反應常見噁心嘔吐等腸胃症狀、發熱及皮膚反應。"
+        },
+        {
+          "label": "(B)",
+          "text": "Renal function injury is a great concern.",
+          "correct": false,
+          "explain": "正確敘述。顯影劑引發之急性腎損傷（CIN）是臨床最重要的非過敏考量。"
+        },
+        {
+          "label": "(C)",
+          "text": "Oral hydration should be performed before and after the IV contrast medium.",
+          "correct": false,
+          "explain": "正確敘述。注射前後皆可透過口服或靜脈補充水分保護腎臟。"
+        },
+        {
+          "label": "(D)",
+          "text": "If no reaction in 5 min after injection, patients can leave.",
+          "correct": true,
+          "explain": "正確（本題選非）。注射含碘顯影劑後至少須觀察 15 分鐘（而非僅 5 分鐘），以免發生延遲性休克或急性不良反應。"
+        }
       ],
       "takeaway": "施打顯影劑後至少須留觀 15 分鐘，不可 5 分鐘就讓病人離開。"
     },
@@ -616,10 +1301,30 @@ window.CARDIO_LECTURES["28"] = {
       "year": "109（顯影劑滲透壓）",
       "stem": "Which iodine-contained contrast agent has the lowest osmolarity?",
       "options": [
-        { "label": "(A)", text: "High osmolarity", correct: false, explain: "HOCM 滲透壓最高（1870–2130+ mOsm/kg）。" },
-        { "label": "(B)", text: "Iso-osmolarity", correct: true, explain: "正確。等滲透壓顯影劑（IOCM，非離子雙體）滲透壓為 290 mOsm/kg，與血液相同，為三者中最低。" },
-        { "label": "(C)", text: "Low osmolarity", correct: false, explain: "LOCM 滲透壓（521–915 mOsm/kg）低於 HOCM，但仍高於 IOCM 與血液。" },
-        { "label": "(D)", text: "Ionic", correct: false, explain: "離子型（Ionic）解離成多顆粒子，即為高滲透壓（HOCM）。" }
+        {
+          "label": "(A)",
+          "text": "High osmolarity",
+          "correct": false,
+          "explain": "HOCM 滲透壓最高（1870–2130+ mOsm/kg）。"
+        },
+        {
+          "label": "(B)",
+          "text": "Iso-osmolarity",
+          "correct": true,
+          "explain": "正確。等滲透壓顯影劑（IOCM，非離子雙體）滲透壓為 290 mOsm/kg，與血液相同，為三者中最低。"
+        },
+        {
+          "label": "(C)",
+          "text": "Low osmolarity",
+          "correct": false,
+          "explain": "LOCM 滲透壓（521–915 mOsm/kg）低於 HOCM，但仍高於 IOCM 與血液。"
+        },
+        {
+          "label": "(D)",
+          "text": "Ionic",
+          "correct": false,
+          "explain": "離子型（Ionic）解離成多顆粒子，即為高滲透壓（HOCM）。"
+        }
       ],
       "takeaway": "滲透壓最低的是 Iso-osmolarity（IOCM = 290），千萬別被「Low」字面騙選成 LOCM。"
     }

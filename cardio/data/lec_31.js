@@ -1,3 +1,4 @@
+window.CARDIO_LECTURES = window.CARDIO_LECTURES || {};
 window.CARDIO_LECTURES["31"] = {
   "meta": {
     "id": "31",
@@ -40,7 +41,7 @@ window.CARDIO_LECTURES["31"] = {
       ],
       "exam_focus": "共筆註記 Part 4 極高頻出題（117 年 6 題全落在此處）＋ Part 3 歷屆穩定考題：\n1. **117 最新影像考題**：{{past:Ulcer-like projection}}（117-66）、{{past:右腎灌流不良}}（117-67）、{{past:Chinese Ring-Sword 九環刀}}（117-70）、{{past:PAU}} 兩年期追蹤變大（117-71）、{{past:Beak / Cobweb sign}}（117-73）、SVS/STS 分型 `B0,9`（117-74）。\n2. **今年新教星號重點**：=={{prof:TEM 分類系統}}==（T = Type A / B / non-A non-B；E = E0–E3；M = M0–M3 ± 症狀）與 @@DISSECTION 報告檢核表@@（Complications: Hemopericardium, tamponade, malperfusion）。\n3. **歷屆常考觀念陷阱**：剝離在 ==Tunica media 層間==（非 intima 與 media 之間）；Retrograde 到升主動脈即為 ==Stanford A==；IMH 佔 AAS 30–40%（東方人佔 Type A 約 25% 非 50–60%）、屬 Svensson Class II（非 Class III）；@@Coronary CTA 的 PPV/NPV 皆高於 CAG@@，禁用於已確診 STEMI（ST 上升＋Troponin 升高直接送導管）；CT angioscopy 用 {{past:Shaded surface display}}。",
       "skip_scope": "1. 共筆註記部分歷屆名詞（如 `Svensson classification` 整體架構、`Retrograde type A`、部分 `IMH 危險因子表` 第 1–8 項細目、`SVS/STS Zone` 細部定義）老師今年課堂未逐一展開，但因 108–117 考古題持續出現（如 117-74 考 B0,9、114-19 考 Svensson Class II），已於內文清楚保留並註明。\n2. 台灣健保對 CTA 給付限制與各國 MESA 百分位年齡細表了解趨勢即可，不需死背各年齡切點數字。",
-      "study_route": "先讀第 3–5 頁（p.3-5）掌握 Coronary CTA 與 CAG 比較、易損斑塊（含圖表）及 CAC 臨床決策 → 第 6–8 頁（p.6-8）吃透 AAS 三大機轉分類、Stanford/DeBakey 與 ★ 今年新教 TEM 系統 → 第 9–10 頁（p.9-10）熟練 ★ 典型主動脈剝離 CT 真假腔徵象（Beak/Cobweb）與 Malperfusion 處置原則 → 第 11–13 頁（p.11-13）徹底分辨 ★ IMH（Non-contrast、九環刀 vs ULP）與 PAU（唯一鈣化） → 最後用第 14 頁（p.14）總結＋35 題 Part 3–4 實戰刷題！"
+      "study_route": "先讀第 3–8 頁（p.3-8）看懂 CAG 投影死角、IVUS/OCT、易損斑塊四特徵、CAC 分布與 Case 4（CAC=0 陷阱＋SCCT 2021 鐵律） → 第 9–13 頁（p.9-13）吃透 AAS 三機轉、2024 TEM 分類、DISSECTION 清單與假腔三大徵象（Beak/Mercedes/Cobweb） → 第 14–15 頁（p.14-15）灌流不良（M1+/M2+/M3+）與 Revascularization-First → 第 16–19 頁（p.16-19）IMH（九環刀 IBP vs 惡性 ULP）、Svensson 分類、2014 ESC Table 8 與 PAU 對照 → 第 20 頁（p.20）總檢核＋35 題考古。"
     },
     {
       "layout": "figure_study",
@@ -80,6 +81,54 @@ window.CARDIO_LECTURES["31"] = {
     },
     {
       "layout": "figure_study",
+      "title": "傳統心導管（CAG）投影死角與血管內影像（IVUS / OCT）",
+      "subtitle": "為何同一段扁平偏心狹窄，從左看像 10%、從右看卻像 75%？",
+      "source_ref": "PPT p.8–10｜共筆 Part 4 p.51–53",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_31_fig_30.jpg",
+          "caption": "CAG 投影角度限制：2D 投射遇到偏心或裂縫狀狹窄時，不同角度測出的狹窄百分比會天差地遠（10% vs 75%），且無法看穿管壁正向重塑。"
+        },
+        {
+          "image": "lec_31_fig_31.jpg",
+          "caption": "侵入式血管壁斑塊影像：IVUS（血管內超音波，穿透深）與 OCT（光學同調斷層，解析度超高可量纖維帽厚度），補充冠脈管腔攝影盲點。"
+        }
+      ],
+      "prose": "傳統心導管只看見「流動的顯影劑（lumenogram）」，所以斑塊初期往血管外側膨大（==adaptive / positive remodeling==）時，管腔看起來完全沒變細，CAG 就會「假陰性漏診」！相對地，**Coronary CTA** 能同時看穿「管腔狹窄＋血管壁斑塊＋正向重塑」，成為抓出早期危機的關鍵。",
+      "bullets": [
+        {
+          "head": "易損斑塊（Vulnerable Plaque）四大 CTA 特徵",
+          "body": "① **正向重塑（Positive remodeling）**；② **低密度核心（< 30 HU）**；③ **點狀鈣化（Spotty calcification）**；④ **餐巾環徵（Napkin-ring sign）**。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "易損斑塊生物力學與南台灣／韓國無症狀族群 CAC 分布",
+      "subtitle": "斑塊長大配剪應力異常引發薄帽破裂；亞洲族群鈣化積分隨年齡攀升",
+      "source_ref": "PPT p.10, 15, 20｜共筆 Part 4 p.53–56",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_31_fig_32.jpg",
+          "caption": "Vulnerable plaque 機制：低剪應力（Low ESS）區域容易出現脂質堆積、正向重塑與點狀鈣化，形成極脆弱的薄纖維帽。"
+        },
+        {
+          "image": "lec_31_fig_33.jpg",
+          "caption": "南台灣 vs 韓國無症狀健檢族群 CAC（Agatston score）年齡分布表：顯示隨年齡增加鈣化盛行率上升，可作為個人化風險評估基準。"
+        }
+      ],
+      "prose": "關於 **CAC（冠狀動脈鈣化積分，Agatston score）**：測量門檻為 **> 130 HU**，不打顯影劑、劑量僅 ~1 mSv、閉氣 10 秒。數值判讀：**0 分**未來 2–5 年重大事件率 < 0.1%；**1–100 分**相對風險 2.1×；**> 400 分**相對風險高達 **10×**！",
+      "bullets": [
+        {
+          "head": "CAC = 0 就一定安全嗎？（Case 4 致命陷阱）",
+          "body": "**錯！** 鈣化代表「已結痂穩定」的斑塊，年輕患者（如 44 歲吸菸男性）的急性軟斑塊破裂可能**完全沒有鈣化（CAC = 0）**！因此只要有**典型症狀**，即使 CAC = 0 仍須直接做 **Coronary CTA**！"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
       "title": "冠狀動脈鈣化積分（CAC / Agatston Score）與「零鈣化」陷阱",
       "subtitle": "Agatston = 0 兩到五年事件率 < 0.1%，為什麼 44 歲男性 CAC = 0 做 CTA 卻已經狹窄 >70% 還出現 Napkin-ring sign？",
       "source_ref": "PPT p.12–25｜共筆 Part 3 p.44–45",
@@ -101,6 +150,30 @@ window.CARDIO_LECTURES["31"] = {
           "head": "「CAC = 0」不能排除非鈣化軟斑塊阻塞！（臨床極重要陷阱）",
           "body": "鈣化反映的是硬化成熟期或總負荷，但年輕吸菸族群或早期危險斑塊常以「**純非鈣化軟斑塊（non-calcified plaque）**」為主，此時 **CAC 照出來可能是 0 分**！因此指引明訂：對於無已知 CAD 但表現@@穩定典型或非典型胸痛@@，或心絞痛等同症狀（運動後喘、下巴痛 jaw pain）者，即使 CAC = 0，==CTA 仍是實證第一線確診與評估 CAD-RADS 分級的工具==（僅在 < 40 歲極低風險非心因性胸壁痛／肋膜痛時不建議）。",
           "exam": false
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "ESC 降脂風險修飾與 Case 4（CAC=0 卻藏致命高風險軟斑塊）",
+      "subtitle": "CAD-RADS 4/P1/HRP：提醒所有臨床醫師勿因「零鈣化」就安撫有症狀患者回家",
+      "source_ref": "PPT p.20, 24–25｜共筆 Part 4 p.56–58",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_31_fig_34.jpg",
+          "caption": "2019 ESC/EAS 血脂異常指引：針對低／中風險邊緣族群，可用 CAC 積分或頸動脈／股動脈斑塊作為風險上修因子（risk modifier），協助決定是否提早使用 statin。"
+        },
+        {
+          "image": "lec_31_fig_35.jpg",
+          "caption": "Case 4（44 歲男性典型胸悶下巴痛，CAC = 0）：CTA 竟揭露近端 LAD > 70% 嚴重軟斑塊狹窄＋Napkin ring sign（高風險斑塊 HRP），評為 ==CAD-RADS 4/P1/HRP==！"
+        }
+      ],
+      "prose": "2021 年 ==SCCT 共識==因此寫下紅色鐵律：**只要病人出現典型胸痛症狀，即使 CAC = 0，Coronary CTA 依然是第一線檢查！** 這正是為何不要拿健檢的零鈣化報告當作排除急症的護身符。",
+      "bullets": [
+        {
+          "head": "SCCT 2021 三大 CTA 適應情境（PPT p.25）",
+          "body": "① 無已知 CAD 但有典型／非典型胸痛或等價症狀（喘、下巴痛）；② 功能測試無定論；③ 極低風險但出現非心因症狀（如年輕女性胸膜痛）作為排除。"
         }
       ]
     },
@@ -198,6 +271,30 @@ window.CARDIO_LECTURES["31"] = {
     },
     {
       "layout": "figure_study",
+      "title": "SCCT 2021 鐵律與假腔判讀三大經典 CT 徵象",
+      "subtitle": "一眼抓出 False Lumen：Beak Sign、Mercedes-Benz Sign 與 Cobweb Sign",
+      "source_ref": "PPT p.25, 35｜共筆 Part 4 p.58–62",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_31_fig_36.jpg",
+          "caption": "SCCT 2021 專家共識：再次強調典型症狀患者即使 CAC = 0，CTA 仍是第一線首選工具。"
+        },
+        {
+          "image": "lec_31_fig_37.jpg",
+          "caption": "辨認假腔（False lumen）三大必背 CT 徵象：(1) Beak sign（鳥嘴徵，假腔夾角尖銳）、(2) Mercedes-Benz sign（賓士標誌，三層腔隙）、(3) Cobweb sign（蜘蛛網徵，中層未完全撕斷的殘餘纖維條索）。"
+        }
+      ],
+      "prose": "在軸位 CT 上分清真假腔還有幾個實用小撇步：**真腔（True lumen）**通常較小、壁面較凸圓、顯影較早且較亮、鈣化在管壁外側；**假腔（False lumen）**通常較大且呈凹新月包覆真腔、顯影較慢、容易合併附壁血栓！",
+      "bullets": [
+        {
+          "head": "2024 EACTS/STS TEM 分類系統複習",
+          "body": "• **T（Type）**：A（含升主動脈）、B（僅降主動脈）、Non-A non-B（侵犯弓但未到升主動脈）。\n• **E（Entry tear 入口）**：E0 無明顯裂口（如 IMH）、E1 升主動脈、E2 主動脈弓、E3 降主動脈。\n• **M（Malperfusion 灌流不良）**：M1 冠脈、M2 弓分支/頸動脈、M3 內臟／腎／下肢（加「+」表示有症狀，加「−」表示僅影像異常）。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
       "title": "灌流不良（Malperfusion）機轉、急救優先序與 Type A/B 處置",
       "subtitle": "投影片紅字警告：「先處理 ischemia！」——當腸繫膜缺血（Rebounding pain）遇上主動脈剝離，直接開中心大血管死亡率極高",
       "source_ref": "PPT p.37–43, 67｜共筆 Part 4 p.56–57",
@@ -223,6 +320,30 @@ window.CARDIO_LECTURES["31"] = {
         {
           "head": "急診升主動脈假性剝離陷阱（109–114 連考）",
           "body": "急診普通 CT 若懷疑升主動脈有疑似雙腔內膜片時，務必先排除心臟跳動造成之 **Motion artifact**！最佳確認工具為加做 **{{past:ECG-gated CT}}**。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "末端器官灌流不良總表（M1+/M2+/M3+）與「先打通缺血再修補」實證",
+      "subtitle": "腸系膜缺血的死亡率遠高於等待主動脈開刀破裂風險！",
+      "source_ref": "PPT p.39–40｜共筆 Part 4 p.62–64",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_31_fig_38.jpg",
+          "caption": "ACCF/AHA Table 11 急性剝離末端器官併發症：M1+（心血管：AR/心梗/填塞）、M2+（神經：中風/截癱）、M3+（肺/腸缺血/腎衰竭/下肢缺血）。"
+        },
+        {
+          "image": "lec_31_fig_39.jpg",
+          "caption": "Revascularization-First 證據彙整：若急性剝離已合併嚴重腸系膜缺血，傳統直接開胸大修死亡率極高（43–100%）；先以血管內打通灌流、穩定後再延遲修補可將存活率大幅提升！"
+        }
+      ],
+      "prose": "這就是吳醫師提醒的報告必備清單 **DISSECTION** 口訣精神：看片子不能只喊「有主動脈剝離！」，更要立刻向外科醫師交代：**入口位置、真假腔尺寸、是否壓迫分支造成灌流不良（dynamic vs static），以及有無心包填塞／急性 AR／冠脈受累**！",
+      "bullets": [
+        {
+          "head": "報告清單核心三必報（PPT p.67）",
+          "body": "① 解剖分型與機轉（Classic / IMH / PAU）；② 灌流不良（分支侵犯＋器官灌流）；③ 須立即開刀的致命併發症（血心包填塞、根部擴張 AR、冠脈侵犯 ACS）。"
         }
       ]
     },
@@ -289,6 +410,30 @@ window.CARDIO_LECTURES["31"] = {
     },
     {
       "layout": "figure_study",
+      "title": "Svensson 五類機轉分類與 2014 ESC IMH 惡化預測因子（Table 8）",
+      "subtitle": "記熟 IMH 的 8 大壞消息：血腫厚度 > 11 mm、管徑 ≥ 50 mm、出現 ULP！",
+      "source_ref": "PPT p.44, 61｜共筆 Part 4 p.64–68",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_31_fig_40.jpg",
+          "caption": "Svensson 主動脈剝離五類機轉：Class 1 典型雙腔剝離、Class 2 壁內血腫 IMH、Class 3 細微裂口無血腫、Class 4 穿透潰瘍 PAU、Class 5 醫源性／創傷性剝離。"
+        },
+        {
+          "image": "lec_31_fig_41.jpg",
+          "caption": "2014 ESC IMH 惡化併發症預測表（Table 8）：持續劇痛、血壓控制不良、侵犯升主動脈、最大管徑 ≥ 50 mm、==血腫厚度 > 11 mm==、反覆肋膜積液、繼發 PAU/ULP、器官缺血。"
+        }
+      ],
+      "prose": "最後再牢牢記住吳銘庭醫師最具代表性的研究考點（**Radiology 2011 / Circulation 2005**）：在 IMH 管壁裡看到的兩種局部顯影劑亮點，命運完全相反——**IBP（Intramural blood pool，九環刀徵，肋間動脈開口撕裂形成的小血池）多屬良性**，常可自行吸收；**ULP（Ulcer-like projection，潰瘍樣突出，與主動脈管腔有寬開口相連）則屬惡性**，極易迅速擴大成假性動脈瘤或典型剝離！",
+      "bullets": [
+        {
+          "head": "東西方 Type A IMH 差異（IRAD vs 亞洲）",
+          "body": "亞洲（日本、韓國、台灣）Type A IMH 比例遠高於西方（~25–30% vs ~10%），且在仔細篩選、嚴格內科監控與早期介入策略下，亞洲世代的死亡率明顯低於西方統計。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
       "title": "穿透性粥狀硬化潰瘍（PAU）＆ 急性主動脈症候群（AAS）三病終極對照",
       "subtitle": "117-71 考題核心——看到「主動脈壁有明顯鈣化＋局限性向外突起潰瘍囊袋」，不要猶豫直接選 PAU！",
       "source_ref": "PPT p.62–68｜共筆 Part 4 p.63–64, 68",
@@ -330,11 +475,11 @@ window.CARDIO_LECTURES["31"] = {
         },
         {
           "head": "2. 主動脈剝離分型（Stanford / DeBakey / 2024 TEM）",
-          "body": "侵犯升主動脈即 ==Stanford Type A==（含 Retrograde 至升主動脈）；2024 @@TEM 系統@@新增 @@non-A non-B@@（僅及主動脈弓）、Entry `E0–E3` 與 Malperfusion `M0–M3 (±)`。剝離層位在 ==Tunica media 層間==（Intimamedial flap），假腔較大具 @@Beak / Cobweb / Mercedes-Benz@@；合併腸缺血先處理 ischemia。",
+          "body": "侵犯升主動脈即 ==Stanford Type A==（含 Retrograde 至升主動脈）；2024 @@TEM 系統@@新增 @@non-A non-B@@（僅及主動脈弓）、Entry `E0–E3` 與 Malperfusion `M0–M3 (±)`。剝離層位在 ==Tunica media 層間==（Intimamedial flap），假腔較大具 @@Beak / Cobweb / Mercedes-Benz@@；合併腸缺血先處理 ischemia。"
         },
         {
           "head": "3. IMH（Non-contrast）與九環刀（IBP）vs ULP",
-          "body": "IMH 佔 AAS 30–40%（Svensson Class II），因 @@Vasa vasorum 破裂@@，須看 ==Non-contrast CT 新月形白亮==。追蹤時：@@Intramural blood pool（九環刀，2011）@@連通肋間動脈、預後較好；@@Ulcer-like projection@@ 為內膜破口、極易惡化成假腔。",
+          "body": "IMH 佔 AAS 30–40%（Svensson Class II），因 @@Vasa vasorum 破裂@@，須看 ==Non-contrast CT 新月形白亮==。追蹤時：@@Intramural blood pool（九環刀，2011）@@連通肋間動脈、預後較好；@@Ulcer-like projection@@ 為內膜破口、極易惡化成假腔。"
         },
         {
           "head": "4. PAU（穿透性粥狀硬化潰瘍）",
@@ -350,72 +495,222 @@ window.CARDIO_LECTURES["31"] = {
     {
       "year": "117-74",
       "stem": "Please refer to this aortic dissection classification diagram. If the entry tear is in the descending aorta (e.g., Zone 9), but the dissection extends retrograde into the aortic arch (e.g., Zone 0), how would this case be classified according to the labels on the diagram?",
-      "images": [{ image: "lec_31_fig_28.jpg", caption: "117-74 考題原圖：降主動脈近端及主動脈弓延伸之矢狀面 CT 影像" }],
+      "images": [
+        {
+          "image": "lec_31_fig_28.jpg",
+          "caption": "117-74 考題原圖：降主動脈近端及主動脈弓延伸之矢狀面 CT 影像"
+        }
+      ],
       "options": [
-        { "label": "(A)", text: "A9", correct: false, explain: "SVS/STS 分類以 Entry tear 位置決定 Type A 或 Type B；本題破口在降主動脈（Zone 9），故屬 Type B 而非 Type A。" },
-        { "label": "(B)", text: "B2,9", correct: false, explain: "題幹明確指出剝離逆行延伸至 Zone 0，故近端範圍應為 0 而非 2。" },
-        { "label": "(C)", text: "Retrograde A", correct: true, explain: "正確（本題釋疑 C 與 D 皆給對）。因剝離延伸覆蓋至 Zone 0（在解剖定義上 Zone 0 即對應升主動脈近端起點），故實務上亦可視同逆行性 Type A（Retrograde A）。" },
-        { "label": "(D)", text: "B0,9", correct: true, explain: "正確（標準答案；釋疑 C、D 皆對）。在 SVS/STS 分型中，Entry tear 位於降主動脈（Zone 9）稱為 **Type B**，後面數字依序標記「最近端侵犯區域（Zone 0）與最遠端侵犯區域（Zone 9）」，故編碼為 **B0,9**。" }
+        {
+          "label": "(A)",
+          "text": "A9",
+          "correct": false,
+          "explain": "SVS/STS 分類以 Entry tear 位置決定 Type A 或 Type B；本題破口在降主動脈（Zone 9），故屬 Type B 而非 Type A。"
+        },
+        {
+          "label": "(B)",
+          "text": "B2,9",
+          "correct": false,
+          "explain": "題幹明確指出剝離逆行延伸至 Zone 0，故近端範圍應為 0 而非 2。"
+        },
+        {
+          "label": "(C)",
+          "text": "Retrograde A",
+          "correct": true,
+          "explain": "正確（本題釋疑 C 與 D 皆給對）。因剝離延伸覆蓋至 Zone 0（在解剖定義上 Zone 0 即對應升主動脈近端起點），故實務上亦可視同逆行性 Type A（Retrograde A）。"
+        },
+        {
+          "label": "(D)",
+          "text": "B0,9",
+          "correct": true,
+          "explain": "正確（標準答案；釋疑 C、D 皆對）。在 SVS/STS 分型中，Entry tear 位於降主動脈（Zone 9）稱為 **Type B**，後面數字依序標記「最近端侵犯區域（Zone 0）與最遠端侵犯區域（Zone 9）」，故編碼為 **B0,9**。"
+        }
       ],
       "takeaway": "SVS/STS 分類：`Type A/B（看 Entry tear 在升主動脈或弓後） + [最近端 Zone, 最遠端 Zone]` → 本題為 B0,9（因及 Zone 0 當年亦給 Retrograde A 對）。"
     },
     {
       "year": "117-73",
       "stem": "Observe this CT image. The sharp, wedge-shaped protrusion pointed to by the arrow, formed by the hematoma within the false lumen, is a classic sign of aortic dissection. What is this sign called?",
-      "images": [{ image: "lec_31_fig_27.jpg", caption: "117-73 考題原圖：主動脈假腔橫切面影像（箭頭所指之尖銳楔形與內部絲狀結構）" }],
+      "images": [
+        {
+          "image": "lec_31_fig_27.jpg",
+          "caption": "117-73 考題原圖：主動脈假腔橫切面影像（箭頭所指之尖銳楔形與內部絲狀結構）"
+        }
+      ],
       "options": [
-        { "label": "(A)", text: "Cobweb sign", correct: true, explain: "正確（本題釋疑 A 與 B 皆給對）。此原圖即出自吳醫師投影片之 Cobweb sign 範例，箭頭所指處可見假腔內因 media 彈性纖維扯斷殘留之模糊絲狀分隔。" },
-        { "label": "(B)", text: "Beak sign", correct: true, explain: "正確（本題釋疑 A 與 B 皆給對）。因題幹文字描述「sharp, wedge-shaped protrusion」符合鳥嘴徵（Beak sign）定義，且影像角落亦呈楔形銳角，故釋疑兩者皆給分。" },
-        { "label": "(C)", text: "Napkin Ring sign", correct: false, explain: "Napkin-ring sign 是冠狀動脈 CTA 上易損非鈣化斑塊的特徵，與主動脈剝離假腔無關。" },
-        { "label": "(D)", text: "Pod sign", correct: false, explain: "豌豆莢（Pod）形容的是 IMH 造成的多發性 Intramural blood pool（九環刀），非此處典型剝離假腔徵象。" }
+        {
+          "label": "(A)",
+          "text": "Cobweb sign",
+          "correct": true,
+          "explain": "正確（本題釋疑 A 與 B 皆給對）。此原圖即出自吳醫師投影片之 Cobweb sign 範例，箭頭所指處可見假腔內因 media 彈性纖維扯斷殘留之模糊絲狀分隔。"
+        },
+        {
+          "label": "(B)",
+          "text": "Beak sign",
+          "correct": true,
+          "explain": "正確（本題釋疑 A 與 B 皆給對）。因題幹文字描述「sharp, wedge-shaped protrusion」符合鳥嘴徵（Beak sign）定義，且影像角落亦呈楔形銳角，故釋疑兩者皆給分。"
+        },
+        {
+          "label": "(C)",
+          "text": "Napkin Ring sign",
+          "correct": false,
+          "explain": "Napkin-ring sign 是冠狀動脈 CTA 上易損非鈣化斑塊的特徵，與主動脈剝離假腔無關。"
+        },
+        {
+          "label": "(D)",
+          "text": "Pod sign",
+          "correct": false,
+          "explain": "豌豆莢（Pod）形容的是 IMH 造成的多發性 Intramural blood pool（九環刀），非此處典型剝離假腔徵象。"
+        }
       ],
       "takeaway": "假腔三大徵象：**Beak sign**（銳角楔形鳥嘴）、**Cobweb sign**（模糊彈性纖維蜘蛛網）、**Mercedes-Benz sign**（清晰三叉隔線）。"
     },
     {
       "year": "117-71",
       "stem": "Observe these two follow-up CT images taken about 1.5 years apart, which show a significant enlargement of a localized outpouching lesion on the aortic wall. Based on the heading and content in the source, this lesion best corresponds to which diagnosis within the spectrum of Acute Aortic Syndrome?",
-      "images": [{ image: "lec_31_fig_26.jpg", caption: "117-71 考題原圖：間隔約 1.5 年追蹤 CTA，顯示主動脈壁鈣化處向外局部突出病灶顯著擴大（對應投影片 PAU with progressive pseudoaneurysm）" }],
+      "images": [
+        {
+          "image": "lec_31_fig_26.jpg",
+          "caption": "117-71 考題原圖：間隔約 1.5 年追蹤 CTA，顯示主動脈壁鈣化處向外局部突出病灶顯著擴大（對應投影片 PAU with progressive pseudoaneurysm）"
+        }
+      ],
       "options": [
-        { "label": "(A)", text: "Classic aortic dissection", correct: false, explain: "圖中並未見到長條延伸之 Intimamedial flap 與典型真假雙腔結構。" },
-        { "label": "(B)", text: "Aortic intramural hematoma", correct: false, explain: "IMH 為沿管壁呈新月形增厚的壁內血腫，且通常沒有這種伴隨明顯管壁鈣化之局部囊袋狀破出擴大。" },
-        { "label": "(C)", text: "Iatrogenic or traumatic dissection", correct: false, explain: "與題幹 1.5 年慢性追蹤動脈硬化潰瘍擴大不符。" },
-        { "label": "(D)", text: "Penetrating atherosclerotic ulcer", correct: true, explain: "正確。兩張追蹤 CTA 清楚可見主動脈壁有**白色動脈硬化鈣化**且向外局限性潰瘍突出擴大，即為 **Penetrating Atherosclerotic Ulcer（PAU）** 進展成假性動脈瘤（對應投影片 p.65 原圖）。" }
+        {
+          "label": "(A)",
+          "text": "Classic aortic dissection",
+          "correct": false,
+          "explain": "圖中並未見到長條延伸之 Intimamedial flap 與典型真假雙腔結構。"
+        },
+        {
+          "label": "(B)",
+          "text": "Aortic intramural hematoma",
+          "correct": false,
+          "explain": "IMH 為沿管壁呈新月形增厚的壁內血腫，且通常沒有這種伴隨明顯管壁鈣化之局部囊袋狀破出擴大。"
+        },
+        {
+          "label": "(C)",
+          "text": "Iatrogenic or traumatic dissection",
+          "correct": false,
+          "explain": "與題幹 1.5 年慢性追蹤動脈硬化潰瘍擴大不符。"
+        },
+        {
+          "label": "(D)",
+          "text": "Penetrating atherosclerotic ulcer",
+          "correct": true,
+          "explain": "正確。兩張追蹤 CTA 清楚可見主動脈壁有**白色動脈硬化鈣化**且向外局限性潰瘍突出擴大，即為 **Penetrating Atherosclerotic Ulcer（PAU）** 進展成假性動脈瘤（對應投影片 p.65 原圖）。"
+        }
       ],
       "takeaway": "在 CTA 看到「血管壁鈣化點 ＋ 局限性向外突出囊袋擴大」→ 診斷 **Penetrating Atherosclerotic Ulcer（PAU）**！"
     },
     {
       "year": "117-70",
       "stem": "In this image related to Aortic Intramural Hematoma, a unique imaging appearance is formed due to the progressive tearing of intercostal arteries. What is this distinctive sign compared to?",
-      "images": [{ image: "lec_31_fig_25.jpg", caption: "117-70 考題原圖：冠狀面 CTA 顯示沿降主動脈壁內血腫排成一列的亮點（Intramural blood pool）" }],
+      "images": [
+        {
+          "image": "lec_31_fig_25.jpg",
+          "caption": "117-70 考題原圖：冠狀面 CTA 顯示沿降主動脈壁內血腫排成一列的亮點（Intramural blood pool）"
+        }
+      ],
       "options": [
-        { "label": "(A)", text: "Spiked club", correct: false, explain: "狼牙棒（Spiked club）雖是課堂中曾經比喻的日常物品之一，但吳醫師於 Circulation 2005 論文中正式命名的標誌名稱為 (C)。" },
-        { "label": "(B)", text: "Pod", correct: false, explain: "豌豆莢（Pod）僅為課堂口頭形象舉例，非論文正式徵象名稱。" },
-        { "label": "(C)", text: "The Chinese Ring-Sword", correct: true, explain: "正確。這是吳銘庭醫師原創命名之 **The Chinese Ring-Sword Sign（九環刀徵）**：IMH 撕裂多個肋間動脈（intercostal arteries）交接處形成一排整齊的 Intramural blood pool，在冠狀面 CTA 宛如武俠兵器九環刀。" },
-        { "label": "(D)", text: "Cobweb", correct: false, explain: "Cobweb sign 是典型主動脈剝離假腔內殘留彈性纖維之徵象，與 IMH 肋間動脈撕裂無關。" }
+        {
+          "label": "(A)",
+          "text": "Spiked club",
+          "correct": false,
+          "explain": "狼牙棒（Spiked club）雖是課堂中曾經比喻的日常物品之一，但吳醫師於 Circulation 2005 論文中正式命名的標誌名稱為 (C)。"
+        },
+        {
+          "label": "(B)",
+          "text": "Pod",
+          "correct": false,
+          "explain": "豌豆莢（Pod）僅為課堂口頭形象舉例，非論文正式徵象名稱。"
+        },
+        {
+          "label": "(C)",
+          "text": "The Chinese Ring-Sword",
+          "correct": true,
+          "explain": "正確。這是吳銘庭醫師原創命名之 **The Chinese Ring-Sword Sign（九環刀徵）**：IMH 撕裂多個肋間動脈（intercostal arteries）交接處形成一排整齊的 Intramural blood pool，在冠狀面 CTA 宛如武俠兵器九環刀。"
+        },
+        {
+          "label": "(D)",
+          "text": "Cobweb",
+          "correct": false,
+          "explain": "Cobweb sign 是典型主動脈剝離假腔內殘留彈性纖維之徵象，與 IMH 肋間動脈撕裂無關。"
+        }
       ],
       "takeaway": "IMH 撕裂肋間動脈成排亮點（Intramural blood pool）＝ 吳醫師命名 **The Chinese Ring-Sword Sign（九環刀）**！"
     },
     {
       "year": "117-67、114-28",
       "stem": "What is correct?",
-      "images": [{ image: "lec_31_fig_24.jpg", caption: "117-67／114-28 考題原圖：腹部主動脈剝離橫切面 CT（紅箭頭指真腔與左腎動脈流出，對側右腎顯影偏暗）" }],
+      "images": [
+        {
+          "image": "lec_31_fig_24.jpg",
+          "caption": "117-67／114-28 考題原圖：腹部主動脈剝離橫切面 CT（紅箭頭指真腔與左腎動脈流出，對側右腎顯影偏暗）"
+        }
+      ],
       "options": [
-        { "label": "(A)", text: "Red arrow is true lumen", correct: false, explain: "（註：原題圖中箭頭指向或對照假腔與分支，且標準答案明確鎖定於兩腎灌流不對稱之 (B)）。" },
-        { "label": "(B)", text: "Right kidney has poor perfusion than the left kidney", correct: true, explain: "正確。影像學讀片採身體對側視角（畫面左側為病人右側、畫面右側為病人左側）：可見畫面右側的「左腎」皮質顯影明亮；而畫面左側的「右腎」整體顯影明顯偏暗，證實右腎因假腔壓迫產生 **Malperfusion（灌流不良）**！" },
-        { "label": "(C)", text: "This must be a type B aortic dissection", correct: false, explain: "單憑這張腹部橫切面無法看到升主動脈是否有剝離，因此無法斷定必須是 Type B（亦可能是 DeBakey Type I／Stanford Type A 往下延伸至此）。" },
-        { "label": "(D)", text: "The right renal artery is not involved by false lumen", correct: false, explain: "右腎明顯顯影低落，顯示右腎動脈供血已受假腔壓迫或波及。" }
+        {
+          "label": "(A)",
+          "text": "Red arrow is true lumen",
+          "correct": false,
+          "explain": "（註：原題圖中箭頭指向或對照假腔與分支，且標準答案明確鎖定於兩腎灌流不對稱之 (B)）。"
+        },
+        {
+          "label": "(B)",
+          "text": "Right kidney has poor perfusion than the left kidney",
+          "correct": true,
+          "explain": "正確。影像學讀片採身體對側視角（畫面左側為病人右側、畫面右側為病人左側）：可見畫面右側的「左腎」皮質顯影明亮；而畫面左側的「右腎」整體顯影明顯偏暗，證實右腎因假腔壓迫產生 **Malperfusion（灌流不良）**！"
+        },
+        {
+          "label": "(C)",
+          "text": "This must be a type B aortic dissection",
+          "correct": false,
+          "explain": "單憑這張腹部橫切面無法看到升主動脈是否有剝離，因此無法斷定必須是 Type B（亦可能是 DeBakey Type I／Stanford Type A 往下延伸至此）。"
+        },
+        {
+          "label": "(D)",
+          "text": "The right renal artery is not involved by false lumen",
+          "correct": false,
+          "explain": "右腎明顯顯影低落，顯示右腎動脈供血已受假腔壓迫或波及。"
+        }
       ],
       "takeaway": "CT 讀片永遠記得左右對調：畫面左邊＝病人右腎；右腎明顯較黑較暗 → **右腎灌流不良（Malperfusion）**！"
     },
     {
       "year": "117-66、114-27",
       "stem": "What is the name of the lesion by Red arrow?",
-      "images": [{ image: "lec_31_fig_23.jpg", caption: "117-66／114-27 考題原圖：依序為 Non-contrast（升主動脈新月形高密度 IMH）與兩張 Contrast-enhanced CT（箭頭指出升主動脈內膜破口連通之寬口突出）" }],
+      "images": [
+        {
+          "image": "lec_31_fig_23.jpg",
+          "caption": "117-66／114-27 考題原圖：依序為 Non-contrast（升主動脈新月形高密度 IMH）與兩張 Contrast-enhanced CT（箭頭指出升主動脈內膜破口連通之寬口突出）"
+        }
+      ],
       "options": [
-        { "label": "(A)", text: "False lumen", correct: false, explain: "尚未撕裂成上下延伸之真假雙腔長條假腔，僅為局部突出。" },
-        { "label": "(B)", text: "Pseudo-aneurysm", correct: false, explain: "仍局限於原來主動脈外壁輪廓之內（原有 IMH 空間內），並非突破外膜形成管外假性動脈瘤。" },
-        { "label": "(C)", text: "Ulcer-like projection", correct: true, explain: "正確。左圖 Non-contrast CT 先看到典型升主動脈新月形 IMH，右圖打藥後可見血液從主動脈管腔穿破內膜進入血腫，形成與主動脈直接連通、缺口較寬的 **Ulcer-like projection（ULP）**（容易進一步惡化成假腔）。" },
-        { "label": "(D)", text: "Fistula", correct: false, explain: "並未與鄰近心腔或肺動脈形成瘻管。" }
+        {
+          "label": "(A)",
+          "text": "False lumen",
+          "correct": false,
+          "explain": "尚未撕裂成上下延伸之真假雙腔長條假腔，僅為局部突出。"
+        },
+        {
+          "label": "(B)",
+          "text": "Pseudo-aneurysm",
+          "correct": false,
+          "explain": "仍局限於原來主動脈外壁輪廓之內（原有 IMH 空間內），並非突破外膜形成管外假性動脈瘤。"
+        },
+        {
+          "label": "(C)",
+          "text": "Ulcer-like projection",
+          "correct": true,
+          "explain": "正確。左圖 Non-contrast CT 先看到典型升主動脈新月形 IMH，右圖打藥後可見血液從主動脈管腔穿破內膜進入血腫，形成與主動脈直接連通、缺口較寬的 **Ulcer-like projection（ULP）**（容易進一步惡化成假腔）。"
+        },
+        {
+          "label": "(D)",
+          "text": "Fistula",
+          "correct": false,
+          "explain": "並未與鄰近心腔或肺動脈形成瘻管。"
+        }
       ],
       "takeaway": "IMH 追蹤時在 Contrast CT 看到與主動脈直接相通、缺口較寬且無血管鈣化之局部突起 → **Ulcer-like projection**！"
     },
@@ -423,10 +718,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "114-25、113-17",
       "stem": "About \"intramural blood pool\" in aortic intramural hematoma, which is CORRECT?（註：113-17 當年釋疑 A 與 D 皆給對）",
       "options": [
-        { "label": "(A)", text: "it can be multiple", correct: true, explain: "正確。Intramural blood pool 常因連續撕裂多條肋間動脈而在主動脈壁內呈現多發性亮點（九環刀徵）。" },
-        { "label": "(B)", text: "it always relates to tearing of inter-costal artery", correct: false, explain: "錯在「always」——雖多數與肋間動脈有關，但也可能發生在腰動脈（lumbar artery）、腎動脈交接處或找不到確切分支。" },
-        { "label": "(C)", text: "its prognosis is controversial, as same that of the ulcer-like projection", correct: false, explain: "不相同！Intramural blood pool 與主動脈不相通，預後明顯較佳且常自行吸收；ULP 則預後較差。" },
-        { "label": "(D)", text: "the term is defined in 2018", correct: true, explain: "實際上是吳銘庭醫師於 2011 年定義（Radiology 2011）；註：共筆載明 113-17 當年因題目筆誤釋疑 (A) 與 (D) 皆給分，但正確歷史年份應記為 **2011 年**。" }
+        {
+          "label": "(A)",
+          "text": "it can be multiple",
+          "correct": true,
+          "explain": "正確。Intramural blood pool 常因連續撕裂多條肋間動脈而在主動脈壁內呈現多發性亮點（九環刀徵）。"
+        },
+        {
+          "label": "(B)",
+          "text": "it always relates to tearing of inter-costal artery",
+          "correct": false,
+          "explain": "錯在「always」——雖多數與肋間動脈有關，但也可能發生在腰動脈（lumbar artery）、腎動脈交接處或找不到確切分支。"
+        },
+        {
+          "label": "(C)",
+          "text": "its prognosis is controversial, as same that of the ulcer-like projection",
+          "correct": false,
+          "explain": "不相同！Intramural blood pool 與主動脈不相通，預後明顯較佳且常自行吸收；ULP 則預後較差。"
+        },
+        {
+          "label": "(D)",
+          "text": "the term is defined in 2018",
+          "correct": true,
+          "explain": "實際上是吳銘庭醫師於 2011 年定義（Radiology 2011）；註：共筆載明 113-17 當年因題目筆誤釋疑 (A) 與 (D) 皆給分，但正確歷史年份應記為 **2011 年**。"
+        }
       ],
       "takeaway": "Intramural blood pool（2011 年定義）：常多發（multiple）、多連通肋間或腰動脈、預後遠比 ULP 好！"
     },
@@ -434,10 +749,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "114-24",
       "stem": "What is the display method used for CT angioscopy?",
       "options": [
-        { "label": "(A)", text: "Maximal intensity projection", correct: false, explain: "MIP 呈現高密度投影血管樹，無法模擬管腔內部立體視角。" },
-        { "label": "(B)", text: "Minimal intensity projection", correct: false, explain: "MinIP 取最小值，多用於看氣道或含氣構造。" },
-        { "label": "(C)", text: "Shaded surface display", correct: true, explain: "正確。題目問的是「CT angioscopy（CT 血管內視鏡）」，須使用 **Shaded surface display（SSD）**——管腔內只呈黑白兩色、管腔外設另一色以模擬內視鏡觀察血管內壁與破口。" },
-        { "label": "(D)", text: "Volume rendering", correct: false, explain: "Volume rendering 是依 HU 值塗上多種色彩呈現立體外觀，非模擬內視鏡之 CT angioscopy。" }
+        {
+          "label": "(A)",
+          "text": "Maximal intensity projection",
+          "correct": false,
+          "explain": "MIP 呈現高密度投影血管樹，無法模擬管腔內部立體視角。"
+        },
+        {
+          "label": "(B)",
+          "text": "Minimal intensity projection",
+          "correct": false,
+          "explain": "MinIP 取最小值，多用於看氣道或含氣構造。"
+        },
+        {
+          "label": "(C)",
+          "text": "Shaded surface display",
+          "correct": true,
+          "explain": "正確。題目問的是「CT angioscopy（CT 血管內視鏡）」，須使用 **Shaded surface display（SSD）**——管腔內只呈黑白兩色、管腔外設另一色以模擬內視鏡觀察血管內壁與破口。"
+        },
+        {
+          "label": "(D)",
+          "text": "Volume rendering",
+          "correct": false,
+          "explain": "Volume rendering 是依 HU 值塗上多種色彩呈現立體外觀，非模擬內視鏡之 CT angioscopy。"
+        }
       ],
       "takeaway": "看清楚字眼：`CT angioscopy`（血管內視鏡）→ **Shaded surface display（SSD）**！"
     },
@@ -445,10 +780,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "114-23、112-17、109、108",
       "stem": "About aortic dissection, which one is WRONG?",
       "options": [
-        { "label": "(A)", text: "The false lumen usually has larger diameter than the true lumen", correct: false, explain: "正確敘述。假腔壁薄承壓膨大，管徑通常大於真腔。" },
-        { "label": "(B)", text: "Cobweb sign occurs only in the false lumen", correct: false, explain: "正確敘述。Cobweb sign 與 Beak sign 皆只出現於假腔。" },
-        { "label": "(C)", text: "The branch arteries may have no dissection, but be compromised by the false lumen and causes malperfusion syndrome", correct: false, explain: "正確敘述（如動態或靜態擠壓開口造成的 Malperfusion syndrome）。" },
-        { "label": "(D)", text: "The dissection occurs between the intimal layer and media layer", correct: true, explain: "正確（本題選非）。主動脈剝離並非發生在內膜與中層「之間」，而是撕裂發生於 **Tunica media 層的中間（within the media layer）**，因此隔片實際包含 intima + 內層 media（Intimamedial flap）。" }
+        {
+          "label": "(A)",
+          "text": "The false lumen usually has larger diameter than the true lumen",
+          "correct": false,
+          "explain": "正確敘述。假腔壁薄承壓膨大，管徑通常大於真腔。"
+        },
+        {
+          "label": "(B)",
+          "text": "Cobweb sign occurs only in the false lumen",
+          "correct": false,
+          "explain": "正確敘述。Cobweb sign 與 Beak sign 皆只出現於假腔。"
+        },
+        {
+          "label": "(C)",
+          "text": "The branch arteries may have no dissection, but be compromised by the false lumen and causes malperfusion syndrome",
+          "correct": false,
+          "explain": "正確敘述（如動態或靜態擠壓開口造成的 Malperfusion syndrome）。"
+        },
+        {
+          "label": "(D)",
+          "text": "The dissection occurs between the intimal layer and media layer",
+          "correct": true,
+          "explain": "正確（本題選非）。主動脈剝離並非發生在內膜與中層「之間」，而是撕裂發生於 **Tunica media 層的中間（within the media layer）**，因此隔片實際包含 intima + 內層 media（Intimamedial flap）。"
+        }
       ],
       "takeaway": "經典考點四連發：剝離發生在 **within media layer**（非 intima 與 media 之間）。"
     },
@@ -456,10 +811,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "114-22、111-29、109、108s",
       "stem": "About comparison of CT coronary angiography versus catheterized coronary angiography (CAG). Which one is WRONG?",
       "options": [
-        { "label": "(A)", text: "CT can better evaluate the adaptive positive remodeling of coronary artery than CAG", correct: false, explain: "正確敘述。CTA 看得到血管壁外擴與早期斑塊，CAG 僅看管腔內徑容易偽陰性。" },
-        { "label": "(B)", text: "For predicting >50% coronary stenosis, coronary CTA has higher positive predict value (95%) and lower negative predict value (80%)", correct: true, explain: "正確（本題選非）。Coronary CTA 診斷顯著狹窄的敏感度與陰性預測值（NPV）極高（>64 排幾乎近 100%），無論 PPV 或 NPV 皆高於或優於傳統篩檢比較，且絕非 NPV 只有 80%！" },
-        { "label": "(C)", text: "CT can evaluate both of noncalcified plaque and calcified plaque", correct: false, explain: "正確敘述。CTA 依 HU 值可清楚分辨非鈣化（0–200 HU）與鈣化斑塊（>400 HU）。" },
-        { "label": "(D)", text: "CT can evaluate the congenital anomaly better than CAG", correct: false, explain: "正確敘述。Multi-slice CT 提供 3D 解剖空間關係，評估冠狀動脈畸形或瘻管優於 2D 投射的 CAG。" }
+        {
+          "label": "(A)",
+          "text": "CT can better evaluate the adaptive positive remodeling of coronary artery than CAG",
+          "correct": false,
+          "explain": "正確敘述。CTA 看得到血管壁外擴與早期斑塊，CAG 僅看管腔內徑容易偽陰性。"
+        },
+        {
+          "label": "(B)",
+          "text": "For predicting >50% coronary stenosis, coronary CTA has higher positive predict value (95%) and lower negative predict value (80%)",
+          "correct": true,
+          "explain": "正確（本題選非）。Coronary CTA 診斷顯著狹窄的敏感度與陰性預測值（NPV）極高（>64 排幾乎近 100%），無論 PPV 或 NPV 皆高於或優於傳統篩檢比較，且絕非 NPV 只有 80%！"
+        },
+        {
+          "label": "(C)",
+          "text": "CT can evaluate both of noncalcified plaque and calcified plaque",
+          "correct": false,
+          "explain": "正確敘述。CTA 依 HU 值可清楚分辨非鈣化（0–200 HU）與鈣化斑塊（>400 HU）。"
+        },
+        {
+          "label": "(D)",
+          "text": "CT can evaluate the congenital anomaly better than CAG",
+          "correct": false,
+          "explain": "正確敘述。Multi-slice CT 提供 3D 解剖空間關係，評估冠狀動脈畸形或瘻管優於 2D 投射的 CAG。"
+        }
       ],
       "takeaway": "Coronary CTA 最強的正是極高陰性預測值（NPV ~100% 排除狹窄），以及同時看見管壁軟／硬斑塊與先天畸形。"
     },
@@ -467,10 +842,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "114-21、111-27、109、108s",
       "stem": "About ECG-gated coronary CTA, which one is CORRECT?",
       "options": [
-        { "label": "(A)", text: "There still has no sufficient data to do evidence-based medicine analysis for its cardiological practice", correct: false, explain: "Cardiac CT 已有充足實證醫學證據（高敏感度與特異度）並寫入指引作為中低風險胸痛第一線工具。" },
-        { "label": "(B)", text: "It can be used for diagnosis for acute chest pain, in case that ECG and cardiac enzyme are inconclusive", correct: true, explain: "正確。當急性胸痛患者心電圖與心肌酵素尚無定論（中低風險懷疑 ACS 或排除主動脈剝離／肺栓塞）時，ECG-gated CTA 是極佳的快速診斷與排除工具。" },
-        { "label": "(C)", text: "It is technical demanding and successful rate is about 80% in clinical practice", correct: false, explain: "現代 64 排以上多切面 CT 診斷成功率極高，並非僅 80%。" },
-        { "label": "(D)", text: "Its best indication is for those typical symptomatic patients with high-risk of coronary artery disease", correct: false, explain: "高風險且有典型症狀者應直接送心導管室進行檢查與治療（CAG/PCI）；CTA 最適合的是「中低風險」或「非典型／不確定症狀」族群。" }
+        {
+          "label": "(A)",
+          "text": "There still has no sufficient data to do evidence-based medicine analysis for its cardiological practice",
+          "correct": false,
+          "explain": "Cardiac CT 已有充足實證醫學證據（高敏感度與特異度）並寫入指引作為中低風險胸痛第一線工具。"
+        },
+        {
+          "label": "(B)",
+          "text": "It can be used for diagnosis for acute chest pain, in case that ECG and cardiac enzyme are inconclusive",
+          "correct": true,
+          "explain": "正確。當急性胸痛患者心電圖與心肌酵素尚無定論（中低風險懷疑 ACS 或排除主動脈剝離／肺栓塞）時，ECG-gated CTA 是極佳的快速診斷與排除工具。"
+        },
+        {
+          "label": "(C)",
+          "text": "It is technical demanding and successful rate is about 80% in clinical practice",
+          "correct": false,
+          "explain": "現代 64 排以上多切面 CT 診斷成功率極高，並非僅 80%。"
+        },
+        {
+          "label": "(D)",
+          "text": "Its best indication is for those typical symptomatic patients with high-risk of coronary artery disease",
+          "correct": false,
+          "explain": "高風險且有典型症狀者應直接送心導管室進行檢查與治療（CAG/PCI）；CTA 最適合的是「中低風險」或「非典型／不確定症狀」族群。"
+        }
       ],
       "takeaway": "CTA 適應症：中風險非典型胸痛、ECG/Troponin 無定論之急性胸痛；高風險典型 STEMI 直接做心導管！"
     },
@@ -478,10 +873,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "114-20、109",
       "stem": "About classification of aortic dissection and variants, which is WRONG?",
       "options": [
-        { "label": "(A)", text: "There are 5 Svesson's types of dissection according to the mechanism classification", correct: false, explain: "正確敘述。Svensson 依機轉分為 Class 1–5。" },
-        { "label": "(B)", text: "CT is the most useful diagnosis tool for classification of aortic dissection", correct: false, explain: "正確敘述。CT 為急性主動脈剝離分類最核心的工具。" },
-        { "label": "(C)", text: "The branch artery involvement is a risk factor of developing malperfusion syndrome", correct: false, explain: "正確敘述。分支血管受波及是引發器官灌流不良症候群的重要風險因子。" },
-        { "label": "(D)", text: "If the intimal tear noted at the descending aorta and retrograde to the ascending aorta, it should be Stanford B", correct: true, explain: "正確（本題選非）。只要剝離範圍「有侵犯到升主動脈」，無論破口是從降主動脈逆行回來（Retrograde Type A），在 Stanford 分型中一律歸為 **Stanford Type A**！" }
+        {
+          "label": "(A)",
+          "text": "There are 5 Svesson's types of dissection according to the mechanism classification",
+          "correct": false,
+          "explain": "正確敘述。Svensson 依機轉分為 Class 1–5。"
+        },
+        {
+          "label": "(B)",
+          "text": "CT is the most useful diagnosis tool for classification of aortic dissection",
+          "correct": false,
+          "explain": "正確敘述。CT 為急性主動脈剝離分類最核心的工具。"
+        },
+        {
+          "label": "(C)",
+          "text": "The branch artery involvement is a risk factor of developing malperfusion syndrome",
+          "correct": false,
+          "explain": "正確敘述。分支血管受波及是引發器官灌流不良症候群的重要風險因子。"
+        },
+        {
+          "label": "(D)",
+          "text": "If the intimal tear noted at the descending aorta and retrograde to the ascending aorta, it should be Stanford B",
+          "correct": true,
+          "explain": "正確（本題選非）。只要剝離範圍「有侵犯到升主動脈」，無論破口是從降主動脈逆行回來（Retrograde Type A），在 Stanford 分型中一律歸為 **Stanford Type A**！"
+        }
       ],
       "takeaway": "Stanford 分型鐵律：只要波及升主動脈（哪怕是從降主動脈逆行上去），一律是 **Stanford A**！"
     },
@@ -489,10 +904,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "114-19、112-15、109、108s",
       "stem": "About aortic intramural hematoma, which one is WRONG?",
       "options": [
-        { "label": "(A)", text: "High-attenuation circular shape of aortic wall in non-contrast CT is characteristic for diagnosis", correct: false, explain: "（註：114-19/112-15/109 原題幹寫為 crescent shape 新月形，故 A 為正確敘述；僅於 111-25 曾改成 circular 作為錯誤選項，請留意選項用字為 crescent 新月形 vs circular 圓環形）。" },
-        { "label": "(B)", text: "It most likely results from vasa vasorum rupture", correct: false, explain: "正確敘述。IMH 機轉假說為中層滋養血管（vasa vasorum）破裂。" },
-        { "label": "(C)", text: "In Svensson's classification, it is type (class) III", correct: true, explain: "正確（本題選非）。在 Svensson 五類分型中，**IMH 屬於 Class II**（Class I 典型剝離、Class II IMH、Class III 微小無血腫剝離、Class IV PAU、Class V 醫源/外傷）。" },
-        { "label": "(D)", text: "It can be completely resolved or progress to false lumen", correct: false, explain: "正確敘述。IMH 可完全自行吸收痊癒，亦可能形成 ULP 並進展成典型假腔。" }
+        {
+          "label": "(A)",
+          "text": "High-attenuation circular shape of aortic wall in non-contrast CT is characteristic for diagnosis",
+          "correct": false,
+          "explain": "（註：114-19/112-15/109 原題幹寫為 crescent shape 新月形，故 A 為正確敘述；僅於 111-25 曾改成 circular 作為錯誤選項，請留意選項用字為 crescent 新月形 vs circular 圓環形）。"
+        },
+        {
+          "label": "(B)",
+          "text": "It most likely results from vasa vasorum rupture",
+          "correct": false,
+          "explain": "正確敘述。IMH 機轉假說為中層滋養血管（vasa vasorum）破裂。"
+        },
+        {
+          "label": "(C)",
+          "text": "In Svensson's classification, it is type (class) III",
+          "correct": true,
+          "explain": "正確（本題選非）。在 Svensson 五類分型中，**IMH 屬於 Class II**（Class I 典型剝離、Class II IMH、Class III 微小無血腫剝離、Class IV PAU、Class V 醫源/外傷）。"
+        },
+        {
+          "label": "(D)",
+          "text": "It can be completely resolved or progress to false lumen",
+          "correct": false,
+          "explain": "正確敘述。IMH 可完全自行吸收痊癒，亦可能形成 ULP 並進展成典型假腔。"
+        }
       ],
       "takeaway": "Svensson 分類必背：Class 1 典型剝離、**Class 2 = IMH**、Class 4 = PAU。"
     },
@@ -500,46 +935,141 @@ window.CARDIO_LECTURES["31"] = {
       "year": "114-18、108s",
       "stem": "About acute aortic syndrome, which is WRONG?",
       "options": [
-        { "label": "(A)", text: "It can be classified by anatomy location as Stanford A and B", correct: false, explain: "正確敘述。" },
-        { "label": "(B)", text: "Non-contrast CT scan is very important", correct: false, explain: "正確敘述。Non-contrast CT 是診斷 IMH（看鐵離子新月形高密度）不可或缺的步驟。" },
-        { "label": "(C)", text: "IMH is more often occurred in Asia people than in Euro-American, about 50% of acute aortic syndrome", correct: true, explain: "正確（本題選非）。IMH 確實較常發生於亞洲東方人（約佔 Type A 之 25.5%，為西方人 2.5 倍），整體約佔急性主動脈症候群的 **30–40%**，而非選項所稱的 50%（或 60%）。" },
-        { "label": "(D)", text: "If a lesion at ascending aorta is suspected, but some motion artifact noted; repeat CT with ECG gating is indicated for confirmation of the diagnosis", correct: false, explain: "正確敘述。懷疑升主動脈假性剝離假影時，重做 ECG-gated CT 是標準確診方法。" }
+        {
+          "label": "(A)",
+          "text": "It can be classified by anatomy location as Stanford A and B",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "Non-contrast CT scan is very important",
+          "correct": false,
+          "explain": "正確敘述。Non-contrast CT 是診斷 IMH（看鐵離子新月形高密度）不可或缺的步驟。"
+        },
+        {
+          "label": "(C)",
+          "text": "IMH is more often occurred in Asia people than in Euro-American, about 50% of acute aortic syndrome",
+          "correct": true,
+          "explain": "正確（本題選非）。IMH 確實較常發生於亞洲東方人（約佔 Type A 之 25.5%，為西方人 2.5 倍），整體約佔急性主動脈症候群的 **30–40%**，而非選項所稱的 50%（或 60%）。"
+        },
+        {
+          "label": "(D)",
+          "text": "If a lesion at ascending aorta is suspected, but some motion artifact noted; repeat CT with ECG gating is indicated for confirmation of the diagnosis",
+          "correct": false,
+          "explain": "正確敘述。懷疑升主動脈假性剝離假影時，重做 ECG-gated CT 是標準確診方法。"
+        }
       ],
       "takeaway": "IMH 佔全體 AAS 約 30–40%（東方人 Type A 佔比約 25.5%），看到「50%」或「60%」立即判錯！"
     },
     {
       "year": "113-26",
       "stem": "What is not present in this case?",
-      "images": [{ image: "lec_31_fig_18.jpg", caption: "113-26 考題原圖：Coronary CTA 橫切面與曲面重組顯示非鈣化核心外圍環狀亮圈及點狀鈣化" }],
+      "images": [
+        {
+          "image": "lec_31_fig_18.jpg",
+          "caption": "113-26 考題原圖：Coronary CTA 橫切面與曲面重組顯示非鈣化核心外圍環狀亮圈及點狀鈣化"
+        }
+      ],
       "options": [
-        { "label": "(A)", text: "Napkin ring sign", correct: false, explain: "影像中可見低密度非鈣化斑塊周圍包繞著高密度亮圈（≤130 HU），符合 Napkin-ring sign 表現。" },
-        { "label": "(B)", text: "Adaptive remodeling", correct: false, explain: "可見病灶處血管外壁向外擴張、管壁輪廓不規則增厚，符合 Adaptive（positive）remodeling。" },
-        { "label": "(C)", text: "spotty calcification", correct: false, explain: "斑塊內可見極白亮的微小點狀鈣化（Spotty calcification）。" },
-        { "label": "(D)", text: "luminal stenosis > 70%", correct: true, explain: "正確（本題選非）。本案例呈現易損斑塊三大特徵（Napkin-ring、Adaptive remodeling、Spotty calcification），但老師回覆目測其管腔實質狹窄程度尚未超過 70%（正因 Positive remodeling 先往外撐大管壁！）。" }
+        {
+          "label": "(A)",
+          "text": "Napkin ring sign",
+          "correct": false,
+          "explain": "影像中可見低密度非鈣化斑塊周圍包繞著高密度亮圈（≤130 HU），符合 Napkin-ring sign 表現。"
+        },
+        {
+          "label": "(B)",
+          "text": "Adaptive remodeling",
+          "correct": false,
+          "explain": "可見病灶處血管外壁向外擴張、管壁輪廓不規則增厚，符合 Adaptive（positive）remodeling。"
+        },
+        {
+          "label": "(C)",
+          "text": "spotty calcification",
+          "correct": false,
+          "explain": "斑塊內可見極白亮的微小點狀鈣化（Spotty calcification）。"
+        },
+        {
+          "label": "(D)",
+          "text": "luminal stenosis > 70%",
+          "correct": true,
+          "explain": "正確（本題選非）。本案例呈現易損斑塊三大特徵（Napkin-ring、Adaptive remodeling、Spotty calcification），但老師回覆目測其管腔實質狹窄程度尚未超過 70%（正因 Positive remodeling 先往外撐大管壁！）。"
+        }
       ],
       "takeaway": "易損斑塊常因 Positive remodeling 外撐使管腔狹窄看起來不到 70%，但仍具高度破裂風險！"
     },
     {
       "year": "113-25",
       "stem": "Which is CORRECT?",
-      "images": [{ image: "lec_31_fig_22.jpg", caption: "113-25 考題原圖：Non-contrast 見升主動脈壁新月形高密度 IMH，Contrast CT 紅箭頭處見主動脈腔與壁內血腫相通之局部破口突出" }],
+      "images": [
+        {
+          "image": "lec_31_fig_22.jpg",
+          "caption": "113-25 考題原圖：Non-contrast 見升主動脈壁新月形高密度 IMH，Contrast CT 紅箭頭處見主動脈腔與壁內血腫相通之局部破口突出"
+        }
+      ],
       "options": [
-        { "label": "(A)", text: "Aortic intramural hematoma, retrograde type A", correct: false, explain: "錯誤。Retrograde type A 指裂口在降主動脈而逆行至升主動脈；本圖升主動脈原位即見內膜破口（紅箭頭），屬於原發 Type A，且已併發 ULP。" },
-        { "label": "(B)", text: "Red arrow is a penetrating atherosclerotic ulcer", correct: false, explain: "錯誤。未見明顯管壁鈣化斑塊，且左圖 Non-contrast 已先呈現整圈半月形 IMH，故紅箭頭為 IMH 內膜破開後形成之 **Ulcer-like projection（ULP）**，非 PAU。" },
-        { "label": "(C)", text: "Medical treatment is the best option for this case", correct: false, explain: "錯誤。侵犯升主動脈（Stanford Type A）且已有明確內膜破口（ULP 易進展成典型剝離），標準處置應考慮緊急外科手術（Surgical intervention），單純藥物治療死亡率高。" },
-        { "label": "(D)", text: "All are wrong", correct: true, explain: "正確。前面三個敘述皆有錯誤，故選 (D) All are wrong。" }
+        {
+          "label": "(A)",
+          "text": "Aortic intramural hematoma, retrograde type A",
+          "correct": false,
+          "explain": "錯誤。Retrograde type A 指裂口在降主動脈而逆行至升主動脈；本圖升主動脈原位即見內膜破口（紅箭頭），屬於原發 Type A，且已併發 ULP。"
+        },
+        {
+          "label": "(B)",
+          "text": "Red arrow is a penetrating atherosclerotic ulcer",
+          "correct": false,
+          "explain": "錯誤。未見明顯管壁鈣化斑塊，且左圖 Non-contrast 已先呈現整圈半月形 IMH，故紅箭頭為 IMH 內膜破開後形成之 **Ulcer-like projection（ULP）**，非 PAU。"
+        },
+        {
+          "label": "(C)",
+          "text": "Medical treatment is the best option for this case",
+          "correct": false,
+          "explain": "錯誤。侵犯升主動脈（Stanford Type A）且已有明確內膜破口（ULP 易進展成典型剝離），標準處置應考慮緊急外科手術（Surgical intervention），單純藥物治療死亡率高。"
+        },
+        {
+          "label": "(D)",
+          "text": "All are wrong",
+          "correct": true,
+          "explain": "正確。前面三個敘述皆有錯誤，故選 (D) All are wrong。"
+        }
       ],
       "takeaway": "看到「無鈣化、Non-contrast 先有新月形 IMH、Contrast 在升主動脈出現局部寬口突出」→ 這是 **Type A IMH 併發 ULP**，非 PAU 亦非單純藥物觀察。"
     },
     {
       "year": "113-24",
       "stem": "Which is (are) CORRECT?",
-      "images": [{ image: "lec_31_fig_21.jpg", caption: "113-24 考題原圖：腹部主動脈剝離 CT，紅箭頭指向帶有尖銳楔形邊角之大片腔室，且畫面左側（右腎）顯影明顯暗於右側（左腎）" }],
+      "images": [
+        {
+          "image": "lec_31_fig_21.jpg",
+          "caption": "113-24 考題原圖：腹部主動脈剝離 CT，紅箭頭指向帶有尖銳楔形邊角之大片腔室，且畫面左側（右腎）顯影明顯暗於右側（左腎）"
+        }
+      ],
       "options": [
-        { "label": "(A)", text: "Red arrow is true lumen", correct: false, explain: "錯誤。紅箭頭所指之腔室管徑較大且呈尖銳鳥嘴狀（Beak sign），應為「**假腔（false lumen）**」而非真腔。" },
-        { "label": "(B)", text: "Right kidney has no malperfusion because the size and shape is the same as that of left kidney", correct: false, explain: "錯誤。畫面左側（病人右側）右腎皮質顯影明顯比左腎暗淡，顯示血流灌注嚴重不足（有明顯 Malperfusion）！" },
-        { "label": "(C)", text: "This is type B aortic dissection", correct: false, explain: "錯誤。僅從腹部單一張切面看不到升主動脈，無法確定是否為 Type B（可能是 Type A 一路延伸下來）。" },
-        { "label": "(D)", text: "All are wrong", correct: true, explain: "正確。三項敘述皆錯（紅箭頭是假腔、右腎有灌流不良、單張腹切面無法確定 Type B）。" }
+        {
+          "label": "(A)",
+          "text": "Red arrow is true lumen",
+          "correct": false,
+          "explain": "錯誤。紅箭頭所指之腔室管徑較大且呈尖銳鳥嘴狀（Beak sign），應為「**假腔（false lumen）**」而非真腔。"
+        },
+        {
+          "label": "(B)",
+          "text": "Right kidney has no malperfusion because the size and shape is the same as that of left kidney",
+          "correct": false,
+          "explain": "錯誤。畫面左側（病人右側）右腎皮質顯影明顯比左腎暗淡，顯示血流灌注嚴重不足（有明顯 Malperfusion）！"
+        },
+        {
+          "label": "(C)",
+          "text": "This is type B aortic dissection",
+          "correct": false,
+          "explain": "錯誤。僅從腹部單一張切面看不到升主動脈，無法確定是否為 Type B（可能是 Type A 一路延伸下來）。"
+        },
+        {
+          "label": "(D)",
+          "text": "All are wrong",
+          "correct": true,
+          "explain": "正確。三項敘述皆錯（紅箭頭是假腔、右腎有灌流不良、單張腹切面無法確定 Type B）。"
+        }
       ],
       "takeaway": "讀腹主動脈剝離 CT 三步驟：① 看 Beak sign 與大小分出假腔；② 看左右腎顯影亮度對比抓 Malperfusion；③ 沒看到升主動脈絕不妄斷 Type B！"
     },
@@ -547,10 +1077,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "113-21",
       "stem": "About classification of aortic dissection and variants, which is CORRECT?",
       "options": [
-        { "label": "(A)", text: "The Svesson’s classification is new system for anatomic classification of acute aortic syndrome", correct: false, explain: "Svensson 是「病理致病機轉（mechanism）」分類，不是解剖（anatomic）分類。" },
-        { "label": "(B)", text: "Iatrogenic aortic dissection is the 4th type of Svesson’s classification", correct: false, explain: "Iatrogenic / traumatic 為 **Class 5**（Class 4 為 PAU）。" },
-        { "label": "(C)", text: "The branch artery involvement is a risk factor of developing malperfusion syndrome, which need to emergent surgical intervention", correct: false, explain: "（依 114 共筆與老師信件補充）有分支受累雖為 malperfusion 風險因子，但並不代表一概「均須直接緊急開主動脈修補手術」，有時須依 Type 或先採血管腔內介入恢復器官灌流（Revascularization-first）。" },
-        { "label": "(D)", text: "If the intimal tear noted at the descending aorta and retrograde to the ascending aorta, it should be Stanford A", correct: true, explain: "正確。只要剝離侵犯到升主動脈，即便是從降主動脈逆行延伸上去，Stanford 分型就是 **Type A**。" }
+        {
+          "label": "(A)",
+          "text": "The Svesson’s classification is new system for anatomic classification of acute aortic syndrome",
+          "correct": false,
+          "explain": "Svensson 是「病理致病機轉（mechanism）」分類，不是解剖（anatomic）分類。"
+        },
+        {
+          "label": "(B)",
+          "text": "Iatrogenic aortic dissection is the 4th type of Svesson’s classification",
+          "correct": false,
+          "explain": "Iatrogenic / traumatic 為 **Class 5**（Class 4 為 PAU）。"
+        },
+        {
+          "label": "(C)",
+          "text": "The branch artery involvement is a risk factor of developing malperfusion syndrome, which need to emergent surgical intervention",
+          "correct": false,
+          "explain": "（依 114 共筆與老師信件補充）有分支受累雖為 malperfusion 風險因子，但並不代表一概「均須直接緊急開主動脈修補手術」，有時須依 Type 或先採血管腔內介入恢復器官灌流（Revascularization-first）。"
+        },
+        {
+          "label": "(D)",
+          "text": "If the intimal tear noted at the descending aorta and retrograde to the ascending aorta, it should be Stanford A",
+          "correct": true,
+          "explain": "正確。只要剝離侵犯到升主動脈，即便是從降主動脈逆行延伸上去，Stanford 分型就是 **Type A**。"
+        }
       ],
       "takeaway": "Svensson 是機轉分類（Class 4 PAU、Class 5 醫源/外傷）；Retrograde 到升主動脈就是 Stanford A！"
     },
@@ -558,10 +1108,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "113-19",
       "stem": "About acute aortic syndrome, which is WRONG?",
       "options": [
-        { "label": "(A)", text: "It can be classified by anatomy location as Stanford A and B", correct: false, explain: "正確敘述。" },
-        { "label": "(B)", text: "Contrast CT scan of 5 mm slice thickness usually good for accurate diagnosis", correct: false, explain: "正確敘述（在本題對照下 5 mm 已足夠診斷大血管剝離，相對於 112-14 錯寫「must be 2 mm」）。" },
-        { "label": "(C)", text: "IMH is more often occurred in Asia people than in Euro-American, accounts for 60% cases of acute aortic syndrome", correct: true, explain: "正確（本題選非）。IMH 在東方人比例雖較高，但僅佔所有急性主動脈症候群的 **30–40%**（Type A 中約佔 25%），遠不到 60%。" },
-        { "label": "(D)", text: "If a false lumen at ascending aorta is suspected in emergent CT, the motion artifacts should be carefully excluded; ECG-gated CT is useful for confirmation of the diagnosis", correct: false, explain: "正確敘述。" }
+        {
+          "label": "(A)",
+          "text": "It can be classified by anatomy location as Stanford A and B",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "Contrast CT scan of 5 mm slice thickness usually good for accurate diagnosis",
+          "correct": false,
+          "explain": "正確敘述（在本題對照下 5 mm 已足夠診斷大血管剝離，相對於 112-14 錯寫「must be 2 mm」）。"
+        },
+        {
+          "label": "(C)",
+          "text": "IMH is more often occurred in Asia people than in Euro-American, accounts for 60% cases of acute aortic syndrome",
+          "correct": true,
+          "explain": "正確（本題選非）。IMH 在東方人比例雖較高，但僅佔所有急性主動脈症候群的 **30–40%**（Type A 中約佔 25%），遠不到 60%。"
+        },
+        {
+          "label": "(D)",
+          "text": "If a false lumen at ascending aorta is suspected in emergent CT, the motion artifacts should be carefully excluded; ECG-gated CT is useful for confirmation of the diagnosis",
+          "correct": false,
+          "explain": "正確敘述。"
+        }
       ],
       "takeaway": "IMH 佔比約 30–40%（絕非 50% 或 60%）；急診疑升主動脈剝離須用 ECG-gated CT 排除假影。"
     },
@@ -569,10 +1139,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "112-16",
       "stem": "About classification of aortic dissection and variants, which is WRONG?",
       "options": [
-        { "label": "(A)", text: "There are 5 Svesson’s types of dissection according to the mechanism classification.", correct: false, explain: "正確敘述。" },
-        { "label": "(B)", text: "Trans-esophageal Echo TEE is the most useful diagnosis tool for classification of aortic dissection.", correct: true, explain: "正確（本題選非）。雖然 TEE 可用於床邊評估，但急性主動脈剝離分型與全身範圍評估最全面、最常用的首選黃金診斷工具是 **CT（CTA）**，而非 TEE。" },
-        { "label": "(C)", text: "The branch artery involvement is a risk factor of developing malperfusion syndrome.", correct: false, explain: "正確敘述。" },
-        { "label": "(D)", text: "If the intimal tear noted at the descending aorta and retrograde to the ascending aorta, it should be Stanford A.", correct: false, explain: "正確敘述。" }
+        {
+          "label": "(A)",
+          "text": "There are 5 Svesson’s types of dissection according to the mechanism classification.",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "Trans-esophageal Echo TEE is the most useful diagnosis tool for classification of aortic dissection.",
+          "correct": true,
+          "explain": "正確（本題選非）。雖然 TEE 可用於床邊評估，但急性主動脈剝離分型與全身範圍評估最全面、最常用的首選黃金診斷工具是 **CT（CTA）**，而非 TEE。"
+        },
+        {
+          "label": "(C)",
+          "text": "The branch artery involvement is a risk factor of developing malperfusion syndrome.",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(D)",
+          "text": "If the intimal tear noted at the descending aorta and retrograde to the ascending aorta, it should be Stanford A.",
+          "correct": false,
+          "explain": "正確敘述。"
+        }
       ],
       "takeaway": "急性主動脈剝離分類最核心的工具是 **CT**（非 TEE、非超音波）。"
     },
@@ -580,10 +1170,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "112-14（CTA 適應症）",
       "stem": "Indication of Coronary CTA, which is WRONG?（參考共筆 Part 3 Q3 [112-14、111-31、109]）",
       "options": [
-        { "label": "(A)", text: "Asymptomatic, with diabetes, hypertension", correct: false, explain: "屬於中度風險族群，適合以 Coronary CTA 進行非侵入性評估。" },
-        { "label": "(B)", text: "Suspected coronary artery fistula by echocardiography", correct: false, explain: "Coronary CTA 對先天性冠狀動脈畸形或瘻管（fistula）的立體解剖診斷極佳。" },
-        { "label": "(C)", text: "Acute chest pain, ECG show ST elevation and troponin-I elevation", correct: true, explain: "正確（本題選非）。心電圖顯示 **ST 上升** 且 **Troponin-I 升高** 屬於急性 **STEMI**，必須立刻進行緊急心導管再灌流治療（PCI），絕對不可延誤跑去照 CTA！" },
-        { "label": "(D)", text: "Chest tightness, exercise ECG inconclusive", correct: false, explain: "運動心電圖結果不明確時，最適合用 Coronary CTA 進一步釐清是否狹窄。" }
+        {
+          "label": "(A)",
+          "text": "Asymptomatic, with diabetes, hypertension",
+          "correct": false,
+          "explain": "屬於中度風險族群，適合以 Coronary CTA 進行非侵入性評估。"
+        },
+        {
+          "label": "(B)",
+          "text": "Suspected coronary artery fistula by echocardiography",
+          "correct": false,
+          "explain": "Coronary CTA 對先天性冠狀動脈畸形或瘻管（fistula）的立體解剖診斷極佳。"
+        },
+        {
+          "label": "(C)",
+          "text": "Acute chest pain, ECG show ST elevation and troponin-I elevation",
+          "correct": true,
+          "explain": "正確（本題選非）。心電圖顯示 **ST 上升** 且 **Troponin-I 升高** 屬於急性 **STEMI**，必須立刻進行緊急心導管再灌流治療（PCI），絕對不可延誤跑去照 CTA！"
+        },
+        {
+          "label": "(D)",
+          "text": "Chest tightness, exercise ECG inconclusive",
+          "correct": false,
+          "explain": "運動心電圖結果不明確時，最適合用 Coronary CTA 進一步釐清是否狹窄。"
+        }
       ],
       "explain_image": "lec_31_fig_29.jpg",
       "explain_caption": "共筆 Part 3 Q3 解析附圖：Coronary CTA 四大經典適應症（中風險病人）",
@@ -593,10 +1203,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "112-14（AAS 切片厚度）",
       "stem": "About acute aortic syndrome, which is WRONG?（共筆 Part 4 Q18 [112-14]）",
       "options": [
-        { "label": "(A)", text: "It can be classified by anatomy location as Stanford A and B", correct: false, explain: "正確敘述。" },
-        { "label": "(B)", text: "Contrast CT scan must be 2 mm slice thickness for accurate diagnosis", correct: true, explain: "正確（本題選非）。主動脈管徑極粗，常規約 5 mm 切片厚度即已足夠準確診斷急性主動脈症候群，並非「必須（must be）」2 mm 才看得到。" },
-        { "label": "(C)", text: "IMH is more often occurred in Asia people than in Euro-American, accounts for 30% cases of acute aortic syndrome", correct: false, explain: "正確敘述（30% 符合 30–40% 之臨床數據）。" },
-        { "label": "(D)", text: "If a false lumen at ascending aorta is suspected in emergent CT, the motion artifacts should be carefully excluded; ECG-gated CT is useful for confirmation of the diagnosis", correct: false, explain: "正確敘述。" }
+        {
+          "label": "(A)",
+          "text": "It can be classified by anatomy location as Stanford A and B",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "Contrast CT scan must be 2 mm slice thickness for accurate diagnosis",
+          "correct": true,
+          "explain": "正確（本題選非）。主動脈管徑極粗，常規約 5 mm 切片厚度即已足夠準確診斷急性主動脈症候群，並非「必須（must be）」2 mm 才看得到。"
+        },
+        {
+          "label": "(C)",
+          "text": "IMH is more often occurred in Asia people than in Euro-American, accounts for 30% cases of acute aortic syndrome",
+          "correct": false,
+          "explain": "正確敘述（30% 符合 30–40% 之臨床數據）。"
+        },
+        {
+          "label": "(D)",
+          "text": "If a false lumen at ascending aorta is suspected in emergent CT, the motion artifacts should be carefully excluded; ECG-gated CT is useful for confirmation of the diagnosis",
+          "correct": false,
+          "explain": "正確敘述。"
+        }
       ],
       "takeaway": "IMH 佔 AAS 約 30–40% 為正確；主動脈剝離 CT 不需要非得 2 mm 才可診斷。"
     },
@@ -604,10 +1234,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "112-13",
       "stem": "About \"intramural blood pool\" in aortic intramural hematoma, which is WRONG?",
       "options": [
-        { "label": "(A)", text: "it can be multiple", correct: false, explain: "正確敘述（常沿著多個肋間動脈呈九環刀排列）。" },
-        { "label": "(B)", text: "it is hypothesized to be result from tearing of inter-costal artery", correct: false, explain: "正確敘述。" },
-        { "label": "(C)", text: "its prognosis is controversial, as that of the ulcer-like projection", correct: true, explain: "正確（本題選非）。Intramural blood pool 與主動脈無相通、常會自行吸收，其預後**明確較 Ulcer-like projection 良性**，並非如 ULP 般危險或具爭議。" },
-        { "label": "(D)", text: "the term is new, recently defined in 2011", correct: false, explain: "正確敘述（Wu MT et al., Radiology 2011）。" }
+        {
+          "label": "(A)",
+          "text": "it can be multiple",
+          "correct": false,
+          "explain": "正確敘述（常沿著多個肋間動脈呈九環刀排列）。"
+        },
+        {
+          "label": "(B)",
+          "text": "it is hypothesized to be result from tearing of inter-costal artery",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(C)",
+          "text": "its prognosis is controversial, as that of the ulcer-like projection",
+          "correct": true,
+          "explain": "正確（本題選非）。Intramural blood pool 與主動脈無相通、常會自行吸收，其預後**明確較 Ulcer-like projection 良性**，並非如 ULP 般危險或具爭議。"
+        },
+        {
+          "label": "(D)",
+          "text": "the term is new, recently defined in 2011",
+          "correct": false,
+          "explain": "正確敘述（Wu MT et al., Radiology 2011）。"
+        }
       ],
       "takeaway": "IBP 預後明顯比 ULP 好（多會自行吸收），並非兩者一樣危險。"
     },
@@ -615,10 +1265,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "111-30",
       "stem": "About aortic dissection, which one is CORRECT?",
       "options": [
-        { "label": "(A)", text: "The false lumen usually has smaller diameter than the true lumen", correct: false, explain: "假腔管徑通常「較大（larger）」，反將真腔壓扁。" },
-        { "label": "(B)", text: "Cobweb sign occurs only in the true lumen.", correct: false, explain: "Cobweb sign 只會出現在「假腔（false lumen）」。" },
-        { "label": "(C)", text: "The branch arteries may have no dissection, but may be compromised by the false lumen and causes malperfusion syndrome", correct: true, explain: "正確。分支血管本身可以沒有剝離內膜片，但因為開口被鄰近膨大的假腔動態或靜態壓扁（dynamic/static obstruction），一樣會造成下游器官缺血（Malperfusion syndrome）。" },
-        { "label": "(D)", text: "The dissection occurs between the intimal layer and media layer", correct: false, explain: "剝離發生在 Tunica media 層的中間（within media layer）。" }
+        {
+          "label": "(A)",
+          "text": "The false lumen usually has smaller diameter than the true lumen",
+          "correct": false,
+          "explain": "假腔管徑通常「較大（larger）」，反將真腔壓扁。"
+        },
+        {
+          "label": "(B)",
+          "text": "Cobweb sign occurs only in the true lumen.",
+          "correct": false,
+          "explain": "Cobweb sign 只會出現在「假腔（false lumen）」。"
+        },
+        {
+          "label": "(C)",
+          "text": "The branch arteries may have no dissection, but may be compromised by the false lumen and causes malperfusion syndrome",
+          "correct": true,
+          "explain": "正確。分支血管本身可以沒有剝離內膜片，但因為開口被鄰近膨大的假腔動態或靜態壓扁（dynamic/static obstruction），一樣會造成下游器官缺血（Malperfusion syndrome）。"
+        },
+        {
+          "label": "(D)",
+          "text": "The dissection occurs between the intimal layer and media layer",
+          "correct": false,
+          "explain": "剝離發生在 Tunica media 層的中間（within media layer）。"
+        }
       ],
       "takeaway": "分支動脈就算本身沒裂，只要開口被假腔壓扁就會導致 Malperfusion syndrome。"
     },
@@ -626,10 +1296,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "111-26",
       "stem": "About classification of aortic dissection and variants, which is CORRECT?",
       "options": [
-        { "label": "(A)", text: "There are 3 Svesson's types of dissection according to the mechanism classification", correct: false, explain: "Svensson 分型共有 **5 類**（Class 1–5），非 3 類。" },
-        { "label": "(B)", text: "Echo is the most useful diagnosis tool for classification of aortic dissection", correct: false, explain: "最實用的分類工具為 **CT**，非超音波（Echo）。" },
-        { "label": "(C)", text: "The involvement of branch arteries is a risk factor of poor prognosis", correct: true, explain: "正確。分支動脈受波及會大幅提高器官灌流不良風險，為預後不良之重要因子。" },
-        { "label": "(D)", text: "If the intimal tear noted at the descending aorta and retrograde to the ascending aorta, it should be Stanford B.", correct: false, explain: "只要逆行波及升主動脈，一律為 **Stanford Type A**。" }
+        {
+          "label": "(A)",
+          "text": "There are 3 Svesson's types of dissection according to the mechanism classification",
+          "correct": false,
+          "explain": "Svensson 分型共有 **5 類**（Class 1–5），非 3 類。"
+        },
+        {
+          "label": "(B)",
+          "text": "Echo is the most useful diagnosis tool for classification of aortic dissection",
+          "correct": false,
+          "explain": "最實用的分類工具為 **CT**，非超音波（Echo）。"
+        },
+        {
+          "label": "(C)",
+          "text": "The involvement of branch arteries is a risk factor of poor prognosis",
+          "correct": true,
+          "explain": "正確。分支動脈受波及會大幅提高器官灌流不良風險，為預後不良之重要因子。"
+        },
+        {
+          "label": "(D)",
+          "text": "If the intimal tear noted at the descending aorta and retrograde to the ascending aorta, it should be Stanford B.",
+          "correct": false,
+          "explain": "只要逆行波及升主動脈，一律為 **Stanford Type A**。"
+        }
       ],
       "takeaway": "Svensson 共 5 類；CT 最準；分支受累預後差；波及升主動脈就是 Stanford A。"
     },
@@ -637,10 +1327,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "111-25、113-20",
       "stem": "About aortic intramural hematoma, which one is CORRECT?",
       "options": [
-        { "label": "(A)", text: "High-attenuation circular shape of aortic wall in non-contrast CT is characteristic for diagnosis", correct: false, explain: "IMH 典型呈「**新月形（crescent shape）**」而非完整圓環形（circular）。" },
-        { "label": "(B)", text: "It is hypothesized to result from vasa vasorum rupture", correct: true, explain: "正確。IMH 最主要致病假說即為主動脈中層的滋養血管（vasa vasorum）破裂出血。" },
-        { "label": "(C)", text: "In Svensson's classification, it is type (class) III.", correct: false, explain: "在 Svensson 分類中，IMH 屬於 **Class II**。" },
-        { "label": "(D)", text: "Type A cannot have spontaneous complete remission of the IMH.", correct: false, explain: "東方人研究顯示即便是 Type A IMH，在部分穩定病例中經內科治療後仍有機會完全吸收消退（complete remission/resorption）。" }
+        {
+          "label": "(A)",
+          "text": "High-attenuation circular shape of aortic wall in non-contrast CT is characteristic for diagnosis",
+          "correct": false,
+          "explain": "IMH 典型呈「**新月形（crescent shape）**」而非完整圓環形（circular）。"
+        },
+        {
+          "label": "(B)",
+          "text": "It is hypothesized to result from vasa vasorum rupture",
+          "correct": true,
+          "explain": "正確。IMH 最主要致病假說即為主動脈中層的滋養血管（vasa vasorum）破裂出血。"
+        },
+        {
+          "label": "(C)",
+          "text": "In Svensson's classification, it is type (class) III.",
+          "correct": false,
+          "explain": "在 Svensson 分類中，IMH 屬於 **Class II**。"
+        },
+        {
+          "label": "(D)",
+          "text": "Type A cannot have spontaneous complete remission of the IMH.",
+          "correct": false,
+          "explain": "東方人研究顯示即便是 Type A IMH，在部分穩定病例中經內科治療後仍有機會完全吸收消退（complete remission/resorption）。"
+        }
       ],
       "takeaway": "IMH 四大關鍵：Vasa vasorum 破裂、Non-contrast 呈新月形（crescent）、Svensson Class II、有機會完全吸收。"
     },
@@ -648,10 +1358,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "111-24、109",
       "stem": "About acute aortic syndrome, which is WRONG?",
       "options": [
-        { "label": "(A)", text: "It can be classified by anatomy location as Stanford A and B", correct: false, explain: "正確敘述。" },
-        { "label": "(B)", text: "Non-contrast CT scan is very important for accurate diagnosis", correct: false, explain: "正確敘述。" },
-        { "label": "(C)", text: "IMH is more often occurred in Asia people than in Euro-American, accounts for 50% cases of acute aortic syndrome", correct: true, explain: "正確（本題選非）。IMH 約佔急性主動脈症候群的 30–40%，並非 50%。" },
-        { "label": "(D)", text: "If a false lumen at ascending aorta is suspected in emergent CT, the motion artifacts should be carefully excluded; ECG-gated CT is useful for confirmation of the diagnosis", correct: false, explain: "正確敘述。" }
+        {
+          "label": "(A)",
+          "text": "It can be classified by anatomy location as Stanford A and B",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "Non-contrast CT scan is very important for accurate diagnosis",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(C)",
+          "text": "IMH is more often occurred in Asia people than in Euro-American, accounts for 50% cases of acute aortic syndrome",
+          "correct": true,
+          "explain": "正確（本題選非）。IMH 約佔急性主動脈症候群的 30–40%，並非 50%。"
+        },
+        {
+          "label": "(D)",
+          "text": "If a false lumen at ascending aorta is suspected in emergent CT, the motion artifacts should be carefully excluded; ECG-gated CT is useful for confirmation of the diagnosis",
+          "correct": false,
+          "explain": "正確敘述。"
+        }
       ],
       "takeaway": "同 114-18：IMH 佔比約 30–40%，寫 50% 或 60% 即為錯誤選項。"
     },
@@ -659,36 +1389,116 @@ window.CARDIO_LECTURES["31"] = {
       "year": "111-22",
       "stem": "About \"intramural blood pool\" in aortic intramural hematoma, which is CORRECT?",
       "options": [
-        { "label": "(A)", text: "It describe it is hypothesized to be result from tearing of intima", correct: false, explain: "IBP 患者的內膜（intima）通常是完好的，病因為壁內血腫向外出撕裂了「肋間動脈（intercostal artery）」等分支管壁。" },
-        { "label": "(B)", text: "its prognosis is similar to the ulcer-like projection", correct: false, explain: "IBP 預後明顯較佳（常自行吸收），不同於高風險之 ULP。" },
-        { "label": "(C)", text: "it rarely presents as multiple lesions", correct: false, explain: "相反，因常連續波及多對肋間動脈，影像上非常容易呈現「多發性（multiple）」九環刀樣病灶。" },
-        { "label": "(D)", text: "the term is relatively new, recently defined in 2011.", correct: true, explain: "正確。Intramural blood pool 為吳銘庭醫師等學者於 **2011 年（Radiology）** 正式提出之新名詞。" }
+        {
+          "label": "(A)",
+          "text": "It describe it is hypothesized to be result from tearing of intima",
+          "correct": false,
+          "explain": "IBP 患者的內膜（intima）通常是完好的，病因為壁內血腫向外出撕裂了「肋間動脈（intercostal artery）」等分支管壁。"
+        },
+        {
+          "label": "(B)",
+          "text": "its prognosis is similar to the ulcer-like projection",
+          "correct": false,
+          "explain": "IBP 預後明顯較佳（常自行吸收），不同於高風險之 ULP。"
+        },
+        {
+          "label": "(C)",
+          "text": "it rarely presents as multiple lesions",
+          "correct": false,
+          "explain": "相反，因常連續波及多對肋間動脈，影像上非常容易呈現「多發性（multiple）」九環刀樣病灶。"
+        },
+        {
+          "label": "(D)",
+          "text": "the term is relatively new, recently defined in 2011.",
+          "correct": true,
+          "explain": "正確。Intramural blood pool 為吳銘庭醫師等學者於 **2011 年（Radiology）** 正式提出之新名詞。"
+        }
       ],
       "takeaway": "Intramural blood pool 關鍵字：2011 年定義、多發（九環刀）、撕裂肋間動脈而非內膜破口、預後佳。"
     },
     {
       "year": "110-52",
       "stem": "下列電腦斷層影像診斷及臨床診斷何者為正確？",
-      "images": [{ image: "lec_31_fig_20.jpg", caption: "110-52 考題原圖：矢狀面 CTA 顯示剝離僅位於降主動脈並延伸至腹主動脈（升主動脈完整無剝離）" }],
+      "images": [
+        {
+          "image": "lec_31_fig_20.jpg",
+          "caption": "110-52 考題原圖：矢狀面 CTA 顯示剝離僅位於降主動脈並延伸至腹主動脈（升主動脈完整無剝離）"
+        }
+      ],
       "options": [
-        { "label": "(A)", text: "Debakey Type IIIa 主動脈剝離", correct: false, explain: "本圖剝離一路延伸至橫膈以下腹主動脈，故應為 **DeBakey Type IIIb**（Stanford Type B），而非僅限胸部的 IIIa。" },
-        { "label": "(B)", text: "即使無任何症狀，仍需緊急手術", correct: false, explain: "Uncomplicated Stanford Type B 無症狀時以內科控制心跳血壓為主，不需緊急手術。" },
-        { "label": "(C)", text: "為急性 Stanford Type A，剝離時依疾病自然病程，48 小時內死亡率近一半", correct: false, explain: "升主動脈乾淨無剝離，故本圖為 **Stanford Type B** 而非 Type A。" },
-        { "label": "(D)", text: "假腔管腔通常受壓，故管徑較扁小", correct: false, explain: "恰相反，假腔壁薄承壓膨大，管徑通常較大，是「真腔」受到壓迫而較扁小。" },
-        { "label": "(E)", text: "急性剝離期如合併腹痛 Rebounding Pain，懷疑腸缺血時，則需緊急時手術", correct: true, explain: "正確。雖然 Stanford Type B 原則上以內科保守治療為主，但一旦出現腸繫膜灌流不良造成劇烈腹痛與反彈痛（Rebounding pain）等 Complicated 併發症，即必須緊急介入處理（手術或優先血管內開通缺血）！" }
+        {
+          "label": "(A)",
+          "text": "Debakey Type IIIa 主動脈剝離",
+          "correct": false,
+          "explain": "本圖剝離一路延伸至橫膈以下腹主動脈，故應為 **DeBakey Type IIIb**（Stanford Type B），而非僅限胸部的 IIIa。"
+        },
+        {
+          "label": "(B)",
+          "text": "即使無任何症狀，仍需緊急手術",
+          "correct": false,
+          "explain": "Uncomplicated Stanford Type B 無症狀時以內科控制心跳血壓為主，不需緊急手術。"
+        },
+        {
+          "label": "(C)",
+          "text": "為急性 Stanford Type A，剝離時依疾病自然病程，48 小時內死亡率近一半",
+          "correct": false,
+          "explain": "升主動脈乾淨無剝離，故本圖為 **Stanford Type B** 而非 Type A。"
+        },
+        {
+          "label": "(D)",
+          "text": "假腔管腔通常受壓，故管徑較扁小",
+          "correct": false,
+          "explain": "恰相反，假腔壁薄承壓膨大，管徑通常較大，是「真腔」受到壓迫而較扁小。"
+        },
+        {
+          "label": "(E)",
+          "text": "急性剝離期如合併腹痛 Rebounding Pain，懷疑腸缺血時，則需緊急時手術",
+          "correct": true,
+          "explain": "正確。雖然 Stanford Type B 原則上以內科保守治療為主，但一旦出現腸繫膜灌流不良造成劇烈腹痛與反彈痛（Rebounding pain）等 Complicated 併發症，即必須緊急介入處理（手術或優先血管內開通缺血）！"
+        }
       ],
       "takeaway": "（同第 12 堂許喬博醫師必考邏輯）CT 看見降+腹主動脈剝離（Type B / IIIb）＋ 合併腹痛疑腸缺血 → **緊急處置**！"
     },
     {
       "year": "110-50",
       "stem": "下列電腦斷層影像診斷為？",
-      "images": [{ image: "lec_31_fig_19.jpg", caption: "110-50 考題原圖：四切面胸部軸位 CT，可見前方升主動脈與後方降主動脈均出現內膜剝離片" }],
+      "images": [
+        {
+          "image": "lec_31_fig_19.jpg",
+          "caption": "110-50 考題原圖：四切面胸部軸位 CT，可見前方升主動脈與後方降主動脈均出現內膜剝離片"
+        }
+      ],
       "options": [
-        { "label": "(A)", text: "Debakey Type I 主動脈剝離", correct: true, explain: "正確。軸位 CT 中可同時在前方「升主動脈」與後方「降主動脈」看到明顯的剝離內膜片，完全符合同時侵犯升主動脈與降主動脈的 **DeBakey Type I**（亦即 Stanford Type A）。" },
-        { "label": "(B)", text: "Debakey Type II 主動脈剝離", correct: false, explain: "DeBakey Type II 僅限於升主動脈，後方降主動脈不會有剝離片。" },
-        { "label": "(C)", text: "Debakey Type IIIa 主動脈剝離", correct: false, explain: "Type IIIa 升主動脈應為正常。" },
-        { "label": "(D)", text: "Debakey Type IIIb 主動脈剝離", correct: false, explain: "Type IIIb 升主動脈應為正常。" },
-        { "label": "(E)", text: "Standford Type B 主動脈剝離", correct: false, explain: "升主動脈已有剝離，必為 Stanford Type A。" }
+        {
+          "label": "(A)",
+          "text": "Debakey Type I 主動脈剝離",
+          "correct": true,
+          "explain": "正確。軸位 CT 中可同時在前方「升主動脈」與後方「降主動脈」看到明顯的剝離內膜片，完全符合同時侵犯升主動脈與降主動脈的 **DeBakey Type I**（亦即 Stanford Type A）。"
+        },
+        {
+          "label": "(B)",
+          "text": "Debakey Type II 主動脈剝離",
+          "correct": false,
+          "explain": "DeBakey Type II 僅限於升主動脈，後方降主動脈不會有剝離片。"
+        },
+        {
+          "label": "(C)",
+          "text": "Debakey Type IIIa 主動脈剝離",
+          "correct": false,
+          "explain": "Type IIIa 升主動脈應為正常。"
+        },
+        {
+          "label": "(D)",
+          "text": "Debakey Type IIIb 主動脈剝離",
+          "correct": false,
+          "explain": "Type IIIb 升主動脈應為正常。"
+        },
+        {
+          "label": "(E)",
+          "text": "Standford Type B 主動脈剝離",
+          "correct": false,
+          "explain": "升主動脈已有剝離，必為 Stanford Type A。"
+        }
       ],
       "takeaway": "看到「前圓（升主動脈）＋後圓（降主動脈）都有黑線切開」＝ **DeBakey Type I（Stanford A）**！"
     },
@@ -696,10 +1506,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "109、108s（IBP 預後）",
       "stem": "About \"intramural blood pool\" in aortic intramural hematoma, which is WRONG?",
       "options": [
-        { "label": "(A)", text: "It is hypothesized to be result from tearing of inter-costal artery.", correct: false, explain: "正確敘述。" },
-        { "label": "(B)", text: "Its prognosis is worse than the ulcer-like projection.", correct: true, explain: "正確（本題選非）。Intramural blood pool（九環刀）因主動脈內膜完整未破，預後**明顯「優於（better than）」** 內膜已破裂極易形成假腔的 Ulcer-like projection（ULP）！" },
-        { "label": "(C)", text: "It can be multiple.", correct: false, explain: "正確敘述。" },
-        { "label": "(D)", text: "The term is new, recently defined in 2011.", correct: false, explain: "正確敘述。" }
+        {
+          "label": "(A)",
+          "text": "It is hypothesized to be result from tearing of inter-costal artery.",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "Its prognosis is worse than the ulcer-like projection.",
+          "correct": true,
+          "explain": "正確（本題選非）。Intramural blood pool（九環刀）因主動脈內膜完整未破，預後**明顯「優於（better than）」** 內膜已破裂極易形成假腔的 Ulcer-like projection（ULP）！"
+        },
+        {
+          "label": "(C)",
+          "text": "It can be multiple.",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(D)",
+          "text": "The term is new, recently defined in 2011.",
+          "correct": false,
+          "explain": "正確敘述。"
+        }
       ],
       "takeaway": "預後比較：**Intramural blood pool（良性可吸收）>> Ulcer-like projection（易進展成假腔，危險）**。"
     },
@@ -707,10 +1537,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "108s（逆行至主動脈弓）",
       "stem": "About classification of aortic dissection and variants, which is WRONG?",
       "options": [
-        { "label": "(A)", text: "There are 5 Svesson's types of dissection according to the mechanism classification.", correct: false, explain: "正確敘述。" },
-        { "label": "(B)", text: "CT is the most useful diagnosis tool for classification of aortic dissection.", correct: false, explain: "正確敘述。" },
-        { "label": "(C)", text: "The branch artery involvement is a risk factor of developing malperfusion syndrome.", correct: false, explain: "正確敘述。" },
-        { "label": "(D)", text: "If the dissection involves the descending aorta and retrograde dissection to the arch, end at left common carotid artery, it should is Stanford A.", correct: true, explain: "正確（本題選非）。此病灶止於左總頸動脈（屬於主動脈弓，尚未逆行進入升主動脈），因此在傳統 Stanford 二分法中仍歸類為 **Stanford B**（而在 2024 年新教之 TEM 系統中則精細稱為 **non-A non-B**），絕非 Stanford A！" }
+        {
+          "label": "(A)",
+          "text": "There are 5 Svesson's types of dissection according to the mechanism classification.",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "CT is the most useful diagnosis tool for classification of aortic dissection.",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(C)",
+          "text": "The branch artery involvement is a risk factor of developing malperfusion syndrome.",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(D)",
+          "text": "If the dissection involves the descending aorta and retrograde dissection to the arch, end at left common carotid artery, it should is Stanford A.",
+          "correct": true,
+          "explain": "正確（本題選非）。此病灶止於左總頸動脈（屬於主動脈弓，尚未逆行進入升主動脈），因此在傳統 Stanford 二分法中仍歸類為 **Stanford B**（而在 2024 年新教之 TEM 系統中則精細稱為 **non-A non-B**），絕非 Stanford A！"
+        }
       ],
       "takeaway": "止於左總頸動脈（僅及主動脈弓、未到升主動脈）→ 傳統分 Stanford B（2024 TEM 稱 **non-A non-B**），不是 Stanford A！"
     },
@@ -718,11 +1568,36 @@ window.CARDIO_LECTURES["31"] = {
       "year": "108、107",
       "stem": "In treatment choice for acute aortic dissection, which of the following statement is true?",
       "options": [
-        { "label": "(A)", text: "Type A dissection has high mortality.", correct: false, explain: "敘述正確，但本題有 (E) 以上皆是。" },
-        { "label": "(B)", text: "Type B dissection has high survival rate.", correct: false, explain: "敘述正確，但需選 (E)。" },
-        { "label": "(C)", text: "Type A dissection needs immediate surgery.", correct: false, explain: "敘述正確，但需選 (E)。" },
-        { "label": "(D)", text: "Type B dissection can be treated medically.", correct: false, explain: "敘述正確，但需選 (E)。" },
-        { "label": "(E)", text: "All of the above.", correct: true, explain: "正確。Stanford Type A 急性期死亡率極高須立即手術；Type B 整體存活率高且無併發症時可採內科藥物控制，四項陳述皆正確。" }
+        {
+          "label": "(A)",
+          "text": "Type A dissection has high mortality.",
+          "correct": false,
+          "explain": "敘述正確，但本題有 (E) 以上皆是。"
+        },
+        {
+          "label": "(B)",
+          "text": "Type B dissection has high survival rate.",
+          "correct": false,
+          "explain": "敘述正確，但需選 (E)。"
+        },
+        {
+          "label": "(C)",
+          "text": "Type A dissection needs immediate surgery.",
+          "correct": false,
+          "explain": "敘述正確，但需選 (E)。"
+        },
+        {
+          "label": "(D)",
+          "text": "Type B dissection can be treated medically.",
+          "correct": false,
+          "explain": "敘述正確，但需選 (E)。"
+        },
+        {
+          "label": "(E)",
+          "text": "All of the above.",
+          "correct": true,
+          "explain": "正確。Stanford Type A 急性期死亡率極高須立即手術；Type B 整體存活率高且無併發症時可採內科藥物控制，四項陳述皆正確。"
+        }
       ],
       "takeaway": "Type A 高死亡率須急開刀；Uncomplicated Type B 存活率高可內科治療。"
     },
@@ -730,11 +1605,36 @@ window.CARDIO_LECTURES["31"] = {
       "year": "108（剝離解剖與分布）",
       "stem": "About aortic dissection, which one is WRONG?",
       "options": [
-        { "label": "(A)", text: "The false lumen usually has larger diameter than the true lumen.", correct: false, explain: "正確敘述。" },
-        { "label": "(B)", text: "The false lumen may show spiral pattern of distribution along the aorta.", correct: false, explain: "正確敘述。假腔常沿著主動脈壁呈螺旋狀（spiral pattern）延伸。" },
-        { "label": "(C)", text: "The false lumen may re-entry into branch arteries.", correct: false, explain: "正確敘述（見課堂 Malperfusion F 圖，假腔可重新打通進入分支血管）。" },
-        { "label": "(D)", text: "The branch arteries may be compromised by the false lumen and causes malperfusion syndrome", correct: false, explain: "正確敘述。" },
-        { "label": "(E)", text: "The dissection occurs between the intimal layer and media layer", correct: true, explain: "正確（本題選非）。主動脈剝離是發生在 **Tunica media 層的中間（within media layer）**，而非 intima 與 media 之間。" }
+        {
+          "label": "(A)",
+          "text": "The false lumen usually has larger diameter than the true lumen.",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(B)",
+          "text": "The false lumen may show spiral pattern of distribution along the aorta.",
+          "correct": false,
+          "explain": "正確敘述。假腔常沿著主動脈壁呈螺旋狀（spiral pattern）延伸。"
+        },
+        {
+          "label": "(C)",
+          "text": "The false lumen may re-entry into branch arteries.",
+          "correct": false,
+          "explain": "正確敘述（見課堂 Malperfusion F 圖，假腔可重新打通進入分支血管）。"
+        },
+        {
+          "label": "(D)",
+          "text": "The branch arteries may be compromised by the false lumen and causes malperfusion syndrome",
+          "correct": false,
+          "explain": "正確敘述。"
+        },
+        {
+          "label": "(E)",
+          "text": "The dissection occurs between the intimal layer and media layer",
+          "correct": true,
+          "explain": "正確（本題選非）。主動脈剝離是發生在 **Tunica media 層的中間（within media layer）**，而非 intima 與 media 之間。"
+        }
       ],
       "takeaway": "再次複習鐵律：剝離發生在 media 層之間（within media），隔板是 Intimamedial flap。"
     },
@@ -742,10 +1642,30 @@ window.CARDIO_LECTURES["31"] = {
       "year": "108（Non-contrast CT 首要用途）",
       "stem": "For aortic disease, non-contrast enhancement CT is particularly important for diagnosis of?",
       "options": [
-        { "label": "(A)", text: "Presence of false lumen", correct: false, explain: "偵測典型主動脈剝離之真假雙腔主要依賴打顯影劑的 Contrast-enhanced CTA。" },
-        { "label": "(B)", text: "Penetrating atherosclerotic ulcer", correct: false, explain: "PAU 須靠 Contrast CT 看顯影劑向外突入鈣化外形成潰瘍囊袋（雖 non-contrast 也可看鈣化，但最具決定性診斷價值的是 (C) IMH）。" },
-        { "label": "(C)", text: "Intramural hematoma", correct: true, explain: "正確。**IMH** 因內膜完整、顯影劑進不去血腫，打了顯影劑反而容易因強烈管腔亮度對比而漏看；唯有在 **Non-contrast CT（未打顯影劑）** 上才能利用血塊鐵離子清楚辨識高密度新月形壁內血腫。" },
-        { "label": "(D)", text: "Atheroma in the aneurysm", correct: false, explain: "非 Non-contrast CT 在急性主動脈疾病中最具關鍵決定性之診斷指標。" }
+        {
+          "label": "(A)",
+          "text": "Presence of false lumen",
+          "correct": false,
+          "explain": "偵測典型主動脈剝離之真假雙腔主要依賴打顯影劑的 Contrast-enhanced CTA。"
+        },
+        {
+          "label": "(B)",
+          "text": "Penetrating atherosclerotic ulcer",
+          "correct": false,
+          "explain": "PAU 須靠 Contrast CT 看顯影劑向外突入鈣化外形成潰瘍囊袋（雖 non-contrast 也可看鈣化，但最具決定性診斷價值的是 (C) IMH）。"
+        },
+        {
+          "label": "(C)",
+          "text": "Intramural hematoma",
+          "correct": true,
+          "explain": "正確。**IMH** 因內膜完整、顯影劑進不去血腫，打了顯影劑反而容易因強烈管腔亮度對比而漏看；唯有在 **Non-contrast CT（未打顯影劑）** 上才能利用血塊鐵離子清楚辨識高密度新月形壁內血腫。"
+        },
+        {
+          "label": "(D)",
+          "text": "Atheroma in the aneurysm",
+          "correct": false,
+          "explain": "非 Non-contrast CT 在急性主動脈疾病中最具關鍵決定性之診斷指標。"
+        }
       ],
       "takeaway": "看到「Non-contrast CT 最重要於診斷何病？」→ 毫不猶豫選 **Intramural hematoma（IMH）**！"
     }

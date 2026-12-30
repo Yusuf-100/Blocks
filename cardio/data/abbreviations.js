@@ -652,6 +652,10 @@ window.CARDIO_ABBR = {
       "en": "Critical Congenital Heart Disease",
       "zh": "危急型先天性心臟病"
     },
+    "CCMA": {
+      "en": "Caseous Calcification of the Mitral Annulus",
+      "zh": "二尖瓣環乾酪樣鈣化（MAC 之罕見變異，內呈類牙膏樣均質高密度）"
+    },
     "CCRT": {
       "en": "Concurrent Chemoradiotherapy",
       "zh": "同步放射化學治療"
@@ -1104,6 +1108,10 @@ window.CARDIO_ABBR = {
       "en": "Direct Renin Inhibitor",
       "zh": "直接腎素抑制劑（如 Aliskiren）"
     },
+    "DRL": {
+      "en": "Diagnostic Reference Level",
+      "zh": "診斷參考水準（輻射防護優化指標，減少不同醫院檢查劑量落差）"
+    },
     "DRLs": {
       "en": "Diagnostic Reference Levels",
       "zh": "輻射診斷參考水平"
@@ -1328,6 +1336,10 @@ window.CARDIO_ABBR = {
       "en": "End-Stage Renal Disease",
       "zh": "末期腎臟病"
     },
+    "ESS": {
+      "en": "Endothelial Shear Stress",
+      "zh": "內皮剪應力（低剪應力區易產生脂質堆積與易損斑塊正向重塑）"
+    },
     "ESV": {
       "en": "End-Systolic Volume",
       "zh": "心室收縮末期容積"
@@ -1415,6 +1427,10 @@ window.CARDIO_ABBR = {
     "GBM": {
       "en": "Glioblastoma Multiforme",
       "zh": "多形性膠質母細胞瘤（需手術搭配 CCRT + TMZ）"
+    },
+    "Gd": {
+      "en": "Gadolinium",
+      "zh": "釓（含 7 個未成對電子之強順磁 MRI 顯影劑，縮短 T1 讓病灶在 T1WI 變亮）"
     },
     "GDIT": {
       "en": "Guideline-Directed Interventions and Therapies",
@@ -1776,6 +1792,10 @@ window.CARDIO_ABBR = {
       "en": "Iridium-192",
       "zh": "銥-192（近接治療高劑量率常用衰變釋放 γ 射線之射源）"
     },
+    "IRAD": {
+      "en": "International Registry of Acute Aortic Dissection",
+      "zh": "國際急性主動脈剝離登錄庫（顯示東方 IMH 比例與存活率不同於西方）"
+    },
     "IRBBB": {
       "en": "Incomplete Right Bundle Branch Block",
       "zh": "不完全性右束支傳導阻斷（常見於 ASD）"
@@ -2080,6 +2100,10 @@ window.CARDIO_ABBR = {
       "en": "Milliampere",
       "zh": "毫安培（X 光管球電流，決定光子數量）"
     },
+    "MAC": {
+      "en": "Mitral Annulus Calcification",
+      "zh": "二尖瓣環鈣化（CXR/CT 可見 C 字型環狀鈣化，須鑑別縮窄性心包膜炎鈣化）"
+    },
     "MACE": {
       "en": "Major Adverse Cardiovascular Events",
       "zh": "重大不良心血管事件"
@@ -2180,6 +2204,10 @@ window.CARDIO_ABBR = {
       "en": "Moderate-Intensity Continuous Training",
       "zh": "中等強度持續有氧訓練"
     },
+    "MinIP": {
+      "en": "Minimum Intensity Projection",
+      "zh": "最小強度投影（取路徑最小 HU 值，適合呈現氣管與肺氣腫）"
+    },
     "MINOCA": {
       "en": "Myocardial Infarction with Non-Obstructive Coronary Arteries",
       "zh": "非阻塞性冠狀動脈心肌梗塞"
@@ -2264,6 +2292,10 @@ window.CARDIO_ABBR = {
       "en": "Multiple System Atrophy",
       "zh": "多系統萎縮症（原發性中樞神經性姿態性低血壓病因）"
     },
+    "MSCT": {
+      "en": "Multi-Slice Computed Tomography",
+      "zh": "多切面電腦斷層（64/320 切可達等向性解析度與快速心臟掃描）"
+    },
     "mSv": {
       "en": "Millisievert",
       "zh": "毫西弗（有效輻射劑量單位；台灣自然背景約 1.5–3.0 mSv/yr）"
@@ -2292,6 +2324,10 @@ window.CARDIO_ABBR = {
       "en": "Mitral Valve Prolapse",
       "zh": "二尖瓣脫垂（收縮中晚期喀嚓音 Mid-systolic click＋站立變響）"
     },
+    "My": {
+      "en": "Transverse Magnetization (XY-plane)",
+      "zh": "橫向淨磁矩（去相位衰減至 37% 所需時間即 T2）"
+    },
     "MYBPC3": {
       "en": "Myosin-Binding Protein C3 Gene",
       "zh": "肌球蛋白結合蛋白 C3 基因（HCM 最常見突變基因之一）"
@@ -2299,6 +2335,10 @@ window.CARDIO_ABBR = {
     "MYH7": {
       "en": "Beta-Myosin Heavy Chain Gene",
       "zh": "β-肌球蛋白重鏈基因（HCM 最常見突變基因之一）"
+    },
+    "Mz": {
+      "en": "Longitudinal Magnetization (Z-axis)",
+      "zh": "縱向淨磁矩（90° RF 脈衝關閉後恢復至 63% 所需時間即 T1）"
     },
     "N-13": {
       "en": "Nitrogen-13",
@@ -2780,6 +2820,10 @@ window.CARDIO_ABBR = {
       "en": "Permanent Pacemaker / Patient-Prosthesis Mismatch",
       "zh": "永久性心律調節器（TAVI 較高）／人工瓣膜與體型不匹配（EOA/BSA <0.85）"
     },
+    "ppm": {
+      "en": "Parts Per Million",
+      "zh": "百萬分之一（1.5T 下低能階氫質子僅比高能階多約 5 ppm）"
+    },
     "PPMI": {
       "en": "Permanent Pacemaker Implantation",
       "zh": "永久性心律調節器植入術（TAVI 術後常見併發症，因壓迫 His bundle）"
@@ -2787,6 +2831,10 @@ window.CARDIO_ABBR = {
     "PPS": {
       "en": "Psychogenic Pseudosyncope",
       "zh": "心因性假昏厥（非真正腦灌流不足）"
+    },
+    "PPV": {
+      "en": "Positive Predictive Value",
+      "zh": "陽性預測值（CTA 相較 NPV 略低，因嚴重鈣化可能高估狹窄程度）"
     },
     "PR": {
       "en": "PR Interval",
@@ -3148,6 +3196,10 @@ window.CARDIO_ABBR = {
       "en": "Spontaneous Coronary Artery Dissection",
       "zh": "自發性冠狀動脈剝離（好發中年或懷孕女性）"
     },
+    "SCCT": {
+      "en": "Society of Cardiovascular Computed Tomography",
+      "zh": "美國心血管電腦斷層學會（2021 共識：典型胸痛即使 CAC=0 仍首選 CTA）"
+    },
     "SCD": {
       "en": "Sudden Cardiac Death",
       "zh": "心因性猝死"
@@ -3336,6 +3388,10 @@ window.CARDIO_ABBR = {
       "en": "Stroke Volume",
       "zh": "每次心搏輸出量"
     },
+    "Sv": {
+      "en": "Sievert",
+      "zh": "西弗（輻射有效劑量單位，考量各器官敏感權重因子 k）"
+    },
     "SVC": {
       "en": "Superior Vena Cava",
       "zh": "上腔靜脈"
@@ -3367,6 +3423,14 @@ window.CARDIO_ABBR = {
     "SVT": {
       "en": "Supraventricular Tachycardia",
       "zh": "心室上頻脈（窄 QRS 心搏過速總稱）"
+    },
+    "T1WI": {
+      "en": "T1-Weighted Image",
+      "zh": "T1 加權影像（脂肪亮、水暗；偏向看解剖與正常結構，Gd 顯影後變亮）"
+    },
+    "T2WI": {
+      "en": "T2-Weighted Image",
+      "zh": "T2 加權影像（純水與水腫發亮；偏向看病理變化如發炎與梗塞）"
     },
     "TA": {
       "en": "Tricuspid Atresia",

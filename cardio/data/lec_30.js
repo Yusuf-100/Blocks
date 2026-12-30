@@ -1,3 +1,4 @@
+window.CARDIO_LECTURES = window.CARDIO_LECTURES || {};
 window.CARDIO_LECTURES["30"] = {
   "meta": {
     "id": "30",
@@ -40,7 +41,7 @@ window.CARDIO_LECTURES["30"] = {
       ],
       "exam_focus": "117 年最新四題與高頻觀念核心：\n1. {{past:ECG Gating}}（`117-68`）：消除跳動假影讓冠狀動脈清晰；@@Prospective@@ 劑量低但對心律不整敏感（適健檢），@@Retrospective@@ 掃全 R-R 劑量高但心律不整可用。\n2. {{past:MIP}}（`117-75`）：射線路徑取==最高 HU 值==（例 490 / 250 / -200 → **490 HU**），常用於 CTA 但會被鈣化蓋住血管；@@AIP@@ 取平均值受鈣化影響小。\n3. {{past:Cardiomegaly}}（`117-72`）：CXR 心胸比 `(a+b)/c > 0.50`（部分講義亦提 0.55，考題選項以 **0.50** 為標準答案）。\n4. {{past:Cardiac MRI LGE}}（`117-69`）：顯影劑在壞死／疤痕心肌呈「@@Slow-in, slow-out@@」，10–15 分鐘延遲相呈高訊號稱為 ==Late Enhancement==；壞死 `< 50%` 壁厚血管重建可恢復，並可區分缺血性（沿血管內膜側）vs 非缺血性（斑塊狀）。",
       "skip_scope": "1. 共筆註記老師快速帶過或跳過項目：`Chest frontal/lateral view` 連續掃描投影片、`Normal axial anatomy` 逐張血管追蹤、大張的 `Cardiac imaging modalities` 比較矩陣表，以及 `CXR 假性心擴大原因`（僅供參考）。\n2. 提醒：雖然 `CT ratio` 一頁標註老師跳過細講，但 `117-72` 實際考出了 `(a+b)/c > 0.50` 讀圖題，務必保留該公式！",
-      "study_route": "先讀第 3 頁（p.3）建立五大影像工具定位與 CT 重建歷史 → 第 4–5 頁（p.4-5）理解 Multi-slice CT、Isotropic 解析度與 ★ ECG Gating 兩種模式 → 第 6–8 頁（p.6-8）熟練 HU 值調窗、★ AIP vs MIP 計算與 Non-contrast 血塊原理 → 第 9–10 頁（p.9-10）快速掌握心臟切面、LV/冠狀動脈 17 分段與 ★ CXR CT Ratio → 第 11–12 頁（p.11-12）吃透 ★ Cardiac MRI 灌流與 LGE（文字與曲線圖） → 最後用第 13 頁（p.13）總結＋4 題 117 年最新考古實戰。"
+      "study_route": "先讀第 3–6 頁（p.3-6）暖身推理 Q36、CT 反投影重建（Radon transform）、Isotropic 切片與呼吸假影 → 第 7–9 頁（p.7-9）攻克 ECG-Gating（Pro vs Retro）與 HU/Window 調窗 → 第 10–12 頁（p.10-12）必考 MIP vs AIP 計算（117-75）與 SSD 虛擬血管鏡（114-24） → 第 13–15 頁（p.13-15）心臟切面、17-Segment 與 CT Ratio > 0.50 → 第 16–18 頁（p.16-18）Cardiac MRI LGE（<50% 可恢復）與五大影像工具總表 → 第 19 頁（p.19）總檢核＋9 題完整考古（已補齊 Part 3 全部 5 題！）。"
     },
     {
       "layout": "narrative_figure",
@@ -56,6 +57,30 @@ window.CARDIO_LECTURES["30"] = {
         {
           "head": "CT / CAT 歷史與反投影數學（Back Projection）",
           "body": "CT 全名為 Computed (Axial) Tomography（又稱 CAT），由 ==Hounsfield 與 Cormack== 發明並共同獲 ==1979 年諾貝爾生醫獎==（早期僅能掃腦部）。其實早在 **1917 年 Radon** 就已數學證明投影重建（投影稱 Radon transform，反推原貌稱 ==Inverse Radon transform / Back Projection==），**1961 年 Oldendorf** 亦完成多角度旋轉仿體實驗——照射角度越多，反投影重建出的 2D 切面越清晰。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "臨床推理暖身題（Q36）與 CT 反投影重建（Radon Transform）",
+      "subtitle": "培養九宮格鑑別思考，並看懂 Hounsfield & Cormack（1979 諾貝爾獎）怎麼重建影像",
+      "source_ref": "PPT p.6, 16–18｜共筆 Part 3 p.39–41",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_30_fig_17.jpg",
+          "caption": "暖身案例 Q36（60 歲女性喘）：CXR 心窩下方可見 C 字型鈣化，CT 證實二尖瓣環鈣化（Mitral Annulus Calcification, MAC / CCMA），須鑑別心包鈣化（縮窄性心包膜炎 CP）與主動脈瓣鈣化（AS）。"
+        },
+        {
+          "image": "lec_30_fig_18.jpg",
+          "caption": "CT 重建核心數學（Radon Transform / Back-projection）：從 360° 不同角度取得投影線數值後反投影還原橫切面，1979 年獲諾貝爾生理醫學獎。"
+        }
+      ],
+      "prose": "電腦斷層（CT）之所以能取代傳統重疊的 X 光片，關鍵在於==消除前後組織重疊==並賦予每個體素（voxel）精確的 X 光衰減值（HU）。從單切面 40 秒閉氣演進到 64 切（4 秒）與 320 切寬偵測器（16 cm 一次掃完一顆心臟），徹底解決了呼吸與心跳模糊問題。",
+      "bullets": [
+        {
+          "head": "為什麼 CT 影像可以任意旋轉切冠狀／矢狀面不失真？",
+          "body": "因為現代 multi-slice CT 做到 ==Isotropic voxel（等向性體素，如 1 × 1 × 1 mm 或 0.5 mm 立方體）==，三軸解析度完全相等！"
         }
       ]
     },
@@ -90,6 +115,30 @@ window.CARDIO_LECTURES["30"] = {
     },
     {
       "layout": "figure_study",
+      "title": "等向性切片（Isotropic）vs 非等向性與呼吸假影",
+      "subtitle": "切層越薄（0.5–1 mm），重建冠狀面與血管曲面越清晰、階梯假影消失",
+      "source_ref": "PPT p.22, 24｜共筆 Part 3 p.41–42",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_30_fig_19.jpg",
+          "caption": "切片厚度比較：左 1×1×5 mm（非等向性，重建側面出現明顯階梯鋸齒模糊）vs 右 1×1×1 mm（等向性 Isotropic，各方向皆銳利）。"
+        },
+        {
+          "image": "lec_30_fig_20.jpg",
+          "caption": "呼吸運動假影（Breathing motion artifact）：掃描期間無法閉氣會造成橫膈膜雙重影與肺血管斷裂錯位，嚴重干擾診斷。"
+        }
+      ],
+      "prose": "除了呼吸以外，心臟每秒跳動一次是更大挑戰！**心電圖同步（ECG-gating）**讓 CT 機器只抓心臟最靜止的舒張期（如 75% R-R interval）成像，消除冠狀動脈跳動糊影。",
+      "bullets": [
+        {
+          "head": "Prospective vs Retrospective ECG-Gating 考前必記",
+          "body": "• **Prospective（前瞻式）**：只在預設 R-R 時相開 X 光 → ==劑量極低==，但==對心律不整敏感==（適合健檢、心跳規則者）。\n• **Retrospective（回溯式）**：整個 R-R 週期連續開 X 光再挑最穩相位 → ==劑量高==，但==不怕心律不整==且可同時算 LVEF / 心臟動畫。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
       "title": "心電圖同步電腦斷層（ECG-Gated CT）：Prospective vs Retrospective",
       "subtitle": "117-68 讀圖必考核心——抓準心跳 R-R 週期凍結冠狀動脈，並依心律是否規則選對同步模式",
       "source_ref": "PPT p.27–29｜共筆 Part 1 p.7, 13, 20",
@@ -116,6 +165,30 @@ window.CARDIO_LECTURES["30"] = {
           "head": "Prospective（前瞻性）vs Retrospective（回顧性）比較",
           "body": "• **Prospective（預定時段觸發，如 75% R-R）**：輻射劑量低（Cardiac CT 約 3 mSv），但對心律不整極度敏感（@@Arrhythmia sensitive@@），需心跳慢且穩定，適合一般健康檢查。\n• **Retrospective（全 R-R 週期掃描後挑相位）**：輻射劑量高（約 12 mSv），但對心律不整不敏感（@@Arrhythmia insensitive@@），且能做出不同心搏相位的動態電影（評估心室功能），適合高度懷疑冠狀動脈阻塞、心律不整或心功能不佳患者。",
           "exam": false
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "ECG 同步成像實戰比較與質量密度—HU 線性曲線",
+      "subtitle": "分辨哪張圖有做 Gating？並理解 HU 數值背後的物理線性意義",
+      "source_ref": "PPT p.29, 32｜共筆 Part 3 p.42–43",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_30_fig_21.jpg",
+          "caption": "非同步（模糊雙影、右冠脈斷開）vs ECG 同步心臟 CT（冠狀動脈與主動脈瓣輪廓銳利清晰）。"
+        },
+        {
+          "image": "lec_30_fig_22.jpg",
+          "caption": "Hounsfield Unit（HU）與組織質量密度呈高度線性正相關：空氣 −1,000、肺 −700~−950、脂肪 −200~−50、水 0、非顯影軟組織 20–40、顯影血管 200–400、骨骼／鈣化 > 400 HU。"
+        }
+      ],
+      "prose": "記熟兩組 CT 常用調窗（Window Level / Width）：**Soft tissue window（看縱膈與血管，如 L 73 / W 553）** vs **Lung window（看肺泡與氣管，如 L −700 / W 1200）**。",
+      "bullets": [
+        {
+          "head": "Non-contrast CT（未打顯影劑）為何不可省？",
+          "body": "未顯影高密度病灶（如急性 ==IMH 新月形壁內血腫==、急性血栓、鈣化斑塊）在打了顯影劑後容易被亮白的顯影劑掩蓋，因此主動脈急症標準流程一定要先掃一組 Non-contrast！"
         }
       ]
     },
@@ -231,6 +304,30 @@ window.CARDIO_LECTURES["30"] = {
     },
     {
       "layout": "figure_study",
+      "title": "3D 重建技術：SSD（虛擬血管鏡）與 Cinematic Rendering",
+      "subtitle": "114-24 考古必考：做 CT angioscopy（虛擬血管鏡）要用哪一種顯示法？答案是 SSD！",
+      "source_ref": "PPT p.37–38｜共筆 Part 3 p.43–44",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_30_fig_23.jpg",
+          "caption": "Shaded Surface Display（SSD，陰影表面顯示）：只保留管壁表面介面（黑白二分），適合模擬虛擬血管鏡（CT angioscopy）或支氣管鏡（114-24 必考！）。"
+        },
+        {
+          "image": "lec_30_fig_24.jpg",
+          "caption": "Cinematic Rendering（CR，電影級渲染）：導入皮克斯（Pixar）光影追蹤技術，大幅提升複雜骨折與先天血管解剖的立體景深感。"
+        }
+      ],
+      "prose": "比較三大強度投影後處理（117-75 考題！）：路徑上若有鈣化 490 HU、顯影血管 250 HU、脂肪 −200 HU——==MIP（Maximal）== 直接取最大 **490 HU**（凸顯血管但易被鈣化遮擋，所以須搭配 Curved MPR 看管腔）；==AIP（Average）== 取平均 **180 HU**；==MinIP（Minimal）== 取最小 **−200 HU**（適合看氣管肺氣腫）。",
+      "bullets": [
+        {
+          "head": "Angioscopy vs Angiography 考古文字陷阱（114-24）",
+          "body": "看到 **CT angioscopy（虛擬血管鏡）→ 選 SSD（Shaded surface display）**；看到 **CT angiography（血管攝影）→ 常用 MIP / VR / Curved MPR**！"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
       "title": "心血管基礎解剖、標準心臟切面與左心室 17-Segment 模型",
       "subtitle": "共筆註記老師快速帶過影像解剖細節，重點抓住「2- / 3- / 4-chamber 切面邏輯」與「LV 17 分段定位」",
       "source_ref": "PPT p.41–52｜共筆 Part 2 p.23–27, 32",
@@ -257,6 +354,30 @@ window.CARDIO_LECTURES["30"] = {
           "head": "胸部正／側面與 Axial 連續切面逐張追蹤（課堂快速帶過，了解大意即可）",
           "body": "（共筆註記此部分老師多以連續動畫快速播放未細講）熟悉各切面中升主動脈、降主動脈、肺動脈與四腔室的相對前後左右位置即可。",
           "low_priority": true
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "標準心臟影像切面：四腔切面（4-Chamber）與兩腔切面（2-Chamber）",
+      "subtitle": "所有超音波、CT 與 Cardiac MRI 都共用同一套心臟軸線切面語言",
+      "source_ref": "PPT p.44–49｜共筆 Part 3 p.44–45",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_30_fig_25.jpg",
+          "caption": "4-Chamber View（四腔室切面）：同時看見 LA、LV、RA、RV 與二尖瓣／三尖瓣，評估心室大小比例與室中膈凹凸（如肺高壓 RV > LV）。"
+        },
+        {
+          "image": "lec_30_fig_26.jpg",
+          "caption": "2-Chamber View（垂直長軸／兩腔切面）：聚焦 LA 與 LV 前壁／下壁收縮功能，對應核醫 Vertical Long Axis。"
+        }
+      ],
+      "prose": "搭配 **Short-axis（短軸切面，切出 AHA 17-segment 圓盤）** 與 **3-Chamber（含 LVOT 與主動脈瓣）**，就能完整覆蓋左心室全部心肌節段並對應三條冠狀動脈供應區（LAD / LCx / RCA）。",
+      "bullets": [
+        {
+          "head": "左心室 17-Segment 與冠狀動脈分段（PPT p.51–54）",
+          "body": "Basal 6 段＋Mid 6 段＋Apical 4 段＋Apex 1 段＝**17 segments**。注意 LCx 無中段命名（#11 直接跳至 #13）。"
         }
       ]
     },
@@ -330,6 +451,30 @@ window.CARDIO_LECTURES["30"] = {
       ]
     },
     {
+      "layout": "figure_study",
+      "title": "五大心血管影像工具評比原表 ＆ MRI 心肌病變 LGE 圖譜",
+      "subtitle": "一張總表秒懂價錢、輻射、空間解析度；用 LGE 白色疤痕分布鑑別 6 種心肌病變",
+      "source_ref": "PPT p.55, 65–67｜共筆 Part 3 p.45–46",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_30_fig_27.jpg",
+          "caption": "五大心血管影像工具總比較表（CXR、Echo、MSCT、MRI、核醫、CAG）：從左心功能、冠脈狹窄、心肌活性、先天心病到空間／時間解析度與費用風險一次橫比。"
+        },
+        {
+          "image": "lec_30_fig_28.jpg",
+          "caption": "Cardiac MRI LGE 延遲顯影圖譜：缺血性疤痕（由心內膜下往外、沿血管分布）vs 非缺血性（HCM 肥厚區斑片、急性心肌炎心外膜下、ARVD、類澱粉瀰漫心內膜下、DCM 中層線狀）。"
+        }
+      ],
+      "prose": "最後再確認一次 MRI 診斷心肌存活性（viability）的黃金數字：將 **Optimal TI 調在 175–250 ms** 把正常心肌壓成全黑後，延遲 10–15 分鐘觀察亮白色疤痕——若疤痕厚度 **< 50% 心肌壁厚**，代表打通血管後收縮力有機會恢復！",
+      "bullets": [
+        {
+          "head": "核醫／CT／MRI 心肌活性與冠脈分工口訣",
+          "body": "**冠狀動脈結構 → Coronary CTA；心肌病變／發炎／疤痕存活性 → Cardiac MRI（LGE）；功能性血流儲備與平衡缺血 → PET/SPECT**。"
+        }
+      ]
+    },
+    {
       "layout": "clinical_takeaways",
       "title": "考前最終檢核與記憶錨點",
       "subtitle": "20260907-1 Multi-slice CT、影像解剖與 Cardiac MRI 核心濃縮",
@@ -342,7 +487,7 @@ window.CARDIO_LECTURES["30"] = {
         },
         {
           "head": "2. HU 值與 MIP vs AIP（117-75 考題）",
-          "body": "水 `0 HU`、空氣 `-1000`、脂肪 `-200~-50`、顯影血管 `200~400`、骨/鈣化 `> 400`；==MIP 取路徑最高 HU 值==（適 CTA，但易被鈣化遮蓋，須輔以 Curved MPR）；@@AIP 取平均值@@。",
+          "body": "水 `0 HU`、空氣 `-1000`、脂肪 `-200~-50`、顯影血管 `200~400`、骨/鈣化 `> 400`；==MIP 取路徑最高 HU 值==（適 CTA，但易被鈣化遮蓋，須輔以 Curved MPR）；@@AIP 取平均值@@。"
         },
         {
           "head": "3. CXR CT Ratio（117-72 考題）與 17 分段",
@@ -351,7 +496,7 @@ window.CARDIO_LECTURES["30"] = {
         },
         {
           "head": "4. Cardiac MRI 延遲顯影 LGE（117-69 考題）",
-          "body": "梗塞區呈 @@Slow-in, slow-out@@，==10–15 分鐘 Late Enhancement== 變亮；@@梗塞 < 50% 壁厚@@打通血管可恢復；缺血性由內膜下沿血管分布，非缺血性為片狀；**看心肌用 MRI、看冠狀動脈用 CT**。",
+          "body": "梗塞區呈 @@Slow-in, slow-out@@，==10–15 分鐘 Late Enhancement== 變亮；@@梗塞 < 50% 壁厚@@打通血管可恢復；缺血性由內膜下沿血管分布，非缺血性為片狀；**看心肌用 MRI、看冠狀動脈用 CT**。"
         }
       ],
       "mnemonic_title": "高頻記憶錨點與口訣",
@@ -363,48 +508,304 @@ window.CARDIO_LECTURES["30"] = {
       "year": "117-75",
       "stem": "When using the Maximal Intensity Projection (MIP) post-processing technique on a pixel path containing calcium (490 HU), a contrast-enhanced artery (250 HU), and fat (-200 HU), what will the final pixel value be?",
       "options": [
-        { "label": "(A)", text: "490 HU", correct: true, explain: "正確。Maximal Intensity Projection（MIP）的定義是在投影射線經過的厚度範圍內，直接取「最高（最大）」的 HU 值代表該像素結果：max(490, 250, -200) = 490 HU（這也是為何嚴重鈣化會遮蔽其後方顯影血管的原因）。" },
-        { "label": "(B)", text: "250 HU", correct: false, explain: "250 HU 為顯影動脈本身的數值，但並非該路徑上的最大值（鈣化 490 HU 更高）。" },
-        { "label": "(C)", text: "180 HU", correct: false, explain: "180 HU 約為三者取平均 `(490 + 250 - 200) / 3 = 180 HU`，那是 Average Intensity Projection（AIP）的算法，不是 MIP。" },
-        { "label": "(D)", text: "-200 HU", correct: false, explain: "-200 HU 為路徑中的最小值（脂肪），對應的是 Minimum Intensity Projection（MinIP），而非 MIP。" }
+        {
+          "label": "(A)",
+          "text": "490 HU",
+          "correct": true,
+          "explain": "正確。Maximal Intensity Projection（MIP）的定義是在投影射線經過的厚度範圍內，直接取「最高（最大）」的 HU 值代表該像素結果：max(490, 250, -200) = 490 HU（這也是為何嚴重鈣化會遮蔽其後方顯影血管的原因）。"
+        },
+        {
+          "label": "(B)",
+          "text": "250 HU",
+          "correct": false,
+          "explain": "250 HU 為顯影動脈本身的數值，但並非該路徑上的最大值（鈣化 490 HU 更高）。"
+        },
+        {
+          "label": "(C)",
+          "text": "180 HU",
+          "correct": false,
+          "explain": "180 HU 約為三者取平均 `(490 + 250 - 200) / 3 = 180 HU`，那是 Average Intensity Projection（AIP）的算法，不是 MIP。"
+        },
+        {
+          "label": "(D)",
+          "text": "-200 HU",
+          "correct": false,
+          "explain": "-200 HU 為路徑中的最小值（脂肪），對應的是 Minimum Intensity Projection（MinIP），而非 MIP。"
+        }
       ],
       "takeaway": "MIP ＝ 取路徑最大值（490 HU）；AIP ＝ 取平均值（180 HU）；MinIP ＝ 取最小值（-200 HU）。"
     },
     {
       "year": "117-72",
       "stem": "According to the text accompanying this diagram, cardiomegaly (an enlarged heart) is diagnosed when the Cardiothoracic (CT) ratio, calculated as (a+b)/c, exceeds which value?",
-      "images": [{ image: "lec_30_fig_16.jpg", caption: "117-72 考題原圖：胸部 X 光心胸比量測示意，CT ratio = (a + b) / c" }],
+      "images": [
+        {
+          "image": "lec_30_fig_16.jpg",
+          "caption": "117-72 考題原圖：胸部 X 光心胸比量測示意，CT ratio = (a + b) / c"
+        }
+      ],
       "options": [
-        { "label": "(A)", text: "0.50", correct: true, explain: "正確。在標準吸氣良好 PA view 胸部 X 光片上，心臟最大橫徑（a+b）除以胸廓內徑（c）若大於 0.50（50%），即臨床定義為心臟擴大（Cardiomegaly；原投影片下方公式即明示 `CT ratio = a+b/c < 50%`）。" },
-        { "label": "(B)", text: "0.55", correct: false, explain: "雖然部分投影片文字曾出現 0.55，但臨床教科書與本題投影片標準公式（`< 50%`）及歷年國考／校內測驗標準答案皆以 **0.50** 為準。" },
-        { "label": "(C)", text: "0.65", correct: false, explain: "0.65 已屬極嚴重之巨大型心臟擴大，非正常上限切點。" },
-        { "label": "(D)", text: "0.45", correct: false, explain: "0.45 仍屬正常心胸比範圍內。" }
+        {
+          "label": "(A)",
+          "text": "0.50",
+          "correct": true,
+          "explain": "正確。在標準吸氣良好 PA view 胸部 X 光片上，心臟最大橫徑（a+b）除以胸廓內徑（c）若大於 0.50（50%），即臨床定義為心臟擴大（Cardiomegaly；原投影片下方公式即明示 `CT ratio = a+b/c < 50%`）。"
+        },
+        {
+          "label": "(B)",
+          "text": "0.55",
+          "correct": false,
+          "explain": "雖然部分投影片文字曾出現 0.55，但臨床教科書與本題投影片標準公式（`< 50%`）及歷年國考／校內測驗標準答案皆以 **0.50** 為準。"
+        },
+        {
+          "label": "(C)",
+          "text": "0.65",
+          "correct": false,
+          "explain": "0.65 已屬極嚴重之巨大型心臟擴大，非正常上限切點。"
+        },
+        {
+          "label": "(D)",
+          "text": "0.45",
+          "correct": false,
+          "explain": "0.45 仍屬正常心胸比範圍內。"
+        }
       ],
       "takeaway": "Cardiomegaly 標準定義：CT ratio = (a + b) / c > 0.50。"
     },
     {
       "year": "117-69",
       "stem": "This graph shows that after contrast administration, infarcted myocardium demonstrates a \"Slow-in, slow-out\" pattern, resulting in a high signal intensity 10–15 minutes later. What is this defining characteristic of infarcted tissue on cardiac MRI?",
-      "images": [{ image: "lec_30_fig_15.jpg", caption: "117-69 考題原圖：Cardiac MRI 注射 Gadolinium 後正常心肌（Fast-in, fast-out）與梗塞心肌（Slow-in, slow-out）訊號時間曲線及 10–15 分鐘延遲相影像" }],
+      "images": [
+        {
+          "image": "lec_30_fig_15.jpg",
+          "caption": "117-69 考題原圖：Cardiac MRI 注射 Gadolinium 後正常心肌（Fast-in, fast-out）與梗塞心肌（Slow-in, slow-out）訊號時間曲線及 10–15 分鐘延遲相影像"
+        }
+      ],
       "options": [
-        { "label": "(A)", text: "First-Pass Perfusion", correct: false, explain: "First-Pass Perfusion 是在注射顯影劑後極早期（10–30 秒）觀察血流灌注，此時梗塞／缺血區因「Slow-in」反而呈現「低訊號暗區（perfusion defect）」，不是 10–15 分鐘的高訊號。" },
-        { "label": "(B)", text: "T1 mapping", correct: false, explain: "T1 mapping 是定量測量心肌固有 T1 數值的成像技術，並非題幹曲線與圖中 10–15 分鐘所指之特徵名詞。" },
-        { "label": "(C)", text: "Optimal T1 suppression", correct: false, explain: "Optimal TI（Inversion Time, 175–250 ms）是為了把「正常心肌」訊號壓黑成背景，好讓病灶對比更清楚的操作設定，並非梗塞組織在 10–15 分鐘發亮的定義名稱。" },
-        { "label": "(D)", text: "Late Enhancement", correct: true, explain: "正確。梗塞疤痕組織因細胞外空間增大與血流清除緩慢，使 Gadolinium 滯留並在注射後 10–15 分鐘於 T1WI 呈現明亮高訊號，即稱為 **Late Enhancement**（Late Gadolinium Enhancement, LGE），圖片右側亦直接標示 `Late Enhancement, 10–15 min`。" }
+        {
+          "label": "(A)",
+          "text": "First-Pass Perfusion",
+          "correct": false,
+          "explain": "First-Pass Perfusion 是在注射顯影劑後極早期（10–30 秒）觀察血流灌注，此時梗塞／缺血區因「Slow-in」反而呈現「低訊號暗區（perfusion defect）」，不是 10–15 分鐘的高訊號。"
+        },
+        {
+          "label": "(B)",
+          "text": "T1 mapping",
+          "correct": false,
+          "explain": "T1 mapping 是定量測量心肌固有 T1 數值的成像技術，並非題幹曲線與圖中 10–15 分鐘所指之特徵名詞。"
+        },
+        {
+          "label": "(C)",
+          "text": "Optimal T1 suppression",
+          "correct": false,
+          "explain": "Optimal TI（Inversion Time, 175–250 ms）是為了把「正常心肌」訊號壓黑成背景，好讓病灶對比更清楚的操作設定，並非梗塞組織在 10–15 分鐘發亮的定義名稱。"
+        },
+        {
+          "label": "(D)",
+          "text": "Late Enhancement",
+          "correct": true,
+          "explain": "正確。梗塞疤痕組織因細胞外空間增大與血流清除緩慢，使 Gadolinium 滯留並在注射後 10–15 分鐘於 T1WI 呈現明亮高訊號，即稱為 **Late Enhancement**（Late Gadolinium Enhancement, LGE），圖片右側亦直接標示 `Late Enhancement, 10–15 min`。"
+        }
       ],
       "takeaway": "Cardiac MRI：10–30 秒暗區 ＝ First-Pass Perfusion defect；10–15 分鐘亮區（Slow-in, slow-out）＝ **Late Enhancement（LGE）**。"
     },
     {
       "year": "117-68",
       "stem": "Observe the image on the right, which shows clear, well-defined coronary artery margins compared to the blurry image on the left. Which of the following techniques was most likely applied to the image on the right to overcome the motion artifacts caused by the beating heart?",
-      "images": [{ image: "lec_30_fig_14.jpg", caption: "117-68 考題原圖：左側為未同步之模糊心臟與冠狀動脈影像（motion artifact），右側冠狀動脈及主動脈壁輪廓極為清晰銳利" }],
+      "images": [
+        {
+          "image": "lec_30_fig_14.jpg",
+          "caption": "117-68 考題原圖：左側為未同步之模糊心臟與冠狀動脈影像（motion artifact），右側冠狀動脈及主動脈壁輪廓極為清晰銳利"
+        }
+      ],
       "options": [
-        { "label": "(A)", text: "ECG Gating", correct: true, explain: "正確。克服心臟跳動產生運動假影（motion artifacts）、使冠狀動脈與主動脈根部輪廓銳利清晰的關鍵技術即為心電圖同步（**ECG Gating**）。" },
-        { "label": "(B)", text: "Isotropic resolution", correct: false, explain: "Isotropic resolution 解決的是「不同切面重組時（如 Coronal / Sagittal）三個軸向解析度一致不失真」的問題，無法單靠它凍結快速跳動的心臟。" },
-        { "label": "(C)", text: "Lung window setting", correct: false, explain: "Lung window 只是調整螢幕顯示的 HU 亮暗區間（L -700, W 1200）以利看肺泡與氣管，不會消除心臟跳動模糊。" },
-        { "label": "(D)", text: "Average Intensity projection (AIP)", correct: false, explain: "AIP 是把多張切片取平均值的後處理方式，反而會讓邊緣顯得較模糊，無法改善心跳運動假影。" }
+        {
+          "label": "(A)",
+          "text": "ECG Gating",
+          "correct": true,
+          "explain": "正確。克服心臟跳動產生運動假影（motion artifacts）、使冠狀動脈與主動脈根部輪廓銳利清晰的關鍵技術即為心電圖同步（**ECG Gating**）。"
+        },
+        {
+          "label": "(B)",
+          "text": "Isotropic resolution",
+          "correct": false,
+          "explain": "Isotropic resolution 解決的是「不同切面重組時（如 Coronal / Sagittal）三個軸向解析度一致不失真」的問題，無法單靠它凍結快速跳動的心臟。"
+        },
+        {
+          "label": "(C)",
+          "text": "Lung window setting",
+          "correct": false,
+          "explain": "Lung window 只是調整螢幕顯示的 HU 亮暗區間（L -700, W 1200）以利看肺泡與氣管，不會消除心臟跳動模糊。"
+        },
+        {
+          "label": "(D)",
+          "text": "Average Intensity projection (AIP)",
+          "correct": false,
+          "explain": "AIP 是把多張切片取平均值的後處理方式，反而會讓邊緣顯得較模糊，無法改善心跳運動假影。"
+        }
       ],
       "takeaway": "心臟 CT 要消除心跳模糊假影（看清冠狀動脈或排除升主動脈假剝離）→ 必須使用 **ECG Gating**！"
+    },
+    {
+      "year": "114-21、111-27、109、108s",
+      "stem": "About ECG-gated coronary CTA, which one is CORRECT?",
+      "options": [
+        {
+          "label": "(A)",
+          "text": "There still has no sufficient data to do evidence-based medicine analysis for its cardiological practice",
+          "correct": false,
+          "explain": "錯誤。現代 Cardiac CT 對於偵測具血流動力學意義的冠狀動脈狹窄已具備充足實證，敏感度與特異度皆極高。"
+        },
+        {
+          "label": "(B)",
+          "text": "It can be used for diagnosis for acute chest pain, in case that ECG and cardiac enzyme are inconclusive",
+          "correct": true,
+          "explain": "正確。在急性胸痛但 ECG 與心肌酵素結果尚無定論（中低風險）時，冠狀動脈 CTA 是極佳的非侵入性排除與診斷工具。"
+        },
+        {
+          "label": "(C)",
+          "text": "It is technical demanding and successful rate is about 80% in clinical practice",
+          "correct": false,
+          "explain": "錯誤。64 切以上的 CTA 診斷成功率與陰性／陽性預測值已接近 100%，遠高於 80%。"
+        },
+        {
+          "label": "(D)",
+          "text": "Its best indication is for those typical symptomatic patients with high-risk of coronary artery disease",
+          "correct": false,
+          "explain": "錯誤。高風險且典型症狀患者（如明顯 ST 變化）應直接送心導管室（CAG/PCI）；CTA 最適合「中度風險（intermediate risk）」族群。"
+        }
+      ],
+      "takeaway": "ECG-gated Coronary CTA 最佳適應症為「中度風險」或「胸痛但 ECG／心肌酵素無定論」者；高風險典型 STEMI 應直接送導管室。"
+    },
+    {
+      "year": "114-22、111-29、109、108s",
+      "stem": "About comparison of CT coronary angiography versus catheterized coronary angiography (CAG). Which one is WRONG?",
+      "options": [
+        {
+          "label": "(A)",
+          "text": "CT can better evaluate the adaptive positive remodeling of coronary artery than CAG",
+          "correct": false,
+          "explain": "正確敘述。CAG 只能看到管腔內顯影劑（lumenogram），CT 可看見血管壁向外撐開的適應性正向重塑（adaptive positive remodeling）。"
+        },
+        {
+          "label": "(B)",
+          "text": "For predicting >50% coronary stenosis, coronary CTA has higher positive predict value (95%) and lower negative predict value (80%)",
+          "correct": true,
+          "explain": "錯誤（本題答案）。剛好寫反！Coronary CTA 最強的優勢是極高的「陰性預測值（NPV ≈ 97–99%，幾乎能百分百排除狹窄）」，陽性預測值則較低（可能因鈣化高估狹窄）。"
+        },
+        {
+          "label": "(C)",
+          "text": "CT can evaluate both of noncalcified plaque and calcified plaque",
+          "correct": false,
+          "explain": "正確敘述。CT 可同時依 HU 值評估鈣化斑塊（> 400 HU）與非鈣化／軟斑塊。"
+        },
+        {
+          "label": "(D)",
+          "text": "CT can evaluate the congenital anomaly better than CAG",
+          "correct": false,
+          "explain": "正確敘述。3D Multi-slice CT 能清楚呈現先天性冠狀動脈異常起源與空間走行，優於 2D 投影的 CAG。"
+        }
+      ],
+      "takeaway": "Coronary CTA 強項是「高 NPV（排除神準）、看見管壁斑塊與正向重塑、評估先天異常」；PPV 較低（易受鈣化假影影響高估）。"
+    },
+    {
+      "year": "112-14、111-31、109",
+      "stem": "Indication of Coronary CTA, which is WRONG?",
+      "options": [
+        {
+          "label": "(A)",
+          "text": "Asymptomatic, with diabetes, hypertension",
+          "correct": false,
+          "explain": "可考慮（中度心血管風險篩檢／鈣化評估）。"
+        },
+        {
+          "label": "(B)",
+          "text": "Suspected coronary artery fistula by echocardiography",
+          "correct": false,
+          "explain": "極佳適應症。冠狀動脈瘻管屬先天結構異常，CTA 3D 解剖解析度極佳。"
+        },
+        {
+          "label": "(C)",
+          "text": "Acute chest pain, ECG show ST elevation and troponin-I elevation",
+          "correct": true,
+          "explain": "錯誤（本題答案）。這是典型急性心肌梗塞（STEMI），分秒必爭須立刻啟動緊急心導管（Primary PCI）或溶栓急救，絕不可拖延去拍 CT！"
+        },
+        {
+          "label": "(D)",
+          "text": "Chest tightness, exercise ECG inconclusive",
+          "correct": false,
+          "explain": "標準適應症。運動心電圖結果不確定（equivocal/inconclusive）時最適合以 CTA 進一步排除。"
+        }
+      ],
+      "takeaway": "STEMI（急性胸痛＋ST 上升＋Troponin 升高）絕對禁止浪費時間拍 Coronary CTA，直接送心導管！"
+    },
+    {
+      "year": "113-26",
+      "stem": "What is not present in this case?",
+      "images": [
+        {
+          "image": "lec_30_fig_29.jpg",
+          "caption": "113-26 考題原圖：冠狀動脈 CTA 斑塊橫切與縱切影像"
+        }
+      ],
+      "options": [
+        {
+          "label": "(A)",
+          "text": "Napkin ring sign",
+          "correct": false,
+          "explain": "影像中可見一環形高衰減亮圈包覆內部較暗低密度核心（napkin-ring sign，外環衰減高於鄰近斑塊且 ≤ 130 HU，屬高風險斑塊指標）。"
+        },
+        {
+          "label": "(B)",
+          "text": "Adaptive remodeling",
+          "correct": false,
+          "explain": "影像可見血管外緣向外膨大隆起的正向適應性重塑（positive/adaptive remodeling）。"
+        },
+        {
+          "label": "(C)",
+          "text": "Spotty calcification",
+          "correct": false,
+          "explain": "影像斑塊旁可見點狀微小亮白鈣化點（spotty calcification）。"
+        },
+        {
+          "label": "(D)",
+          "text": "Luminal stenosis > 70%",
+          "correct": true,
+          "explain": "正確（本題答案：未達 > 70%）。雖該斑塊具備 napkin-ring sign、正向重塑與點狀鈣化等易損斑塊高風險特徵，但依目測與授課老師回覆，管腔狹窄尚未超過 70%。"
+        }
+      ],
+      "takeaway": "易損斑塊（HRP）高風險 CTA 四特徵：Positive remodeling、Low-attenuation plaque（< 30 HU）、Spotty calcification、Napkin-ring sign。"
+    },
+    {
+      "year": "114-24",
+      "stem": "What is the display method used for CT angioscopy?",
+      "options": [
+        {
+          "label": "(A)",
+          "text": "Maximal intensity projection (MIP)",
+          "correct": false,
+          "explain": "MIP 取路徑最大 HU 值，用於血管攝影（angiography）突顯顯影劑，不是虛擬血管鏡。"
+        },
+        {
+          "label": "(B)",
+          "text": "Minimal intensity projection (MinIP)",
+          "correct": false,
+          "explain": "MinIP 取最小值，用於呈現氣管與低密度空氣構造。"
+        },
+        {
+          "label": "(C)",
+          "text": "Shaded surface display (SSD)",
+          "correct": true,
+          "explain": "正確。Shaded surface display（SSD，陰影表面顯示）只呈現管腔表面邊界，能模擬虛擬內視鏡視角（CT angioscopy 虛擬血管鏡／bronchoscopy）。"
+        },
+        {
+          "label": "(D)",
+          "text": "Volume rendering (VR)",
+          "correct": false,
+          "explain": "VR 賦予不同 HU 色彩與透明度形成彩色 3D 外觀圖，用於整體解剖展示而非內部虛擬血管鏡。"
+        }
+      ],
+      "takeaway": "看清楚題字是 angioscopy（虛擬血管鏡）→ 選 SSD！不是 angiography。"
     }
   ]
 };
