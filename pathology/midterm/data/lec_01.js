@@ -3,941 +3,439 @@ window.PATH_MID_LECTURES["01"] = {
     "id": "01",
     "code": "20260906-1",
     "title": "Introduction - Cellular Injury",
-    "short_title": "病理學分工、切片處理、可逆／不可逆損傷、壞死五型、凋亡雙路徑、細胞適應、堆積與老化",
+    "short_title": "病理學兩大分工與切片製程、細胞傷害機轉、可逆 vs 不可逆、五大壞死、凋亡雙路徑與新型死亡、四大細胞適應、細胞內堆積與鈣化、老化與端粒",
     "teacher": "許志怡",
     "category": 1,
     "cat_label": "LECTURE｜正課講義",
     "difficulty": 4,
     "recommended_years": "108–117（許志怡老師長期授課，考古重複率極高，中偏易）",
-    "exam_trend": "許志怡老師歷年考點非常穩定且集中：==解剖病理 vs 臨床病理==、==可逆 vs 不可逆損傷==、==壞死與凋亡鑑別==（特別是凝固／液化／乾酪／脂肪／纖維蛋白樣壞死的代表疾病）、==凋亡雙路徑==（Cytochrome c vs Fas/FasL）、==其他死亡方式==（Necroptosis、Pyroptosis）、==四大細胞適應==、==普魯士藍染 Hemosiderin==、==營養不良性 vs 轉移性鈣化==、以及 ==Telomere／Telomerase／Sirtuins==。"
+    "exam_trend": "許志怡老師歷年考點非常穩定且集中：==解剖病理 vs 臨床病理==、==可逆 vs 不可逆損傷==、==五大壞死代表疾病==、==凋亡雙路徑（Cytochrome c vs Fas/FasL）與新型死亡（Necroptosis、Pyroptosis）==、==四大細胞適應==、==Prussian blue 染 Hemosiderin==、==營養不良性 vs 轉移性鈣化==、以及 ==Telomere／Telomerase／Sirtuins==。"
   },
   "sections": [
     {
       "layout": "editorial_lead",
       "title": "課程總覽與零基礎導讀：細胞病理學與組織傷害全架構",
-      "subtitle": "把細胞想像成一座運作中的工廠——從缺氧、毒性與壓力，到適應、堆積、老化與兩種死亡結局",
-      "source_ref": "PPT p.1–107｜共筆 p.1–78",
+      "subtitle": "從認識病理科怎麼運作出發，完整建立「適應 → 可逆損傷 → 不可逆死亡 → 堆積與老化」的總論地基",
+      "source_ref": "PPT p.1–106｜共筆-1 p.1–78",
       "paragraphs": [
-        "本堂課是整門病理學的總論基石。首先釐清醫院內 @@解剖病理學@@（組織／細胞型態診斷）與 @@臨床病理學@@（血液／體液／微生物檢驗）的差別與切片製程；接著用「臨界點（Point of no return）」概念串起可逆性與不可逆性損傷的機轉。",
-        "後半段全面涵蓋 @@五型壞死（Necrosis）與細胞凋亡（Apoptosis）@@ 的肉眼與顯微圖譜對照、三種混合型細胞死亡、四大細胞適應、細胞內堆積與色素鑑別，以及端粒與營養感知老化路徑。"
+        "病理學是連接基礎醫學與臨床診斷的橋樑：每一種疾病的本質，都可以拆解成「**病因（Etiology）→ 致病機轉（Pathogenesis）→ 形態變化（Morphologic changes）→ 臨床表現（Clinical significance）**」這條因果鏈。這堂課是整個學期最重要的總論地基——後面心臟、血管、頭頸、肺臟遇到的每一個名詞（凝固性壞死、凋亡、化生、脂肪變性、鈣化），全部來自這裡。",
+        "讀懂本堂課不需要死背所有分子化學式，只要抓住四大問題：① **醫院裡哪種檢體歸解剖病理、哪種歸臨床病理？** ② **細胞受傷到什麼地步就「回不去了」？** ③ **不同器官壞死與凋亡各有什麼招牌模樣？** ④ **細胞在壓力下會怎麼變形、堆垃圾與老化？**"
       ],
       "bullets": [
         {
-          "head": "病理學兩大分工與切片製程",
-          "body": "{{past:Anatomical pathology}} 看組織與細胞（biopsy、{{past:frozen section}}）；{{past:Clinical pathology}} 看血液、尿液與微生物培養。石蠟切片耗時 12 小時以上；冰凍切片省略固定脫水包埋，20 分鐘內完成。"
+          "head": "病理學分工與檢體製程",
+          "body": "{{past:Anatomical pathology}} 看組織與細胞（biopsy、{{past:frozen section}}）；{{past:Clinical pathology}} 看血液、尿液與微生物培養。石蠟包埋最耗時（12 小時以上），術中冰凍切片 20 分鐘內出報告。"
         },
         {
-          "head": "壞死五型與凋亡秒殺對照",
-          "body": "心肌／腎梗塞為 {{past:coagulative necrosis}}、腦中風／膿瘍為 {{past:liquefactive necrosis}}、肺結核肉芽腫為 {{past:caseous necrosis}}、急性胰臟炎皂化為 {{past:fat necrosis}}、免疫血管炎為 {{past:fibrinoid necrosis}}。"
+          "head": "五大壞死與凋亡雙路徑",
+          "body": "MI／腎梗塞＝{{past:coagulative necrosis}}、腦中風／膿瘍＝{{past:liquefactive necrosis}}、TB＝{{past:caseous necrosis}}、急性胰臟炎＝{{past:fat necrosis}}、血管炎＝{{past:fibrinoid necrosis}}；凋亡分 Intrinsic（{{past:Cytochrome c}}／Caspase-9）與 Extrinsic（{{past:Fas/FasL}}／Caspase-8）。"
         },
         {
-          "head": "色素與鈣化鑑別",
-          "body": "{{past:Prussian blue}} 染藍色者為 {{past:hemosiderin}}（血鐵素）；{{past:lipofuscin}} 為老化色素；{{past:dystrophic calcification}} 發生在壞死組織（血鈣正常），{{past:metastatic calcification}} 因高血鈣沉積在正常組織。"
+          "head": "適應、堆積、鈣化與老化",
+          "body": "適應（{{past:hypertrophy}}、{{past:atrophy}}、{{past:metaplasia}}、hyperplasia）皆可逆；{{past:Prussian blue}} 染 {{past:hemosiderin}}；{{past:dystrophic calcification}} 血鈣正常 vs {{past:metastatic calcification}} 高血鈣；老化看 {{past:telomere 縮短}} 與 Sirtuins。"
         }
       ],
-      "exam_focus": "1. ==解剖 vs 臨床病理==：肝臟／腎臟切片、術中冰凍切片屬解剖病理；細菌／病毒培養、血紅素、ABO 血型屬臨床病理。\n2. ==可逆 vs 不可逆==：{{past:hypertrophy}}、{{past:atrophy}}、{{past:metaplasia}}、{{past:fatty change}}、細胞腫脹為可逆；{{past:apoptosis}}、核崩裂（{{past:karyorrhexis}}）、鈣化為不可逆。\n3. ==壞死代表疾病==：MI（凝固）、腦中風（液化）、TB（乾酪）、急性胰臟炎皂化（脂肪）、血管炎（纖維蛋白樣）。\n4. ==凋亡與新型死亡==：Intrinsic（{{past:Cytochrome c}} / Caspase-9 / Bcl-2）；Extrinsic（{{past:Fas/FasL}} / Caspase-8）；{{past:Necroptosis}}（RIP1-RIP3）；{{past:Pyroptosis}}（Caspase-1 + IL-1）。\n5. ==細胞堆積與老化==：{{past:Russell body}}（漿細胞 Ig）、{{past:Aβ peptide}}（阿茲海默症）、Prussian blue（血鐵質）、{{past:telomerase reactivation}}（癌細胞無限增殖）、熱量限制（↓IGF-1、↑sirtuins）。",
-      "skip_scope": "以下內容老師課堂快速帶過或未細講，了解大意即可：\n1. ROS 清除酵素詳細化學反應式（Catalase / SOD / Glutathione peroxidase 反應式）。\n2. 化學毒性損傷的個別細菌毒素細節（白喉毒素、炭疽毒素）。\n3. Ferroptosis 的 Fenton reaction 細部生化步驟。",
-      "study_route": "- p.1：01. 課程總覽與零基礎導讀：細胞病理學與組織傷害全架構\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3–35：核心圖譜與對照重點（共 36 頁，請搭配左側頁面表跳轉）\n- p.36：36. 考前最後檢核與高頻記憶錨點"
+      "exam_focus": "1. ==解剖 vs 臨床病理==：切片／冰凍切片＝解剖；培養／血球／血型＝臨床。\n2. ==可逆 vs 不可逆==：腫脹／脂肪變性／適應＝可逆；{{past:karyorrhexis}}、{{past:apoptosis}}、鈣化＝不可逆。\n3. ==五大壞死與代表病==：必背凝固／液化／乾酪／脂肪／纖維蛋白樣。\n4. ==凋亡與新型死亡==：{{past:Bcl-2}}／{{past:Cytochrome c}}／Caspase-9 vs Fas／Caspase-8；{{past:Necroptosis}}（RIP1-RIP3）、{{past:Pyroptosis}}（Caspase-1 + IL-1）。\n5. ==色素鈣化老化==：{{past:Russell body}}、{{past:Prussian blue}}、dystrophic vs metastatic、{{past:telomerase reactivation}}、熱量限制（↓IGF-1、↑sirtuins）。",
+      "skip_scope": "老師課堂快速帶過或未細講：ROS 清除酵素完整化學反應式、個別細菌外毒素（白喉／炭疽）細部機轉、Ferroptosis 的 Fenton 反應生化步驟，了解觀念即可。",
+      "study_route": "- p.1：01. 課程總覽與零基礎導讀：細胞病理學與組織傷害全架構\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3：03. 病理學兩大分工、切片製程與細胞學抹片\n- p.4：04. 細胞對壓力與損傷的總體反應與時序演變\n- p.5：05. 可逆性 vs 不可逆性細胞損傷形態鑑別\n- p.6：06. 細胞損傷五大核心分子機轉\n- p.7：07. 壞死（Necrosis）vs 凋亡（Apoptosis）與五大壞死型態總表\n- p.8：08. 五大壞死代表圖譜：凝固、液化、乾酪與脂肪壞死\n- p.9：09. 細胞凋亡（Apoptosis）雙啟動路徑與共同執行期\n- p.10：10. 四大細胞適應（Cellular Adaptations）\n- p.11：11. 細胞內堆積、色素鑑別與病理性鈣化\n- p.12：12. 細胞老化（Cellular Aging）、端粒與熱量限制\n- p.13：13. 考前最後檢核與高頻記憶錨點"
     },
     {
-      "layout": "comparison_table",
-      "title": "病理學四大核心、醫院兩大分工與切片製程",
-      "subtitle": "將解剖病理（組織型態）與臨床病理（檢驗室非組織檢體）徹底分開，並熟記石蠟 vs 冰凍切片差異",
-      "source_ref": "PPT p.3–10｜共筆 p.3–7",
-      "headers": [
-        "比較項目",
-        "石蠟切片（Paraffin Section）",
-        "冰凍切片（Frozen Section）",
-        "細胞病理學（Cytopathology）"
+      "layout": "narrative_figure",
+      "title": "病理學兩大分工、切片製程與細胞學抹片",
+      "subtitle": "術中急問「邊緣還有沒有癌細胞？」為什麼不能用石蠟切片？乾片與濕片各擅長看什麼？",
+      "source_ref": "PPT p.3–10｜共筆-1 p.3–8",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "醫院裡的病理部通常分為**解剖病理（{{past:Anatomical pathology}}）**與**臨床病理（{{past:Clinical pathology}}）**兩大系統：前者處理「實體結構」（手術組織切片、細胞抹片、病理解剖），後者處理「體液與微生物」（抽血、驗尿、血型、細菌病毒培養）。當外科醫師在開刀房需要立刻決定要切多大範圍時，就會請病理科做緊急**冰凍切片（{{past:frozen section}}）**。",
+      "figures": [
+        {
+          "image": "lec_01_fig_01.jpg",
+          "caption": "常規石蠟切片流程（PPT p.8）：固定（10% 福馬林，實際甲醛約 4%）→ 脫水置換（最耗時，>12 hr）→ 包埋 → 切片 → H&E 染色，影像最清晰細緻。"
+        },
+        {
+          "image": "lec_01_fig_02.jpg",
+          "caption": "術中冰凍切片 Frozen section（PPT p.9）：省略固定、脫水與包埋，直接急凍切片染色，20 分鐘內回報手術邊緣是否乾淨或良惡性初判。"
+        }
       ],
-      "rows": [
-        [
-          "檢體來源",
-          "活檢（{{past:liver/renal biopsy}}）、手術切除組織",
-          "手術中快速取樣（決定切緣良惡性）",
-          "自然脫落細胞（痰、Pap smear）、FNA、體液"
-        ],
-        [
-          "固定與脫水",
-          "10% 福馬林（實為 4%）固定 → 酒精 70→95→100% → 二甲苯 → 石蠟",
-          "省略固定、脫水與包埋（保留脂質與酵素活性）",
-          "Pap 濕片（酒精固定）；Liu's／Giemsa 乾片（風乾）"
-        ],
-        [
-          "固化／切片",
-          "包埋成蠟塊後以切片機切 4–6 μm，水浴攤平",
-          "約 −20°C 冷凍（可用液態氮加速），免水浴直接染色",
-          "直接抹片或 Cytospin 單層離心塗片"
-        ],
-        [
-          "耗時與定位",
-          "耗時 > 12 小時；診斷黃金標準（100%）",
-          "約 20 分鐘內完成；準確率約 95–99%",
-          "微創、快速、省成本，但無法觀察組織排列架構"
-        ]
+      "bullets": [
+        {
+          "head": "解剖病理 vs 臨床病理（高頻送分題）",
+          "body": "**解剖病理**：肝臟／腎臟 biopsy、腫瘤手術檢體、術中 {{past:frozen section}}、子宮頸抹片。\n**臨床病理**：細菌／病毒培養、血紅素／血球計數、生化肝腎指數、ABO 血型配對。",
+          "exam": true
+        },
+        {
+          "head": "細胞學抹片兩大染色：Pap vs Liu's / Giemsa",
+          "body": "**Pap stain（濕片固定）**：酒精立刻固定，擅長清晰保留@@細胞核細節與染色質異常@@（篩檢子宮頸癌、肺癌等惡性細胞）；**Liu's / Giemsa（乾片風乾）**：擅長看@@細胞質顆粒與血球分類@@（常用於血液、淋巴結抽吸）。"
+        },
+        {
+          "head": "石蠟切片的「10% 福馬林」陷阱",
+          "body": "常規固定液標示「10% formalin」，但市售飽和水溶液本身只含 37–40% 甲醛，因此實際甲醛最終濃度約為 @@4%@@；最耗時的步驟是脫水與透明化（processing，常需過夜 12 小時以上）。"
+        }
       ],
-      "footer": {
-        "kind": "exam",
-        "title": "歷屆高頻必考區分：解剖病理 vs 臨床病理",
-        "body": "- ==解剖病理（Anatomical pathology）==：檢查@@組織／細胞型態@@，包括 {{past:biopsy}}、{{past:intraoperative frozen section}}、細胞抹片、屍檢。\n- ==臨床病理（Clinical pathology）==：檢查@@非組織檢體@@（血、尿、體液），包括生化（CEA、Hb）、血液（ABO typing）、微生物（{{past:bacterial/viral culture}}）、免疫學。EKG／EMG 則屬生理檢查。"
+      "callout": {
+        "kind": "basic",
+        "title": "零基礎筆記：為什麼冰凍切片不能完全取代石蠟切片？",
+        "body": "快速冷凍會產生冰晶偽影、切片較厚且容易變形，診斷準確度略遜於石蠟切片；因此所有術中冰凍切片，術後仍必須補做常規石蠟切片做最終確認。"
       }
     },
     {
-      "layout": "figure_study",
-      "title": "圖譜精講｜組織切片製程、冰凍切片與細胞抹片",
-      "subtitle": "掌握石蠟包埋流程、手術中冰凍切片設備與常用細胞學染色（Pap vs Liu's／Giemsa）",
-      "source_ref": "PPT p.8–10｜共筆 p.4–7",
-      "fig_pos": "top",
+      "layout": "narrative_figure",
+      "title": "細胞對壓力與損傷的總體反應與時序演變",
+      "subtitle": "同樣面對壓力，細胞會先「適應」、再進入「可逆傷害」，越過不歸點才走向死亡",
+      "source_ref": "PPT p.13–16｜共筆-1 p.9–12",
+      "fig_pos": "bottom",
+      "fig_grid": true,
       "keep_together": true,
-      "atlas_tags": [
-        "Histopathology",
-        "Cytopathology"
-      ],
+      "prose": "正常細胞處於動態平衡（homeostasis）。當面臨**七大類傷害因子**（最常見為**缺氧／缺血**，其餘為物理、化學藥物、感染、免疫反應、營養失衡、基因異常）時，結果取決於**傷害的種類、持續時間與嚴重度**以及**細胞本身的種類與耐受力**（例如神經元對缺血僅能耐受數分鐘，而纖維母細胞能撐數小時）。",
       "figures": [
         {
           "image": "lec_01_fig_03.jpg",
-          "caption": "石蠟切片標準流程（PPT p.8）：固定（10% 福馬林）→ 取材（Grossing, 3 mm）→ 脫水置換（酒精→二甲苯→石蠟，>12 hr）→ 包埋 → 切片（4–6 μm）→ 水浴 → 染色。"
+          "caption": "細胞反應總覽圖（PPT p.14）：輕微持續壓力 → 適應（hypertrophy/hyperplasia/atrophy/metaplasia）；急性可逆壓力 → 可逆性損傷；過重或過久 → 不可逆損傷與死亡（necrosis / apoptosis）。"
         },
         {
           "image": "lec_01_fig_04.jpg",
-          "caption": "冰凍切片機與急速冷凍製程（PPT p.9）：−20°C 下快速硬化切片，免除固定與酒精脫水，故能保留脂質（供 Oil Red O 染色）與酵素活性。"
+          "caption": "細胞損傷時序演變（PPT p.16）：生化與功能異常最先出現，接著才是電子顯微鏡變化，最後光學顯微鏡與肉眼才看得出壞死。"
         }
       ],
-      "panel_title": "製程與考題秒殺要點",
       "bullets": [
         {
-          "head": "石蠟切片關鍵細節",
-          "body": "10% 福馬林實際甲醛濃度約 @@4%@@；最耗時步驟是脫水置換（processing，12 小時以上）。"
-        },
-        {
-          "head": "Pap stain vs Liu's / Giemsa",
-          "body": "Pap stain（濕片）擅長看@@細胞核異常（癌細胞）@@；Liu's / Giemsa（乾片）擅長看@@細胞質細節與血球分類@@。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "細胞對壓力與損傷的反應與時序演變",
-      "subtitle": "過了臨界點（Point of no return）後，依序出現生化 → 超顯微 → 光學顯微 → 肉眼變化",
-      "source_ref": "PPT p.13–16｜共筆 p.8–10",
-      "fig_pos": "top",
-      "keep_together": true,
-      "atlas_tags": [
-        "Pathogenesis",
-        "Timeline"
-      ],
-      "figures": [
-        {
-          "image": "lec_01_fig_09.jpg",
-          "caption": "細胞面對壓力與損傷刺激的反應路徑（PPT p.14）：可逆的適應（Adaptation）與輕度可逆傷害（Reversible injury），若刺激持續或過強則越過臨界點進入不可逆傷害與細胞死亡。"
-        },
-        {
-          "image": "lec_01_fig_11.jpg",
-          "caption": "缺血性細胞損傷的生化與型態時序曲線（PPT p.16）：細胞功能最快下降；死亡後依序出現生化酵素外釋、超顯微（EM）、光學顯微（LM）與最後肉眼（Gross）變化。"
-        }
-      ],
-      "panel_title": "核心概念整理",
-      "bullets": [
-        {
-          "head": "細胞損傷七大常見原因",
-          "body": "缺氧／缺血（最常見）、物理因子、化學／藥物、感染因子、免疫反應、營養失衡、基因異常。"
-        },
-        {
-          "head": "兩大致命不可逆原因",
-          "body": "1. @@嚴重粒線體功能障礙@@（無法氧化磷酸化產生 ATP）。\n2. @@嚴重膜狀構造破損@@（細胞膜／胞器破裂，內容物外漏）。"
-        }
-      ]
-    },
-    {
-      "layout": "comparison_table",
-      "title": "可逆性損傷 vs 不可逆性損傷完整對照",
-      "subtitle": "判斷考題關鍵：細胞核是否崩解消失、細胞膜是否破裂、鈣化是否出現",
-      "source_ref": "PPT p.17–20｜共筆 p.10–12, 26",
-      "headers": [
-        "比較特徵",
-        "可逆性損傷（Reversible Injury）",
-        "不可逆性損傷（Irreversible Injury）"
-      ],
-      "rows": [
-        [
-          "細胞大小與細胞質",
-          "細胞腫脹（cell swelling / hydropic change）、{{past:fatty change}}（steatosis）",
-          "重度腫脹後裂解；嗜酸性大幅增加（RNA 消失＋變性蛋白）"
-        ],
-        [
-          "細胞膜與胞器",
-          "膜小突起（plasma membrane blebbing）、粒線體腫脹（可逆）、核糖體自 ER 脫離、少量 myelin figures",
-          "細胞膜破裂（membrane disruption）、粒線體出現無定形密度（amorphous densities）、大量 myelin figures"
-        ],
-        [
-          "細胞核變化（核心！）",
-          "染色質凝集（chromatin clumping），@@核仍完整存在@@",
-          "核固縮（pyknosis）→ {{past:核碎裂（karyorrhexis）}} → {{past:核溶解（karyolysis）}}"
-        ],
-        [
-          "代表考題選項",
-          "水腫 edema、{{past:hypertrophy}}、{{past:atrophy}}、{{past:metaplasia}}、{{past:fatty change of liver}}",
-          "{{past:apoptosis}}、{{past:fat necrosis}}、{{past:karyorrhexis}}、{{past:calcification}}"
-        ]
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "圖譜精講｜可逆 vs 不可逆細胞超顯微與形態變化",
-      "subtitle": "比較正常細胞、可逆腫脹（核仍在、blebbing）與不可逆壞死（膜破、核碎、大量髓樣體）",
-      "source_ref": "PPT p.18–20｜共筆 p.11–12",
-      "fig_pos": "top",
-      "keep_together": true,
-      "atlas_tags": [
-        "Micro",
-        "Ultrastructure"
-      ],
-      "figures": [
-        {
-          "image": "lec_01_fig_13.jpg",
-          "caption": "可逆性損傷顯微與超顯微變化（PPT p.19）：腎小管上皮可見細胞腫脹、胞質淡染空泡化，但細胞核與細胞膜均保持完整。"
-        },
-        {
-          "image": "lec_01_fig_14.jpg",
-          "caption": "不可逆性損傷（PPT p.20）：嗜酸性增加（深粉紅）、核出現 pyknosis / karyorrhexis / karyolysis，並出現大量 myelin figures 與粒線體無定形緻密物。"
-        }
-      ],
-      "panel_title": "判讀要點",
-      "bullets": [
-        {
-          "head": "顯微特徵（Micro）",
-          "body": "早期可逆傷害最先表現為@@細胞腫脹（cell swelling）@@，因離子幫浦失效導致水分內流；進入不可逆後最重要指標為@@細胞核消失@@與嗜伊紅性上升。"
-        },
-        {
-          "head": "考題秒殺線索",
-          "body": "考題只要問「不可逆」，立即找 {{past:karyorrhexis}}、{{past:karyolysis}}、{{past:apoptosis}}（一啟動即不可逆）、{{past:fat necrosis}} 或 {{past:calcification}}。"
+          "head": "跨越「不歸點（Point of No Return）」的兩大原因",
+          "body": "1. **嚴重粒線體功能障礙**：粒線體膜通透孔（MPT pore）永久打開，無法再透過氧化磷酸化製造 ATP。\n2. **嚴重膜狀構造破損**：細胞膜與溶小體膜大範圍破裂，胞內水解酵素外漏、鈣離子失控湧入，啟動自我消化。",
+          "exam": true
         }
       ]
     },
     {
       "layout": "narrative_figure",
-      "title": "細胞損傷五大分子機轉與臨床實例",
-      "subtitle": "粒線體、細胞膜、自由基（ROS）、鈣離子湧入與 ER Stress／蛋白質折疊缺陷",
-      "source_ref": "PPT p.21–33｜共筆 p.12–18",
-      "fig_pos": "right",
+      "title": "可逆性 vs 不可逆性細胞損傷形態鑑別",
+      "subtitle": "考題最愛問「以下何者屬於不可逆？」——記住「核變化＋凋亡＋鈣化」三大鐵證",
+      "source_ref": "PPT p.18–20｜共筆-1 p.13–15",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "早期的**可逆性細胞損傷（Reversible injury）**尚保留細胞核完整性，只要及時移除致傷原因（例如恢復供血），細胞就能復原；一旦進展到**不可逆性損傷（Irreversible injury）**，光學顯微鏡下最關鍵的判讀線索就是**細胞質嗜伊紅性大幅上升（變很粉紅）**與**細胞核的三階段崩解**。",
       "figures": [
         {
-          "image": "lec_01_fig_19.jpg",
-          "caption": "細胞質 Ca²⁺ 過載機轉（PPT p.27）：胞外 Ca²⁺（1.3 mmol/L）湧入胞內（<0.1 μmol/L），活化四類破壞性酵素與粒線體通透性轉移。"
+          "image": "lec_01_fig_05.jpg",
+          "caption": "可逆性損傷（PPT p.19）：最常見表現為細胞腫脹（cell swelling / hydropic change）與脂肪變性（fatty change），細胞核仍完好無缺。"
+        },
+        {
+          "image": "lec_01_fig_06.jpg",
+          "caption": "不可逆性損傷（PPT p.20）：出現核固縮（pyknosis）、核碎裂（karyorrhexis）、核溶解（karyolysis），並伴細胞膜與胞器破裂。"
         }
       ],
       "bullets": [
         {
-          "head": "1. 粒線體損傷與 ATP 耗竭",
-          "body": "缺血 → 氧化磷酸化下降、Na⁺/K⁺ pump 失效 → 細胞腫脹；無氧糖解上升 → 乳酸酸中毒；粒線體釋出 {{past:Cytochrome c}} 啟動凋亡。"
+          "head": "可逆性變化（移除傷害有機會救回）",
+          "body": "① **{{past:Cell swelling（細胞腫脹）}}**：最早出現！ATP 耗竭導致 Na⁺/K⁺ 幫浦失效，水份隨鈉內流；② **{{past:Fatty change（脂肪變性）}}**：脂質代謝停滯堆積於細胞質空泡（肝臟、腎臟）；③ 細胞膜微小氣泡突起（blebbing）、核糖體從內質網脫落、染色質凝集（clumping）。④ 四大細胞適應（{{past:hypertrophy}}、{{past:atrophy}}、{{past:metaplasia}}、hyperplasia）原則上皆可逆。",
+          "exam": true
         },
         {
-          "head": "2. 自由基（ROS）與膜損傷",
-          "body": "ROS（O₂⁻·、H₂O₂、·OH、ONOO⁻）造成脂質過氧化與 DNA 斷裂。清除靠抗氧化物（Vit A/C/E、GSH）、金屬結合蛋白與酵素。"
+          "head": "不可逆性變化（看到直接判定死亡）",
+          "body": "**細胞核三部曲**：① **Pyknosis（核固縮）**：核縮小變超深紫；② **{{past:Karyorrhexis}}（核碎裂）**：固縮的核碎成小點；③ **{{past:Karyolysis}}（核溶解）**：DNA 被水解酵素吃光、核消失淡化。另只要題目出現 **{{past:apoptosis}}（一旦啟動即不可逆）**、**fat necrosis** 或 **calcification**，一律視為不可逆！",
+          "exam": true
+        }
+      ],
+      "callout": {
+        "kind": "exam",
+        "title": "考古陷阱：細胞變腫很可怕，但它其實還是「可逆」的！",
+        "body": "考題常把「Cell swelling / Fatty change / Metaplasia」與「Karyorrhexis / Apoptosis」混在一起。記住：核還沒爛掉以前，大多救得回來！"
+      }
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "細胞損傷五大核心分子機轉",
+      "subtitle": "ATP 耗竭、粒線體受損、Ca²⁺ 過載、自由基（ROS）攻擊與 ER stress（蛋白質折疊異常）",
+      "source_ref": "PPT p.21–32｜共筆-1 p.16–24",
+      "fig_pos": "left",
+      "keep_together": true,
+      "prose_top": true,
+      "prose": "雖然造成細胞受傷的外界原因百百種，但進到細胞內部後都會收斂到幾條共同的破壞路徑。只要順著「沒能量 → 幫浦壞 → 鈣衝進來 → 酵素亂剪 → 膜破掉」這條邏輯讀過一遍，不用死記也能推斷出所有下游後果。",
+      "figures": [
+        {
+          "image": "lec_01_fig_07.jpg",
+          "caption": "細胞損傷核心機轉總覽（PPT p.21）：缺血、毒素、輻射等各自攻擊粒線體、膜系統、DNA 與蛋白質折疊，最終相互放大造成死亡。"
         },
         {
-          "head": "3. Ca²⁺ 過載活化四大酵素",
-          "body": "Phospholipase（破膜）、Protease（破骨架與膜蛋白）、Endonuclease（切 DNA）、ATPase（耗竭 ATP）。"
+          "image": "lec_01_fig_08.jpg",
+          "caption": "自由基（ROS）產生與清除（PPT p.25）：O₂⁻·、H₂O₂、·OH 與 ONOO⁻ 會攻擊脂質雙層引發過氧化、破壞蛋白質並切斷 DNA。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "1. ATP 耗竭與粒線體損傷",
+          "body": "缺血使氧化磷酸化停擺 → Na⁺/K⁺ 幫浦失效導致**細胞腫脹**；被迫改走無氧糖解 → 肝醣耗盡、**乳酸堆積、pH 下降**造成染色質凝集。若粒線體膜進一步破損，會外漏 **{{past:Cytochrome c}}** 啟動凋亡！"
         },
         {
-          "head": "4. ER Stress 與蛋白質折疊異常疾病",
-          "body": "折疊錯誤蛋白堆積引發 UPR 或凋亡。代表疾病：{{past:Alzheimer disease}}（{{past:Aβ peptide}}）、CFTR（囊腫纖維化）、LDL receptor（家族性高膽固醇）、{{prof:α1-antitrypsin}}（肝硬化＋肺氣腫）、CJD（PrPSc）、Tay-Sachs（GM2）。"
+          "head": "2. Ca²⁺ 失控湧入活化四大破壞酵素",
+          "body": "正常細胞質 Ca²⁺ 濃度極低；缺血或破膜讓鈣大量湧入，同時喚醒四把剪刀：① **Phospholipase**（切破細胞膜）；② **Protease**（拆毀細胞骨架與膜蛋白）；③ **Endonuclease**（切碎 DNA）；④ **ATPase**（進一步榨乾 ATP）。"
         },
         {
-          "head": "5. 缺血再灌注損傷 & 毒性代謝物",
-          "body": "再灌注雖救可逆細胞，但產生大量 ROS、Ca²⁺ 湧入、中性球發炎與 IgM／補體活化造成二次傷害。潛伏毒素：CCl₄ → CCl₃·；Acetaminophen 過量經 CYP450 產生毒性代謝物。"
+          "head": "3. 自由基（ROS）與膜脂質過氧化",
+          "body": "主要來自氧化磷酸化副產物、放射線水解水分子、發炎細胞呼吸爆發與過渡金屬催化。細胞防禦靠**抗氧化物（Vitamin A / C / E、GSH）**、鐵銅結合蛋白，以及清除酵素（SOD、Catalase、Glutathione peroxidase）。"
+        }
+      ],
+      "after_bullets": [
+        {
+          "head": "4. ER Stress 與蛋白質折疊異常疾病（高頻考點！）",
+          "body": "內質網內堆積過多錯誤折疊蛋白會啟動未折疊蛋白反應（UPR）；壓力無法解除則誘發凋亡。代表疾病：**{{past:Alzheimer disease}}（{{past:Aβ peptide}}）**、Cystic fibrosis（CFTR）、家族性高膽固醇（LDL receptor）、**{{prof:α1-antitrypsin deficiency}}（肝硬化＋肺氣腫）**、CJD（PrPSc）、Tay-Sachs（GM2 ganglioside）。"
+        },
+        {
+          "head": "5. 缺血再灌注損傷與潛伏毒素",
+          "body": "重新通血雖能挽救可逆細胞，但同時引爆大量 ROS、Ca²⁺ 過載、嗜中性球浸潤與補體活化造成二次傷害。毒素常須經肝臟 **CYP450** 轉化為有害自由基，如 CCl₄ → CCl₃· 與 Acetaminophen 過量中毒。"
         }
       ]
     },
     {
       "layout": "comparison_table",
-      "title": "Necrosis（壞死）vs Apoptosis（凋亡）與五大壞死分類",
-      "subtitle": "三隻小豬比喻：凝固性壞死像磚瓦房（結構輪廓保留）；液化性壞死則化成一灘水",
-      "source_ref": "PPT p.37–51｜共筆 p.28–33",
+      "title": "壞死（Necrosis）vs 凋亡（Apoptosis）與五大壞死型態總表",
+      "subtitle": "考前必背：壞死「一定伴隨發炎」，凋亡「膜完整不發炎」；五大壞死各自綁定招牌疾病！",
+      "source_ref": "PPT p.37–51｜共筆-1 p.25–36",
       "headers": [
         "壞死型態",
-        "肉眼／顯微核心特徵",
-        "代表器官／疾病",
-        "考題秒殺關鍵詞"
+        "肉眼 / 顯微核心特徵",
+        "代表器官與疾病",
+        "常見考題記號"
       ],
       "rows": [
         [
           "{{past:Coagulative necrosis}}（凝固性）",
-          "細胞核消失但@@基本組織輪廓保留@@（嗜酸性 ghost cells）",
-          "{{past:心肌梗塞（MI）}}、腎／脾缺血梗塞",
-          "磚瓦房比喻、缺血性實質器官（腦除外）"
+          "組織輪廓保留、**無核有影子**（蛋白變性＞酵素消化）",
+          "**心臟（MI）、腎臟、脾臟**梗塞",
+          "除了腦以外，幾乎所有實質器官缺血都是它！"
         ],
         [
           "{{past:Liquefactive necrosis}}（液化性）",
-          "酵素快速消化，細胞輪廓完全消失，呈液態／膿液",
-          "{{past:腦缺血性中風}}、細菌／黴菌膿瘍（abscess）",
-          "腦部軟組織富含脂質與水"
+          "組織徹底溶解成**液狀空洞**，充滿巨噬細胞／嗜中性球",
+          "**腦中風**、各器官**化膿膿瘍（abscess）**",
+          "腦富含脂質支架少；化膿處酶消化超強"
         ],
         [
           "{{past:Caseous necrosis}}（乾酪性）",
-          "介於凝固與液化之間；肉眼黃白軟爛如乳酪，顯微見@@肉芽腫（granuloma）@@伴多核巨細胞",
-          "{{past:肺結核（pulmonary TB）}}",
-          "乳酪狀、Langhans 巨細胞"
+          "介於凝固與液化之間，呈**黃白乳酪／起司狀**無結構顆粒",
+          "**肺結核（TB）**、腎上腺結核",
+          "顯微外圈必找肉芽腫＋Langhans 巨細胞"
         ],
         [
-          "{{past:Fat necrosis}}（脂肪壞死）",
-          "Lipase 分解 TG 產生脂肪酸＋Ca²⁺ 形成粉筆白沉積物（皂化）",
-          "{{past:急性胰臟炎（acute pancreatitis）}}",
-          "{{past:saponification}}（皂化反應）"
+          "{{past:Fat necrosis}}（脂肪性）",
+          "胰臟脂肪酶分解脂肪＋鈣離子**皂化**成**粉筆白斑點**／藍紫鈣化",
+          "**急性胰臟炎**、乳房外傷脂肪壞死",
+          "關鍵字：**saponification（皂化）**"
         ],
         [
           "{{past:Fibrinoid necrosis}}（纖維蛋白樣）",
-          "受損血管壁堆積均質深粉紅嗜酸性血漿蛋白，外觀層狀",
-          "{{past:免疫引發之血管炎（vasculitis）}}",
-          "免疫複合物沉積、壞死性動脈炎"
+          "免疫複合物與纖維蛋白沉積血管壁，呈**亮粉紅均質層**",
+          "**免疫性血管炎**、惡性高血壓",
+          "常見於 PAN 等小／中血管發炎"
         ],
         [
-          "Gangrenous necrosis（壞疽）",
-          "四肢缺血壞死呈乾黑（乾性）；合併細菌感染液化為濕性壞疽",
-          "糖尿病患下肢缺血壞死",
-          "非獨立機轉，為凝固／液化複合臨床現象"
+          "Gangrenous necrosis（壞疽，臨床用語）",
+          "並非獨立壞死機轉；多為肢體缺血凝固壞死（乾性）疊加細菌液化（濕性）",
+          "糖尿病足（乾性）、小腸壞死（濕性）",
+          "厭氧菌產氣稱氣性壞疽"
         ]
       ],
       "footer": {
-        "kind": "exam",
-        "title": "Necrosis vs Apoptosis 四大秒殺差異",
-        "body": "- **Necrosis**：細胞@@腫脹@@、膜@@破裂@@、大區域死亡、{{past:引起明顯發炎反應}}、純屬病理性。\n- **Apoptosis**：細胞@@萎縮@@、膜@@完整@@、形成 apoptotic body、{{past:單獨細胞崩解且無發炎反應}}、生理／病理皆有。"
+        "kind": "basic",
+        "title": "Necrosis vs Apoptosis 四維度速記",
+        "body": "**細胞大小**：壞死腫大破裂 vs 凋亡縮小固縮｜**細胞膜**：壞死破裂外漏 vs 凋亡維持完整形成 apoptotic bodies｜**發炎反應**：壞死**強烈發炎** vs 凋亡**無發炎**（迅速被吞噬）｜**性質**：壞死必定病理 vs 凋亡可生理或病理。"
       }
     },
     {
-      "layout": "figure_study",
-      "title": "圖譜精講｜凝固性壞死與液化性壞死（Gross & Micro）",
-      "subtitle": "重點辨別腎梗塞楔形黃斑、心肌梗塞輪廓保留 vs 腦中風液化空洞與腎膿瘍",
-      "source_ref": "PPT p.43–46｜共筆 p.30–31",
-      "fig_pos": "top",
+      "layout": "narrative_figure",
+      "title": "五大壞死代表圖譜：凝固、液化、乾酪與脂肪壞死",
+      "subtitle": "把「肉眼關鍵色澤」與「顯微保留輪廓與否」一次印進視覺記憶",
+      "source_ref": "PPT p.43–50｜共筆-1 p.30–35",
+      "fig_pos": "bottom",
+      "fig_grid": true,
       "keep_together": true,
-      "atlas_tags": [
-        "Gross",
-        "Micro",
-        "Necrosis"
-      ],
+      "prose": "許志怡老師在正課與實驗課都會反覆展示這四組經典壞死標本。辨識順序建議固定為兩步：**先問「輪廓還在不在？」**（還在→凝固性；融化變水→液化性；糊成起司→乾酪性），**再問「是不是脂肪周圍出現白點／紫鈣化？」**（是→脂肪性皂化）。",
       "figures": [
         {
-          "image": "lec_01_fig_24.jpg",
-          "caption": "腎臟凝固性壞死（PPT p.43）：左見楔形蒼白梗塞區（wedge-shaped infarct）；右顯微下壞死區腎小管輪廓仍在但細胞核消失（對比左下方正常有核小管）。"
+          "image": "lec_01_fig_09.jpg",
+          "caption": "凝固性壞死—腎臟楔形梗塞（PPT p.43）：尖端指向阻塞動脈分支的黃白色楔形區，組織與腎小管骨架暫時保留但細胞核消失。"
         },
         {
-          "image": "lec_01_fig_25.jpg",
-          "caption": "心肌凝固性壞死（PPT p.44）：心肌纖維呈現粉紅均質、輪廓保留但核消失，周圍微血管出現大量發炎白血球浸潤。"
+          "image": "lec_01_fig_10.jpg",
+          "caption": "液化性壞死—大腦中風（PPT p.45）：腦實質缺乏堅固間質且富含脂質，缺血壞死後迅速融解塌陷成液狀囊腔。"
         },
         {
-          "image": "lec_01_fig_26.jpg",
-          "caption": "腦部液化性壞死肉眼圖（PPT p.45）：缺血性中風後軟化壞死形成凹陷液化腔洞。"
+          "image": "lec_01_fig_11.jpg",
+          "caption": "乾酪性壞死—肺結核（PPT p.47）：黃白色碎屑狀外觀宛如起司／乳酪，周邊常伴纖維化與肉芽腫發炎反應。"
         },
         {
-          "image": "lec_01_fig_27.jpg",
-          "caption": "腦部液化性壞死顯微圖（PPT p.45）：腦實質結構完全崩解消失，腔內充滿吞噬細胞（foamy macrophages）與細胞碎片。"
-        }
-      ],
-      "panel_title": "四大判讀面向",
-      "bullets": [
-        {
-          "head": "肉眼特徵（Gross）",
-          "body": "腎／心凝固壞死呈界線清楚的黃白色楔形病灶；腦液化壞死則呈軟塌液化的囊腔。"
-        },
-        {
-          "head": "顯微特徵（Micro）",
-          "body": "凝固壞死找「@@無核有輪廓@@」；液化壞死找「@@無輪廓一灘水＋巨噬細胞／嗜中性球@@」。"
-        },
-        {
-          "head": "關鍵鑑別（DDx）",
-          "body": "實質器官缺血幾乎都是凝固性壞死，@@唯一例外是腦部（液化性）@@；任何器官只要合併化膿（abscess）也是液化性。"
-        },
-        {
-          "head": "考題秒殺線索",
-          "body": "題幹寫 MI 或腎梗塞 → {{past:coagulative necrosis}}；題幹寫腦缺血中風 → {{past:liquefactive necrosis}}。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "圖譜精講｜乾酪性、脂肪性、壞疽與纖維蛋白樣壞死",
-      "subtitle": "熟記肺結核乳酪肉芽腫、胰臟炎粉筆白皂化斑塊、下肢乾性壞疽與血管壁深紅纖維蛋白樣堆積",
-      "source_ref": "PPT p.47–51｜共筆 p.32–33",
-      "fig_pos": "top",
-      "keep_together": true,
-      "atlas_tags": [
-        "Gross",
-        "Micro",
-        "Special Necrosis"
-      ],
-      "figures": [
-        {
-          "image": "lec_01_fig_29.jpg",
-          "caption": "肺結核乾酪性壞死肉眼圖（PPT p.47）：肺尖呈現黃白鬆軟、如乳酪般的乾酪狀壞死區。"
-        },
-        {
-          "image": "lec_01_fig_30.jpg",
-          "caption": "肺結核乾酪性壞死顯微圖（PPT p.47）：無定形粉紅壞死中心被上皮樣組織球與多核巨細胞（箭頭）圍繞，構成肉芽腫（granuloma）。"
-        },
-        {
-          "image": "lec_01_fig_32.jpg",
-          "caption": "急性胰臟炎脂肪壞死肉眼圖（PPT p.50）：胰周腸繫膜脂肪上出現粉筆白（chalky-white）皂化沉積斑塊。"
-        },
-        {
-          "image": "lec_01_fig_34.jpg",
-          "caption": "血管炎纖維蛋白樣壞死顯微圖（PPT p.51）：血管壁呈均質鮮粉紅、層狀嗜酸性蛋白沉積，伴周圍發炎浸潤。"
-        }
-      ],
-      "panel_title": "四大判讀面向",
-      "bullets": [
-        {
-          "head": "肉眼特徵（Gross）",
-          "body": "乾酪壞死＝黃白乳酪狀；脂肪壞死＝粉筆白皂化斑（calcium soap）。"
-        },
-        {
-          "head": "顯微特徵（Micro）",
-          "body": "乾酪壞死＝模糊粉紅壞死＋肉芽腫＋巨細胞；纖維蛋白樣壞死＝血管壁深粉紅均質層。"
-        },
-        {
-          "head": "關鍵鑑別（DDx）",
-          "body": "見到肉芽腫＋中心壞死 → 優先考慮結核（caseous）；見到脂肪細胞影子＋藍紫鈣化 → 脂肪壞死。"
-        },
-        {
-          "head": "考題秒殺線索",
-          "body": "TB → {{past:caseous necrosis}}；皂化 {{past:saponification}} → {{past:acute pancreatitis}}；血管炎 → {{past:fibrinoid necrosis}}。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "圖譜精講｜細胞凋亡形態學與雙啟動路徑",
-      "subtitle": "Intrinsic（粒線體／Cytochrome c／Caspase-9）vs Extrinsic（Fas/FasL／Caspase-8）匯合於 Caspase-3/6/7",
-      "source_ref": "PPT p.56–65｜共筆 p.34–41",
-      "fig_pos": "top",
-      "keep_together": true,
-      "atlas_tags": [
-        "Apoptosis",
-        "Mechanism"
-      ],
-      "figures": [
-        {
-          "image": "lec_01_fig_37.jpg",
-          "caption": "細胞凋亡顯微特徵（PPT p.57）：單一細胞體積縮小、細胞質呈深嗜酸性鮮紅、染色質濃縮碎裂形成 apoptotic bodies，周圍無明顯發炎浸潤。"
-        },
-        {
-          "image": "lec_01_fig_38.jpg",
-          "caption": "Intrinsic (Mitochondrial) 路徑（PPT p.61）：DNA 損傷、ER stress 或缺乏生長因子 → BH3-only 活化 Bax/Bak、抑制 Bcl-2 → 粒線體釋出 Cytochrome c → 活化 Caspase-9。"
-        },
-        {
-          "image": "lec_01_fig_39.jpg",
-          "caption": "Extrinsic (Death Receptor) 路徑（PPT p.63）：FasL 結合 Fas（CD95）三聚體化 → FADD → 活化 Caspase-8。"
-        }
-      ],
-      "panel_title": "雙路徑考點總整理",
-      "bullets": [
-        {
-          "head": "Intrinsic vs Extrinsic 秒殺表",
-          "body": "- **Intrinsic（粒線體）**：{{past:Bcl-2}}（抑凋亡）vs Bax/Bak（促凋亡）→ {{past:Cytochrome c}} → {{past:Caspase-9}}。\n- **Extrinsic（死亡受體）**：{{past:Fas/FasL}}（CD95）、TNF/TNFR1 → FADD/TRADD → Caspase-8。"
-        },
-        {
-          "head": "共同執行期（Execution phase）",
-          "body": "兩條路徑最後皆匯合活化執行者 {{past:Caspase-3 / -6 / -7}}，切割細胞骨架與 DNA。"
-        },
-        {
-          "head": "生理 vs 病理凋亡",
-          "body": "生理例：胚胎發育（甲狀舌管退化）、停經／停止哺乳退化、自體反應淋巴球清除。病理例：病毒性肝炎、DNA 損傷、導管阻塞萎縮。"
-        }
-      ]
-    },
-    {
-      "layout": "comparison_table",
-      "title": "其他四種特殊細胞死亡與回收機制",
-      "subtitle": "融合凋亡機轉與壞死／發炎表徵：重點背熟 Necroptosis、Pyroptosis、Ferroptosis 與 Autophagy",
-      "source_ref": "PPT p.66–70｜共筆 p.42–44",
-      "headers": [
-        "機制",
-        "上游啟動與關鍵分子",
-        "形態與發炎特色",
-        "臨床／考題關聯"
-      ],
-      "rows": [
-        [
-          "{{past:Necroptosis}}（壞死性凋亡）",
-          "TNF-TNFR1（類似 extrinsic）但 Caspase-8 失活，改由 {{past:RIP1–RIP3 complex}} 驅動",
-          "細胞膜破裂、內容物外釋（表現如 necrosis），@@不依賴 caspase@@",
-          "上游走 apoptosis、下游表現 necrosis"
-        ],
-        [
-          "{{past:Pyroptosis}}（焦亡）",
-          "微生物感染活化 inflammasome → {{past:Caspase-1}} 與 {{past:IL-1}}",
-          "伴隨強烈發炎反應與發燒（IL-1 招募白血球）",
-          "fever + apoptosis"
-        ],
-        [
-          "Ferroptosis（鐵死亡）",
-          "胞內 Fe²⁺ 過多 → GSH 耗竭 → 大量脂質 ROS（Lipid peroxidation）",
-          "類似壞死，依賴鐵離子之氧化死亡",
-          "地中海型貧血與瘧疾防禦相關"
-        ],
-        [
-          "Autophagy（自噬作用）",
-          "Atgs 基因與 LC3 形成雙層膜 autophagosome → 與溶酶體結合降解老化胞器",
-          "細胞回收再利用機制（可促癌或抑癌）",
-          "神經退化病（AD/HD）、IBD、感染"
-        ]
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "細胞調適四大類型（Cellular Adaptations）與圖譜",
-      "subtitle": "辨別數量增減 vs 體積增減 vs 成熟細胞轉換（Metaplasia ≠ Dysplasia）",
-      "source_ref": "PPT p.73–80｜共筆 p.54–56",
-      "fig_pos": "top",
-      "keep_together": true,
-      "atlas_tags": [
-        "Adaptation",
-        "Micro"
-      ],
-      "figures": [
-        {
-          "image": "lec_01_fig_45.jpg",
-          "caption": "子宮平滑肌生理性肥大（PPT p.76）：左側為正常未懷孕子宮平滑肌，右側為懷孕子宮明顯變粗變大的肌纖維（hypertrophy）。"
-        },
-        {
-          "image": "lec_01_fig_47.jpg",
-          "caption": "支氣管鱗狀化生（PPT p.80）：長期抽菸或慢性刺激下，原本偽多層纖毛柱狀上皮被較耐熱／耐刺激的多層鱗狀上皮取代。"
-        }
-      ],
-      "panel_title": "四大細胞適應必考對照",
-      "bullets": [
-        {
-          "head": "增生（Hyperplasia）— 細胞數量增加",
-          "body": "生理例：懷孕乳腺增生、肝切除再生。病理例：{{past:良性攝護腺增生（BPH）}}、子宮內膜增生、皮膚疣。"
-        },
-        {
-          "head": "肥大（Hypertrophy）— 細胞體積增加",
-          "body": "多發生在分裂能力低的心肌與骨骼肌：{{past:高血壓左心室肥厚}}、重訓骨骼肌肥大、{{past:懷孕子宮平滑肌肥大}}。"
-        },
-        {
-          "head": "萎縮（Atrophy）— 體積與數量減少",
-          "body": "廢用、去神經支配、缺血、營養不良、內分泌刺激喪失（停經）、老化、壓迫；透過 ubiquitin–proteasome 路徑降解蛋白。"
-        },
-        {
-          "head": "化生（Metaplasia）— 成熟細胞 → 另一種成熟細胞",
-          "body": "呼吸道／子宮內頸柱狀上皮 → 鱗狀上皮（{{past:epithelial metaplasia}}）；外傷後肌肉內骨化為 {{past:骨化性肌炎（myositis ossificans）}}（結締組織化生）。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "圖譜精講｜細胞內脂質、蛋白質與肝醣堆積",
-      "subtitle": "脂肪看 Sudan IV / Oil Red O、肝醣看 PAS（Diastase 可分解）、漿細胞 Ig 堆積見 Russell body",
-      "source_ref": "PPT p.87–92｜共筆 p.57–60",
-      "fig_pos": "top",
-      "keep_together": true,
-      "atlas_tags": [
-        "Micro",
-        "Accumulation"
-      ],
-      "figures": [
-        {
-          "image": "lec_01_fig_49.jpg",
-          "caption": "肝臟脂肪變性 Steatosis（PPT p.87）：三酸甘油脂堆積在肝細胞質內形成大小不一的透明圓形空泡，嚴重時將細胞核擠向邊緣（酒精、糖尿病、肥胖、CCl₄）。"
-        },
-        {
-          "image": "lec_01_fig_51.jpg",
-          "caption": "膽囊膽固醇沉著症 Cholesterolosis（PPT p.88）：固有層內堆積大量吞噬膽固醇酯的泡沫巨噬細胞（foamy macrophages）。"
-        },
-        {
-          "image": "lec_01_fig_52.jpg",
-          "caption": "近端腎小管再吸收小滴（PPT p.89）：蛋白尿時再吸收過量蛋白，於上皮細胞內形成粉紅玻璃樣小滴（可逆）。"
-        },
-        {
-          "image": "lec_01_fig_53.jpg",
-          "caption": "羅素小體 Russell body（PPT p.90）：漿細胞過度合成免疫球蛋白，堆積於擴張內質網中呈均質嗜伊紅球狀包涵體。"
-        }
-      ],
-      "panel_title": "特殊染色鑑別秘笈",
-      "bullets": [
-        {
-          "head": "脂肪 vs 肝醣 vs 水",
-          "body": "- **脂肪（TG／膽固醇）**：需用@@冰凍切片@@以 Sudan IV（黑）或 Oil Red O（紅）染色（石蠟脫水會溶解成空泡）。\n- **肝醣（Glycogen）**：{{prof:PAS 染色呈玫瑰紫紅}}，加 diastase（澱粉酶）消化後染色消失。\n- **水**：兩者皆陰性之透明空泡。"
-        },
-        {
-          "head": "Hyaline Change（玻璃樣變）",
-          "body": "泛指 H&E 下均質、粉紅、透光物質。胞內例：再吸收小滴、{{past:Russell body}}、Mallory body；胞外例：疤痕膠原蛋白、hyaline arteriolosclerosis。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "圖譜精講｜色素沉積與病理性鈣化",
-      "subtitle": "必考鑑別：Prussian blue 染藍 → Hemosiderin；黃褐老化色素 → Lipofuscin；血鈣正常 vs 高血鈣",
-      "source_ref": "PPT p.93–99｜共筆 p.60–62",
-      "fig_pos": "top",
-      "keep_together": true,
-      "atlas_tags": [
-        "Micro",
-        "Pigment & Calcification"
-      ],
-      "figures": [
-        {
-          "image": "lec_01_fig_56.jpg",
-          "caption": "外源性碳素沉著 Anthracosis（PPT p.93）：吸入碳塵被巨噬細胞吞噬沉積於肺間質與肺門淋巴結，呈均勻黑色顆粒。"
-        },
-        {
-          "image": "lec_01_fig_57.jpg",
-          "caption": "脂褐素 Lipofuscin（PPT p.94）：內源性不溶性棕色老化色素，常見於老年心／肝細胞核周圍（脂質過氧化產物，不具傷害）。"
-        },
-        {
-          "image": "lec_01_fig_59.jpg",
-          "caption": "血鐵素 Hemosiderin（PPT p.96–97）：出血或多次輸血後形成金黃至棕褐色顆粒，經 Prussian blue（普魯士藍）染色呈深藍色。"
-        },
-        {
-          "image": "lec_01_fig_61.jpg",
-          "caption": "營養不良性鈣化 Dystrophic calcification（PPT p.99）：血鈣正常，於壞死區域（如粥狀硬化、受損瓣膜）出現嗜鹼性深藍紫無定形鈣鹽沉積。"
-        }
-      ],
-      "panel_title": "色素與鈣化秒殺鑑別",
-      "bullets": [
-        {
-          "head": "三大內源性色素鑑定",
-          "body": "- **{{past:Hemosiderin}}（血鐵素）**：出血／輸血過量（地中海型貧血）；{{past:Prussian blue}} 染@@深藍色@@。\n- **{{past:Melanin}}（黑色素）**：由 {{past:melanocyte}} 自 tyrosine 合成；特殊染色染黑。\n- **{{past:Lipofuscin}}（脂褐素）**：老化指標，核周棕粒，普魯士藍陰性。"
-        },
-        {
-          "head": "Dystrophic vs Metastatic Calcification",
-          "body": "- **{{past:Dystrophic}}（營養不良性）**：發生在@@壞死／受損組織@@，@@血鈣正常@@（動脈斑塊、老化瓣膜、砂粒體 psammoma bodies）。\n- **{{past:Metastatic}}（轉移性）**：發生在@@正常組織@@，因@@高血鈣@@（↑PTH、骨破壞、Vit D 中毒、慢性腎衰高磷）引起，腎臟大量沉積可致腎鈣化。"
+          "image": "lec_01_fig_12.jpg",
+          "caption": "脂肪性壞死—急性胰臟炎（PPT p.50）：胰臟釋出脂肪酶分解周邊腸繫膜脂肪，游離脂肪酸與鈣結合皂化形成粉筆白色斑塊。"
         }
       ]
     },
     {
       "layout": "narrative_figure",
-      "title": "細胞老化（Cellular Aging）、端粒與營養感知系統",
-      "subtitle": "Telomere 縮短導致細胞週期停滯；癌細胞重新活化 Telomerase 取得永生",
-      "source_ref": "PPT p.102–106｜共筆 p.63–65",
-      "fig_pos": "right",
+      "title": "細胞凋亡（Apoptosis）雙啟動路徑與共同執行期",
+      "subtitle": "Intrinsic（粒線體／Cytochrome c／Caspase-9）vs Extrinsic（Fas/FasL／Caspase-8）",
+      "source_ref": "PPT p.56–65｜共筆-1 p.37–44",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "凋亡是細胞主動耗能（ATP 依賴）的「安靜自殺程式」，既可見於**生理過程**（胚胎手指分開、甲狀舌管退化、停經子宮內膜剝落、清除自體反應淋巴球），也見於**病理過程**（病毒性肝炎、DNA 嚴重受損、放射線傷害）。兩條啟動路徑最終都會匯流到同一個執行期：**活化 Caspase-3 / -6 / -7**。",
       "figures": [
         {
-          "image": "lec_01_fig_65.jpg",
-          "caption": "端粒（TTAGGG）與端粒酶作用圖（PPT p.106）：體細胞幾乎無端粒酶，分裂越多次端粒越短而進入衰老；生殖細胞、幹細胞與癌細胞則具高端粒酶活性。"
+          "image": "lec_01_fig_13.jpg",
+          "caption": "內源性（粒線體）路徑 Intrinsic pathway（PPT p.61）：缺乏生長因子或 DNA 損傷 → Bcl-2 家族失衡 → 釋出 Cytochrome c → 結合 Apaf-1 活化 Caspase-9。"
+        },
+        {
+          "image": "lec_01_fig_14.jpg",
+          "caption": "外源性（死亡受體）路徑 Extrinsic pathway（PPT p.63）：FasL／TNF 結合細胞表面 Fas（CD95）／TNFR1 → 招募 FADD → 活化 Caspase-8。"
         }
       ],
       "bullets": [
         {
-          "head": "細胞老化四大機轉",
-          "body": "1. DNA 損傷累積（修復缺陷，如早老症 Werner syndrome）。\n2. 複製性衰老（replicative senescence）：{{past:telomere 縮短}}（TTAGGG）與 p16（CDKN2A）↑ 導致 {{past:cell cycle arrest}}。\n3. 蛋白質穩態受損（chaperone 與 proteasome 下降）。\n4. 營養感知失衡。"
+          "head": "Intrinsic（粒線體）路徑——主力守護者 {{past:Bcl-2}}",
+          "body": "抗凋亡家族（**Bcl-2、Bcl-xL**）平常負責鎖住粒線體大門；一旦受到 DNA 損傷或生長因子中斷，促凋亡家族（**Bax / Bak**，由 BH3-only sensor 如 p53 活化）就會打穿外膜釋出 **{{past:Cytochrome c}}** → 組成 apoptosome → 啟動 **{{past:Caspase-9}}**。",
+          "exam": true
         },
         {
-          "head": "Telomerase（端粒酶）活性排序",
-          "body": "生殖細胞（高）> 幹細胞（中）> 體細胞（近 0）。癌細胞靠 {{past:telomerase reactivation}} 維持端粒長度而無限增殖。"
+          "head": "Extrinsic（死亡受體）路徑——外部下令清除",
+          "body": "細胞毒性 T 細胞表面 **{{past:FasL}}** 結合目標細胞的 **Fas（CD95）**（或 TNF-α 接 TNFR1）→ 透過 FADD 轉接蛋白活化 **Caspase-8**，直接引發執行期。",
+          "exam": true
         },
         {
-          "head": "長壽與熱量限制（Caloric Restriction）",
-          "body": "減少熱量攝取 → {{past:降低 insulin / IGF-1}}（下游 AKT/mTOR 下降）且 {{past:增加 Sirtuins}}（NAD⁺ 依賴性去乙醯化酶，促進 DNA 修復、減少 ROS）→ 延緩老化。"
+          "head": "其他三種特殊細胞死亡與自噬（常考名詞配對！）",
+          "body": "- **{{past:Necroptosis}}（程式性壞死）**：形態像壞死會發炎，但受基因調控！不依賴 caspase，關鍵分子為 **RIP1 / RIP3 kinase** 與 MLKL。\n- **{{past:Pyroptosis}}（細胞焦亡）**：伴隨劇烈發炎的死亡！由發炎體（inflammasome）活化 **Caspase-1**，釋出成熟 **IL-1β**（常伴發燒）。\n- **Ferroptosis（鐵死亡）**：鐵離子依賴性脂質過氧化致死。\n- **Autophagy（自噬）**：飢餓時分解回收自身受損胞器以求生存（並非直接自殺）。"
         }
       ]
     },
     {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (1/18)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.3, p.4",
-      "figures": [
-        {
-          "image": "lec_01_fig_01.jpg",
-          "caption": "補充圖譜（core，PPT p.3）：Core of Pathology Cause: etiology 病因 Mechanism: pathogenesis 疾病機轉 Mo…"
-        },
-        {
-          "image": "lec_01_fig_02.jpg",
-          "caption": "補充圖譜（bridge，PPT p.4）：Why learn pathology Pathology serves as a bridge between the basic s…"
-        }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (2/18)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.9, p.10",
-      "figures": [
-        {
-          "image": "lec_01_fig_05.jpg",
-          "caption": "補充圖譜（frozen2，PPT p.9）：Anatomical pathology 解剖病理 Frozen section 冰凍切片 9 Introduction to path…"
-        },
-        {
-          "image": "lec_01_fig_06.jpg",
-          "caption": "補充圖譜（cyto1，PPT p.10）：Anatomical pathology 解剖病理 Cytopathology 細胞病理 10 Introduction to path…"
-        }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (3/18)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.10, p.13",
-      "figures": [
-        {
-          "image": "lec_01_fig_07.jpg",
-          "caption": "補充圖譜（cyto2，PPT p.10）：Anatomical pathology 解剖病理 Cytopathology 細胞病理 10 Introduction to path…"
-        },
-        {
-          "image": "lec_01_fig_08.jpg",
-          "caption": "補充圖譜（stress，PPT p.13）：Cellular response to stress and injurious stimuli 13 Introduction to…"
-        }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (4/18)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.15, p.18",
-      "figures": [
-        {
-          "image": "lec_01_fig_10.jpg",
-          "caption": "補充圖譜（myocard adapt，PPT p.15）：15"
-        },
-        {
-          "image": "lec_01_fig_12.jpg",
-          "caption": "補充圖譜（rev diagram，PPT p.18）：Reversible injury Cell swelling first manifestation of injury failur…"
-        }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (5/18)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.21, p.22",
+      "layout": "narrative_figure",
+      "title": "四大細胞適應（Cellular Adaptations）",
+      "subtitle": "面對生理或病理壓力，細胞會用「變大、變多、變小、換皮」四招求生",
+      "source_ref": "PPT p.75–81｜共筆-1 p.50–56",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "適應是細胞對**可承受壓力**做出的可逆調整。記得先區分「**細胞數量變**」還是「**單一細胞體積變**」：像心肌、骨骼肌等幾乎不能分裂的細胞，只能走**肥大（Hypertrophy）**；而能分裂的上皮與腺體細胞則常見**增生（Hyperplasia）**（妊娠子宮則是兩者同時發生！）。",
       "figures": [
         {
           "image": "lec_01_fig_15.jpg",
-          "caption": "補充圖譜（mech overview，PPT p.21）：Mechanisms of cell injury response depends on the nature, duration,…"
+          "caption": "生理性肥大與增生—妊娠子宮（PPT p.76）：雌激素刺激使平滑肌細胞體積劇增（肥大）並合併少許分裂（增生）。"
         },
         {
           "image": "lec_01_fig_16.jpg",
-          "caption": "補充圖譜（mito dmg，PPT p.22）：Mitochondrial damage 22 Introduction to pathology Cellular injury –…"
+          "caption": "化生 Metaplasia（PPT p.80）：長期刺激下「一種成熟上皮」被另一種更能耐受環境的成熟上皮取代（例：吸菸者支氣管假複層柱狀 → 鱗狀上皮）。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "Hyperplasia（增生）& Hypertrophy（肥大）",
+          "body": "**Hyperplasia（數目↑）**：生理例＝懷孕乳腺、肝切除後再生；病理例＝**{{past:BPH（良性攝護腺增生）}}**、子宮內膜增生、病毒疣。**Hypertrophy（體積↑）**：生理例＝運動員骨骼肌、**{{past:妊娠子宮平滑肌}}**；病理例＝**{{past:高血壓左心室肥厚}}**。",
+          "exam": true
+        },
+        {
+          "head": "Atrophy（萎縮）——體積與數目皆減少",
+          "body": "成因：廢用（打石膏）、去神經支配、缺血、營養不良、內分泌喪失（停經）、壓迫與老化。蛋白分解主力是 **ubiquitin–proteasome 路徑**，常伴隨自噬泡增加與 **lipofuscin（脂褐素）** 堆積。"
+        },
+        {
+          "head": "Metaplasia（化生）——成熟換成另一種成熟",
+          "body": "源自**幹細胞重新程式化（reprogramming）**，而非成熟細胞直接變身！**{{past:上皮化生}}**：老菸槍呼吸道柱狀→鱗狀（失去纖毛防禦反而易感染癌變）、胃食道逆流 Barrett esophagus（鱗狀→腸柱狀）。**結締組織化生**：肌肉外傷後意外長出骨頭，稱 **{{past:骨化性肌炎（myositis ossificans）}}**。"
         }
       ]
     },
     {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (6/18)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.23, p.25",
+      "layout": "narrative_figure",
+      "title": "細胞內堆積、色素鑑別與病理性鈣化",
+      "subtitle": "脂肪／肝醣／水怎麼染色區分？Prussian blue 染誰？血鈣正常與否怎麼分兩種鈣化？",
+      "source_ref": "PPT p.87–100｜共筆-1 p.57–67",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "當細胞內出現異常物質堆積時，H&E 下往往只看到「一片透明空泡」或「一團棕褐色顆粒」，單靠常規染色很容易混淆！因此考試極常考**特殊染色配對**，以及**營養不良性 vs 轉移性鈣化**的血鈣差異。",
       "figures": [
         {
           "image": "lec_01_fig_17.jpg",
-          "caption": "補充圖譜（mem dmg，PPT p.23）：Membrane damage 23 Introduction to pathology Cellular injury – mecha…"
+          "caption": "普魯士藍染色 Prussian blue（PPT p.97）：專門偵測含鐵血黃素（hemosiderin）——陽性呈鮮明深藍色，可用來與脂褐素（lipofuscin）及黑色素區分。"
         },
         {
           "image": "lec_01_fig_18.jpg",
-          "caption": "補充圖譜（ros，PPT p.25）：Free radicals chemicals with a single electron in outer orbit Reacti…"
+          "caption": "營養不良性鈣化 Dystrophic calcification（PPT p.99）：在血鈣完全「正常」下，鈣鹽沉積於壞死組織、動脈斑塊或老化瓣膜（如圖示主動脈瓣鈣化）。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "透明空泡三兄弟：脂肪 vs 肝醣 vs 水",
+          "body": "**脂肪（Steatosis / TG）**：石蠟脫水會溶成空洞，須改用**冰凍切片**做 **Sudan IV（黑）或 Oil Red O（紅）**。**肝醣（Glycogen）**：**{{prof:PAS 染成玫瑰紫紅}}**，加入澱粉酶（diastase）消化後顏色消失。**水**：上述染色皆陰性。"
+        },
+        {
+          "head": "Hyaline change（玻璃樣變）與 {{past:Russell body}}",
+          "body": "Hyaline 泛指 H&E 下粉紅、均質、透亮的物質：胞內例＝腎小管蛋白再吸收小滴、**{{past:Russell body}}（漿細胞內過量免疫球蛋白 Ig 堆積）**、酒精性肝炎 **Mallory body**；胞外例＝疤痕膠原、良性高血壓 hyaline arteriolosclerosis。"
+        },
+        {
+          "head": "三大內源性色素（考前秒分）",
+          "body": "- **{{past:Hemosiderin}}（血鐵素）**：鐵質／出血代謝產物（輸血過量地中海型貧血、心衰細胞），**{{past:Prussian blue}} 染深藍**。\n- **{{past:Melanin}}（黑色素）**：由 {{past:melanocyte}} 自 tyrosine 合成；特殊染色染黑（唯一內源非血紅素棕黑顆粒）。\n- **{{past:Lipofuscin}}（脂褐素）**：老化磨損色素，核周金棕顆粒，Prussian blue 陰性。（外源性代表＝**Anthracosis 碳粒**）。"
+        },
+        {
+          "head": "病理性鈣化兩大型態（必考！）",
+          "body": "**{{past:Dystrophic calcification}}（營養不良性）**：沉積於**壞死／受損組織**（TB 乾酪灶、動脈斑塊、老化瓣膜、腫瘤砂粒體 psammoma body），**@@血鈣正常@@**。\n**{{past:Metastatic calcification}}（轉移性）**：沉積於**正常健康組織**（腎小管、肺泡、胃黏膜、血管），**@@血鈣過高@@**（副甲狀腺亢進、骨破壞轉移、Vit D 中毒、腎衰高磷）。",
+          "exam": true
         }
       ]
     },
     {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (7/18)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.29, p.32",
+      "layout": "narrative_figure",
+      "title": "細胞老化（Cellular Aging）、端粒與熱量限制",
+      "subtitle": "正常體細胞為什麼分裂 60–70 次就會停下來？癌細胞又怎麼「偷開外掛」長生不死？",
+      "source_ref": "PPT p.103–106｜共筆-1 p.68–72",
+      "fig_pos": "left",
+      "keep_together": true,
+      "prose_top": true,
+      "prose": "細胞老化不只是時間流逝，而是多重分子損傷累積的結果：包含 DNA 修復能力下降（如早老症 Werner syndrome）、複製性衰老（replicative senescence）、蛋白質穩態崩壞（chaperone / proteasome 衰退）以及營養感知失衡。",
       "figures": [
         {
-          "image": "lec_01_fig_20.jpg",
-          "caption": "補充圖譜（er stress，PPT p.29）：Endoplasmic Reticulum (ER) Stress Introduction to pathology Cellular…"
-        },
-        {
-          "image": "lec_01_fig_21.jpg",
-          "caption": "補充圖譜（ischemia flow，PPT p.32）：Clinicopathologic Examples of Cell Injury and Necrosis Example 1 Hyp…"
+          "image": "lec_01_fig_19.jpg",
+          "caption": "端粒縮短與複製性衰老（PPT p.105）：體細胞缺乏端粒酶，每次複製染色體末端 TTAGGG 重複序列便短一點；過短時觸發 p53/p16 路徑使細胞永久停止分裂。"
         }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (8/18)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.37, p.41",
-      "figures": [
+      ],
+      "bullets": [
         {
-          "image": "lec_01_fig_22.jpg",
-          "caption": "補充圖譜（nec vs apop，PPT p.37）：Morphology of necrosis and apoptosis 37 swelling breakdown inflammat…"
+          "head": "端粒（Telomere）與端粒酶（Telomerase）活性",
+          "body": "端粒是染色體末端的 `TTAGGG` 重複保護帽。體細胞每分裂一次就縮短一點，到達臨界長度後透過 **p16（CDKN2A）↑ 與 p53** 引發 **{{past:cell cycle arrest}}**。端粒酶活性排序：**生殖細胞（高）> 幹細胞（中）> 一般體細胞（近乎 0）**。**癌細胞靠 {{past:telomerase reactivation}} 維持端粒長度而永生無限增殖！**",
+          "exam": true
         },
         {
-          "image": "lec_01_fig_23.jpg",
-          "caption": "補充圖譜（nec morph，PPT p.41）：Morphology of Necrosis increased eosinophilia – loss RNA ↑denatured…"
-        }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (9/18)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.46, p.49",
-      "figures": [
-        {
-          "image": "lec_01_fig_28.jpg",
-          "caption": "補充圖譜（liq kidney，PPT p.46）：Liquefactive necrosis kidney fungal infection abscess (white cells a…"
-        },
-        {
-          "image": "lec_01_fig_31.jpg",
-          "caption": "補充圖譜（gangrene，PPT p.49）：Gangrenous necrosis 壞疽 not a distinctive pattern of cell death usual…"
-        }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (10/18)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.50, p.56",
-      "figures": [
-        {
-          "image": "lec_01_fig_33.jpg",
-          "caption": "補充圖譜（fat m，PPT p.50）：Fat necrosis not a specific pattern of necrosis. acute pancreatitis…"
-        },
-        {
-          "image": "lec_01_fig_35.jpg",
-          "caption": "補充圖譜（apop seq，PPT p.56）：Cellular change in Apoptosis ↓Reduced (shrinkage) cell size ↓chromat…"
-        }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (11/18)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.57, p.65",
-      "figures": [
-        {
-          "image": "lec_01_fig_36.jpg",
-          "caption": "補充圖譜（apop m1，PPT p.57）：Morphology of Apoptosis single cells or small clusters of cells eosi…"
-        },
-        {
-          "image": "lec_01_fig_40.jpg",
-          "caption": "補充圖譜（apop exec，PPT p.65）：Introduction to pathology Cellular injury – Apoptosis"
-        }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (12/18)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.66, p.67",
-      "figures": [
-        {
-          "image": "lec_01_fig_41.jpg",
-          "caption": "補充圖譜（necroptosis，PPT p.66）：hybrid necrosis & apoptosis “caspase-independent” programmed cell de…"
-        },
-        {
-          "image": "lec_01_fig_42.jpg",
-          "caption": "補充圖譜（pyroptosis，PPT p.67）：Pyroptosis (fever & apoptosis) accompanied by the IL-1 occurs in cel…"
-        }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (13/18)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.68, p.69",
-      "figures": [
-        {
-          "image": "lec_01_fig_43.jpg",
-          "caption": "補充圖譜（ferroptosis，PPT p.68）：Ferroptosis ↑intracellular iron, free radical – system Xe- inhibitio…"
-        },
-        {
-          "image": "lec_01_fig_44.jpg",
-          "caption": "補充圖譜（autophagy，PPT p.69）：Autophagy cell eats parts of itself cellular recycling process – act…"
-        }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (14/18)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.56, p.78",
-      "figures": [
-        {
-          "image": "lec_01_fig_46.jpg",
-          "caption": "補充圖譜（atrophy ub，PPT p.78）：The degradation of cellular proteins mainly by ubiquitin-proteasome…"
-        },
-        {
-          "image": "lec_01_fig_48.jpg",
-          "caption": "補充圖譜（adapt sum，共筆 p.56）：0906 病理學 5. 例子 (1) 柱狀上皮變成鱗狀上皮，通常為慢性刺激導致。如長期空氣汙染或抽菸使呼吸 道偽多層纖毛柱狀上皮變成多層…"
-        }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (15/18)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.87, p.90",
-      "figures": [
-        {
-          "image": "lec_01_fig_50.jpg",
-          "caption": "補充圖譜（steatosis2，PPT p.87）：Steatosis (Fatty Change) triglycerides accumulations in parenchymal…"
-        },
-        {
-          "image": "lec_01_fig_54.jpg",
-          "caption": "補充圖譜（russell2，PPT p.90）：Proteins Russell body – plasma cells excessive synthesis immunoglobu…"
-        }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (16/18)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.92, p.95",
-      "figures": [
-        {
-          "image": "lec_01_fig_55.jpg",
-          "caption": "補充圖譜（glycogen，PPT p.92）：Glycogen abnormal glucose or glycogen metabolism clear vacuoles with…"
-        },
-        {
-          "image": "lec_01_fig_58.jpg",
-          "caption": "補充圖譜（melanin，PPT p.95）：Melanin endogenous brown-black pigment tyrosine dihydroxyphenyalanin…"
-        }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (17/18)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.97, p.99",
-      "figures": [
-        {
-          "image": "lec_01_fig_60.jpg",
-          "caption": "補充圖譜（prussian，PPT p.97）：Prussian blue reaction potassium ferrocyanide (colorless) ferric fer…"
-        },
-        {
-          "image": "lec_01_fig_62.jpg",
-          "caption": "補充圖譜（dystrophic2，PPT p.99）：Dystrophic calcification in Necrotic areas – coagulative, caseous or…"
-        }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (18/18)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.103, p.105",
-      "figures": [
-        {
-          "image": "lec_01_fig_63.jpg",
-          "caption": "補充圖譜（aging mech，PPT p.103）：Mechanisms of cellular aging Genetic and environmental factors combi…"
-        },
-        {
-          "image": "lec_01_fig_64.jpg",
-          "caption": "補充圖譜（telomere，PPT p.105）：Telomeres short DNA repeated TTAGGG – at ends of chromosomes – ensur…"
+          "head": "唯一經證實能延緩老化的介入：熱量限制（Caloric Restriction）",
+          "body": "適度減少熱量攝取 → **{{past:降低 insulin / IGF-1 訊號}}**（下游 AKT/mTOR 下降）同時 **{{past:增加 Sirtuins}}**（NAD⁺ 依賴性去乙醯化酶，促進 DNA 修復、減少自由基壓力），有效延長多種動物壽命。",
+          "exam": true
         }
       ]
     },
     {
       "layout": "clinical_takeaways",
       "title": "考前最後檢核與高頻記憶錨點",
-      "subtitle": "一頁收斂許志怡老師第 01 堂所有必背秒殺關鍵詞",
-      "source_ref": "總複習｜共筆 p.19–27, 45–53, 66–78",
+      "subtitle": "Introduction - Cellular Injury（許志怡）必拿分總盤點",
+      "source_ref": "0906-1 總結",
       "take_homes": [
-        "解剖病理看組織／細胞（biopsy、frozen section）；臨床病理看血／尿／培養。",
-        "可逆：腫脹、脂肪變性、肥大、增生、萎縮、化生；不可逆：凋亡、核固縮／碎裂／溶解、壞死、鈣化。",
-        "壞死配對：心肌／腎＝凝固；腦中風／膿瘍＝液化；肺結核＝乾酪（肉芽腫）；胰臟炎＝脂肪（皂化）；血管炎＝纖維蛋白樣。",
-        "凋亡雙路徑：Intrinsic（Bcl-2／Bax → Cytochrome c → Caspase-9）；Extrinsic（Fas/FasL → FADD → Caspase-8）；共同執行：Caspase-3/6/7。",
-        "特殊死亡：Necroptosis＝RIP1–RIP3；Pyroptosis＝Caspase-1＋IL-1；Ferroptosis＝Fe²⁺／脂質過氧化。",
-        "普魯士藍染藍＝Hemosiderin；核周老化棕粒＝Lipofuscin；黑肺均勻黑＝Anthracosis；漿細胞 Ig＝Russell body。",
-        "鈣化：壞死＋血鈣正常＝Dystrophic；正常組織＋高血鈣＝Metastatic。",
-        "老化：Telomere（TTAGGG）縮短停滯；癌細胞 Telomerase 再活化；熱量限制＝↓IGF-1／↑Sirtuins。"
+        {
+          "head": "病理分工與製程",
+          "body": "組織／冰凍切片（20 分內）＝解剖病理；血球／細菌培養／血型＝臨床病理；Pap（濕片看核）、Liu's（乾片看質）。"
+        },
+        {
+          "head": "可逆 vs 不可逆",
+          "body": "腫脹／脂肪變性／適應＝可逆；核固縮碎裂溶解、凋亡、鈣化＝不可逆。"
+        },
+        {
+          "head": "五大壞死代表病",
+          "body": "MI／腎＝凝固；腦／膿瘍＝液化；TB＝乾酪；急性胰臟炎皂化＝脂肪；血管炎＝纖維蛋白樣。"
+        },
+        {
+          "head": "凋亡與特殊死亡",
+          "body": "Intrinsic＝Bcl-2/Cytochrome c/Caspase-9；Extrinsic＝Fas/Caspase-8；Necroptosis＝RIP1/3；Pyroptosis＝Caspase-1 + IL-1β。"
+        },
+        {
+          "head": "色素、鈣化與老化",
+          "body": "Prussian blue 染血鐵素；Dystrophic（壞死／血鈣正常）vs Metastatic（正常組織／高血鈣）；癌細胞靠 telomerase reactivation。"
+        }
       ],
-      "mnemonic_title": "許志怡老師高頻秒殺口訣",
-      "mnemonics": "- **「普魯士鐵血宰相」** → 普魯士藍（Prussian blue）染**血鐵質**（Hemosiderin）。\n- **「三隻小豬」** → 凝固性壞死像磚瓦房，內部燒光但外牆輪廓還在（心／腎）；液化性壞死化成一灘水（腦／膿）。\n- **「焦亡會發燒」** → **Pyro**ptosis 靠 Caspase-1 + **IL-1**（發燒因子）。\n- **「內九外八，共同三六七」** → Intrinsic＝Caspase-**9**、Extrinsic＝Caspase-**8**、執行期＝Caspase-**3/6/7**。\n- **「限食活長壽」** → ↓Insulin/IGF-1、↑Sirtuins（修 DNA）。"
+      "mnemonics": "- **壞死秒記**：「心腎凝固、腦膿液化、TB 起司、胰臟皂白、血管粉紅」。\n- **凋亡兩路**：「粒線體 9 號（Cyt c → Casp-9）、死亡受體 8 號（Fas → Casp-8）、共同處決 3/6/7」。\n- **長壽雙箭頭**：「熱量少 → IGF-1 ↓、Sirtuins ↑」。"
     }
   ],
   "quizzes": [

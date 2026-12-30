@@ -3,89 +3,251 @@ window.PATH_MID_LECTURES["06"] = {
     "id": "06",
     "code": "20260915-2",
     "title": "The Heart Part II",
-    "short_title": "風濕性心臟病（Aschoff body）、四大心內膜炎、三大心肌病變（DCM/HCM/RCM）、心肌炎、心包炎與心臟腫瘤",
+    "short_title": "風濕性心臟病（RHD）、四大心內膜炎（IE／NBTE／LSE）、心肌症（DCM／ARVC／HCM／RCM）、心肌炎、心包疾病與心臟腫瘤",
     "teacher": "張富邦",
     "category": 1,
     "cat_label": "LECTURE｜正課講義",
     "difficulty": 5,
-    "recommended_years": "111–117（張富邦醫師連年高度考古；心臟移植排斥今年未教已降級）",
-    "exam_trend": "Part II 幾乎年年考同一批核心：==Chronic RHD（幾乎所有後天二尖瓣狹窄 MS 主因）==、==IE（IV 毒癮者 S. aureus 傷三尖瓣、脆弱贅生物好發左心主動脈／二尖瓣、約 10% 培養陰性）==、==DCM（20–50% 基因、systolic dysfunction；ARVC＝desmosome）==、==HCM（100% 基因、β-myosin heavy chain、myofiber disarray）==、==RCM 排除 pericardial constriction==、==Coxsackie A/B 心肌炎== 與 ==成人 Myxoma vs 小孩 Rhabdomyoma==。"
+    "recommended_years": "111–117（張富邦醫師連年高度考古；110 以前標註為舊老師考點）",
+    "exam_trend": "張富邦老師 Part II 必考五大塊：==RHD（GAS 免疫交叉反應、Aschoff body、Fish mouth＋commissural fusion）==、==IE（Acute S. aureus vs Subacute S. viridans、毒癮右心三尖瓣）==、==NBTE（惡性腺癌／高凝血）vs Libman-Sacks（SLE、瓣膜雙側）==、==三大心肌症（DCM TTN／酒精／LVEF<40%、HCM MYH7／不對稱中膈／myocyte disarray、RCM 類澱粉）==、==心臟腫瘤（成人 Myxoma、兒童 Rhabdomyoma＋TSC／spider cell）==。"
   },
   "sections": [
     {
       "layout": "editorial_lead",
       "title": "課程總覽與零基礎導讀：心臟病理學（下）",
-      "subtitle": "瓣膜發炎贅生物四大鑑別、三大心肌病變遺傳與功能對照、心肌炎與心臟原發腫瘤",
-      "source_ref": "PPT p.46–73｜共筆-2 p.1–40",
+      "subtitle": "從免疫發炎瓣膜病、三大心肌症到心包炎與心臟腫瘤——建立最清楚的橫向對照架構",
+      "source_ref": "PPT p.45–72｜共筆-2 p.3–18",
       "paragraphs": [
-        "心臟 Part II 聚焦於「瓣膜發炎與贅生物」、「心肌本身原發病變（心肌症與心肌炎）」、「心包膜病變」與「原發性心臟腫瘤」。",
-        "請用「@@圖形比較表@@」來記：四大心內膜炎看贅生物位置與大小；三大心肌症看「收縮 vs 舒張功能＋基因比例（DCM 20–50% vs HCM 100%）」，非常容易秒殺全對！"
+        "如果說 Part I 處理的是「管路堵住與幫浦累垮」，Part II 關注的就是「**免疫攻擊、細菌啃噬、基因突變、感染發炎與腫瘤佔位**」。本堂內容跨度大，但每一個疾病都有極度鮮明的病理招牌特徵——例如 RHD 的魚嘴與 Aschoff body、HCM 的 myocyte disarray、心包炎的塗奶油吐司外觀，以及兒童橫紋肌瘤的 spider cell。",
+        "本版已移除原本雜亂的補充圖庫頁，僅精選 13 張最具辨識價值的 PPT 高畫質圖，搭配完整機轉講解與四大心內膜炎／三大心肌症橫向比較表。"
       ],
       "bullets": [
         {
-          "head": "風濕性與感染性心內膜炎",
-          "body": "{{past:RHD}} 幾乎是所有後天 {{past:二尖瓣狹窄（MS）}}主因，急性見 {{past:Aschoff body}}。{{past:IE}} 脆弱贅生物最常位於左心（主動脈／二尖瓣），但 {{past:IV 毒癮者}} 常感染 {{past:S. aureus}} 並侵犯三尖瓣！"
+          "head": "瓣膜發炎與四大心內膜炎",
+          "body": "分辨 {{past:RHD}}（GAS 免疫反應、{{past:commissural fusion}}、Fish mouth）與 {{past:IE}}（大塊破壞性贅生物，{{past:S. aureus}} 攻正常瓣膜、毒癮右心）、{{past:NBTE}}（癌症 DIC、小無菌沿閉合緣）與 {{past:Libman-Sacks}}（SLE、瓣膜雙面）。",
+          "exam": true
         },
         {
-          "head": "三大心肌症基因與功能陷阱",
-          "body": "{{past:DCM}}：20–50% 基因、@@收縮功能異常@@；{{past:HCM}}：@@100% 基因（β-MHC）@@、myofiber disarray；{{past:RCM}}：原因不含 {{past:pericardial constriction}}。"
+          "head": "三大心肌症＋ARVC",
+          "body": "{{past:DCM}}（LVEF <40% 收縮障礙、TTN／酒精／doxorubicin）、{{past:HCM}}（舒張障礙、1/500、β-MHC、{{past:myocyte disarray}}、運動員猝死）、{{past:RCM}}（類澱粉／纖維化、Congo red 蘋果綠）。",
+          "exam": true
         },
         {
-          "head": "心肌炎與心臟腫瘤",
-          "body": "最常見病毒性心肌炎為 {{past:Coxsackie A & B}}。成人最常見原發心臟腫瘤為 {{past:Myxoma}}（90% 在左心房）；小孩為 {{past:Rhabdomyoma}}。"
+          "head": "心肌炎、心包與腫瘤",
+          "body": "病毒（Coxsackie B）是最常見心肌炎原因；快速積血 200 mL 即可引發 **cardiac tamponade**；原發良性腫瘤成人最常見 {{past:Myxoma}}（左房）、兒童最常見 {{past:Rhabdomyoma}}（TSC / spider cell）。",
+          "exam": true
         }
       ],
-      "exam_focus": "1. ==RHD==：{{past:Aschoff body}}（fibrinoid necrosis＋Anitschkow cell）；慢性造成{{past:二尖瓣狹窄（MS）}}（fish-mouth）。\n2. ==IE==：{{past:IV 毒癮者＝S. aureus}}（陷阱常寫 S. viridans）；一般贅生物最常在主動脈與二尖瓣（非三尖瓣！）；約 10% culture-negative。\n3. ==DCM vs HCM vs RCM==：DCM＝20–50% 基因／{{past:systolic}} dysfunction；ARVC＝{{past:desmosome}} 突變；HCM＝{{past:100% 基因（β-myosin heavy chain）}}／{{past:myofiber disarray}}；RCM＝排除 {{past:pericardial constriction}}。\n4. ==Myocarditis==：{{past:Coxsackie viruses A and B}} 最常見。\n5. ==心臟腫瘤==：成人 {{past:Myxoma}}、小孩 {{past:Rhabdomyoma}}。",
-      "skip_scope": "1. 心臟移植排斥（T-cell mediated rejection）：共筆註記「今年未教心臟移植，不在範圍內」。\n2. 罕見心肌症細部蛋白質突變圖譜。",
-      "study_route": "- p.1：01. 課程總覽與零基礎導讀：心臟病理學（下）\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3：03. 圖譜精講｜風濕性心臟病（RHD）與四大心內膜炎贅生物\n- p.4：04. 三大心肌病變（DCM vs HCM vs RCM）完整對照\n- p.5：05. 圖譜精講｜DCM、ARVC、HCM 與類澱粉心肌症\n- p.6：06. 圖譜精講｜心肌炎、心包炎與原發性心臟腫瘤\n- p.7：07. 補充病理圖譜 (1/3)\n- p.8：08. 補充病理圖譜 (2/3)\n- p.9：09. 補充病理圖譜 (3/3)\n- p.10：10. 考前最後檢核與高頻記憶錨點"
+      "exam_focus": "==張富邦老師高頻必考重點==：\n- {{past:RHD}}：GAS 免疫交叉反應（非直接感染）、Aschoff body / Anitschkow cell、慢性 **Fish mouth / commissural fusion**。\n- {{past:IE}}：Acute（*S. aureus* 攻正常瓣膜、毒癮三尖瓣）vs Subacute（*S. viridans* 攻異常瓣膜）；NBTE（腺癌／高凝血）；LSE（SLE、瓣膜兩側）。\n- {{past:DCM}}（收縮差、四腔大）vs {{past:HCM}}（舒張差、100% 基因、不對稱中膈肥厚、myocyte disarray）vs {{past:RCM}}（amyloidosis）。\n- {{past:心臟腫瘤}}：轉移瘤遠多於原發；成人良性最常見 **Myxoma**、瓣膜海葵 **PFE**、兒童最常見 **Rhabdomyoma（TSC1/2）**。",
+      "skip_scope": "共筆註記「人工瓣膜置換併發症（117 內容，今年未細講）」與「RCM 罕見病因（Endomyocardial fibrosis、Loeffler、Endocardial fibroelastosis）」僅供國考參考，考試權重較低。",
+      "study_route": "- p.1：01. 課程總覽與零基礎導讀：心臟病理學（下）\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3：03. 風濕熱（RF）與風濕性心臟病（RHD）\n- p.4：04. 感染性心內膜炎（Infective Endocarditis, IE）\n- p.5：05. 四大增殖性心內膜炎（Vegetative Endocarditis）完整比較表\n- p.6：06. 非感染性心內膜炎（NBTE／LSE）與人工瓣膜併發症\n- p.7：07. 心肌症上：擴張型（DCM）與 ARVC\n- p.8：08. 心肌症下：肥厚型（HCM）與限制型（RCM／Amyloidosis）\n- p.9：09. 三大心肌症（DCM vs HCM vs RCM）快速比較表\n- p.10：10. 心肌炎（Myocarditis）與四大組織切片型態\n- p.11：11. 心包疾病：心包填塞與急／慢性心包炎\n- p.12：12. 心臟腫瘤：轉移癌與三大原發良性腫瘤\n- p.13：13. 考前最後檢核與高頻記憶錨點"
     },
     {
-      "layout": "figure_study",
-      "title": "圖譜精講｜風濕性心臟病（RHD）與四大心內膜炎贅生物",
-      "subtitle": "重點區分 RHD 沿閉合線小疣狀贅生物、IE 巨大脆弱破壞性贅生物、NBTE 無菌性與 Libman-Sacks",
-      "source_ref": "PPT p.46–51｜共筆-2 p.3–7",
-      "fig_pos": "top",
+      "layout": "narrative_figure",
+      "title": "風濕熱（RF）與風濕性心臟病（RHD）",
+      "subtitle": "不是細菌直接吃掉心臟，而是「抗體誤傷自己人」的分子模擬免疫悲劇",
+      "source_ref": "PPT p.45–47, 49｜共筆-2 p.3–4",
+      "fig_pos": "bottom",
+      "fig_grid": true,
       "keep_together": true,
-      "atlas_tags": [
-        "Gross",
-        "Micro",
-        "Endocarditis"
-      ],
+      "prose": "風濕熱（Rheumatic fever, RF）發生在兒童感染 **Group A *Streptococcus*（GAS）** 上呼吸道咽喉炎之後。關鍵概念在於：@@它不是細菌直接侵入心臟造成的感染，而是體內針對細菌產生的抗體或 T 細胞與心臟組織抗原發生「交叉反應（cross-reaction / molecular mimicry）」@@。臨床可波及全身（關節炎、皮疹、舞蹈症），但最嚴重、會留下終生後遺症的便是風濕性心臟病（RHD）。",
       "figures": [
         {
           "image": "lec_06_fig_01.jpg",
-          "caption": "急性風濕性二尖瓣炎（PPT p.46）：沿瓣膜閉合線（line of closure）整齊排列小顆疣狀贅生物（verrucae）。"
-        },
-        {
-          "image": "lec_06_fig_03.jpg",
-          "caption": "Aschoff body 與 Anitschkow cell（PPT p.49）：風濕熱最具特異性之病理變化，含中心 fibrinoid necrosis、巨噬細胞（caterpillar-like 核）與多核 Aschoff 巨細胞。"
+          "caption": "急性風濕性二尖瓣炎（PPT p.46）：急性期在瓣膜閉合緣排著一串「小而結實」的無菌贅生物，心肌內則見特徵性 Aschoff body 與毛毛蟲細胞 Anitschkow cells。"
         },
         {
           "image": "lec_06_fig_02.jpg",
-          "caption": "感染性心內膜炎 IE（PPT p.48）：大型、脆弱、具破壞性之贅生物（含細菌菌落＋纖維蛋白），易脫落造成遠端敗血性栓塞。"
-        },
-        {
-          "image": "lec_06_fig_04.jpg",
-          "caption": "非細菌性血栓性心內膜炎 NBTE（PPT p.50）：沿閉合線的小型無菌血栓贅生物，無發炎或瓣膜破壞，常見於癌症惡病質或高凝血狀態。"
+          "caption": "慢性風濕性心臟病 RHD（PPT p.49）：長期反覆發炎纖維化造成瓣膜增厚、腱索變粗融合，最重要的是瓣葉交界黏合（commissural fusion），呈招牌「魚嘴樣（Fish mouth / buttonhole）」狹窄。"
         }
       ],
-      "panel_title": "四大心內膜炎與 RHD 考點",
       "bullets": [
         {
-          "head": "{{past:風濕性心臟病（RHD）}}",
-          "body": "由 Group A β-hemolytic streptococcus 咽炎後免疫交叉反應引起（非直接細菌感染！）。慢性期瓣膜增厚黏合呈魚嘴狀（fish-mouth），幾乎佔所有後天 {{past:二尖瓣狹窄（MS）}}！"
+          "head": "急性風濕性心臟病（Acute RHD）",
+          "body": "病理特徵是 **{{past:Aschoff body}}**：界線清楚的發炎細胞團塊（T 細胞＋巨噬細胞），中央伴**纖維素樣壞死（fibrinoid necrosis）**；其中活化的巨噬細胞核染色質呈長條波浪狀，特稱為 **Anitschkow cells（毛毛蟲細胞）**。急性期瓣膜閉合緣可見多顆小而結實的贅生物。",
+          "exam": true
         },
         {
-          "head": "{{past:感染性心內膜炎（IE）}} 四大陷阱",
-          "body": "- 易發於 CHD/RHD 病史者；約 10% 培養陰性（先前用抗生素）。\n- 一般最常侵犯左心（主動脈瓣與二尖瓣，非三尖瓣）。\n- {{past:靜脈注射毒癮者}} 最常感染 {{past:S. aureus}}（常侵犯三尖瓣！），非 S. viridans。\n- Libman-Sacks（SLE）：瓣膜雙面皆可長出小型無菌贅生物。"
+          "head": "慢性風濕性心臟病（Chronic RHD）與併發症鏈",
+          "body": "幾乎與所有後天性二尖瓣狹窄相關（2/3 僅傷二尖瓣，25% 合併主動脈瓣）。招牌病理為瓣葉變厚變硬、腱索增厚短縮，以及最具鑑別價值的 **{{past:commissural fusion}}（Fish mouth / buttonhole deformity）**——@@老年鈣化性 AS 不會出現這個特徵！@@\n**併發症連鎖**：二尖瓣狹窄 → 左心房淤血擴大 → **心房顫動（AFib）** → 左心房血栓 → 栓塞性腦中風（另有 IE 與 CHF 風險）。",
+          "exam": true
         }
       ]
     },
     {
+      "layout": "narrative_figure",
+      "title": "感染性心內膜炎（Infective Endocarditis, IE）",
+      "subtitle": "細菌或黴菌直接定植於瓣膜形成「龐大易碎且具破壞性」的贅生物（vegetation）",
+      "source_ref": "PPT p.48｜共筆-2 p.5",
+      "fig_pos": "left",
+      "keep_together": true,
+      "prose_top": true,
+      "prose": "與 RHD 不同，**感染性心內膜炎（IE）**是貨真價實的微生物（細菌為主，偶為黴菌）經血行播散到心臟瓣膜上繁殖。最常見入口包括皮膚／泌尿道感染、**靜脈毒品注射**，以及牙科或外科侵入性處置。其贅生物內充滿纖維蛋白、發炎細胞與大量菌落，特色是 **bulky（龐大）、friable（易碎脫落）、potentially destructive（可穿破瓣膜或形成環形膿腫 ring abscess）**。",
+      "figures": [
+        {
+          "image": "lec_06_fig_03.jpg",
+          "caption": "感染性心內膜炎贅生物（PPT p.48）：與 RHD/NBTE 的小粒整齊完全不同，IE 呈不規則、龐大且極易碎裂脫落的黃褐色團塊，常延伸至腱索並破壞瓣葉。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "Acute IE vs Subacute IE",
+          "body": "**Acute IE**：致病菌毒力強（最典型 **{{past:Staphylococcus aureus}}**），可直接攻擊**原本正常**的瓣膜，病程兇猛，抗生素效果常不佳而須手術切除。\n**Subacute IE**：致病菌毒力較弱（最典型 **{{past:Streptococcus viridans}}**），只會定植於**先天異常或受損**的瓣膜（如 RHD、MVP、BAV），通常可由抗生素治療。",
+          "exam": true
+        },
+        {
+          "head": "靜脈毒癮者與特殊 IE",
+          "body": "一般 IE 好發於左心瓣膜（主動脈瓣／二尖瓣）；但 **靜脈藥物濫用者（IVDU）** 感染 *S. aureus* 時特別容易侵犯**右心三尖瓣（tricuspid valve）**，進而掉出敗血性肺栓塞。**人工瓣膜 IE** 最常見 *S. epidermidis*（coagulase-negative）；**Culture-negative IE** 佔約 10%（常因事前用過抗生素）。",
+          "exam": true
+        }
+      ],
+      "callout": {
+        "kind": "exam",
+        "title": "考古提醒：右心三尖瓣看到大坨贅生物？",
+        "body": "臨床題只要寫到「海洛因／靜脈毒癮＋長期發燒＋三尖瓣 vegetation＋雙肺栓塞」，病原菌直接反射 Staphylococcus aureus（Acute IE）！"
+      }
+    },
+    {
       "layout": "comparison_table",
-      "title": "三大心肌病變（DCM vs HCM vs RCM）完整對照",
-      "subtitle": "考題最愛互換「20–50% vs 100% 基因」與「收縮 vs 舒張功能」！",
-      "source_ref": "PPT p.53–65｜共筆-2 p.8–14",
+      "title": "四大增殖性心內膜炎（Vegetative Endocarditis）完整比較表",
+      "subtitle": "考場 3 秒從「大小、位置、無菌與否、基礎疾病」直接鎖定正解！",
+      "source_ref": "PPT p.46–50｜共筆-2 p.6",
+      "headers": [
+        "疾病",
+        "有無細菌",
+        "贅生物外觀與位置",
+        "好發背景 / 核心考點"
+      ],
+      "rows": [
+        [
+          "{{past:RHD（風濕熱期）}}",
+          "無菌",
+          "多顆、**小而結實**，整齊沿著**瓣膜閉合緣**排列",
+          "兒童 GAS 咽喉炎後交叉反應；見 Aschoff body"
+        ],
+        [
+          "{{past:IE（感染性）}}",
+          "有菌（破壞性強）",
+          "**龐大、不規則、易碎**，位於瓣尖且可延伸至腱索並造成穿孔／膿腫",
+          "Acute＝*S. aureus*（毒癮右心）；Subacute＝*S. viridans*"
+        ],
+        [
+          "{{past:NBTE（marantic）}}",
+          "無菌（無發炎）",
+          "1–5 mm、小而溫和（bland），沿閉合緣沉積，無瓣膜破壞",
+          "**惡性腫瘤（腺癌）**、DIC、慢性衰弱等高凝血狀態；易栓塞"
+        ],
+        [
+          "{{past:Libman-Sacks（LSE）}}",
+          "無菌（伴發炎）",
+          "1–4 mm、纖維狀，**可長在瓣膜任一側或雙側（關鍵！）**",
+          "**SLE（紅斑性狼瘡）**患者；現今因類固醇治療較少見"
+        ]
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "非感染性心內膜炎（NBTE／LSE）與人工瓣膜併發症",
+      "subtitle": "沒有細菌也會長血栓疣——認準「癌症高凝血＝NBTE」與「SLE 瓣膜雙面＝Libman-Sacks」",
+      "source_ref": "PPT p.50–52｜共筆-2 p.6–7",
+      "fig_pos": "left",
+      "keep_together": true,
+      "prose_top": true,
+      "prose": "這兩類都屬於**無菌性心內膜炎**，因為缺乏細菌破壞力，很少造成瓣膜穿孔，但它們各自綁定了一個極為經典的全身性疾病，是病理選擇題最愛互相混淆的選項。",
+      "figures": [
+        {
+          "image": "lec_06_fig_04.jpg",
+          "caption": "四大心內膜炎贅生物並排比較（PPT p.50）：一眼對比 RHD（小整齊閉合緣）、IE（大破壞延伸）、NBTE（小溫和無發炎）與 Libman-Sacks（瓣膜雙側）。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "NBTE（Nonbacterial thrombotic / marantic endocarditis）",
+          "body": "常見於**惡性腫瘤（尤其腺癌 adenocarcinoma）**、**DIC** 或腎衰竭／慢性敗血症等長期衰弱疾病造成的**高凝血狀態**。切片只見無菌血栓沿閉合緣沉積、無發炎細胞也無瓣膜破壞，主要風險是脫落引發**周邊栓塞（embolization）**。"
+        },
+        {
+          "head": "Libman-Sacks Endocarditis（LSE）",
+          "body": "發生於 **SLE（全身性紅斑性狼瘡）**患者之二尖瓣與三尖瓣，最招牌的特徵是小型纖維狀贅生物**可長在瓣膜的「兩側」（上表面或下表面都行）**，伴 fibrinoid necrosis 與發炎浸潤。"
+        },
+        {
+          "head": "人工瓣膜置換併發症（舊版參考，今年未細講）",
+          "body": "約 60% 術後 10 年內出現併發症：機械瓣膜易有血栓栓塞與抗凝血劑出血；生物瓣膜易有結構退化鈣化。其他尚有 IE、血管內溶血、瓣膜周圍滲漏（paravalvular leak）與組織過度生長阻塞。"
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "心肌症上：擴張型（DCM）與 ARVC",
+      "subtitle": "心肌本身的疾病——DCM 是「又大又軟打不動」（收縮障礙，LVEF < 40%）",
+      "source_ref": "PPT p.53–57｜共筆-2 p.8–10",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "心肌症（Cardiomyopathy）是指**源自心肌本身內在異常（intrinsic myocardial dysfunction）**造成的疾病，必須先排除缺血、瓣膜、高血壓與先天性心臟病。張老師將其歸納為三大典型（DCM、HCM、RCM）加上一個特殊的右心疾病 ARVC。",
+      "figures": [
+        {
+          "image": "lec_06_fig_05.jpg",
+          "caption": "擴張型心肌症 DCM（PPT p.54）：四個腔室全面擴張、心臟重量達正常 2–3 倍且質地鬆軟（flabby），導致嚴重收縮衰竭（LVEF <40%）。"
+        },
+        {
+          "image": "lec_06_fig_06.jpg",
+          "caption": "ARVC（PPT p.57）：極少見專門影響右心室的遺傳心肌症——右心室壁變極薄，正常心肌被大量纖維組織（藍色）與脂肪細胞取代。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "{{past:擴張型心肌症（DCM）}}——常見 20–50 歲",
+          "body": "**20–50% 具家族遺傳性**：最常見突變基因是 **TTN（titin，佔 20%）** 與 *dystrophin*（肌膜／細胞骨架蛋白）。後天常見病因包括：**慢性酗酒**（乙醇毒性＋維生素 B1 缺乏＝Beriberi heart）、**化療藥物**（**doxorubicin**、TKI）、重金屬（鈷）、**周產期（peripartum）**、**鐵沉積（hemochromatosis）**、心肌炎後遺症，以及極端壓力荷爾蒙引發的 **Takotsubo 心碎症候群**。",
+          "exam": true
+        },
+        {
+          "head": "ARVC（致心律不整性右心室心肌症）",
+          "body": "體染色體顯性遺傳，源自閏盤**橋粒（desmosome）蛋白突變**（如 *plakoglobin*、*desmin*）。右心室心肌萎縮被**纖維與脂肪組織取代（fibrofatty replacement）**，易引起致命性右心室心律不整。"
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "心肌症下：肥厚型（HCM）與限制型（RCM／Amyloidosis）",
+      "subtitle": "這兩者的 LVEF 看起來都還正常，問題出在「心室太厚或太硬，根本裝不進血」（舒張障礙）",
+      "source_ref": "PPT p.58–65｜共筆-2 p.10–13",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "與 DCM 的鬆軟擴大完全相反，HCM 與 RCM 的病人都有明顯的 **diastolic dysfunction（舒張功能障礙）**。特別注意 {{past:HCM}} 是年輕運動員猝死的首要原因，而且基因穿透度極高（100% 源於肌節蛋白突變）；而 {{past:RCM}} 在臨床上最常遇到的代表就是心臟類澱粉沉積症（Amyloidosis）。",
+      "figures": [
+        {
+          "image": "lec_06_fig_07.jpg",
+          "caption": "肥厚型心肌症 HCM（PPT p.60）：典型不對稱性心室中膈肥厚（asymmetric septal hypertrophy），無腔室擴張；顯微見心肌細胞肥大（>40 μm）、巨核與排列混亂（myocyte disarray）。"
+        },
+        {
+          "image": "lec_06_fig_08.jpg",
+          "caption": "心臟類澱粉沉積 RCM（PPT p.65）：間質與血管周圍堆積粉紅均質無結構物質；Congo red 染色於偏光顯微鏡下呈現招牌「蘋果綠雙折射（apple-green birefringence）」，電顯見 7.5–10 nm 細絲。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "{{past:肥厚型心肌症（HCM）}}——盛行率 1/500",
+          "body": "體染色體顯性遺傳，**100% 與肌節（sarcomere）蛋白突變有關**，最常見 **β-MHC（MYH7）** 與 *MYBPC3*（另見 Troponin I/T）。左心室順應性極差、1/3 合併左心室出口阻塞；病理招牌為 **不對稱中膈肥厚 ＋ {{past:myocyte disarray}} ＋ 間質纖維化**。",
+          "exam": true
+        },
+        {
+          "head": "限制型心肌症（RCM）與 Amyloidosis",
+          "body": "雙心房擴大但心室大小幾乎正常，主因心室僵硬無法舒張。病因包括放射線纖維化、結節病（sarcoidosis）、轉移瘤，以及最關鍵的 **Amyloidosis**（不可溶 β-pleated sheet 蛋白沉積）：分**多發性骨髓瘤輕鏈（AL 型）**、**老年野生型（ATTRwt）**與**家族突變型（ATTRv）**。@@切片必做 Congo red 確認蘋果綠雙折射！@@（少見 RCM 如非洲 Endomyocardial fibrosis、嗜酸性球浸潤 Loeffler endocarditis、幼兒 Endocardial fibroelastosis 僅供國考參考）。",
+          "exam": true
+        }
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "基因補充：為什麼同一個蛋白突變可能造成 DCM 或 HCM？",
+        "body": "PPT p.56 提醒：雖然 HCM 主因肌節（sarcomere）蛋白、DCM 主因細胞骨架／肌膜／核膜蛋白，但部分肌節蛋白（如 MYH7、Troponin）不同點位的突變確實可能各自表現為 DCM 或 HCM，機轉至今尚未完全釐清。"
+      }
+    },
+    {
+      "layout": "comparison_table",
+      "title": "三大心肌症（DCM vs HCM vs RCM）快速比較表",
+      "subtitle": "LVEF、心衰竭機轉與典型病因一次橫向鎖定",
+      "source_ref": "PPT p.53, 61｜共筆-2 p.8, 12",
       "headers": [
         "比較項目",
         "DCM（擴張型）",
@@ -94,181 +256,145 @@ window.PATH_MID_LECTURES["06"] = {
       ],
       "rows": [
         [
-          "功能障礙",
-          "@@收縮功能異常（systolic dysfunction）@@",
-          "舒張順應性↓（1/3 有 LVOT 阻塞）",
-          "心室僵硬、舒張充盈受阻"
+          "左心室射出率（LVEF）",
+          "**< 40%**（明顯下降）",
+          "50–80%（正常或偏高）",
+          "45–90%（大致保留）"
         ],
         [
-          "基因佔比",
-          "{{past:20–50% 家族遺傳}}（其餘特發／酒精／病毒／圍產期）",
-          "{{past:近 100% 基因突變}}（多為 {{past:β-myosin heavy chain}}）",
-          "多數次發於浸潤／沉積或纖維化疾病"
+          "心衰竭主要機轉",
+          "**收縮障礙（Systolic）**",
+          "**舒張障礙（Diastolic）**",
+          "**舒張障礙（Diastolic）**"
         ],
         [
-          "肉眼特徵",
-          "四腔室均勻擴張、球狀心臟",
-          "{{past:不對稱心室中膈肥厚（ASH）}}",
-          "雙心房擴大、心室壁厚正常或微增"
+          "腔室形態",
+          "四腔全面擴張、鬆軟（2–3 倍大）",
+          "不對稱心室中膈肥厚、無擴張",
+          "心室正常、雙心房擴大"
         ],
         [
-          "顯微招牌",
-          "心肌肥大合併間質纖維化（非特異）",
-          "{{past:Myofiber disarray}}（排列紊亂）＋纖維化",
-          "依病因：類澱粉 Congo red 蘋果綠雙折射"
+          "基因比例與代表基因",
+          "20–50%（TTN、dystrophin）；後天酒精／doxorubicin／懷孕",
+          "100% 肌節基因（MYH7、MYBPC3）",
+          "多為浸潤／沉積（ATTR、AL amyloidosis）"
         ],
         [
-          "常見病因／陷阱",
-          "酒精、Coxsackie、Doxorubicin、圍產期（sFLT-1）；ARVC 屬 {{past:desmosome}} 缺陷",
-          "年輕運動員猝死主因！",
-          "Amyloidosis、Sarcoidosis、放療纖維化、轉移瘤（@@不含 pericardial constriction！@@）"
+          "臨床須先排除",
+          "IHD、VHD、HHD、CHD",
+          "HHD、主動脈瓣狹窄（AS）",
+          "束縮性心包膜炎（constrictive pericarditis）"
         ]
       ]
     },
     {
-      "layout": "figure_study",
-      "title": "圖譜精講｜DCM、ARVC、HCM 與類澱粉心肌症",
-      "subtitle": "認識右心室脂肪纖維替代（ARVC）、心肌排列紊亂（HCM）與 Congo red 蘋果綠雙折射",
-      "source_ref": "PPT p.54–65｜共筆-2 p.9–13",
-      "fig_pos": "top",
+      "layout": "narrative_figure",
+      "title": "心肌炎（Myocarditis）與四大組織切片型態",
+      "subtitle": "發炎細胞直接攻擊心肌——最常見是病毒（Coxsackie B），切片必須認得四種經典臉孔",
+      "source_ref": "PPT p.66–67｜共筆-2 p.14–15",
+      "fig_pos": "left",
       "keep_together": true,
-      "atlas_tags": [
-        "Gross",
-        "Micro",
-        "Cardiomyopathy"
-      ],
-      "figures": [
-        {
-          "image": "lec_06_fig_07.jpg",
-          "caption": "擴張型心肌病 DCM（PPT p.54）：四腔室顯著擴張、心壁相對變薄，常伴附壁血栓，是心臟移植常見原因。"
-        },
-        {
-          "image": "lec_06_fig_08.jpg",
-          "caption": "致心律不整右心室心肌病 ARVC（PPT p.57）：Bridge 橋粒（desmosome）基因異常，右心室心肌被脂肪與纖維組織取代（fibrofatty replacement），易致 VT 猝死。"
-        },
-        {
-          "image": "lec_06_fig_10.jpg",
-          "caption": "肥厚型心肌病 HCM 顯微圖（PPT p.60）：強烈呈現心肌細胞排列紊亂（myofiber disarray）、細胞肥大與間質纖維化。"
-        },
-        {
-          "image": "lec_06_fig_13.jpg",
-          "caption": "心臟類澱粉沉積症（PPT p.65）：Congo red 染色在偏光顯微鏡下呈現特異的蘋果綠雙折射（apple-green birefringence）。"
-        }
-      ],
-      "panel_title": "心肌症秒殺要點",
-      "bullets": [
-        {
-          "head": "HCM vs DCM 題幹反串陷阱",
-          "body": "題目若把 HCM 寫成「只有 20–50% 找到基因」→ **錯**（那是 DCM）！若把 DCM 寫成「舒張功能異常」→ **錯**（DCM 是**收縮**功能異常）！"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "圖譜精講｜心肌炎、心包炎與原發性心臟腫瘤",
-      "subtitle": "Coxsackie A/B 最常見；成人 Myxoma（左心房）、小孩 Rhabdomyoma（結節性硬化症）",
-      "source_ref": "PPT p.66–72｜共筆-2 p.14–18",
-      "fig_pos": "top",
-      "keep_together": true,
-      "atlas_tags": [
-        "Gross",
-        "Micro",
-        "Tumor & Myocarditis"
-      ],
-      "figures": [
-        {
-          "image": "lec_06_fig_14.jpg",
-          "caption": "心肌炎組織切片（PPT p.67）：淋巴球性心肌炎（最常見、病毒如 Coxsackie A/B）、過敏性（嗜酸性球）與巨細胞心肌炎。"
-        },
-        {
-          "image": "lec_06_fig_15.jpg",
-          "caption": "急性纖維素性心包炎（PPT p.69）：心外膜覆蓋黃白粗糙纖維素滲出物（bread-and-butter appearance，常見於尿毒症、MI 後、風濕熱）。"
-        },
-        {
-          "image": "lec_06_fig_16.jpg",
-          "caption": "心臟黏液瘤 Myxoma（PPT p.70）：成人最常見原發心臟腫瘤，90% 位於左心房（附著於卵圓窩），呈膠凍狀有蒂息肉樣病灶。"
-        },
-        {
-          "image": "lec_06_fig_18.jpg",
-          "caption": "橫紋肌瘤 Rhabdomyoma（PPT p.72）：兒童最常見原發心臟腫瘤，常與結節性硬化症（TSC1/TSC2）相關，鏡下可見蜘蛛狀細胞（spider cells）。"
-        }
-      ],
-      "panel_title": "關鍵考點速記",
-      "bullets": [
-        {
-          "head": "心肌炎最常見病原",
-          "body": "{{past:Coxsackie viruses A and B}}（病毒引起淋巴球浸潤與心肌細胞壞死）。"
-        },
-        {
-          "head": "心臟腫瘤三大代表",
-          "body": "- **{{past:Myxoma}}**：成人最常見原發，90% 左心房。\n- **Papillary fibroelastoma**：瓣膜表面海葵狀（sea-anemone-like）病灶。\n- **{{past:Rhabdomyoma}}**：兒童最常見原發，常可自行退化。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (1/3)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.4, p.53",
-      "figures": [
-        {
-          "image": "lec_06_fig_05.jpg",
-          "caption": "補充圖譜（rhd chronic，共筆 p.4）：0915 病理學 (三) 慢性風濕性心臟病（Chronic RHD） 3. 與幾乎所有後天二尖瓣狹窄（acquired mitral s…"
-        },
-        {
-          "image": "lec_06_fig_06.jpg",
-          "caption": "補充圖譜（cmp overview，PPT p.53）：Three pathophysiologic patterns: Dilated, Hypertrophic, and Restrict…"
-        }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (2/3)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.58, p.63",
+      "prose_top": true,
+      "prose": "心肌炎是由**感染**或**免疫反應**引發的發炎浸潤並伴隨心肌細胞損傷。最常見致病原為**病毒（以 Coxsackie A/B 最典型，另有 ECHO、influenza、HIV、CMV）**；其他包括白喉桿菌、萊姆病（*Borrelia*）、弓蟲、南美洲錐蟲（*Trypanosoma cruzi*／Chagas disease），以及藥物過敏（methyldopa、sulfonamides）、SLE 與移植排斥。臨床從無症狀到心律不整、猝死或慢性進展為 DCM 都有可能。",
       "figures": [
         {
           "image": "lec_06_fig_09.jpg",
-          "caption": "補充圖譜（hcm gross，PPT p.58）：A common (incidence, 1 in 500), clinically heterogeneous, genetic di…"
-        },
+          "caption": "心肌炎四大組織型態（PPT p.67）：A 淋巴球性（最常見，多為病毒）；B 嗜酸性球性（藥物過敏）；C 巨細胞型（預後極差）；D Chagas 病（可見錐蟲）。"
+        }
+      ],
+      "bullets": [
         {
-          "image": "lec_06_fig_11.jpg",
-          "caption": "補充圖譜（amyloid g，PPT p.63）：講義原始對照圖。"
+          "head": "四種切片一眼辨識",
+          "body": "**A. 淋巴球性心肌炎（Lymphocytic）**：最常見，深藍小圓淋巴球浸潤＋水腫與心肌損傷，單靠切片無法斷定病毒種類。\n**B. 過敏性心肌炎（Hypersensitivity）**：滿布粉紅顆粒的**嗜酸性球（eosinophils）**，優先懷疑藥物過敏。\n**C. 巨細胞型心肌炎（Giant-cell）**：多核巨細胞（巨噬細胞融合），病因不明但**預後極差、進展猛烈**。\n**D. Chagas disease**：南美洲錐蟲 *Trypanosoma cruzi* 直接寄生在心肌細胞內。"
         }
       ]
     },
     {
-      "layout": "figure_gallery",
-      "title": "補充病理圖譜 (3/3)",
-      "subtitle": "完整保留講義與共筆關鍵病理圖片（點擊放大檢視）",
-      "source_ref": "PPT / 共筆 p.65, p.71",
+      "layout": "narrative_figure",
+      "title": "心包疾病：心包填塞與急／慢性心包炎",
+      "subtitle": "重點在於「積液速度」——慢累積 500 mL 都沒事，快出血 200 mL 就會窒息致死！",
+      "source_ref": "PPT p.68–69｜共筆-2 p.16",
+      "fig_pos": "left",
+      "keep_together": true,
+      "prose_top": true,
+      "prose": "正常心包囊內僅有 **< 50 mL** 清澈漿液供潤滑。液體種類可分為漿液（pericardial effusion）、血液（hemopericardium）與膿液（purulent）。臨床上決定會不會休克喪命的關鍵往往不是總量，而是@@液體增加的速度@@：緩慢增加時心包會被動撐開，累積到 **500 mL** 仍可代償；但若快速大量湧入（例如 MI 心壁破裂、主動脈剝離出血），只要 **200 mL** 就足以壓扁心臟限制舒張，引發致命急症 **cardiac tamponade（心包填塞）**。",
       "figures": [
         {
-          "image": "lec_06_fig_12.jpg",
-          "caption": "補充圖譜（amyloid he，PPT p.65）：Patchy nodular and perivascular/interstitial hyaline eosinophilic de…"
+          "image": "lec_06_fig_10.jpg",
+          "caption": "纖維蛋白性心包炎 Fibrinous pericarditis（PPT p.69）：心外膜表面覆蓋一層毛糙黃白纖維蛋白滲出物，典型稱「塗奶油吐司外觀（bread-and-butter appearance）」。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "急性心包炎五大形態與常見原因",
+          "body": "① **漿液性（Serous）**：發炎、腫瘤、尿毒症；② **纖維蛋白性／漿液纖維蛋白性（Fibrinous，最常見）**：**acute MI**、Dressler syndrome、心臟手術、尿毒症（uremia）、放射線、SLE；③ **化膿性（Purulent）**：細菌感染；④ **出血性（Hemorrhagic）**：惡性腫瘤擴散（TB 亦見）；⑤ **乾酪性（Caseous）**：結核病（TB）與黴菌。"
         },
         {
-          "image": "lec_06_fig_17.jpg",
-          "caption": "補充圖譜（fibroelastoma，PPT p.71）：Incidental, sea-anemone-like lesions often identified at autopsy Usu…"
+          "head": "慢性心包炎兩大結局",
+          "body": "**Adhesive mediastinopericarditis**（與縱隔沾黏）；**Constrictive pericarditis（束縮性心包炎）**：心臟被一層厚硬緻密的纖維疤痕緊緊箍住，嚴重限制舒張功能（臨床表徵極似 RCM，須手術剝除疤痕）。"
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "心臟腫瘤：轉移癌與三大原發良性腫瘤",
+      "subtitle": "原發腫瘤極罕見且多為良性——成人首選 Myxoma，兒童首選 Rhabdomyoma（TSC）！",
+      "source_ref": "PPT p.70–72｜共筆-2 p.17–18",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "整體而言，**轉移到心臟的惡性腫瘤遠比原發心臟腫瘤常見**（約佔癌症死亡病人的 5%）。而極少數原發性心臟腫瘤幾乎都是**良性**，但因為佔據心腔或瓣膜空間，仍可能造成致命的血流阻塞、瓣膜受損或腦中風栓塞。",
+      "figures": [
+        {
+          "image": "lec_06_fig_11.jpg",
+          "caption": "黏液瘤 Myxoma（PPT p.70）：成人最常見原發心臟腫瘤，90% 長在左心房卵圓窩（fossa ovalis），外觀像果凍黏液且有柄（pedicle），顯微見淡藍黏液基質與星狀細胞。"
+        },
+        {
+          "image": "lec_06_fig_12.jpg",
+          "caption": "橫紋肌瘤 Rhabdomyoma（PPT p.72）：兒童最常見原發心臟腫瘤，多發突入心室腔；顯微見充滿肝醣被洗空的大型細胞，核向外拉出細束如蜘蛛腳——spider cell。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "{{past:黏液瘤（Myxoma）}}——成人最常見原發瘤",
+          "body": "**90% 位於左心房卵圓窩（fossa ovalis）**。光滑面易造成瓣膜間歇阻塞（球閥效應），絨毛鬆散面易碎裂造成**周邊栓塞與年輕人缺血性中風**。顯微見疏鬆淡粉藍黏液基質與星狀／多角形間質腫瘤細胞（myxoma cells）。",
+          "exam": true
+        },
+        {
+          "head": "乳突纖維彈性瘤（Papillary fibroelastoma, PFE）",
+          "body": "超過 **80% 長在瓣膜表面**，外觀像海葵／海膽刺，常為開心手術意外發現。三層構造由內而外：彈力纖維核心 → 疏鬆黏液多醣中層 → 內皮細胞包覆。"
+        },
+        {
+          "head": "{{past:橫紋肌瘤（Rhabdomyoma）}}——兒童最常見原發瘤",
+          "body": "常因阻塞流出道於 **1 歲左右**發現，多發長入心室腔；**約 50% 合併結節性硬化症（Tuberous sclerosis, TSC1/TSC2 突變）**。招牌病理細胞是因肝醣溶出形成放射線狀細絲的 **spider cell**。",
+          "exam": true
         }
       ]
     },
     {
       "layout": "clinical_takeaways",
       "title": "考前最後檢核與高頻記憶錨點",
-      "subtitle": "張富邦醫師第 06 堂 The Heart Part II 必拿分重點",
-      "source_ref": "總複習｜共筆-2 p.19–39",
+      "subtitle": "The Heart Part II（張富邦）核心必拿分總盤點",
+      "source_ref": "共筆-2 總結",
       "take_homes": [
-        "RHD 是幾乎所有後天二尖瓣狹窄（MS）主因；急性風濕熱特徵為 Aschoff body（fibrinoid necrosis＋Anitschkow cell）。",
-        "IE 脆弱贅生物最常位於左心（主動脈／二尖瓣）；IV 毒癮者常感染 S. aureus（傷三尖瓣）；約 10% 培養陰性。",
-        "DCM：20–50% 基因、收縮功能異常；ARVC：desmosome 異常、右心室脂肪纖維取代。",
-        "HCM：100% 基因突變（β-myosin heavy chain）、不對稱中膈肥厚、myofiber disarray。",
-        "RCM 病因不含 pericardial constriction（心包問題須排除！）。",
-        "感染性心肌炎最常見病原：Coxsackie viruses A and B。",
-        "成人最常見原發心臟腫瘤：Myxoma（左心房）；小孩：Rhabdomyoma。"
+        {
+          "head": "RHD 與四大心內膜炎",
+          "body": "RHD＝GAS 免疫交叉反應＋Aschoff body＋Fish mouth（commissural fusion）；IE＝大且破壞（毒癮右心 S. aureus）；NBTE＝癌症 DIC 無發炎；LSE＝SLE 瓣膜兩側。"
+        },
+        {
+          "head": "三大心肌症",
+          "body": "DCM（LVEF <40%、收縮衰、TTN/酒精/doxorubicin）；HCM（舒張衰、MYH7、不對稱中膈、myocyte disarray）；RCM（amyloidosis、Congo red 蘋果綠）。"
+        },
+        {
+          "head": "心肌炎與心包炎",
+          "body": "Coxsackie B 最常見（淋巴球性）；藥物過敏見嗜酸性球；巨細胞預後最差；200 mL 快速積血即致命心包填塞；MI/尿毒症見塗奶油纖維蛋白性心包炎。"
+        },
+        {
+          "head": "心臟腫瘤",
+          "body": "轉移遠多於原發；成人良性最常見＝Myxoma（左房卵圓窩）；兒童最常見＝Rhabdomyoma（TSC1/2、spider cell）。"
+        }
       ],
-      "mnemonic_title": "秒殺記憶錨點",
-      "mnemonics": "- **「毒癮金葡打三尖，一般草綠左心瓣」**。\n- **「DCM 縮不了 20–50；HCM 基因百分百 β-MHC」**。\n- **「心肌炎找克沙奇，大人黏液小孩橫紋」**。"
+      "mnemonics": "- **贅生物大小口訣**：「IE 最大最爛、RHD 小又整齊、NBTE 小又溫和（癌症）、LSE 長在兩面（SLE）」。\n- **原發腫瘤年齡**：「大人黏液左心房（Myxoma）、小孩蜘蛛結節硬（Rhabdomyoma + TSC）、瓣膜海葵意外撞（PFE）」。\n- **心包填塞數字**：「慢 500 沒事，快 200 致命」。"
     }
   ],
   "quizzes": [

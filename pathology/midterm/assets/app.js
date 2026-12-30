@@ -870,7 +870,7 @@
         continue;
       }
 
-      if (layout === "figure_study" && sec.keep_together) {
+      if ((layout === "figure_study" || layout === "narrative_figure") && sec.keep_together) {
         const figs = extractFigs(sec);
         if (figs.length <= 4) {
           pages.push({ ...sec, figures: figs, image: "", caption: "" });
@@ -1177,18 +1177,27 @@
     }
 
     if (layout === "narrative_figure") {
+      const figs = extractFigs(sec);
       const figHtml = renderFiguresStack(sec, lid);
       const hasBullets = Array.isArray(sec.bullets) && sec.bullets.length > 0;
       const proseCls = hasBullets ? "prose-lead" : "";
-      const proseHtml = (sec.prose ? `<div class="${proseCls}" style="${hasBullets ? "" : "margin:0 0 12px;"}">${formatRichText(sec.prose, lid)}</div>` : "") +
-        renderBullets(sec.bullets, lid) +
-        renderCallout(sec.callout, lid);
+      const proseBlock = sec.prose ? `<div class="${proseCls}" style="${hasBullets ? "" : "margin:0 0 12px;"}">${formatRichText(sec.prose, lid)}</div>` : "";
+      const bulletsBlock = renderBullets(sec.bullets, lid);
+      const afterBulletsBlock = Array.isArray(sec.after_bullets) && sec.after_bullets.length ? renderBullets(sec.after_bullets, lid) : "";
+      const calloutBlock = renderCallout(sec.callout, lid);
+      const proseHtml = proseBlock + bulletsBlock + afterBulletsBlock + calloutBlock;
       if (!figHtml) return proseHtml;
       if (sec.fig_pos === "bottom") {
-        return `<div>${proseHtml}<div style="margin-top:16px;">${figHtml}</div></div>`;
+        const bottomFigs = (sec.fig_grid && figs.length >= 2 && figs.length <= 4)
+          ? `<div class="atlas-top-grid figs-${figs.length}" style="margin-top:16px;">${figs.map(f => renderFigurePlate(f.image || f.src, f.caption, lid)).join("")}</div>`
+          : `<div style="margin-top:16px;">${figHtml}</div>`;
+        return `<div>${proseHtml}${bottomFigs}</div>`;
       }
       if (sec.fig_pos === "left") {
-        return `<div class="split-asymmetric"><div>${figHtml}</div><div>${proseHtml}</div></div>`;
+        const topHtml = sec.prose_top ? proseBlock : "";
+        const rightHtml = (sec.prose_top ? "" : proseBlock) + bulletsBlock;
+        const afterHtml = (afterBulletsBlock || calloutBlock) ? `<div class="split-after-full">${afterBulletsBlock}${calloutBlock}</div>` : "";
+        return `${topHtml}<div class="split-asymmetric fig-left"><div>${figHtml}</div><div>${rightHtml}</div></div>${afterHtml}`;
       }
       return `<div class="split-asymmetric"><div>${proseHtml}</div><div>${figHtml}</div></div>`;
     }

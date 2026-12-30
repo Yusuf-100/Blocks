@@ -3,526 +3,412 @@ window.PATH_MID_LECTURES["13"] = {
     "id": "13",
     "code": "20260922-3",
     "title": "Head & Neck Pathology (LAB)",
-    "short_title": "頭頸部病理實驗與必考圖譜：NPC、喉部 SCC、Inverted papilloma、Aspergillus、Oral SCC、HSV 3M、Ameloblastoma、OKC、Mucocele、PA、Warthin、ACC（含 PNI）與頸部囊腫",
+    "short_title": "頭頸部病理跑台 12 大疾病（NPC/喉癌/內翻乳頭瘤/麴菌/口腔 SCC/HSV 3M/造釉瘤/OKC/黏液囊腫/PA/Warthin/MEC/ACC + 頸部囊腫）——完整融入正課機轉與全部 20 題附圖考古",
     "teacher": "郭盈汝",
     "category": 2,
     "cat_label": "LAB｜病理學實驗與圖譜跑台",
     "difficulty": 4,
-    "recommended_years": "111–117（郭盈汝醫師固定考五大必考切片與唾液腺腫瘤）",
-    "exam_trend": "郭盈汝老師明確標註「必考／多注意」五大核心切片：==Pleomorphic adenoma（軟骨黏液基質＋雙層導管肌上皮）==、==Warthin tumor（雙層嗜酸性上皮＋密集淋巴間質）==、==Adenoid cystic carcinoma（Cribriform 篩狀＋Perineural invasion）==、==Oral SCC（向下侵犯島狀＋角化珠）==、==Ameloblastoma（柵欄柱狀＋stellate reticulum）==；歷年跑台另常考 ==Nonkeratinizing NPC（EBV）==、==Inverted papilloma==、==Aspergillus==、==HSV 3M== 與 ==OKC=="
+    "recommended_years": "111–117（郭盈汝醫師連續命題，跑台切片高度重複！）",
+    "exam_trend": "今年頭頸病理跑台（4 題）必抓超高頻經典切片：==NPC（同步配 EBER）==、==Inverted papilloma==、==Aspergillus==、==Oral SCC==、==HSV 3M==、==Ameloblastoma vs OKC==、==Mucocele==、==PA vs Warthin vs ACC（PNI）==。本版已移除所有冗餘圖庫頁與末尾重複總結，直接將 Part I / II 正課重點融入每一道疾病頁！"
   },
   "sections": [
     {
       "layout": "editorial_lead",
       "title": "實驗總覽與跑台導讀：Head & Neck Pathology (LAB)",
-      "subtitle": "整合郭盈汝老師「必考／多注意」切片圖譜與 20 題歷屆跑台考古題",
-      "source_ref": "0922 PPT｜0922-1 共筆 p.36–42｜0922-2 共筆 p.43–47, 77–92",
+      "subtitle": "13 道高辨識度頭頸疾病切片——每一頁皆「看圖＋複習對應正課考點」雙效合一",
+      "source_ref": "0922 PPT｜0922 共筆-1 p.36–39｜共筆-2 p.43–45, 83–88",
       "paragraphs": [
-        "頭頸部病理實驗的出題方向極度集中：上呼吸道著重於 NPC、Inverted papilloma、Aspergillus 與 Laryngeal SCC；口腔與齒源性病灶聚焦 Oral SCC、HSV 3M、Ameloblastoma 與 OKC；唾液腺則幾乎年年必考 PA、Warthin 與 ACC 三大天王（附帶 Mucocele 與 Mucoepidermoid carcinoma 鑑別）。",
-        "本單元依解剖區域將每一個必考切片拆解為獨立「圖譜精講頁」，並在末尾完整收錄 20 題歷屆圖片跑台題（全數附原題圖！）。"
+        "頭頸部病理是期中考**跑台辨識率最高、投資報酬率最強**的實驗單元！郭老師非常喜歡在考試中直接放出典型低倍＋高倍配對圖（例如 NPC 混滿淋巴球、ACC 瑞士起司洞包神經、PA 軟骨藍灰間質、Warthin 雙層嗜酸性上皮＋淋巴濾泡）。",
+        "本版已**移除先前 4 頁補充圖譜與末尾重複總表／考前速記**，依疾病邏輯排列為 13 個精練專頁，每個專頁都同步附上對應正課的流行病學、病毒／基因、手術原則與陷阱題提醒，並完整保留 **20 題附圖歷屆跑台題**。"
       ],
       "bullets": [
         {
-          "head": "唾液腺必考三巨頭",
-          "body": "{{prof:Pleomorphic adenoma（PA）}}：白亮軟骨樣＋三要素（ductal / myoepithelial / chondromyxoid）；{{prof:Warthin tumor}}：灰棕囊性＋雙層紅上皮＋淋巴間質；{{prof:Adenoid cystic carcinoma（ACC）}}：cribriform＋{{past:perineural invasion}}。"
+          "head": "上呼吸道與口腔必考切片",
+          "body": "NPC（非角化型＋EBER）｜喉部 SCC｜內翻性乳頭瘤｜Aspergillus 鼻竇炎｜口腔 SCC｜HSV 3M｜Ameloblastoma｜OKC｜Mucocele。"
         },
         {
-          "head": "口腔與顎骨重點",
-          "body": "{{prof:Oral SCC}}（向下侵犯＋角化珠）、{{past:HSV 3M}}（multinucleation / molding / margination）、{{prof:Ameloblastoma}}（柵欄柱狀＋stellate reticulum）、{{past:OKC}}（瓦楞紙角化＋基底膜裂隙）。"
-        },
-        {
-          "head": "上呼吸道重點",
-          "body": "{{past:Nonkeratinizing NPC}}（EBV 陽性、細胞融合＋淋巴球浸潤）、{{past:Inverted papilloma}}（上皮向內翻轉）、{{past:Aspergillus}}（GMS 染色 45° 有隔菌絲）。"
+          "head": "唾液腺與頸部必考切片",
+          "body": "Pleomorphic adenoma（PA）｜Warthin tumor｜Mucoepidermoid carcinoma（MEC）｜Adenoid cystic carcinoma（ACC + PNI）｜Thyroglossal / Branchial cleft cyst / Paraganglioma。"
         }
       ],
-      "study_route": "- p.1：01. 實驗總覽與跑台導讀：Head & Neck Pathology (LAB)\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3–16：核心圖譜與對照重點（共 17 頁，請搭配左側頁面表跳轉）\n- p.17：17. 核心結論與考前速記"
+      "exam_focus": "看圖秒殺三重點：① **核的特色**：HSV＝3M、NPC＝大空亮核＋突出核仁；② **細胞排列**：Ameloblastoma＝逆極性柵欄、OKC＝瓦楞紙表面、ACC＝瑞士起司洞＋鑽神經；③ **背景間質**：PA＝藍灰軟骨黏液、Warthin＝淋巴濾泡、Mucocele＝黏液池無上皮。",
+      "study_route": "- p.1：01. 實驗總覽與跑台導讀：Head & Neck Pathology (LAB)\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3–14：核心圖譜與對照重點（共 15 頁，請搭配左側頁面表跳轉）\n- p.15：15. Case 13｜Adenoid Cystic Carcinoma（ACC）＆ 頸部囊腫與副神經節瘤"
     },
     {
-      "layout": "figure_study",
-      "title": "圖譜 1｜非角化性鼻咽癌（NPC）與喉部鱗狀細胞癌",
-      "subtitle": "NPC 與 EBV 高度相關、對放療反應佳；Laryngeal SCC 好發於抽菸者聲帶處",
-      "source_ref": "0922 PPT p.66, 71｜0922-1 共筆 p.36–37, 39",
-      "fig_pos": "top",
+      "layout": "narrative_figure",
+      "title": "Case 1｜Nasopharyngeal Carcinoma（非角化型鼻咽癌 NPC）",
+      "subtitle": "融合片狀大細胞、空亮核明顯核仁、滿滿反應性淋巴球——加染 EBER ISH 全核發黑！",
+      "source_ref": "PPT p.66, 71｜共筆-1 p.36, 39",
+      "fig_pos": "bottom",
+      "fig_grid": true,
       "keep_together": true,
-      "atlas_tags": [
-        "Nasopharynx",
-        "Larynx",
-        "EBV"
-      ],
+      "prose": "**跑台一眼辨識**：低倍一片深藍紫色「像淋巴結」，高倍撥開滿滿的小淋巴球後，會看到界線不清、互相融合成片狀（syncytial）的大上皮腫瘤細胞，核呈水泡空亮狀（vesicular）且中央帶著一顆醒目的大紅核仁。",
       "figures": [
         {
           "image": "lec_13_fig_01.jpg",
-          "caption": "NPC 分型總覽（PPT p.66）：主要分角化型（keratinizing）與非角化型（nonkeratinizing，東方人為主、EBV 陽性）。"
+          "caption": "NPC 低倍（PPT p.66）：正常呼吸上皮底下潛伏大片深染腫瘤與密集淋巴球，常造成外觀不明顯但早已頸部轉移。"
         },
         {
           "image": "lec_13_fig_02.jpg",
-          "caption": "Nonkeratinizing NPC（PPT p.71）：腫瘤細胞呈融合片狀（syncytial pattern），混雜大量小圓深紫反應性淋巴球。"
+          "caption": "非角化型 NPC 高倍（PPT p.71）：腫瘤細胞界線模糊呈片狀（syncytial），核空亮大核仁，混雜密集反應性淋巴球。"
         },
         {
           "image": "lec_13_fig_03.jpg",
-          "caption": "NPC 高倍（0922-1 Q15）：細胞界線不清、細胞核空亮（vesicular nuclei）且可見超大顯著核仁（prominent nucleoli）。"
+          "caption": "歷屆考圖—NPC + EBER ISH（共筆-1 p.36）：原位雜交（ISH）證明腫瘤細胞核內陽性感染 EBV。"
         },
         {
           "image": "lec_13_fig_04.jpg",
-          "caption": "Laryngeal SCC 肉眼（0922-1 Q16）：喉部聲帶上方見菜花狀浸潤腫塊，與抽菸高度相關。"
+          "caption": "歷屆考圖—NPC 低倍（共筆-1 p.39）：整片淋巴上皮樣癌結構。"
         }
       ],
-      "panel_title": "秒殺辨識線索",
       "bullets": [
         {
-          "head": "{{past:Nonkeratinizing NPC}}",
-          "body": "又稱 lymphoepithelial carcinoma。抓三點：**細胞界線模糊融合（syncytial）**＋**大亮核／超大核仁**＋**密集淋巴間質**。"
-        },
-        {
-          "head": "{{past:Laryngeal SCC}}",
-          "body": "喉部最常見惡性腫瘤；聲門（glottis）因聲音沙啞早期發現預後較佳，聲門下（subglottis）易淋巴轉移預後差。"
+          "head": "對應 Lecture 必考四大核心",
+          "body": "① 好發**{{past:東方人}}**（北美極罕見）；② 高度相關病毒為 **{{past:EBV}}**（@@陷阱常寫成 HPV！@@）；③ 初發症狀常為 **{{past:無痛性頸部淋巴結腫大}}**；④ **{{past:Nonkeratinizing（非角化型）}}** 對**放射線治療（RT）效果最好**（Keratinizing 最差）。",
+          "exam": true
         }
       ]
     },
     {
-      "layout": "figure_study",
-      "title": "圖譜 2｜內翻性乳突瘤與鼻竇麴菌（Aspergillus）",
-      "subtitle": "Inverted papilloma 向黏膜下內翻增生（有惡變風險）；Aspergillus 見 45° 有隔均勻菌絲",
-      "source_ref": "0922 PPT p.52–53｜0922-1 共筆 p.39",
-      "fig_pos": "top",
+      "layout": "narrative_figure",
+      "title": "Case 2｜Laryngeal Squamous Cell Carcinoma（喉部鱗癌）",
+      "subtitle": "佔咽喉部惡性腫瘤 95%——抽菸喝酒＋角化珠＋侵襲基底膜！",
+      "source_ref": "共筆-1 p.37",
+      "fig_pos": "left",
       "keep_together": true,
-      "atlas_tags": [
-        "Sinonasal",
-        "GMS",
-        "Benign/Infection"
+      "prose_top": true,
+      "prose": "咽喉部惡性腫瘤幾乎全是 **{{past:Squamous cell carcinoma (SCC)}}**（約 95%），由長期抽菸喝酒引起的黏膜異常增生（dysplasia）逐步演變而來，而非源自良性乳突瘤。",
+      "figures": [
+        {
+          "image": "lec_13_fig_05.jpg",
+          "caption": "歷屆考圖—喉部 SCC（共筆-1 p.37）：不規則粉紅鱗狀腫瘤細胞巢穿透基底膜向下浸潤，中央可見明顯粉紅同心圓角化珠（keratin pearl）。"
+        }
       ],
+      "bullets": [
+        {
+          "head": "對應 Lecture 部位與預後差異",
+          "body": "**聲門型（glottic）**最常見，因為早期就會聲音沙啞（hoarseness）而及早發現、加上淋巴管較少，**預後最好**；**聲門下（subglottic）**症狀出現晚且易轉移，預後最差。"
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "Case 3｜Inverted Sinonasal Papilloma（內翻性鼻竇乳頭瘤）",
+      "subtitle": "表面上皮像「往地下鑽的圓滑樹根」——雖為良性但極易復發且具惡變風險！",
+      "source_ref": "PPT p.52–53｜共筆-1 p.39",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "鼻腔側壁最經典的乳頭狀腫瘤之一。正常呼吸道假複層纖毛上皮異常轉變為厚實的複層鱗狀上皮，而且不像一般息肉往外長，反而呈現**圓滑袋狀向黏膜下間質內翻增生（endophytic growth）**，但基底膜仍然完整光滑。",
       "figures": [
         {
           "image": "lec_13_fig_06.jpg",
-          "caption": "Inverted papilloma 低倍（PPT p.52）：表面呼吸／鱗狀上皮呈結節狀向下方間質內翻（endophytic growth）。"
+          "caption": "Inverted papilloma 低倍（PPT p.52）：上皮團塊一串串往黏膜下層內翻延伸，輪廓平滑清楚（無侵襲破壞）。"
         },
         {
           "image": "lec_13_fig_07.jpg",
-          "caption": "Inverted papilloma 特徵（PPT p.53）：雖屬良性鼻腔腫瘤，但基底膜完整向下生長、易復發且具惡性轉變潛能。"
+          "caption": "Inverted papilloma 高倍（PPT p.53）：上皮內常見微囊腫與穿行其中的嗜中性球（intraepithelial microabscess）。"
         },
         {
           "image": "lec_13_fig_08.jpg",
-          "caption": "歷屆跑台圖（0922-1 Q29）：典型向內增生的圓滑上皮巢，無細胞異型破壞，確診 Inverted papilloma。"
-        },
-        {
-          "image": "lec_13_fig_09.jpg",
-          "caption": "Aspergillus GMS 特染（0922-1 Q30）：綠色背景中可見粗細均勻、具隔膜（septate）且呈 45° 銳角分枝的黴菌菌絲。"
+          "caption": "歷屆考圖—Inverted papilloma（共筆-1 p.39）：經典跑台低倍視角，一秒認出內翻特徵。"
         }
       ],
-      "panel_title": "關鍵鑑別",
       "bullets": [
         {
-          "head": "{{past:Inverted papilloma}}",
-          "body": "與 EBV **無關**，需手術切除並長期追蹤（防復發或轉變為 SCC）。"
-        },
-        {
-          "head": "{{past:Aspergillus}} 黴菌性鼻竇炎",
-          "body": "鼻腔鼻竇壞死性病灶三大鑑別：**黴菌（最常見 Aspergillus）**、GPA、Extranodal NK/T cell lymphoma。"
+          "head": "對應 Lecture 三亞型惡變率",
+          "body": "**{{past:Exophytic}}（最低）** < **{{past:Inverted}}（中、復發率極高且具惡變風險，須徹底手術並追蹤；與 EBV 無關！）** < **Oncocytic（最高）**。",
+          "exam": true
         }
       ]
     },
     {
-      "layout": "figure_study",
-      "title": "圖譜 3｜口腔 SCC 與單純疱疹病毒（HSV 3M）",
-      "subtitle": "Oral SCC 向下侵犯形成不規則鱗狀細胞島與角化珠；HSV 認準經典 3M 細胞核變化",
-      "source_ref": "0922-2 共筆 p.43–44, 88",
-      "fig_pos": "top",
+      "layout": "narrative_figure",
+      "title": "Case 4｜Sinonasal Aspergillosis（鼻腔鼻竇麴菌感染）",
+      "subtitle": "鼻竇最常見黴菌感染（非 Candida！）——45° 銳角分枝＋均勻粗細有隔菌絲",
+      "source_ref": "共筆-1 p.39",
+      "fig_pos": "left",
       "keep_together": true,
-      "atlas_tags": [
-        "Oral cavity",
-        "H&E",
-        "3M"
+      "prose_top": true,
+      "prose": "只要跑台圖看到滿畫面一捆捆整齊紫粉紅（或 GMS 銀染黑色）的菌絲球塞滿鼻竇黏液中，直接鎖定 **{{past:Aspergillus（麴菌）}}**！",
+      "figures": [
+        {
+          "image": "lec_13_fig_09.jpg",
+          "caption": "歷屆考圖—Aspergillus 菌絲（共筆-1 p.39）：寬度均勻、具有隔膜（septate），並呈經典 **45° 銳角（dichotomous）分枝**。"
+        }
       ],
+      "bullets": [
+        {
+          "head": "對應 Lecture 壞死三劍客鑑別",
+          "body": "鼻腔鼻竇破壞壞死三劍客：① **{{past:Aspergillus}}**（@@考題陷阱常寫成 Candida albicans！@@）；② **{{past:GPA}}**（上呼吸道＋肺＋腎、c-ANCA）；③ **{{past:NK/T cell lymphoma}}**（亞洲男性＋EBV）。另對照：Mucormycosis 則為**粗寬無隔、90° 直角分枝**。"
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "Case 5｜Oral Squamous Cell Carcinoma（口腔鱗狀細胞癌）",
+      "subtitle": "台灣與菸、酒、檳榔高度相關——粉紅同心圓角化珠與侵襲性細胞巢",
+      "source_ref": "共筆-2 p.43–44",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "台灣男性高盛行癌症之一，常由白斑／紅斑（**紅斑惡性風險遠高於白斑！**）演變而來，切片可見深層間質中出現不規則侵入的鱗狀腫瘤巢、核大小不等、核分裂頻繁與經典粉紅**角化珠（keratin pearl）**。",
       "figures": [
         {
           "image": "lec_13_fig_10.jpg",
-          "caption": "Oral SCC（0922-2 Q19）：左側正常鱗狀上皮突然轉變為向下侵犯黏膜下層的腫瘤細胞團，並見粉紅角化珠（keratin pearls）。"
+          "caption": "歷屆考圖—Oral SCC 低倍（共筆-2 p.43）：表面潰瘍並見不規則鱗狀上皮向下穿透侵襲。"
         },
         {
           "image": "lec_13_fig_11.jpg",
-          "caption": "Oral SCC 另一視角（0922-2 Q22）：異型鱗狀上皮島突破基底膜向深處浸潤，伴淋巴球包圍。"
-        },
+          "caption": "歷屆考圖—Oral SCC 高倍（共筆-2 p.44）：異型鱗狀細胞圍成同心圓粉紅角化珠（keratinization）。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "對應 Lecture：傳統口腔癌 vs HPV(+) 口咽癌",
+          "body": "**傳統口腔 SCC**：菸酒檳榔、TP53 突變、**{{past:field cancerization}}（區域癌化）**、易復發多發。\n**{{past:HPV(+) 口咽癌}}**：扁桃腺／舌根、年輕、p16(+)、**@@對放療反應佳且預後明顯較好！@@**"
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "Case 6｜HSV Infection（單純疱疹病毒 3M 特徵）",
+      "subtitle": "跑台超愛考的秒殺細胞學——Multinucleation, Molding, Margination！",
+      "source_ref": "共筆-2 p.44, 88",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "口腔黏膜水泡潰瘍底部的上皮細胞遭受單純疱疹病毒（HSV-1/2）複製破壞時，細胞核會呈現獨一無二的 **3M 病毒效應**，無論切片或 Tzanck smear 都能一秒鎖定！",
+      "figures": [
         {
           "image": "lec_13_fig_12.jpg",
-          "caption": "HSV 感染（0922-2 Q20）：典型 3M 變化——多核（Multinucleation）、核互相擠壓貼合（Molding）、染色質擠向邊緣（Margination）。"
+          "caption": "歷屆考圖—HSV 3M（共筆-2 p.44）：巨大多核細胞內數顆空亮核彼此推擠壓平。"
         },
         {
           "image": "lec_13_fig_13.jpg",
-          "caption": "HSV 高倍跑台原圖（0922-2 Q34）：核內毛玻璃樣病毒包涵體，邊緣染色質深紫邊框清楚。"
+          "caption": "歷屆考圖—HSV 毛玻璃核（共筆-2 p.88）：染色質被擠到邊緣形成空亮磨砂玻璃樣（ground-glass）核內包涵體。"
         }
       ],
-      "panel_title": "必背 3M 口訣",
       "bullets": [
         {
-          "head": "{{prof:Oral SCC}}",
-          "body": "危險因子：抽菸、喝酒、嚼檳榔；常具 **TP53 mutation** 與 **field cancerization**（易多發原發癌）。"
-        },
-        {
-          "head": "{{past:HSV 3M 特徵}}",
-          "body": "**M**ultinucleation（多核）、**M**olding（核擠壓變形）、**M**argination（染色質邊緣化呈深框）＋ nuclear inclusion。"
+          "head": "對應 Lecture 3M 口訣與陷阱",
+          "body": "**3M**：① **M**ultinucleation（多核）；② **M**olding（核彼此貼合擠壓變形）；③ **M**argination of chromatin（染色質推向核膜邊緣，中央呈毛玻璃狀）。@@陷阱：HSV「不只」發生於免疫不全或 HIV 病患！@@",
+          "exam": true
         }
       ]
     },
     {
-      "layout": "figure_study",
-      "title": "圖譜 4｜造釉細胞瘤（Ameloblastoma）與 OKC",
-      "subtitle": "Ameloblastoma 認明柵欄狀高柱狀＋stellate reticulum；OKC 認明瓦楞紙角化＋裂隙",
-      "source_ref": "0922 PPT p.174–175｜0922-2 共筆 p.44–45, 78",
-      "fig_pos": "top",
+      "layout": "narrative_figure",
+      "title": "Case 7｜Ameloblastoma（造釉細胞瘤）",
+      "subtitle": "外圈整排高柱狀「背對背逆極性柵欄」，中央鬆散像蜘蛛網（Stellate reticulum）！",
+      "source_ref": "PPT p.174–175｜共筆-2 p.44",
+      "fig_pos": "bottom",
+      "fig_grid": true,
       "keep_together": true,
-      "atlas_tags": [
-        "Odontogenic",
-        "Jaw",
-        "H&E"
-      ],
+      "prose": "最具藝術美感的齒源性腫瘤！每一島腫瘤巢都模仿發育中牙胚的「造釉器」：外圍一排深紫柱狀上皮細胞整齊排列如柵欄，**細胞核卻刻意遠離基底膜、擠向中央（reverse polarization）**；中央則充滿鬆散星芒狀細胞（stellate reticulum）。",
       "figures": [
         {
           "image": "lec_13_fig_14.jpg",
-          "caption": "Ameloblastoma 低倍（PPT p.174）：下顎骨後方好發之良性但局部具侵襲性的齒源性腫瘤，呈囊腫或島狀排列。"
+          "caption": "Ameloblastoma 低倍（PPT p.174）：纖維間質內散布大小不一的齒源性上皮巢與小囊腫。"
         },
         {
           "image": "lec_13_fig_15.jpg",
-          "caption": "Ameloblastoma 高倍（PPT p.175）：外圍整排深染柵欄狀高柱狀上皮（palisading），中央呈鬆散網狀（stellate reticulum）。"
+          "caption": "Ameloblastoma 高倍（PPT p.175）：外層逆極性柵欄（reverse polarization）與中央鬆散星芒網狀層（stellate reticulum）。"
         },
         {
           "image": "lec_13_fig_16.jpg",
-          "caption": "Ameloblastoma 跑台圖（0922-2 Q21）：每個上皮巢外圈皆具明顯逆極性柵欄排列，中央細胞間距拉大。"
-        },
-        {
-          "image": "lec_13_fig_17.jpg",
-          "caption": "OKC（0922-2 Q23）：表層呈現起伏瓦楞紙樣副角化（corrugated parakeratosis）、整齊深色基底細胞層與基底膜下裂隙（cleft）。"
+          "caption": "歷屆考圖—Ameloblastoma（共筆-2 p.44）：經典跑台辨識圖。"
         }
       ],
-      "panel_title": "兩者高頻陷阱",
       "bullets": [
         {
-          "head": "{{prof:Ameloblastoma}}",
-          "body": "**良性**但局部侵襲且易復發，需 **wide excision**！切記最常見齒源性腫瘤是 **Odontoma**（非 ameloblastoma）。"
-        },
-        {
-          "head": "{{past:Odontogenic keratocyst（OKC）}}",
-          "body": "四特徵：**Corrugated surface**、**Parakeratosis**、**Prominent basal cell layer**、**Subepithelial clefts**（高復發率須與一般囊腫區分）。"
+          "head": "對應 Lecture 核心考點",
+          "body": "本質是 **{{past:良性}}腫瘤**（@@不是惡性！非兒童好發，多中年，舊老師考點：好發下顎骨後方@@），但具局部侵襲性且**極易復發** → 必須採取 **wide excision（大範圍切除）**。另對照：最常見齒源性腫瘤是 **Odontoma（不復發）**。",
+          "exam": true
         }
       ]
     },
     {
-      "layout": "figure_study",
-      "title": "圖譜 5｜黏液囊腫（Mucocele）與多形性腺瘤（PA）",
-      "subtitle": "Mucocele 為假囊腫（無上皮襯裡）；PA 為最常見良性唾液腺瘤，具軟骨黏液基質與雙層細胞",
-      "source_ref": "0922 PPT p.192–193, 204, 207｜0922-2 共筆 p.77, 83–84",
-      "fig_pos": "top",
+      "layout": "narrative_figure",
+      "title": "Case 8｜Odontogenic Keratocyst（OKC，齒源性角化囊腫）",
+      "subtitle": "表面像瓦楞紙波浪起伏、底下整齊深色柵欄基底層——最愛復發的齒源性囊腫！",
+      "source_ref": "共筆-2 p.45",
+      "fig_pos": "left",
       "keep_together": true,
-      "atlas_tags": [
-        "Salivary gland",
-        "Gross/Micro",
-        "Must-test"
+      "prose_top": true,
+      "prose": "單看 X 光可能與其他良性牙囊腫混淆，但切片下 **OKC** 的囊壁襯裡具有極具辨識度的「三件套特徵」：**厚度均勻約 6–8 層、表層呈波浪狀角化（corrugated parakeratosis）、最底層細胞排列極整齊深染（picket fence）**，且常伴隨上皮與纖維囊壁分離裂隙。",
+      "figures": [
+        {
+          "image": "lec_13_fig_17.jpg",
+          "caption": "歷屆考圖—OKC（共筆-2 p.45）：清楚的瓦楞紙狀不完全角化表面、整齊深藍基底層與基底膜下裂隙（artifactual cleft）。"
+        }
       ],
+      "bullets": [
+        {
+          "head": "對應 Lecture 核心考點",
+          "body": "因其具局部侵襲性、易長出衛星子囊腫（daughter cysts）與**高復發率**，**必須與一般 Dentigerous cyst（第三大臼齒阻生，非蛀牙）特別區分**並徹底處理！多發性 OKC 須懷疑 Gorlin syndrome（*PTCH1* 突變）。",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "Case 9｜Mucocele（黏液囊腫／假囊腫）",
+      "subtitle": "沒有上皮襯裡！滿滿淡藍黏液池＋吞滿泡泡的 Foamy macrophages！",
+      "source_ref": "PPT p.192–193｜共筆-2 p.83",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "最常見的小唾液腺病灶，典型好發於**下嘴唇（不慎咬傷造成導管破裂、黏液滲入結締組織）**。跑台最經典的判讀線索就是看到大片淡藍灰色黏液池，但**四周包圍它的並不是上皮細胞，而是肉芽組織與發炎細胞！**",
       "figures": [
         {
           "image": "lec_13_fig_18.jpg",
-          "caption": "Mucocele 臨床外觀（PPT p.192）：下嘴唇常見外傷咬傷導致之半透明紫藍色波動性腫塊。"
+          "caption": "Mucocele 低倍（PPT p.192）：黏膜下方可見界線分明的淡藍黏液蓄積腔，周邊無上皮襯裡（pseudocyst）。"
         },
         {
           "image": "lec_13_fig_19.jpg",
-          "caption": "Mucocele 切片（PPT p.193）：黏液外滲形成「假囊腫（pseudocyst）」，周圍為肉芽組織與巨噬細胞，**缺乏上皮襯裡**。"
+          "caption": "Mucocele 高倍（PPT p.193）：黏液池內漂浮大量吞食黏液的泡沫狀巨噬細胞（muciphages）。"
         },
         {
           "image": "lec_13_fig_20.jpg",
-          "caption": "Pleomorphic adenoma 肉眼（PPT p.204）：切面邊界清晰、灰白半透明微亮、觸感彈性如軟骨（chondromyxoid stroma）。"
-        },
-        {
-          "image": "lec_13_fig_21.jpg",
-          "caption": "PA 組織三要素（PPT p.207）：低倍色澤多變，含內層 ductal cells、外層 myoepithelial cells 與淡紫軟骨黏液基質。"
+          "caption": "歷屆考圖—Mucocele（共筆-2 p.83）：跑台考題常配對下嘴唇腫脹病史。"
         }
       ],
-      "panel_title": "必考重點",
       "bullets": [
         {
-          "head": "{{past:Mucocele}}",
-          "body": "好發**下嘴唇**，是黏液外滲**假囊腫（pseudocyst，無上皮）**，並非真正的良性腫瘤！"
-        },
-        {
-          "head": "{{prof:Pleomorphic adenoma（PA）}}",
-          "body": "最常見良性唾液腺瘤（單發、女性多、與抽菸無關）；手術**不可只做 enucleation**，須完整切除以免復發與癌化成 Carcinoma ex PA。"
+          "head": "對應 Lecture 考點提醒",
+          "body": "本質為黏液外滲形成之**假囊腫（pseudocyst）**，@@絕非良性腫瘤！@@ 治療須連同破裂的周邊小唾液腺一併切除以免復發。"
         }
       ]
     },
     {
-      "layout": "figure_study",
-      "title": "圖譜 6｜華欣氏腫瘤（Warthin）與黏液表皮樣癌（MEC）",
-      "subtitle": "Warthin 好發抽菸中老年男、可雙側多發；MEC 為最常見惡性唾液腺癌，含黏液與鱗狀細胞",
-      "source_ref": "0922 PPT p.218–219, 227–228｜0922-2 共筆 p.77, 84–86, 92",
-      "fig_pos": "top",
+      "layout": "narrative_figure",
+      "title": "Case 10｜Pleomorphic Adenoma（PA，多形性腺瘤）",
+      "subtitle": "最常見的良性唾液腺腫瘤——藍灰軟骨黏液樣間質（Chondromyxoid stroma）是招牌！",
+      "source_ref": "PPT p.204, 207｜共筆-2 p.84, 87",
+      "fig_pos": "bottom",
+      "fig_grid": true,
       "keep_together": true,
-      "atlas_tags": [
-        "Salivary gland",
-        "Warthin",
-        "MEC"
-      ],
+      "prose": "唾液腺腫瘤界的第一名！大體切面呈分葉狀、**灰白帶點半透明軟骨光澤**，顯微同時混雜「**導管上皮（ductal）＋肌上皮（myoepithelial）＋藍灰色軟骨黏液樣間質（chondromyxoid stroma）**」三種元素，又稱 Benign mixed tumor。",
       "figures": [
         {
+          "image": "lec_13_fig_21.jpg",
+          "caption": "PA 大體（PPT p.204）：界線清楚的灰白軟骨質感結節，包膜表面偶有微小突起（pseudopodia）。"
+        },
+        {
           "image": "lec_13_fig_22.jpg",
-          "caption": "Warthin tumor 肉眼（PPT p.218）：具完整包膜之灰棕色腫瘤，含囊腔與黏稠分泌物外觀顯得髒髒的。"
+          "caption": "PA 顯微（PPT p.207）：上皮管腔優雅融入淡藍紫軟骨樣／黏液樣間質中，良性無顯著核異型。"
         },
         {
           "image": "lec_13_fig_23.jpg",
-          "caption": "Warthin tumor 切片（PPT p.219）：囊腔周圍包覆雙層嗜酸性粉紅上皮（oncocytic epithelium），下方為密集深紫淋巴間質（dense lymphoid stroma）。"
+          "caption": "歷屆考圖—PA 配對圖（共筆-2 p.84）：上皮與 chondromyxoid stroma 經典混雜畫面。"
         },
         {
           "image": "lec_13_fig_24.jpg",
-          "caption": "Mucoepidermoid carcinoma 低倍（PPT p.227）：大小不一囊腔混雜實質細胞巢，無完整包膜且具浸潤性。"
-        },
-        {
-          "image": "lec_13_fig_25.jpg",
-          "caption": "MEC 高倍（PPT p.228）：同時包含淡染黏液細胞（mucus cells）、偏紅鱗狀細胞（squamoid cells）與中間型細胞。"
+          "caption": "117 歷屆考圖—PA（共筆-2 p.87）：清楚看見藍灰軟骨樣基質與導管構造。"
         }
       ],
-      "panel_title": "關鍵鑑別",
       "bullets": [
         {
-          "head": "{{prof:Warthin tumor}}",
-          "body": "第二常見良性唾液腺瘤；**抽菸中老年男性**好發、約 10% 多發或雙側；幾乎不會惡性轉變。"
-        },
-        {
-          "head": "MEC（黏液表皮樣癌）",
-          "body": "最常見**惡性**唾液腺腫瘤（別與 PA／Warthin／ACC 混淆！抓三大細胞：**mucus＋squamoid＋intermediate**）。"
+          "head": "對應 Lecture 必考手術陷阱",
+          "body": "好發**腮腺（Parotid）**、女性 40–60 歲、單發、與抽菸無關。因包膜常有微細足突，手術**須完整摘除腫瘤與周圍唾液腺**（@@絕不可只做單純挖除 enucleation！@@），否則極易復發且有癌化為 Carcinoma ex PA 之風險。",
+          "exam": true
         }
       ]
     },
     {
-      "layout": "figure_study",
-      "title": "圖譜 7｜腺樣囊狀癌（ACC）與神經周圍侵犯（PNI）",
-      "subtitle": "長得慢但極度惡性！篩狀洞洞（Swiss cheese）＋緊緊包覆神經束（perineural invasion）",
-      "source_ref": "0922 PPT p.234, 236–237｜0922-2 共筆 p.78, 85–87",
-      "fig_pos": "top",
+      "layout": "narrative_figure",
+      "title": "Case 11｜Warthin Tumor（華辛瘤）",
+      "subtitle": "抽菸中老年男性的腮腺專屬——亮粉紅「雙層嗜酸性上皮」＋滿滿「淋巴濾泡間質」！",
+      "source_ref": "PPT p.218–219｜共筆-2 p.85–86",
+      "fig_pos": "bottom",
+      "fig_grid": true,
       "keep_together": true,
-      "atlas_tags": [
-        "Salivary gland",
-        "ACC",
-        "PNI"
-      ],
+      "prose": "這是跑台上**辨識率 100% 的送分題**！幾乎只發生在腮腺，切面呈現**灰棕色囊性腔室**；顯微鏡下只要看見「**粉紅色雙層高柱狀／基底細胞乳頭**」緊緊坐在「**深紫色淋巴濾泡生發中心（germinal center）**」上，立刻寫下 Warthin tumor！",
       "figures": [
         {
+          "image": "lec_13_fig_25.jpg",
+          "caption": "Warthin tumor 大體（PPT p.218）：境界清晰、含多處小囊腔與棕褐色黏液之腮腺腫瘤。"
+        },
+        {
           "image": "lec_13_fig_26.jpg",
-          "caption": "ACC 三大組織型態（PPT p.234）：由左至右依序為篩狀（cribriform）、管狀（tubular）、實質型（solid，預後最差）。"
+          "caption": "Warthin tumor 顯微（PPT p.219）：亮粉紅雙層嗜酸性上皮（oncocytic double layer）＋密集淋巴濾泡間質。"
         },
         {
           "image": "lec_13_fig_27.jpg",
-          "caption": "ACC 篩狀型特寫（PPT p.236）：深藍基底樣腫瘤細胞巢內分布許多圓形黏液假囊腔，宛如瑞士起司（Swiss-cheese）。"
+          "caption": "111 歷屆考圖—Warthin（共筆-2 p.85）：乳頭狀雙層粉紅上皮配深藍淋巴濾泡。"
         },
         {
           "image": "lec_13_fig_28.jpg",
-          "caption": "ACC 管狀與浸潤（PPT p.237）：小管狀排列侵入纖維間質。"
-        },
+          "caption": "114 歷屆考圖—Warthin（共筆-2 p.86）：招牌粉紫雙色組合，一眼秒殺。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "對應 Lecture 必背流行病學",
+          "body": "**抽菸中老年男性**高度相關、**10% 多發或雙側發生**；為良性第二常見唾液腺腫瘤，**幾乎不會惡性轉化**，確診後甚至可採取保守觀察。",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "Case 12｜Mucoepidermoid Carcinoma（MEC，黏液表皮樣癌）",
+      "subtitle": "最常見的唾液腺惡性腫瘤——囊實混合、三種細胞一次集合！",
+      "source_ref": "PPT p.227–228",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "佔所有唾液腺惡性腫瘤第一名，腮腺與小唾液腺皆常見。顯微鏡下最大的特徵在於同時看到**三種細胞並存**：① **Mucus cells（空亮大黏液細胞）**、② **Squamoid / epidermoid cells（粉紅扁平細胞）**、③ **Intermediate cells（中等大小基底樣過渡細胞）**。",
+      "figures": [
         {
           "image": "lec_13_fig_29.jpg",
-          "caption": "Perineural invasion 經典圖（0922-2 Q31）：中央淺粉紅圓形結構為神經束（nerve bundle），深紫色腫瘤細胞環狀緊貼包圍！"
-        }
-      ],
-      "panel_title": "必考陷阱",
-      "bullets": [
-        {
-          "head": "{{prof:Adenoid cystic carcinoma（ACC）}}",
-          "body": "雖**生長緩慢**，但因極易沿神經擴散（**{{past:perineural invasion}}**），開刀難清乾淨 → **極易復發且常遠端轉移至肺臟**，預後極差！"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "圖譜 8｜頸部先天囊腫與副神經節瘤（補充圖譜）",
-      "subtitle": "Thyroglossal duct cyst 位於前頸正中線；Branchial cleft cyst 位於頸部上外側",
-      "source_ref": "0922 PPT p.244, 249, 256",
-      "fig_pos": "top",
-      "keep_together": true,
-      "atlas_tags": [
-        "Neck",
-        "Cyst",
-        "Paraganglioma"
-      ],
-      "figures": [
+          "caption": "MEC 低倍（PPT p.227）：纖維間質內可見實質細胞團塊夾雜充滿黏液之囊腔。"
+        },
         {
           "image": "lec_13_fig_30.jpg",
-          "caption": "Thyroglossal duct cyst（PPT p.244）：源自舌盲孔（foramen cecum），好發於前頸部**正中線（midline）**。"
-        },
-        {
-          "image": "lec_13_fig_31.jpg",
-          "caption": "Branchial cleft cyst（PPT p.249）：好發於頸部**上外側（lateral neck）**，囊壁常含豐富淋巴濾泡組織。"
-        },
-        {
-          "image": "lec_13_fig_32.jpg",
-          "caption": "Paraganglioma（PPT p.256）：典型 Zellballen 細胞巢排列；可能遠端轉移但**無法從病理形態預測轉移風險**（SDHB 突變風險高）。"
+          "caption": "MEC 高倍（PPT p.228）：淡藍空亮大黏液細胞與粉紅鱗狀上皮細胞緊密混雜。"
         }
       ],
-      "panel_title": "必記定位",
       "bullets": [
         {
-          "head": "頸部囊腫定位秒殺",
-          "body": "**前頸正中線** → {{past:Thyroglossal duct cyst}}；**頸上外側** → {{past:Branchial cleft cyst}}。"
-        },
-        {
-          "head": "Paraganglioma 考點",
-          "body": "不可單靠核質比等病理特徵預測是否會轉移（**SDHB** 變異者轉移機率升高）。"
+          "head": "對應 Lecture 分級與通則",
+          "body": "低分化（high-grade）實質成分多、壞死明顯、預後較差；高分化（low-grade）囊腔與黏液細胞多、預後佳。記得通則：**腮腺**最常長腫瘤但惡性率最低，**舌下腺**最少長但惡性率最高（~70–90%）。"
         }
       ]
     },
     {
-      "layout": "figure_gallery",
-      "title": "補充圖譜 1｜歷屆唾液腺跑台原圖對照 A",
-      "subtitle": "Mucocele、PA、Warthin 與 ACC 歷年實考原圖並排複習（點擊放大）",
-      "source_ref": "0922-2 共筆 p.83–85",
+      "layout": "narrative_figure",
+      "title": "Case 13｜Adenoid Cystic Carcinoma（ACC）＆ 頸部囊腫與副神經節瘤",
+      "subtitle": "ACC 瑞士起司洞＋鑽神經（PNI）；頸部正中＝甲狀舌管、側邊＝鰓裂囊腫！",
+      "source_ref": "PPT p.234, 236, 244, 249, 256｜共筆-2 p.85–87",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "ACC 是郭老師跑台出現頻率最高的**惡性唾液腺腫瘤**（連續多年入題！）：顯微鏡下排列像挖滿圓洞的**瑞士起司（cribriform pattern）**，洞內充滿淡藍紫黏液透明球，並且極度熱愛**緊緊包覆神經纖維向外潛行（perineural invasion, PNI）**。",
       "figures": [
+        {
+          "image": "lec_13_fig_31.jpg",
+          "caption": "ACC 三大結構（PPT p.234）：左 cribriform（最經典起司洞）、中 tubular、右 solid（預後最差）。"
+        },
         {
           "image": "lec_13_fig_33.jpg",
-          "caption": "111 Lab Q1（0922-2 Q25）：下唇紫藍波動腫塊＋無上皮假囊腫 → Mucocele。"
-        },
-        {
-          "image": "lec_13_fig_34.jpg",
-          "caption": "111/112/113 Lab（0922-2 Q26/27）：白亮軟骨樣切面＋Ductal/Myoepithelial/Chondromyxoid → Pleomorphic adenoma。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充圖譜 2｜歷屆唾液腺跑台原圖對照 B",
-      "subtitle": "Warthin 與 ACC 歷年實考原圖複習（點擊放大）",
-      "source_ref": "0922-2 共筆 p.85–87",
-      "figures": [
-        {
-          "image": "lec_13_fig_35.jpg",
-          "caption": "111 Lab Q3（0922-2 Q28）：灰棕囊性切面＋密集深紫淋巴間質 → Warthin tumor。"
+          "caption": "歷屆考圖—ACC + PNI（共筆-2 p.86）：深藍篩網狀腫瘤圈緊緊環抱粉紅波浪狀神經束，診斷一秒鎖定！"
         },
         {
           "image": "lec_13_fig_36.jpg",
-          "caption": "113 Lab Q3（0922-2 Q29）：Cribriform 篩狀＋Perineural invasion → Adenoid cystic carcinoma。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充圖譜 3｜114–117 唾液腺跑台原圖複習",
-      "subtitle": "近四年最常重出的經典圖片（點擊放大檢視細節）",
-      "source_ref": "0922-2 共筆 p.86–87",
-      "figures": [
+          "caption": "甲狀舌管囊腫 Thyroglossal duct cyst（PPT p.244）：位於「前頸正中線」，上皮源自舌盲孔。"
+        },
         {
           "image": "lec_13_fig_37.jpg",
-          "caption": "114 Lab Q2（0922-2 Q30）：灰棕包膜肉眼＋雙層粉紅 oncocytic 腺管配淋巴間質 → Warthin tumor。"
-        },
-        {
-          "image": "lec_13_fig_38.jpg",
-          "caption": "115 Lab Q2 左圖（0922-2 Q31）：典型 Cribriform 洞洞樣排列 → Adenoid cystic carcinoma。"
+          "caption": "鰓裂囊腫 Branchial cleft cyst（PPT p.249）：位於「頸部上外側」，囊壁富含淋巴濾泡組織。"
         }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充圖譜 4｜117 級最新跑台原圖（PA 與 ACC）",
-      "subtitle": "117 級實考原圖複習（點擊放大檢視）",
-      "source_ref": "0922-2 共筆 p.87",
-      "figures": [
-        {
-          "image": "lec_13_fig_39.jpg",
-          "caption": "117 Lab Q1（0922-2 Q32）：灰白半透明似軟骨切面 → Pleomorphic adenoma。"
-        },
-        {
-          "image": "lec_13_fig_40.jpg",
-          "caption": "117 Lab Q2（0922-2 Q33）：Cribriform / Tubular / Solid 三型並列 → Adenoid cystic carcinoma。"
-        }
-      ]
-    },
-    {
-      "layout": "comparison_table",
-      "title": "頭頸實驗必考切片秒殺對照總表",
-      "subtitle": "考場 3 秒鎖定正確診斷的關鍵影像特徵",
-      "source_ref": "0922-1 / 0922-2 總整理",
-      "headers": [
-        "病灶名稱",
-        "必抓特徵（Gross / Micro）",
-        "臨床與陷阱考點"
       ],
-      "rows": [
-        [
-          "{{prof:Pleomorphic adenoma}}",
-          "灰白軟骨切面；ductal＋myoepithelial＋chondromyxoid stroma",
-          "最常見良性唾液腺瘤；須完整切除勿只 enucleation"
-        ],
-        [
-          "{{prof:Warthin tumor}}",
-          "灰棕囊性切面；雙層粉紅 oncocytic 上皮＋密集淋巴間質",
-          "抽菸中老年男；10% 多發/雙側；幾乎不惡變"
-        ],
-        [
-          "{{prof:Adenoid cystic carcinoma}}",
-          "Cribriform（瑞士起司洞）/ tubular / solid＋{{past:PNI}}",
-          "長得慢但極惡性；極易復發與肺轉移"
-        ],
-        [
-          "Mucoepidermoid carcinoma",
-          "囊腔混雜 mucus＋squamoid＋intermediate 三種細胞",
-          "最常見惡性唾液腺腫瘤"
-        ],
-        [
-          "{{past:Mucocele}}",
-          "下嘴唇紫藍波動；外滲黏液周圍**無上皮**（pseudocyst）",
-          "外傷咬傷引起；非真正腫瘤"
-        ],
-        [
-          "{{prof:Oral SCC}}",
-          "異型鱗狀細胞團突破基底膜向下侵犯＋角化珠",
-          "菸酒檳榔、TP53、field cancerization"
-        ],
-        [
-          "{{past:HSV infection}}",
-          "3M：Multinucleation、Molding、Margination",
-          "不只發生於免疫不全患者"
-        ],
-        [
-          "{{prof:Ameloblastoma}}",
-          "柵欄狀高柱狀上皮＋中央鬆散 stellate reticulum",
-          "良性但局部侵襲須 wide excision；最常見是 Odontoma"
-        ],
-        [
-          "{{past:OKC}}",
-          "瓦楞紙樣 parakeratosis＋整齊基底層＋cleft",
-          "高復發率須與其他齒源囊腫區分"
-        ],
-        [
-          "{{past:Nonkeratinizing NPC}}",
-          "細胞界線不清融合（syncytial）＋亮核大核仁＋淋巴球",
-          "東方人、EBV 相關、放療反應佳"
-        ],
-        [
-          "{{past:Inverted papilloma}}",
-          "良性上皮向下方間質內翻增生",
-          "易復發具惡變風險；與 EBV 無關"
-        ],
-        [
-          "{{past:Aspergillus}}",
-          "GMS 染出粗細均勻、有隔膜、45° 分枝菌絲",
-          "鼻腔鼻竇最常見黴菌感染"
-        ]
-      ]
-    },
-    {
-      "layout": "clinical_takeaways",
-      "title": "核心結論與考前速記",
-      "subtitle": "郭盈汝老師頭頸部實驗跑台必背口訣",
-      "source_ref": "0922-3 總結",
-      "items": [
+      "bullets": [
         {
-          "tag": "唾液腺三巨頭",
-          "text": "白亮軟骨黏液＝PA；灰棕雙層紅上皮＋淋巴＝Warthin；篩狀洞洞＋包神經 PNI＝ACC。"
-        },
-        {
-          "tag": "口腔與齒源性",
-          "text": "向下侵襲角化珠＝Oral SCC；核 3M＝HSV；柵欄柱狀＋鬆散網狀＝Ameloblastoma；瓦楞紙副角化＋裂隙＝OKC。"
-        },
-        {
-          "tag": "上呼吸道",
-          "text": "融合大核仁＋淋巴球＝NPC（EBV）；向內翻轉＝Inverted papilloma；45° 有隔菌絲＝Aspergillus。"
-        },
-        {
-          "tag": "頸部定位",
-          "text": "前頸正中＝Thyroglossal duct cyst；頸上外側＝Branchial cleft cyst；Paraganglioma 無法靠形態預測轉移。"
+          "head": "對應 Lecture 考點收斂",
+          "body": "**{{past:ACC}}**：生長雖慢卻極惡性，沿神經蔓延難以切淨 → **極易局部復發與遠端肺轉移**！**Paraganglioma**：Zellballen 細胞巢，**無法靠形態預測轉移風險**；**Cholesteatoma**：破壞聽小骨之**非腫瘤性**病灶。",
+          "exam": true
         }
       ]
     }
@@ -531,7 +417,7 @@ window.PATH_MID_LECTURES["13"] = {
     {
       "year": "117 lab-1 (0922-2 Q32)",
       "stem": "如圖所見，此病灶最可能是？",
-      "image": "lec_13_fig_39.jpg",
+      "image": "lec_13_fig_24.jpg",
       "options": [
         {
           "label": "(A)",
@@ -563,7 +449,7 @@ window.PATH_MID_LECTURES["13"] = {
     {
       "year": "117 lab-2 (0922-2 Q33)",
       "stem": "如圖所見，此病灶最可能是？",
-      "image": "lec_13_fig_40.jpg",
+      "image": "lec_13_fig_35.jpg",
       "options": [
         {
           "label": "(A)",
@@ -693,11 +579,11 @@ window.PATH_MID_LECTURES["13"] = {
       "stem": "如圖所見，此唾液腺腫瘤最可能是？",
       "images": [
         {
-          "image": "lec_13_fig_38.jpg",
+          "image": "lec_13_fig_32.jpg",
           "caption": "左圖：典型 Cribriform 篩狀排列"
         },
         {
-          "image": "lec_13_fig_29.jpg",
+          "image": "lec_13_fig_33.jpg",
           "caption": "右圖：中央神經束遭腫瘤環繞（PNI）"
         }
       ],
@@ -758,7 +644,7 @@ window.PATH_MID_LECTURES["13"] = {
     {
       "year": "115 / 114 / 113 lab-9 (0922-1 Q28)",
       "stem": "請問此腫瘤診斷最可能是？",
-      "image": "lec_13_fig_05.jpg",
+      "image": "lec_13_fig_04.jpg",
       "options": [
         {
           "label": "(A)",
@@ -854,7 +740,7 @@ window.PATH_MID_LECTURES["13"] = {
     {
       "year": "114 lab-2 (0922-2 Q30)",
       "stem": "如圖所見，此唾液腺腫瘤最可能是？",
-      "image": "lec_13_fig_37.jpg",
+      "image": "lec_13_fig_28.jpg",
       "options": [
         {
           "label": "(A)",
@@ -918,7 +804,7 @@ window.PATH_MID_LECTURES["13"] = {
     {
       "year": "113 lab-2 (0922-2 Q27)",
       "stem": "如圖所見，此唾液腺腫瘤最可能是？",
-      "image": "lec_13_fig_34.jpg",
+      "image": "lec_13_fig_23.jpg",
       "options": [
         {
           "label": "(A)",
@@ -950,7 +836,7 @@ window.PATH_MID_LECTURES["13"] = {
     {
       "year": "113 lab-3 (0922-2 Q29)",
       "stem": "如圖所見，此唾液腺腫瘤最可能是？",
-      "image": "lec_13_fig_36.jpg",
+      "image": "lec_13_fig_34.jpg",
       "options": [
         {
           "label": "(A)",
@@ -982,7 +868,7 @@ window.PATH_MID_LECTURES["13"] = {
     {
       "year": "112 lab-3 / 111 lab-2 (0922-2 Q26)",
       "stem": "如圖所見，此唾液腺腫瘤最可能是？",
-      "image": "lec_13_fig_34.jpg",
+      "image": "lec_13_fig_23.jpg",
       "options": [
         {
           "label": "(A)",
@@ -1014,7 +900,7 @@ window.PATH_MID_LECTURES["13"] = {
     {
       "year": "111 lab-1 (0922-2 Q25)",
       "stem": "如圖所見，此唾液腺腫瘤（病灶）最可能是？",
-      "image": "lec_13_fig_33.jpg",
+      "image": "lec_13_fig_20.jpg",
       "options": [
         {
           "label": "(A)",
@@ -1046,7 +932,7 @@ window.PATH_MID_LECTURES["13"] = {
     {
       "year": "111 lab-3 (0922-2 Q28)",
       "stem": "如圖所見，此唾液腺腫瘤最可能是？",
-      "image": "lec_13_fig_35.jpg",
+      "image": "lec_13_fig_27.jpg",
       "options": [
         {
           "label": "(A)",
@@ -1110,7 +996,7 @@ window.PATH_MID_LECTURES["13"] = {
     {
       "year": "111 lab-10 (0922-1 Q16)",
       "stem": "請問此喉部腫瘤診斷最可能是？",
-      "image": "lec_13_fig_04.jpg",
+      "image": "lec_13_fig_05.jpg",
       "options": [
         {
           "label": "(A)",

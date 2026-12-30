@@ -3,617 +3,322 @@ window.PATH_MID_LECTURES["11"] = {
     "id": "11",
     "code": "20260906-2/3",
     "title": "Introduction - Cellular Injury (LAB)",
-    "short_title": "細胞損傷大體標本（凝固／液化／乾酪／壞疽／出血性壞死）與顯微切片（脂肪肝、空泡性腎病、碳素沉著、萎縮、增生、梗塞、脂肪壞死）",
+    "short_title": "細胞損傷大體與顯微實驗——壞死五大形態（凝固／乾濕壞疽／出血梗塞／乾酪／液化／脂肪）、碳末沉著、可逆性空泡變化與四大適應變化",
     "teacher": "許志怡",
     "category": 2,
     "cat_label": "LAB｜病理學實驗與圖譜跑台",
     "difficulty": 3,
-    "recommended_years": "109–117（細胞損傷大體與顯微經典跑台圖譜）",
-    "exam_trend": "大體標本與顯微切片跑台核心：==Coagulative necrosis（脾臟／心肌梗塞）==、==Liquefactive necrosis（腦梗塞、macrophage）==、==Caseous necrosis（腎上腺／肺結核乳酪狀）==、==Gangrene（腳趾乾性／小腸濕性）==、==Fatty change（肝空泡）==、==Nodular hyperplasia（前列腺 PUG）==與 ==Hypertrophy（妊娠子宮／高血壓左心室）=="
+    "recommended_years": "111–116（與第 01 堂正課高度互補，幫助立體記憶形態變化）",
+    "exam_trend": "許志怡老師大體與顯微跑台經典標本，核心聚焦==壞死五大形態辨識==、==可逆性細胞腫脹與脂肪變性==，以及==適應變化（萎縮／肥大／增生）==。本版去重精選核心圖譜，並將第 01 堂正課機轉完整融入每個病例頁，無末尾重複總結。"
   },
   "sections": [
     {
       "layout": "editorial_lead",
-      "title": "實驗總覽與跑台導讀：細胞損傷（Gross & Micro）",
-      "subtitle": "整合 20260906-2 Gross Injury、20260906-3 Micro Cell 與共筆 Part 4 全部標本與切片",
-      "source_ref": "0906-2 Gross p.1–19｜0906-3 Micro p.1–46｜0906 共筆 p.79–99",
+      "title": "實驗總覽與導讀：細胞損傷（大體與顯微）",
+      "subtitle": "把「文字機轉」變成「一眼認出的組織長相」——10 組經典標本整合第 01 堂正課重點",
+      "source_ref": "0906-2 Gross Lab｜0906-3 Micro Lab｜共筆 p.78–96",
       "paragraphs": [
-        "本單元依序整理兩大實驗主題：Part A「大體標本（Gross Injury）」辨識各種壞死型態的肉眼外觀與成因；Part B「顯微切片（Micro Cell）」對照正常組織與可逆損傷／適應／不可逆壞死切片變化，建立最直覺的視覺記憶。",
-        "每組標本均採「圖譜精講頁」呈現，上方放置高清標本／切片圖，下方拆解辨識關鍵、病理機轉與臨床意義。閱讀完畢可搭配末尾的「易混淆對照總表」與 13 題歷屆圖譜題自我測驗。"
+        "細胞損傷是最基礎也最實用的病理基本功。本單元整合大體標本與光學顯微切片，**依病變類別整理為 10 組代表標本**（不再重複塞滿低倍／高倍近似圖），並把第 01 堂的 ATP 衰竭、缺血機轉、蛋白質變性 vs 酵素消化、可逆性蓄積與荷爾蒙適應直接寫進每一頁。",
+        "依照精簡閱讀規劃，本 LAB 不再擺放末尾重複總表或「核心結論與考前速記」，請直接一路讀完 10 組標本並搭配 13 題附圖練習。"
       ],
       "bullets": [
         {
-          "head": "大體壞死辨識主軸",
-          "body": "保留結構輪廓 → {{past:Coagulative necrosis}}（脾臟楔形、心肌）；軟化空洞 → {{past:Liquefactive necrosis}}（腦）；乳酪狀黃白斑塊 → {{past:Caseous necrosis}}（腎上腺、肺結核）；變黑 → Gangrene（乾性腳趾、濕性小腸）。"
+          "head": "不可逆損傷：六大壞死形態",
+          "body": "凝固性壞死（脾／心梗塞）｜乾／濕性壞疽（腳趾／腸道）｜出血性梗塞（肺）與碳末沉著（淋巴結）｜乾酪性壞死（腎上腺 TB）｜液化性壞死（腦梗塞）｜脂肪壞死（胰臟炎／皂化）。"
         },
         {
-          "head": "顯微適應與損傷主軸",
-          "body": "可逆空泡：肝 {{past:Fatty change}}、腎 PCT Vacuolar change；細胞適應：睪丸 {{past:Atrophy}}、甲狀腺 Diffuse hyperplasia、前列腺 {{past:Nodular hyperplasia}}。"
-        },
-        {
-          "head": "色素與特殊壞死",
-          "body": "淋巴結碳粒＋矽沉著 → Anthracosis / Silicosis；胰臟／脂肪組織皂化鈣化 → Fat necrosis。"
+          "head": "可逆性蓄積與細胞適應",
+          "body": "脂肪變性（Fatty liver）｜空泡性腎小管病變（Vacuolar nephrosis，PCT 水樣腫脹）｜睪丸萎縮（Atrophy）｜甲狀腺瀰漫性增生｜前列腺結節性增生（BPH）。"
         }
       ],
-      "study_route": "- p.1：01. 實驗總覽與跑台導讀：細胞損傷（Gross & Micro）\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3–17：核心圖譜與對照重點（共 18 頁，請搭配左側頁面表跳轉）\n- p.18：18. 核心結論與考前速記"
+      "exam_focus": "辨識口訣：保留輪廓但核消失＝**凝固性**；組織溶成洞＋泡沫巨噬細胞＝**液化性**；粉紅無結構起司塊＋肉芽腫＝**乾酪性**；白堊色皂化斑＝**脂肪壞死**；空白圓油滴推擠核＝**脂肪變性**。",
+      "study_route": "- p.1：01. 實驗總覽與導讀：細胞損傷（大體與顯微）\n- p.2：02. 今年考情攻略：必讀核心、可略過範圍與學習安排\n- p.3：03. Case 1｜Coagulative Necrosis（凝固性壞死：脾臟與心臟梗塞）\n- p.4：04. Case 2｜Dry Gangrene（乾性壞疽：缺血性腳趾壞死）\n- p.5：05. Case 3｜Wet Gangrene（濕性壞疽：缺血性腸道壞死）\n- p.6：06. Case 4｜Hemorrhagic Infarct & Anthracosis（肺出血性梗塞與淋巴結碳末沉著）\n- p.7：07. Case 5｜Caseous Necrosis（乾酪性壞死：腎上腺結核）\n- p.8：08. Case 6｜Liquefactive Necrosis（液化性壞死：腦部缺血性梗塞）\n- p.9：09. Case 7｜Fat Necrosis（脂肪壞死：脂肪組織酵素性皂化）\n- p.10：10. Case 8｜Fatty Change / Steatosis（可逆性脂肪變性：脂肪肝）\n- p.11：11. Case 9｜Vacuolar Nephrosis（可逆性細胞水樣腫脹：近曲腎小管）\n- p.12：12. Case 10｜細胞適應三大實例：睪丸萎縮、甲狀腺增生與攝護腺肥大（BPH）"
     },
     {
-      "layout": "figure_study",
-      "title": "大體圖譜 1｜脾臟梗塞與心肌梗塞（凝固性壞死）",
-      "subtitle": "壞死區域仍保留大致組織輪廓，但顏色變淡／偏黃且質地改變",
-      "source_ref": "0906-2 Gross p.3｜共筆 p.79–80",
-      "fig_pos": "top",
+      "layout": "narrative_figure",
+      "title": "Case 1｜Coagulative Necrosis（凝固性壞死：脾臟與心臟梗塞）",
+      "subtitle": "缺血導致結構蛋白與分解酵素雙雙變性——「鬼影輪廓」暫時保留但細胞核消失！",
+      "source_ref": "Gross p.3｜Micro p.34–37｜共筆 p.78, 80",
+      "fig_pos": "bottom",
+      "fig_grid": true,
       "keep_together": true,
-      "atlas_tags": [
-        "Gross",
-        "Coagulative necrosis",
-        "Infarct"
-      ],
+      "prose": "除了腦部之外，幾乎所有實質臟器（心、腎、脾）遭遇急性缺血時，都呈現典型的 **{{past:凝固性壞死（coagulative necrosis）}}**。大體上因脾臟與腎臟屬終末動脈供血，壞死區呈界線清楚的**灰白色楔形梗塞（pale/anemic infarct）**，尖端指向阻塞血管，底邊緊貼器官包膜。",
       "figures": [
         {
           "image": "lec_11_fig_01.jpg",
-          "caption": "脾臟切面（Gross p.3）：正常脾臟呈深紅色，病灶呈現淡黃白色楔形／三角形區域，屬凝固性壞死。"
+          "caption": "脾臟白色梗塞大體（Gross p.3）：包膜下典型楔形（wedge-shaped）蒼白黃白壞死區，周邊伴發炎充血暗紅邊緣。"
+        },
+        {
+          "image": "lec_11_fig_02.jpg",
+          "caption": "心肌梗塞大體（共筆 p.80）：缺血區域失去正常暗紅肉色，轉為界線分明的黃褐色軟化壞死區。"
         },
         {
           "image": "lec_11_fig_03.jpg",
-          "caption": "心臟切面 A（共筆 p.80）：先辨左右心（厚實為左心室、單薄為右心室）；壞死心肌顏色改變、略微凹陷。"
+          "caption": "正常脾臟顯微（Micro p.34）：紅髓與紫藍色白髓（淋巴濾泡）構造分明，細胞核深染清晰。"
         },
         {
           "image": "lec_11_fig_04.jpg",
-          "caption": "心臟切面 B（共筆 p.80）：冠狀動脈阻塞造成心肌梗塞（MI），屬凝固性壞死，仍保留大致心肌層結構。"
+          "caption": "脾臟凝固性壞死顯微（Micro p.36）：組織「架構輪廓（ghost architecture）」仍隱約可見，但細胞漿轉均質粉紅且細胞核消失（karyolysis）。"
         }
       ],
-      "panel_title": "肉眼辨識與臨床成因",
       "bullets": [
         {
-          "head": "Spleen Infarct",
-          "body": "病理＝{{past:Coagulative necrosis}}。典型呈**三角形／楔形蒼白區**（尖端指向阻塞血管）；最常源自左心血栓栓子塞住局部脾動脈分支。"
-        },
-        {
-          "head": "Myocardial Infarction",
-          "body": "心臟的凝固性壞死即為心肌梗塞，主因冠狀動脈 **Atherosclerosis** 併血栓阻塞；切面先分辨厚實的左心室與薄壁右心室。"
+          "head": "對應 Lecture 機轉與辨識關鍵",
+          "body": "嚴重缺血引發酸中毒，不僅使結構蛋白凝固，也**讓溶酶體分解酵素本身變性失活**，因此細胞無法自我溶解。顯微三大核變化依序為：**Pyknosis（核濃縮）→ Karyorrhexis（核碎裂）→ Karyolysis（核溶解消失）**。"
         }
       ]
     },
     {
-      "layout": "figure_study",
-      "title": "大體圖譜 2｜乾性／濕性壞疽與肺出血性壞死",
-      "subtitle": "Gangrene 分乾性（腳趾）、濕性（小腸）、氣性（細菌產氣）；肺臟具雙套血流故多為出血性梗塞",
-      "source_ref": "共筆 p.79, 81–82",
-      "fig_pos": "top",
+      "layout": "narrative_figure",
+      "title": "Case 2｜Dry Gangrene（乾性壞疽：缺血性腳趾壞死）",
+      "subtitle": "凝固性壞死加上水分蒸發——黑乾枯萎、與正常皮膚交界清晰！",
+      "source_ref": "共筆 p.79",
+      "fig_pos": "left",
       "keep_together": true,
-      "atlas_tags": [
-        "Gross",
-        "Gangrene",
-        "Hemorrhagic infarct"
-      ],
+      "prose_top": true,
+      "prose": "**壞疽（Gangrene）**並不是第六種獨立機轉，而是臨床描述**肢端或腸道等大範圍凝固性壞死**的名詞。當周邊動脈阻塞（如糖尿病足、動脈硬化、Buerger disease）導致下肢末梢缺血、且未合併嚴重細菌感染時，組織逐漸脫水乾燥、氧化變黑，形成**乾性壞疽（dry gangrene）**。",
       "figures": [
         {
-          "image": "lec_11_fig_02.jpg",
-          "caption": "腳趾乾性壞疽 Dry gangrene（共筆 p.79）：末梢缺血導致組織乾硬發黑、界線分明，常見於糖尿病患末端循環不良。"
-        },
-        {
           "image": "lec_11_fig_05.jpg",
-          "caption": "小腸濕性壞疽 Wet gangrene A（共筆 p.81）：腸壁呈黑紅色軟爛腫脹，保留腸道輪廓但伴明顯出血與水腫。"
+          "caption": "足趾乾性壞疽（共筆 p.79）：末梢趾頭呈乾癟焦黑色萎縮，與近端粉紅健康組織之間出現明顯分界線（line of demarcation）。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "對應 Lecture 臨床鑑別",
+          "body": "因水分少不利細菌滋長，進展較緩慢、全身中毒風險較低，但一旦合併細菌感染便會迅速轉變為**濕性壞疽（wet gangrene）**，引發敗血症與致命危機。"
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "Case 3｜Wet Gangrene（濕性壞疽：缺血性腸道壞死）",
+      "subtitle": "缺血壞死疊加腸道細菌大量繁殖——腫脹、黑紫、惡臭且伴液化破壞！",
+      "source_ref": "共筆 p.81",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "腸道內原本就充滿大量細菌，加上腸繫膜動脈栓塞、腸扭轉（volvulus）或絞扼性疝氣造成腸壁缺血時，壞死腸段迅速被嗜中性球酵素與細菌分解，形成典型的**濕性壞疽（wet gangrene）**。",
+      "figures": [
+        {
+          "image": "lec_11_fig_06.jpg",
+          "caption": "腸道濕性壞疽大體（共筆 p.81）：缺血腸段明顯暗紫黑腫脹、失去正常亮澤，漿膜面充血水腫。"
         },
         {
           "image": "lec_11_fig_07.jpg",
-          "caption": "肺切面出血性壞死與碳素沉著（共筆 p.82）：深紅黑實變區為肺梗塞（PE），黑色斑點為碳粒沉積（Anthracosis）。"
-        },
-        {
-          "image": "lec_11_fig_08.jpg",
-          "caption": "肺梗塞切面放大（共筆 p.82）：肺臟因肺動脈＋支氣管動脈雙套供血，栓塞後仍見血液滲入形成出血性梗塞。"
+          "caption": "腸道壞疽切面（共筆 p.81）：腸壁黏膜脫落出血、質地脆爛易穿孔，與正常粉紅腸段形成對比。"
         }
       ],
-      "panel_title": "關鍵鑑別與機轉",
       "bullets": [
         {
-          "head": "Gangrene 三型比較",
-          "body": "**乾性壞疽**：乾硬發黑、常見手腳末梢（DM 血管阻塞）。**濕性壞疽**：腫大軟爛黑紅、起水泡（小腸因栓塞／扭轉／腸套疊阻塞）。**氣性壞疽**：厭氧菌感染產氣。"
-        },
-        {
-          "head": "肺出血性壞死 vs 碳素沉著",
-          "body": "深紅黑色＝下肢 **DVT** 掉落造成 Pulmonary emboli / infarct；純黑色點塊＝**Anthracosis**（碳粒沉積）。"
+          "head": "對應 Lecture 機轉",
+          "body": "濕性壞疽＝**凝固性壞死 ＋ 繼發性細菌感染 → 疊加液化性壞死（liquefactive component）**。臨床極易發生腸穿孔、腹膜炎與敗血性休克，屬於**外科緊急開刀適應症**。"
         }
       ]
     },
     {
-      "layout": "figure_study",
-      "title": "大體圖譜 3｜腎上腺乾酪性壞死與小腸對照",
-      "subtitle": "Caseous necrosis 介於凝固與液化之間，外觀如起司乳酪；皮質與髓質界線完全喪失",
-      "source_ref": "0906-2 Gross p.18｜共筆 p.81–82",
-      "fig_pos": "top",
+      "layout": "narrative_figure",
+      "title": "Case 4｜Hemorrhagic Infarct & Anthracosis（肺出血性梗塞與淋巴結碳末沉著）",
+      "subtitle": "雙重血供臓器栓塞＝暗紅楔形梗塞；吸入碳粒被巨噬細胞吞進淋巴結＝黑色素沉著",
+      "source_ref": "共筆 p.82｜Micro p.14–16",
+      "fig_pos": "bottom",
+      "fig_grid": true,
       "keep_together": true,
-      "atlas_tags": [
-        "Gross",
-        "Caseous necrosis",
-        "TB"
-      ],
+      "prose": "這組標本同時展現了兩種肺部／胸腔常見的色素與出血變化：肺臟因具備**肺動脈＋支氣管動脈雙重血流供應**，遠端栓塞後血液仍可滲入鬆軟的肺泡腔，形成**出血性梗塞（red / hemorrhagic infarct）**；而都市居民吸入的煤煙碳粒，則會被肺泡巨噬細胞吞噬後順著淋巴管運至肺門淋巴結，形成無害的**碳末沉著（anthracosis）**。",
       "figures": [
         {
+          "image": "lec_11_fig_08.jpg",
+          "caption": "肺出血性梗塞大體（共筆 p.82）：肋膜下方呈暗紅棕色實變楔形病灶，常見於下肢深靜脈血栓（DVT）引發之肺栓塞。"
+        },
+        {
           "image": "lec_11_fig_09.jpg",
-          "caption": "正常腎上腺切面（Gross p.18）：可清楚區分外層金黃色皮質（cortex）與內層淺棕色髓質（medulla）。"
+          "caption": "淋巴結碳末沉著低倍（Micro p.14）：淋巴竇與皮質間散在黑色顆粒團塊，不破壞整體淋巴濾泡構造。"
         },
         {
           "image": "lec_11_fig_10.jpg",
-          "caption": "腎上腺乾酪性壞死（Gross p.18）：皮髓質結構混亂不清，呈現黃白色起司乳酪樣壞死並伴局灶黑點出血。"
-        },
-        {
-          "image": "lec_11_fig_06.jpg",
-          "caption": "小腸濕性壞疽另一視角（共筆 p.81）：腸壁明顯腫脹充血變黑，屬腸繫膜動脈阻塞合併側枝血流灌注。"
+          "caption": "碳末沉著高倍（Micro p.15）：巨噬細胞質內充滿粗黑不透光碳粒（外源性色素），須與棕色內源性 hemosiderin / melanin 鑑別。"
         }
       ],
-      "panel_title": "考點與補充",
       "bullets": [
         {
-          "head": "Caseous necrosis（乾酪性壞死）",
-          "body": "經典見於 **Tuberculosis（結核病）** 侵犯肺臟或腎上腺；外觀呈黃白{{past:乳酪狀}}，既有壞死結構痕跡但已明顯變形崩解。"
-        },
-        {
-          "head": "腦部液化性壞死補充",
-          "body": "腦部大體標本見兩半球不對稱、出現明顯**空洞**（見歷屆題 Q11 附圖）；注意切面微歪或殘留腦膜勿誤判。"
+          "head": "對應 Lecture 色素鑑別重點",
+          "body": "**Anthracosis（碳末）**：最常見外源性色素，呈**純黑色**，一般無害但嚴重煤礦暴露可演變為 CWP。對照：含鐵血黃素（**hemosiderin**）呈金棕色、**Prussian blue 染鮮藍**；脂褐質（**lipofuscin**）為老化磨損棕黃顆粒。"
         }
       ]
     },
     {
-      "layout": "figure_study",
-      "title": "顯微圖譜 1｜脂肪肝（Fatty change, liver）",
-      "subtitle": "肝細胞質內出現大小不一的透明圓形空泡（lipid vacuoles）——可逆性細胞損傷",
-      "source_ref": "0906-3 Micro p.3–6｜共筆 p.84",
-      "fig_pos": "top",
+      "layout": "narrative_figure",
+      "title": "Case 5｜Caseous Necrosis（乾酪性壞死：腎上腺結核）",
+      "subtitle": "白黃色易碎像乳酪——肉芽腫性發炎（特別是 TB）的招牌壞死形態！",
+      "source_ref": "Gross p.18｜共筆 p.95",
+      "fig_pos": "bottom",
+      "fig_grid": true,
       "keep_together": true,
-      "atlas_tags": [
-        "Micro",
-        "Reversible injury",
-        "Liver"
-      ],
+      "prose": "**{{past:乾酪性壞死（caseous necrosis）}}**常見於肺結核或其他結核桿菌感染部位（含淋巴結、腎上腺）。壞死區既不像凝固性保留輪廓，也不像液化性完全融化成水，而是由破碎的細胞碎片與脂質聚集而成，大體外觀呈現柔軟易碎、**像乾起司（cheese-like）一樣的黃白色均質團塊**。",
       "figures": [
         {
           "image": "lec_11_fig_11.jpg",
-          "caption": "正常肝臟結構圖（Micro p.3）：肝小葉中央為 central vein，六角頂點為 portal triad，中間呈放射狀 hepatic cords。"
-        },
-        {
-          "image": "lec_11_fig_13.jpg",
-          "caption": "脂肪肝低倍（Micro p.4）：肝小葉內散布大量透明圓形空泡，周邊仍可見 central vein 與 portal triad。"
-        },
-        {
-          "image": "lec_11_fig_14.jpg",
-          "caption": "脂肪肝中倍（Micro p.5）：大小不一的 clear vacuoles 聚集於肝細胞內，將細胞核擠向邊緣。"
-        },
-        {
-          "image": "lec_11_fig_15.jpg",
-          "caption": "脂肪肝高倍（Micro p.6）：脂肪在脫水製片過程被溶出形成空白圓洞，此為可逆性脂質代謝停滯變化。"
-        }
-      ],
-      "panel_title": "核心考點",
-      "bullets": [
-        {
-          "head": "組織辨識",
-          "body": "肝細胞索間出現許多透明圓形 **{{past:vacuoles}}**（大泡性為主，核被擠偏）。常見於**酗酒、肥胖、糖尿病**患者。"
-        },
-        {
-          "head": "可逆性判斷",
-          "body": "{{past:Fatty change}} 屬於**可逆性細胞損傷**（reversible injury），移除致傷因素後可恢復。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "顯微圖譜 2｜空泡性腎病（Vacuolar nephrosis, kidney）",
-      "subtitle": "近曲小管（PCT）細胞質出現細小透明空泡——亦屬可逆性水腫變性",
-      "source_ref": "0906-3 Micro p.8–11｜共筆 p.85",
-      "fig_pos": "top",
-      "keep_together": true,
-      "atlas_tags": [
-        "Micro",
-        "Reversible injury",
-        "Kidney"
-      ],
-      "figures": [
-        {
-          "image": "lec_11_fig_16.jpg",
-          "caption": "正常腎臟皮質（Micro p.8）：包含腎絲球、較紅且刷狀緣明顯的近曲小管（PCT），以及管腔較乾淨的遠曲小管（DCT）。"
-        },
-        {
-          "image": "lec_11_fig_17.jpg",
-          "caption": "空泡性腎病低倍（Micro p.9）：皮質區可見部分腎小管上皮顏色變淡、出現許多細小空泡。"
-        },
-        {
-          "image": "lec_11_fig_18.jpg",
-          "caption": "空泡性腎病中倍（Micro p.10）：空泡主要集中於近曲小管（PCT）上皮細胞質內。"
-        },
-        {
-          "image": "lec_11_fig_19.jpg",
-          "caption": "空泡性腎病高倍（Micro p.11）：典型 vacuolar change（可逆性），需與脂肪肝的大圓空泡區分。"
-        }
-      ],
-      "panel_title": "PCT vs DCT 複習",
-      "bullets": [
-        {
-          "head": "定位技巧",
-          "body": "看到**腎絲球**就知道位於皮質（cortex）。**PCT** 細胞質較嗜酸（偏紅）、刷狀緣顯得毛毛髒髒的；DCT 管腔較清楚乾淨。"
-        },
-        {
-          "head": "病理判讀",
-          "body": "PCT 細胞質內見透明空泡＝**Vacuolar change**（hydropic / vacuolar degeneration），屬於**可逆性變化**。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "顯微圖譜 3｜淋巴結碳素沉著病（Anthracosis, LN）",
-      "subtitle": "黑色碳粒色素堆積於巨噬細胞內，常合併矽顆粒導致的纖維化結節（Silicosis）",
-      "source_ref": "0906-3 Micro p.13–16｜共筆 p.85–86",
-      "fig_pos": "top",
-      "keep_together": true,
-      "atlas_tags": [
-        "Micro",
-        "Pigment",
-        "Lymph node"
-      ],
-      "figures": [
-        {
-          "image": "lec_11_fig_20.jpg",
-          "caption": "正常淋巴結（Micro p.13）：外圍具緻密包膜（capsule），皮質含淋巴濾泡與生發中心（germinal center）。"
-        },
-        {
-          "image": "lec_11_fig_21.jpg",
-          "caption": "Anthracosis 低倍（Micro p.14）：淋巴結內可見明顯黑色色素沈積與成束狀粉紅色纖維化病灶。"
-        },
-        {
-          "image": "lec_11_fig_22.jpg",
-          "caption": "Anthracosis 中倍（Micro p.15）：巨噬細胞吞噬大量吸入之黑色碳粒後經淋巴運送至此沉積。"
-        },
-        {
-          "image": "lec_11_fig_23.jpg",
-          "caption": "Anthracosis 高倍（Micro p.16）：粗黑顆粒狀外源性碳色素位於巨噬細胞質內（合併矽粉塵可誘發纖維化 silicosis）。"
-        }
-      ],
-      "panel_title": "關鍵機制",
-      "bullets": [
-        {
-          "head": "外源性色素來源",
-          "body": "吸入空氣中的**碳粒**先被肺泡巨噬細胞吞噬，再經淋巴管攜帶至肺門淋巴結堆積形成 Anthracosis。"
-        },
-        {
-          "head": "纖維化線索",
-          "body": "切片中成束的粉紅旋渦狀纖維化區域常提示同時暴露於**矽顆粒（silicosis）**，刺激纖維母細胞增生。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "顯微圖譜 4｜睪丸萎縮（Atrophy, testis）",
-      "subtitle": "老化導致曲細精管基底膜顯著玻璃樣增厚（hyaline change），精原細胞大幅減少",
-      "source_ref": "0906-3 Micro p.18–22｜共筆 p.87",
-      "fig_pos": "top",
-      "keep_together": true,
-      "atlas_tags": [
-        "Micro",
-        "Adaptation",
-        "Atrophy"
-      ],
-      "figures": [
-        {
-          "image": "lec_11_fig_24.jpg",
-          "caption": "正常睪丸低倍（Micro p.18）：滿滿排列緊密的曲細精管（seminiferous tubules）。"
-        },
-        {
-          "image": "lec_11_fig_25.jpg",
-          "caption": "正常睪丸高倍（Micro p.19）：管內充滿多層生精細胞（spermatogenic cells）、Sertoli cells 與成熟精子。"
-        },
-        {
-          "image": "lec_11_fig_26.jpg",
-          "caption": "睪丸萎縮低倍（Micro p.21）：曲細精管壁明顯增厚變粉紅半透明，管腔內細胞顯著稀疏。"
-        },
-        {
-          "image": "lec_11_fig_27.jpg",
-          "caption": "睪丸萎縮高倍（Micro p.22）：典型基底膜玻璃樣變性（hyaline change），內部僅剩少許精原細胞。"
-        }
-      ],
-      "panel_title": "三大辨識特徵",
-      "bullets": [
-        {
-          "head": "Atrophy 核心指標",
-          "body": "1. 曲細精管周圍基底膜明顯**增厚**。\n2. 管壁呈霧霧粉紅半透明的 **hyaline change**。\n3. 管內 **spermatogonia 數量劇減**（與老化有關）。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "顯微圖譜 5｜甲狀腺瀰漫性增生（Diffuse hyperplasia）",
-      "subtitle": "濾泡大小不一、上皮堆疊向管腔突起（luminal infolding）＋膠質邊緣出現吸收空泡",
-      "source_ref": "0906-3 Micro p.24–27｜共筆 p.88",
-      "fig_pos": "top",
-      "keep_together": true,
-      "atlas_tags": [
-        "Micro",
-        "Adaptation",
-        "Hyperplasia"
-      ],
-      "figures": [
-        {
-          "image": "lec_11_fig_28.jpg",
-          "caption": "正常甲狀腺（Micro p.24）：均勻濾泡內充滿粉紅平滑膠質（colloid），周圍為單層扁平至立方濾泡上皮。"
-        },
-        {
-          "image": "lec_11_fig_29.jpg",
-          "caption": "Diffuse hyperplasia 低倍（Micro p.25）：濾泡大小差異明顯，部分上皮往管腔內乳突狀折疊。"
-        },
-        {
-          "image": "lec_11_fig_30.jpg",
-          "caption": "Diffuse hyperplasia 中倍（Micro p.26）：濾泡細胞增生為高柱狀多層，出現顯著 luminal infolding。"
-        },
-        {
-          "image": "lec_11_fig_31.jpg",
-          "caption": "Diffuse hyperplasia 高倍（Micro p.27）：膠質邊緣可見明顯白色扇形空泡——resorption lacunae（過度活躍分泌之證據）。"
-        }
-      ],
-      "panel_title": "臨床連結",
-      "bullets": [
-        {
-          "head": "Graves disease 典型切片",
-          "body": "TSH 受體受自體抗體刺激 → **follicular cell 增生**、向腔內突起（**luminal infolding**），膠質周邊出現吸收空泡（**resorption lacunae**），臨床表現甲狀腺功能亢進。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "顯微圖譜 6｜前列腺結節性增生（Nodular hyperplasia）",
-      "subtitle": "尿道周圍腺體（PUG）與間質增生形成結節，腺體呈多層乳突狀向管腔突起",
-      "source_ref": "0906-3 Micro p.29–32｜共筆 p.88–89",
-      "fig_pos": "top",
-      "keep_together": true,
-      "atlas_tags": [
-        "Micro",
-        "Adaptation",
-        "BPH"
-      ],
-      "figures": [
-        {
-          "image": "lec_11_fig_32.jpg",
-          "caption": "正常前列腺與 BPH 位置示意（Micro p.29）：結節增生主要發生於尿道周圍腺體（periurethral glands, PUG），壓迫尿道造成排尿困難。"
-        },
-        {
-          "image": "lec_11_fig_35.jpg",
-          "caption": "前列腺結節性增生低倍（Micro p.30）：低倍下即可見清楚的結節狀排列（nodular pattern）。"
-        },
-        {
-          "image": "lec_11_fig_36.jpg",
-          "caption": "前列腺結節性增生中倍（Micro p.31）：增生腺體呈現明顯向管腔內的皺摺突起（luminal infolding）。"
-        },
-        {
-          "image": "lec_11_fig_37.jpg",
-          "caption": "前列腺結節性增生高倍（Micro p.32）：腺體上皮堆疊增厚成多層結構，與間質共同增生。"
-        }
-      ],
-      "panel_title": "秒殺關鍵",
-      "bullets": [
-        {
-          "head": "臨床＋顯微雙特徵",
-          "body": "高齡男性、頻尿／排尿困難／解不乾淨 → {{past:Nodular hyperplasia}}（{{past:Hyperplasia of glands}}）。切片抓兩點：**低倍結節狀**＋**高倍多層 luminal infolding**。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "顯微圖譜 7｜脾臟新鮮梗塞（Fresh infarct, spleen）",
-      "subtitle": "凝固性壞死最經典的顯微證據：細胞輪廓保留（cell shadows），但細胞核完全消失",
-      "source_ref": "0906-3 Micro p.34–37｜共筆 p.89–90",
-      "fig_pos": "top",
-      "keep_together": true,
-      "atlas_tags": [
-        "Micro",
-        "Coagulative necrosis",
-        "Spleen"
-      ],
-      "figures": [
-        {
-          "image": "lec_11_fig_38.jpg",
-          "caption": "正常脾臟（Micro p.34）：紅髓（red pulp，充滿紅血球）與白髓（white pulp，含中央動脈與大量淋巴球）分明。"
-        },
-        {
-          "image": "lec_11_fig_39.jpg",
-          "caption": "脾臟梗塞低倍（Micro p.35）：右上角蒼白楔形區域為梗塞區，周圍環繞出血與發炎的深藍紅邊界帶。"
-        },
-        {
-          "image": "lec_11_fig_40.jpg",
-          "caption": "脾臟梗塞中倍（Micro p.36）：蒼白區域僅見粉紅色無核細胞輪廓（cell shadows），與左側正常有核細胞形成強烈對比。"
-        },
-        {
-          "image": "lec_11_fig_41.jpg",
-          "caption": "脾臟梗塞高倍（Micro p.37）：典型凝固性壞死（coagulative necrosis）——完全缺乏細胞核但保留組織骨架影。"
-        }
-      ],
-      "panel_title": "考前重點",
-      "bullets": [
-        {
-          "head": "一眼判斷三層次",
-          "body": "蒼白壞死區（無核、留 **cell shadow**）→ 深紅藍交界帶（出血＋發炎浸潤）→ 正常紅白髓。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "顯微圖譜 8｜陳舊性腦梗塞與脂肪組織壞死",
-      "subtitle": "腦梗塞液化消失＋foamy macrophages；脂肪壞死見輪廓破壞、皂化與深紫鈣化灶",
-      "source_ref": "0906-3 Micro p.39–41, 45–46｜共筆 p.90–91",
-      "fig_pos": "top",
-      "keep_together": true,
-      "atlas_tags": [
-        "Micro",
-        "Liquefactive necrosis",
-        "Fat necrosis"
-      ],
-      "figures": [
-        {
-          "image": "lec_11_fig_42.jpg",
-          "caption": "正常大腦皮質（Micro p.39）：清楚可見六層神經元分布結構。"
-        },
-        {
-          "image": "lec_11_fig_43.jpg",
-          "caption": "腦梗塞低倍（Micro p.40）：腦膜充血出血，實質破壞崩解呈現空洞與液化。"
-        },
-        {
-          "image": "lec_11_fig_44.jpg",
-          "caption": "腦梗塞高倍（Micro p.41）：無細胞輪廓且聚集大量泡沫狀巨噬細胞（foamy macrophages），屬典型液化性壞死。"
-        },
-        {
-          "image": "lec_11_fig_45.jpg",
-          "caption": "脂肪組織壞死 A（Micro p.45）：脂肪細胞膜破壞變形、細胞核消失，伴深藍紫色局灶鈣化（focal calcification）。"
-        }
-      ],
-      "panel_title": "機轉比較",
-      "bullets": [
-        {
-          "head": "Liquefactive necrosis（腦）",
-          "body": "腦組織富含脂質、支架少，缺血中風後迅速被酶消化成液狀空洞，吸引大量 **{{past:macrophages}}** 清除碎片。"
-        },
-        {
-          "head": "Fat necrosis（脂肪）",
-          "body": "游離脂肪酸與鈣離子結合發生**皂化（saponification）**，切片可見深紫色 **focal calcification**。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_gallery",
-      "title": "補充切片圖譜｜脂肪壞死高倍、正常肝放大與前列腺對照",
-      "subtitle": "完整保留 0906-3 實驗教材剩餘高清對照圖",
-      "source_ref": "0906-3 Micro p.3, 29, 46",
-      "figures": [
-        {
-          "image": "lec_11_fig_46.jpg",
-          "caption": "脂肪組織壞死高倍（Micro p.46）：左半部尚存破碎輪廓但無核，右半部崩解嚴重並出現鈣化沉積。"
+          "caption": "正常腎上腺切面（Gross p.18）：外層鮮黃皮質與內層灰褐髓質層次分明，包覆於腹膜後脂肪內。"
         },
         {
           "image": "lec_11_fig_12.jpg",
-          "caption": "正常肝小葉放大圖（Micro p.3）：中央靜脈向外放射排列的肝索與肝竇（sinusoids）。"
+          "caption": "腎上腺乾酪性壞死（Gross p.18）：正常皮髓質被大塊黃白色起司樣壞死組織完全取代；若雙側破壞將導致 Addison disease（腎上腺皮質功能不全）。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "對應 Lecture 顯微特徵",
+          "body": "H&E 下見**無結構均質粉紅色壞死核心**，外圍被類上皮巨噬細胞（epithelioid macrophages）、**Langhans 多核巨細胞**與淋巴球環繞，形成經典**肉芽腫（granuloma）**。確認病原須加做 **Acid-fast stain（AFB）**。"
         }
       ]
     },
     {
-      "layout": "figure_gallery",
-      "title": "補充切片圖譜｜正常前列腺局部對照",
-      "subtitle": "完整保留 0906-3 Micro p.29 剩餘兩幅參考圖",
-      "source_ref": "0906-3 Micro p.29",
+      "layout": "narrative_figure",
+      "title": "Case 6｜Liquefactive Necrosis（液化性壞死：腦部缺血性梗塞）",
+      "subtitle": "大腦富含脂質與水解酵素——缺血後組織直接「融化掏空」，巨噬細胞清道夫進場打包！",
+      "source_ref": "Micro p.39–41｜共筆 p.96",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "雖然缺血在其他臟器都造成凝固性壞死，唯獨在**中樞神經系統（大腦）**因神經組織富含脂質、缺乏結締組織支架，一旦發生缺血性腦中風（或各臟器嚴重細菌膿腫），分解酵素會直接把死細胞徹底液化溶解，最終形成**充滿液體的空洞（cystic cavity）**。",
       "figures": [
         {
-          "image": "lec_11_fig_33.jpg",
-          "caption": "正常前列腺參考圖 B（Micro p.29）：均勻的腺泡與間質分布對照組。"
+          "image": "lec_11_fig_13.jpg",
+          "caption": "正常腦皮質顯微（Micro p.39）：粉紅神經網質（neuropil）均勻綿密，散在三角形錐體神經元與少量膠細胞。"
         },
         {
-          "image": "lec_11_fig_34.jpg",
-          "caption": "正常前列腺參考圖 C（Micro p.29）：單層腺體排列與尿道相對位置示意。"
+          "image": "lec_11_fig_14.jpg",
+          "caption": "腦梗塞液化壞死低倍（Micro p.40）：腦組織崩解掏空形成界線清楚的空腔（cavity），正常皮質結構完全消失。"
+        },
+        {
+          "image": "lec_11_fig_15.jpg",
+          "caption": "腦梗塞液化壞死高倍（Micro p.41）：空腔邊緣擠滿吞食脂質髓鞘碎片後變得胖圓空泡狀的**泡沫巨噬細胞（foamy macrophages / gitter cells）**。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "對應 Lecture 考點提醒",
+          "body": "常見於兩大情境：① **中樞神經系統缺血性壞死**；② **局部細菌／黴菌膿腫（abscess）**，因嗜中性球釋放大量蛋白酶將組織液化成膿液。陳舊腦梗塞邊緣則可見反應性星形膠質增生（gliosis）。"
         }
       ]
     },
     {
-      "layout": "comparison_table",
-      "title": "易混淆切片與大體標本對照總表",
-      "subtitle": "把「器官 × 關鍵變化 × 對應診斷 × 可逆性」一次收攏",
-      "source_ref": "共筆 p.92–93 重點整理",
-      "headers": [
-        "病變 / 診斷",
-        "代表器官",
-        "肉眼 / 顯微關鍵特徵",
-        "分類 / 性質"
+      "layout": "narrative_figure",
+      "title": "Case 7｜Fat Necrosis（脂肪壞死：脂肪組織酵素性皂化）",
+      "subtitle": "急性胰臟炎漏出 Lipase → 游離脂肪酸＋鈣離子＝粉白皂化斑與紫藍鈣化邊緣！",
+      "source_ref": "Micro p.45–46",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "**脂肪壞死（Fat necrosis）**並不是真正的特定細胞死亡機轉，而是**脂肪組織遭受酵素消化**（如急性胰臟炎釋放 activated pancreatic lipase）或**物理外傷**（如乳房撞傷）後產生的特徵形態。釋出的游離脂肪酸與體內 **Ca²⁺** 結合發生**皂化反應（saponification）**，大體上形成肉眼可見的白堊色斑點（chalky-white areas）。",
+      "figures": [
+        {
+          "image": "lec_11_fig_16.jpg",
+          "caption": "脂肪壞死低倍（Micro p.45）：正常清亮空泡狀脂肪細胞輪廓變得模糊、細胞質填滿粉紅均質霧狀物質，周邊伴發炎細胞浸潤。"
+        },
+        {
+          "image": "lec_11_fig_17.jpg",
+          "caption": "脂肪壞死高倍（Micro p.46）：脂肪酸與鈣結合沉積後於 H&E 下呈現**深紫藍色鈣化顆粒（basophilic calcification）**，周圍出現多核巨噬細胞吞噬脂質。"
+        }
       ],
-      "rows": [
-        [
-          "{{past:Coagulative necrosis}}",
-          "脾臟、心肌",
-          "楔形蒼白區；細胞輪廓保留（cell shadows）但無核",
-          "不可逆壞死"
-        ],
-        [
-          "{{past:Liquefactive necrosis}}",
-          "大腦（中風）",
-          "實質成空洞、無細胞輪廓，充滿 foamy macrophages",
-          "不可逆壞死"
-        ],
-        [
-          "{{past:Caseous necrosis}}",
-          "肺臟、腎上腺",
-          "乳酪／起司狀黃白斑塊，皮髓質消失，常見 TB",
-          "不可逆壞死"
-        ],
-        [
-          "Dry / Wet Gangrene",
-          "腳趾 / 小腸",
-          "乾硬發黑（DM）／黑紅腫脹軟爛（腸阻塞）",
-          "特殊壞死"
-        ],
-        [
-          "Hemorrhagic necrosis",
-          "肺臟",
-          "深紅黑實變區（DVT → PE，雙套血流供血）",
-          "特殊壞死"
-        ],
-        [
-          "{{past:Fatty change}}",
-          "肝臟",
-          "肝細胞內大小不一透明大空泡，核擠邊緣",
-          "可逆性損傷"
-        ],
-        [
-          "Vacuolar nephrosis",
-          "腎臟（PCT）",
-          "近曲小管細胞質內細小透明空泡",
-          "可逆性損傷"
-        ],
-        [
-          "Anthracosis / Silicosis",
-          "肺臟、淋巴結",
-          "巨噬細胞內黑色碳粒＋束狀矽纖維化",
-          "色素沉積"
-        ],
-        [
-          "{{past:Atrophy}}",
-          "睪丸、老人腦",
-          "基底膜玻璃樣增厚、精原細胞↓；腦迴變小腦溝深",
-          "細胞適應"
-        ],
-        [
-          "Diffuse hyperplasia",
-          "甲狀腺",
-          "濾泡大小不一、luminal infolding、resorption lacunae",
-          "細胞適應"
-        ],
-        [
-          "{{past:Nodular hyperplasia}}",
-          "前列腺（PUG）",
-          "低倍結節狀、高倍多層腺體 luminal infolding",
-          "細胞適應"
-        ],
-        [
-          "Fat necrosis",
-          "脂肪組織",
-          "輪廓模糊無核、深紫 focal calcification（皂化）",
-          "特殊壞死"
-        ]
+      "bullets": [
+        {
+          "head": "對應 Lecture 病理與臨床連結",
+          "body": "此處的鈣化屬**失養性鈣化（dystrophic calcification）**——因為血鈣原本正常，甚至在重度急性胰臟炎時，大量鈣離子被吸去腹腔進行皂化反應，反而會引發臨床上的**低血鈣（hypocalcemia）**！"
+        }
       ]
     },
     {
-      "layout": "clinical_takeaways",
-      "title": "核心結論與考前速記",
-      "subtitle": "跑台與選擇題 30 秒必背口訣",
-      "source_ref": "0906-2/3 總結",
-      "items": [
+      "layout": "narrative_figure",
+      "title": "Case 8｜Fatty Change / Steatosis（可逆性脂肪變性：脂肪肝）",
+      "subtitle": "肝細胞內堆積過多三酸甘油酯——製片時脂肪被酒精溶掉，變成乾淨圓亮的白空泡！",
+      "source_ref": "Micro p.3–6｜共筆 p.95–96",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "**脂肪變性（Steatosis）**是最典型的**可逆性細胞內物質蓄積**，最常發生於脂肪代謝樞紐——**肝臟**。常見原因包括**酗酒（台灣與全球最常見毒物因）、肥胖、糖尿病、蛋白質熱量營養不良**，以及缺氧或某些藥物。",
+      "figures": [
         {
-          "tag": "壞死三兄弟",
-          "text": "留輪廓無核＝凝固性（脾、心）；空洞＋巨噬細胞＝液化性（腦）；乳酪起司狀＝乾酪性（肺、腎上腺 TB）。"
+          "image": "lec_11_fig_18.jpg",
+          "caption": "正常肝小葉顯微（Micro p.3）：肝細胞呈整齊條索放射排列，細胞質粉紅細緻飽滿、核位於中央。"
         },
         {
-          "tag": "壞疽兩型",
-          "text": "腳趾乾黑＝Dry gangrene；小腸黑紅腫爛＝Wet gangrene；肺深紅黑＝出血性梗塞（DVT）。"
+          "image": "lec_11_fig_19.jpg",
+          "caption": "脂肪肝低倍（Micro p.4）：大量白色圓形大空泡（macrovesicular steatosis）均勻塞滿肝小葉，遠看就像脂肪組織。"
         },
         {
-          "tag": "可逆空泡",
-          "text": "大圓空泡在肝＝Fatty change（酗酒／肥胖）；小空泡在腎 PCT＝Vacuolar nephrosis。"
+          "image": "lec_11_fig_20.jpg",
+          "caption": "脂肪肝高倍（Micro p.5）：單一大油滴將肝細胞核扁平地推擠至邊緣，呈現典型「戒環樣（signet-ring like）」外觀；只要移除誘因仍可完全復原！"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "對應 Lecture 染色原理",
+          "body": "在標準石蠟包埋切片過程中，脂肪會被有機溶劑（二甲苯／酒精）洗掉，因此 **H&E 下只剩空白透明圓洞**。若要直接證明是脂質，須改用**冷凍切片（frozen section）**搭配 **Oil Red O 或 Sudan IV**（染成橘紅色）。"
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "Case 9｜Vacuolar Nephrosis（可逆性細胞水樣腫脹：近曲腎小管）",
+      "subtitle": "缺血或毒素導致 Na⁺/K⁺-ATPase 停擺——水分灌進細胞形成模糊淡白空泡",
+      "source_ref": "Micro p.8–10",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "**水樣變化（Hydropic change / vacuolar degeneration）**是細胞面對缺血、低鉀血症或腎毒性物質（如顯影劑、高滲透糖液、部分化療藥）時最早出現的**可逆性形態變化**。最常受波及的是代謝耗氧量極高的**近曲腎小管（PCT）上皮**。",
+      "figures": [
+        {
+          "image": "lec_11_fig_21.jpg",
+          "caption": "正常腎皮質顯微（Micro p.8）：腎小球結構正常，近曲腎小管上皮細胞質飽滿粉紅，管腔輪廓整齊。"
         },
         {
-          "tag": "增生與肥大",
-          "text": "妊娠子宮／高血壓左心室＝Hypertrophy；前列腺多層 luminal infolding＝Nodular hyperplasia；甲狀腺吸收空泡＝Diffuse hyperplasia。"
+          "image": "lec_11_fig_22.jpg",
+          "caption": "空泡性腎病變低倍（Micro p.9）：大量近曲小管細胞體積膨大、顏色變淺蒼白，腎小管管腔看似狹窄。"
+        },
+        {
+          "image": "lec_11_fig_23.jpg",
+          "caption": "空泡性腎病變高倍（Micro p.10）：細胞質充滿大小不一的淡染水樣空泡（hydropic vacuoles），但**細胞核仍在中央完整未推偏、無壞死**。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "與脂肪變性的 1 秒辨識",
+          "body": "**脂肪空泡（Steatosis）**：邊界銳利清晰、大圓泡常**將細胞核擠扁推到邊緣**。**水樣空泡（Hydropic）**：雲霧狀模糊小泡、**細胞核維持在中央完整**，本質是 ATP 衰竭造成 Na⁺ 與水分湧入胞內與內質網擴張。"
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "Case 10｜細胞適應三大實例：睪丸萎縮、甲狀腺增生與攝護腺肥大（BPH）",
+      "subtitle": "器官縮小＝Atrophy；濾泡變高折疊＝Hyperplasia；基質＋腺體結節增生＝BPH！",
+      "source_ref": "Micro p.21, 25, 30–31｜共筆 p.95",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "keep_together": true,
+      "prose": "當組織面對長期壓力、刺激或內分泌訊號改變時，細胞會先透過**可逆性適應（adaptation）**存活下來。這四張切片完整涵蓋臨床最常考的萎縮（**Atrophy**）與增生（**Hyperplasia**）兩大形態。",
+      "figures": [
+        {
+          "image": "lec_11_fig_24.jpg",
+          "caption": "睪丸萎縮 Atrophy（Micro p.21）：曲細精管顯著縮小、基底膜增厚纖維化，管內失去成熟精子僅餘少數 Sertoli 細胞。"
+        },
+        {
+          "image": "lec_11_fig_25.jpg",
+          "caption": "甲狀腺瀰漫性增生 Diffuse hyperplasia（Micro p.25）：受刺激（如 Graves disease）後濾泡上皮由扁平變高柱狀並向管腔內折疊形成乳頭狀突起，周邊膠體被大量消耗呈現「咬邊空泡（scalloping）」。"
+        },
+        {
+          "image": "lec_11_fig_26.jpg",
+          "caption": "攝護腺結節性增生 BPH 低倍（Micro p.30）：老年男性在 DHT 刺激下，腺體與平滑肌纖維間質雙雙增生，形成境界清楚的多發結節，壓迫尿道導致排尿困難。"
+        },
+        {
+          "image": "lec_11_fig_27.jpg",
+          "caption": "BPH 高倍（Micro p.31）：仍維持良性「雙層結構」——內層分泌性柱狀細胞＋外層基底細胞（basal cells 存在＝排除腺癌的關鍵！）。"
+        }
+      ],
+      "bullets": [
+        {
+          "head": "對應 Lecture 適應核心機轉",
+          "body": "**Atrophy** 主靠蛋白質合成減少與 **Ubiquitin-proteasome 系統**加速分解（常伴自噬與 lipofuscin）。**BPH（{{past:nodular hyperplasia}}）**屬生理／荷爾蒙誘導之增生（由 **DHT** 驅動），@@絕非攝護腺癌前病變！@@（對照：心肌高血壓左室肥厚屬 **Hypertrophy**，因為心肌細胞為永久細胞不會分裂）。"
         }
       ]
     }
@@ -715,7 +420,7 @@ window.PATH_MID_LECTURES["11"] = {
     {
       "year": "117 / 115 (Part 4 Q13)",
       "stem": "85 歲男性，前列腺變大、頻尿、解不乾淨。前列腺切片箭頭所指為何種變化？（參考 Q9 圖）",
-      "image": "lec_11_fig_50.jpg",
+      "image": "lec_11_fig_31.jpg",
       "options": [
         {
           "label": "(A)",
@@ -747,7 +452,7 @@ window.PATH_MID_LECTURES["11"] = {
     {
       "year": "115 / 114 / 113 (Part 4 Q10)",
       "stem": "85 歲男性高血壓多年，其左心室（左圖）比正常人（右圖）厚，其心肌變化下列何者最適當？",
-      "image": "lec_11_fig_51.jpg",
+      "image": "lec_11_fig_32.jpg",
       "options": [
         {
           "label": "(A)",
@@ -779,7 +484,7 @@ window.PATH_MID_LECTURES["11"] = {
     {
       "year": "115 / 114 / 112 (Part 4 Q8)",
       "stem": "肺部之乳酪狀病灶（左圖），切片箭頭所指粉紅色部位（右圖），下列何者最適當？",
-      "image": "lec_11_fig_49.jpg",
+      "image": "lec_11_fig_30.jpg",
       "options": [
         {
           "label": "(A)",
@@ -811,7 +516,7 @@ window.PATH_MID_LECTURES["11"] = {
     {
       "year": "114 / 113 (Part 4 Q12)",
       "stem": "20 歲男性，過度肥胖，肝切片見許多空白 vacuoles（箭頭），下列何者最適當？",
-      "image": "lec_11_fig_53.jpg",
+      "image": "lec_11_fig_34.jpg",
       "options": [
         {
           "label": "(A)",
@@ -843,7 +548,7 @@ window.PATH_MID_LECTURES["11"] = {
     {
       "year": "113 (Part 4 Q11)",
       "stem": "腦中風空洞狀病灶（左圖），顯微鏡下見很多 macrophages（右圖），下列何者最適當？",
-      "image": "lec_11_fig_52.jpg",
+      "image": "lec_11_fig_33.jpg",
       "options": [
         {
           "label": "(A)",
@@ -906,7 +611,7 @@ window.PATH_MID_LECTURES["11"] = {
     {
       "year": "112 (Part 4 Q9)",
       "stem": "85 歲先生排尿困難，prostate 切面有許多 nodule（左圖），切片箭頭部位（右圖），下列何者最適當？",
-      "image": "lec_11_fig_50.jpg",
+      "image": "lec_11_fig_31.jpg",
       "options": [
         {
           "label": "(A)",
@@ -938,7 +643,7 @@ window.PATH_MID_LECTURES["11"] = {
     {
       "year": "111 / 110 / 109 (Part 4 Q4)",
       "stem": "懷孕時，子宮的變化（如圖），下列何者最適當？",
-      "image": "lec_11_fig_47.jpg",
+      "image": "lec_11_fig_28.jpg",
       "options": [
         {
           "label": "(A)",
@@ -1001,7 +706,7 @@ window.PATH_MID_LECTURES["11"] = {
     {
       "year": "111 / 110 / 109 (Part 4 Q6)",
       "stem": "酗酒之肥胖男子，肝切片見許多 vacuoles（如圖），下列何者最適當？",
-      "image": "lec_11_fig_48.jpg",
+      "image": "lec_11_fig_29.jpg",
       "options": [
         {
           "label": "(A)",
