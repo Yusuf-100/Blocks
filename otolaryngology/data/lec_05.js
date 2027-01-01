@@ -14,170 +14,229 @@ window.ENT_LECTURES["05"] = {
   "sections": [
     {
       "layout": "editorial_lead",
-      "title": "口咽疾病與頸部腫塊總覽",
-      "subtitle": "Diseases of Oropharynx and Neck Mass｜戴世光教授代課（2026/09/24）",
+      "title": "課程總覽與零基礎導讀：口咽疾病與頸部腫塊",
+      "subtitle": "Diseases of Oropharynx and Neck Mass｜戴世光教授代課（力博宏教材・2026/09/24）",
       "source_ref": "共筆 p.1–53；投影片 1.1–1.44、2.1–2.35",
       "paragraphs": [
-        "本堂涵蓋耳鼻喉科兩大臨床支柱：**Part I 口咽解剖、吞嚥生理、咽喉炎、扁桃腺疾病與口咽癌（OPSCC）**，以及 **Part II 頸部解剖、頸部腫塊評估（Neck Mass）與深頸部感染（DNI）**。",
-        "今年由 ==戴世光老師== 代課並負責出題。從歷屆題庫比對可發現：==113–116 級== 的 20 題完全吻合戴世光老師的固定題型（4 選 1、常問「下列何者不正確」、微調 1–2 個字）；而 **117 級**（3 題）題幹精簡且出現 5 選 1 題型，與 113–116 風格不同，請勿將 117 視為唯一模板。"
+        "本堂涵蓋耳鼻喉科兩大核心臨床支柱：**Part I 口咽解剖、吞嚥生理、咽喉炎、扁桃腺與腺樣體疾病、口咽癌（OPSCC）**，以及 **Part II 頸部解剖與淋巴結分區、頸部腫塊臨床評估（Neck Mass）、先天性與腫瘤性腫塊、深頸部感染（DNI）**。",
+        "今年由 ==戴世光老師== 代課並出題。歷屆比對顯示：==113–116 級== 共 20 題高度重複（Part I 每年 3 題、Part II 每年 2 題），採 4 選 1 且愛考「下列何者不正確」，往往僅微調 1–2 個字；**117 級**（3 題）題風簡短且出現 5 選 1，風格與戴世光不同，作觀念補強即可。本次升級將原本壓縮的 24 頁擴展為 **37 頁零基礎完整學習手冊**，把每個解剖關係、致癌機轉、評估順序與致命急症都拆解清楚。"
       ],
       "bullets": [
         {
-          "head": "Part I｜口咽部四大核心",
-          "body": "@@口咽邊界與神經支配（CN9/10/12）@@、@@吞嚥五階段與咽期 ≤1 秒@@、@@咽喉炎（Viral／GABHS／Candida）與扁桃腺@@、@@HPV(+) vs. HPV(−) OPSCC@@。"
+          "head": "Part I｜口咽解剖、吞嚥與發炎／腫瘤",
+          "body": "@@口咽上下界線與轉移性耳痛（Jacobson／Arnold）@@、@@吞嚥 1+4 期與咽期 ≤1 秒四步驟@@、@@VFSS vs. FEES 比較與 UADT 菌叢平衡@@、@@病毒／GABHS／念珠菌咽喉炎@@、@@Waldeyer's ring 與 T&A 適應症／併發症@@、@@HPV(+) vs. HPV(−) OPSCC 與 AJCC 第八版分期@@。",
+          "exam": true
         },
         {
-          "head": "Part II｜頸部腫塊與深頸部感染",
-          "body": "@@深頸筋膜三層與間隙@@、@@年齡分層與腫塊處置順序（內視鏡先於 open biopsy）@@、@@第二鰓裂異常與甲狀舌骨囊腫@@、@@DNI 急症與四大間隙感染@@。"
+          "head": "Part II｜頸部解剖、腫塊與深頸部感染",
+          "body": "@@前後三角、頸部淋巴結 Level I–VII 與深頸筋膜三層@@、@@年齡分層與標準評估順序（內視鏡先於 open biopsy）@@、@@鰓裂異常（2nd 為主）與甲狀舌骨囊腫（Sistrunk）@@、@@DNI 治療五大鐵律與四大間隙急症（PTA、Ludwig angina、咽旁、後咽／Danger space）@@。",
+          "exam": true
         },
         {
-          "head": "螢光筆與標記規則",
-          "body": "黃底僅標記 **113–116 戴世光考古** 的精確考過名詞；紅底為 **老師課堂或共筆明確強調** 的核心重點；≤112 舊老師專屬內容與未細教細節皆已降級標示。"
+          "head": "螢光筆與標記閱讀說明",
+          "body": "黃底僅標記 **113–116 戴世光核心考古** 的精確考過名詞（不含 117 獨立題風與 ≤112 舊老師題）；紅底為 **老師課堂或共筆明確強調** 的重點；略過／未細教的補充內容（如風濕熱 Jones criteria、冷門咽喉炎、1st／3rd／4th 鰓裂）皆已完整寫明並標示「僅供參考」以便考前快速跳讀。"
         }
       ],
-      "exam_focus": "- **Part I 五大鐵律（113–116 必考）**：\n  1. 扁桃腺 {{past:無傳入淋巴管}}（{{past:no afferent lymphatics}}），淋巴只流出、不流入。\n  2. {{past:腺樣體}}位於{{past:鼻咽}}，不在口咽；{{past:7 歲}}相對體積最大，15 歲後退縮。\n  3. 口咽上界只到軟顎，{{prof:不含硬顎}}；轉移性耳痛經 {{prof:CN9}}／{{prof:CN10}}。\n  4. 吞嚥 {{past:pharyngeal phase}} 屬反射動作、耗時 {{past:≤ 1 秒}}；{{past:FEES}} 看不到食道期。\n  5. {{past:OPSCC}} 分 HPV(+)／HPV(−) 兩病、{{past:TNM 分期}}不同；HPV(+) 易頸部轉移、{{past:放射治療敏感性}}高、{{past:預後較佳}}。\n- **Part II 兩大必刷題型（113–116 年年考）**：\n  1. **>40 歲固定無痛頸腫塊**：高度懷疑{{past:惡性頸部轉移}} → 先做{{past:頭頸部內視鏡}}找原發位切片，絕不可一開始就 open biopsy。\n  2. **深頸部感染（DNI）**：先顧呼吸道、抽培養後**立即**給{{past:經驗性抗生素}}（{{past:不需等候細菌培養}}）；留意 {{past:Ludwig angina}} 與 {{past:mediastinitis}}。",
-      "skip_scope": "- **老師未細教／僅供參考（已灰字或降級）**：風濕熱診斷細節（Jones criteria）、扁桃腺手術影片細部步驟、部分細菌性咽喉炎冷門菌種（B. pertussis、T. pallidum 等）。\n- **舊老師（≤112）複選題細節**：如 Lincoln highway 比喻、Node of Rouviere、Horner syndrome 交感壓迫與 Investing layer 範圍，已保留在對應段落並明確標註「舊老師考點」。\n- **117 級獨立觀念（風格不同，順手掌握）**：靜止時環咽肌主動收縮維持關閉（117-46）、第二鰓裂囊腫位於 SCM 前方及顎二腹肌後腹與莖突舌骨肌深層（117-16）。",
-      "study_route": "- **第 1 輪（必搶分｜約 25 分鐘）**：p.3 口咽邊界與耳痛 → p.5–7 咽期 ≤1 秒與 VFSS／FEES → p.11–12 Waldeyer's ring 與扁桃腺炎 → p.13–15 HPV(+) vs. (−) OPSCC → p.18 頸腫塊流程 → p.20–22 DNI 與 Ludwig angina → p.25 總整理。\n- **第 2 輪（補完整性｜約 15 分鐘）**：p.4 隱窩與結石 → p.8–10 正常菌叢／GABHS／念珠菌 → p.16–17 深頸筋膜與肌肉神經 → p.19 先天頸部腫塊 → p.23–24 咽旁／後咽間隙與 X 光。\n- **第 3 輪（實戰驗收）**：切至「考古題練習」，先刷 **113–116 級（20 題核心）**，再看 **117 級（3 題）** 與 **≤112 舊老師（11 題）**。"
+      "exam_focus": "- **Part I 五大必背鐵律（113–116 連年出題）**：\n  1. 扁桃腺 {{past:無傳入淋巴管}}（{{past:no afferent lymphatics}}），淋巴只流出不流入。\n  2. {{past:腺樣體}}位於{{past:鼻咽}}而非口咽；{{past:7 歲}}相對體積最大，15 歲後退縮。\n  3. 口咽上界只到軟顎，{{prof:不含硬顎}}；轉移性耳痛經 {{prof:CN9}}／{{prof:CN10}}。\n  4. 吞嚥 {{past:pharyngeal phase}} 為反射動作、耗時 {{past:≤ 1 秒}}；{{past:FEES}} 看不到食道期。\n  5. {{past:OPSCC}} 分 HPV(+)／HPV(−) 兩套 {{past:TNM 分期}}；HPV(+) 易頸轉移、{{past:放射治療敏感性}}最高、{{past:預後較佳}}。\n- **Part II 兩大必刷題型（113–116 年年照考）**：\n  1. **>40 歲固定無痛頸腫塊**：高度懷疑 {{past:惡性頸部轉移}} → 先做 {{past:頭頸部內視鏡}} 找原發位切片，絕不可先做 open biopsy。\n  2. **深頸部感染（DNI）**：先顧氣道、採培養後立刻給 {{past:經驗性抗生素}}（{{past:不需等候細菌培養}}）；慎防 {{past:Ludwig angina}} 與 {{past:mediastinitis}}。",
+      "skip_scope": "- **完整保留教學但標記低優先（考前可略過）**：風濕熱 Modified Jones Criteria、其他特殊細菌性／非感染性咽喉炎（白喉、淋病、Vincent angina、TB、LPR 等）、1st／3rd／4th 鰓裂異常細部與 T&A 手術影片細節。\n- **舊老師（≤112）專屬細節**：如 Lincoln highway、Node of Rouviere、Horner syndrome（交感神經鏈受壓）、前／後抗生素時代病因演變，皆已清楚標註「舊老師考點」且不上黃紅螢光。\n- **117 級獨立觀念（風格不同，順手掌握）**：靜止時環咽肌主動收縮關閉（117-46）、HPV(+) 仍受吸菸史與治療方式影響（117-30）、第二鰓裂囊腫位於 SCM 前方與二腹肌後腹／莖突舌骨肌深層（117-16）。",
+      "study_route": "按「基礎解剖 → 生理與評估 → 感染與腫瘤 → 急症收斂」閱讀：先讀 Part I 的 p.3–9（口咽邊界／耳痛／吞嚥四步驟與 VFSS vs. FEES／UADT 菌叢），接著攻克 p.10–22（GABHS、p.12–13 補充低優先、念珠菌、Waldeyer's ring 與 T&A、HPV(+)/(−) OPSCC）；再進入 Part II 的 p.23–26（頸部三角／Level I–VII／深頸筋膜），依序讀 p.27–31（頸部腫塊流程、隱匿原發位、鰓裂與 TGDC），最後讀 p.32–39（DNI 五大鐵律與四大間隙急症），p.40 收尾並刷 34 題歷屆考古。"
     },
     {
       "layout": "figure_study",
-      "title": "口咽部解剖邊界、神經血管與轉移性耳痛",
-      "subtitle": "Part I｜為何喉嚨發炎或長腫瘤，病人常抱怨「耳朵痛」？",
-      "source_ref": "共筆 p.3–4, 19；投影片 1.3–1.6",
+      "title": "口咽部位置、上下前後邊界與共同通道",
+      "subtitle": "Part I｜先畫出咽部三段地圖：口咽上界只到軟顎，不含硬顎！",
+      "source_ref": "共筆 p.3；投影片 1.3",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_05_fig_1.jpg",
-          "caption": "咽部三段矢狀剖面：上方 nasopharynx（含 adenoid）、中段 oropharynx（紅框，前接 oral cavity）、下方 hypopharynx（紫框）。口咽只到軟顎，不含硬顎。"
+          "caption": "咽部三段矢狀剖面：上方為鼻咽（nasopharynx，含腺樣體 adenoid）、中段紅框為口咽（oropharynx，前接口腔）、下方紫框為下咽（hypopharynx）。口咽只到軟顎，不包含硬顎。"
         }
       ],
-      "panel_title": "位置、神經支配與血管淋巴",
-      "prose": "口咽部（oropharynx）位於口腔後方、咽部中段，是 **呼吸道與消化道的共同腔室**；上接鼻咽、前接口腔、下接下咽。",
+      "panel_title": "咽部三段定位與口咽精確邊界",
+      "prose": "剛接觸耳鼻喉科時，最容易把「口腔（oral cavity）」、「口咽（oropharynx）」與「鼻咽（nasopharynx）」混為一談。想像一條從頭顱底部延伸到食道的垂直通道（pharynx），它依前方開口分成上、中、下三段：上段接鼻腔為 **鼻咽**、中段接口腔為 **口咽**、下段接喉部後方為 **下咽**。口咽位於口腔後方、咽部中段，是 @@呼吸道與消化道的共同腔室（common chamber）@@，食物與空氣都會通過這裡。",
       "bullets": [
         {
-          "head": "上下與前後邊界（老師強調）",
-          "body": "上界為 **軟顎（soft palate，C2）**，{{prof:不含硬顎}}（hard palate 屬口腔）；下界為 @@舌骨（hyoid bone，C3 上緣）@@；前方經 @@palatoglossal arch@@ 連接口腔，兩側為 palatine tonsil。注意：{{past:腺樣體}}位於{{past:鼻咽}}，不屬於口咽。",
+          "head": "四面解剖邊界（上界為經典考點）",
+          "body": "- **上界**：**軟顎（soft palate，約 C2 椎體高度）**，{{prof:不含硬顎}}（hard palate 屬於口腔！）。\n- **下界**：@@舌骨（hyoid bone，約 C3 上緣）@@，往下接下咽。\n- **前界**：@@顎舌弓（palatoglossal arch，即前柱 anterior pillar）@@，左右兩側圍出 **口咽峽（oropharyngeal isthmus）** 與口腔相通；舌後 1/3 的舌根（BOT）亦屬口咽。\n- **側界**：@@顎扁桃腺（palatine tonsil）@@ 與 @@顎咽弓（palatopharyngeal arch，即後柱 posterior pillar）@@。",
           "exam": true
         },
         {
-          "head": "神經支配與轉移性耳痛（Referred Otalgia）",
-          "body": "- **主要感覺／運動**：感覺由 {{prof:CN9}}（舌咽神經）、運動由 {{prof:CN10}}（迷走神經）主導。\n- **舌根（BOT，舌後 1/3）運動**：@@CN12（hypoglossal n.）@@；軟顎：@@CN5-2、CN5-3、CN10@@。\n- **{{prof:轉移性耳痛}}**：因 {{prof:CN9}} 的 @@tympanic（Jacobson）branch@@ 與 {{prof:CN10}} 的 @@auricular（Arnold）branch@@ 同時支配耳部，口咽病變常表現為「耳朵痛但耳鏡檢查正常」。",
+          "head": "臨床常見混淆區：這些「不在」口咽！",
+          "body": "- **硬顎（hard palate）** 與 **舌前 2/3（oral tongue）**：皆屬於 **口腔（oral cavity）**，癌症分類與放射治療敏感性完全不同。\n- **{{past:腺樣體}}（adenoid／pharyngeal tonsil）**：位於 **{{past:鼻咽}}（nasopharynx）** 最上方後壁，不屬於口咽！",
           "exam": true
         },
         {
-          "head": "血管供應與淋巴回流",
-          "body": "動脈主要由 @@外頸動脈（ECA）分支@@（主要為 lingual、facial a.）供應，血流豐富易出血。淋巴主要引流至頸部 @@level II、level III@@；中線結構（@@BOT、軟顎、後咽壁@@）具 **雙側淋巴引流（bilateral drainage）**，腫瘤易兩側轉移。",
-          "exam": true
+          "head": "口咽的四大生理任務",
+          "body": "1. **說話（speech production）**：作為發音共鳴腔（resonance tract）。\n2. **呼吸（respiration）**：氣流進出喉與肺部的通道。\n3. **免疫防禦（host defense）**：環繞豐富的 Waldeyer's ring 淋巴組織，攔截吸入或吞入的病原。\n4. **吞嚥（deglutition）**：主導關鍵的 **咽期（pharyngeal phase）**。"
         }
       ],
       "callout": {
-        "kind": "tip",
-        "title": "臨床直覺：耳痛卻耳膜正常，下一步看哪裡？",
-        "body": "務必檢查 **口咽、舌根、扁桃腺、下咽與喉部**，排除急性咽喉炎、扁桃腺周圍膿瘍或隱匿性口咽癌經 CN9／CN10 傳導的轉移性耳痛。"
+        "kind": "basic",
+        "title": "零基礎小技巧：自己照鏡子分出「口腔」與「口咽」",
+        "body": "張開嘴說「啊——」，前段硬硬的骨性上顎是 **硬顎（口腔）**；後面會往上抬的軟肉是 **軟顎（口咽起點）**；兩側前柱（palatoglossal arch）之後看到的扁桃腺、懸雍垂後方咽壁，以及舌根，才真正屬於 **口咽部**。"
+      }
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "口咽神經血管、淋巴回流與轉移性耳痛",
+      "subtitle": "Part I｜為什麼喉嚨發炎或長腫瘤，病人常先抱怨「耳朵痛」？",
+      "source_ref": "共筆 p.3–4, 19；投影片 1.4–1.6",
+      "columns": [
+        {
+          "title": "神經支配、血管供應與淋巴回流",
+          "prose": "口咽的肌肉與感覺高度複雜，因為它必須在不到一秒內協調「呼吸閉鎖」與「吞嚥推進」；同時血流與淋巴網絡極度豐富，決定了手術出血風險與癌症轉移路線。",
+          "bullets": [
+            {
+              "head": "神經支配（依部位分工）",
+              "body": "- **口咽大部分感覺**：{{prof:CN9}}（舌咽神經，glossopharyngeal n.）主導（少部分經 CN10）。\n- **口咽大部分運動**：{{prof:CN10}}（迷走神經，vagus n.）支配咽縮肌群。\n- **舌根（BOT，舌後 1/3）運動**：@@CN12（hypoglossal n.，舌下神經）@@（全舌運動皆為 CN12；舌前 2/3 oral tongue 屬口腔）。\n- **軟顎（soft palate）**：感覺 @@CN5-2@@；感覺＋運動 @@CN5-3、CN10@@。",
+              "exam": true
+            },
+            {
+              "head": "血管供應（手術易出血）",
+              "body": "幾乎所有 **外頸動脈（external carotid a., ECA）** 分支皆有參與供應，主要為 @@lingual a.（舌動脈）與 facial a.（顏面動脈）@@。內頸動脈（ICA）在頸部 **沒有分支**，直接上行供應大腦。因微血管網豐富，口咽發炎或手術出血機會高。"
+            },
+            {
+              "head": "淋巴回流與雙側轉移特性",
+              "body": "口咽淋巴極為豐富，主要回流至頸部上、中段 **@@Level II 與 Level III@@** 淋巴結。\n- **雙側淋巴引流（bilateral drainage）**：跨過中線的結構——**@@BOT、軟顎、後咽壁（posterior pharyngeal wall）@@**——腫瘤或感染極易向頸部兩側同時轉移！\n- 補充（供參）：後咽壁亦會回流至後咽淋巴結（retropharyngeal nodes），與發炎及深層轉移有關。",
+              "exam": true
+            }
+          ]
+        },
+        {
+          "title": "{{prof:轉移性耳痛}}（Referred Otalgia）機制",
+          "prose": "當大腦同時收到來自咽喉與耳朵、卻走在同一條神經幹線上的痛覺訊號時，大腦容易「誤判來源」，讓病人覺得是耳朵在痛——這就是耳鼻喉科門診極常見的 **{{prof:轉移性耳痛}}**。",
+          "bullets": [
+            {
+              "head": "兩條關鍵「共用神經線」",
+              "body": "1. **{{prof:CN9}} 的鼓室支（tympanic / @@Jacobson's nerve@@）**：支配中耳腔黏膜與耳咽管；同時 CN9 也支配口咽與扁桃腺窩感覺。\n2. **{{prof:CN10}} 的耳支（auricular / @@Arnold's nerve@@）**：支配外耳道後下壁與耳膜外側部分；同時 CN10 也支配下咽、喉部與部分口咽。",
+              "exam": true
+            },
+            {
+              "head": "門診紅線警覺：耳痛卻耳膜正常",
+              "body": "若病人抱怨單側耳痛，但 **耳鏡檢查（otoscopy）外耳道與鼓膜完全正常**，千萬別只開耳朵滴劑就放人回家！必須依神經路徑往下檢查：\n- **口咽／扁桃腺／舌根**：排除急性咽喉炎、扁桃腺周圍膿瘍（PTA）或隱匿性口咽癌。\n- **下咽／喉部／食道**：排除梨狀窩癌或喉癌經 CN10 Arnold's nerve 引起之耳痛。",
+              "exam": true
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "kind": "exam",
+        "title": "記憶錨點：兩條「耳痛神經」",
+        "body": "記口訣 **「9 雅（Jacobson）中耳、10 阿（Arnold）外耳」**：{{prof:CN9}} → Jacobson's branch（鼓室支）連口咽扁桃腺；{{prof:CN10}} → Arnold's branch（耳支）連下咽喉部。遇到耳鏡正常的單側耳痛，務必內視鏡掃視整個咽喉！"
       }
     },
     {
       "layout": "figure_study",
-      "title": "扁桃腺隱窩（Crypt）與口咽周圍潛在間隙",
-      "subtitle": "Part I｜隱窩增加抗原接觸，卻也是結石與隱匿腫瘤的藏身處",
+      "title": "扁桃腺隱窩（Crypt）、結石與鄰近潛在間隙",
+      "subtitle": "Part I｜隱窩是免疫接觸的大面積設計，卻也是結石與隱匿腫瘤的藏身處",
       "source_ref": "共筆 p.4；投影片 1.6",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_05_fig_2.jpg",
-          "caption": "上圖為扁桃腺上皮隱窩（crypt）的組織學盲端管道；左下可見凹凸不平的隱窩表面，右下箭頭所指為常見良性扁桃腺結石（tonsillolith）。"
+          "caption": "上方組織圖為扁桃腺上皮向內凹陷形成的盲端隱窩（crypt）；左下可見凹凸不平的隱窩表面，右下箭頭所指為常見的良性扁桃腺結石（tonsillolith）。"
         }
       ],
-      "panel_title": "微觀構造與鄰近頸部間隙",
-      "prose": "扁桃腺並非平滑球體，其表面覆滿向內凹陷的 **盲端上皮管道（blind tubules），稱為隱窩（crypt）**。",
+      "panel_title": "微觀構造與周圍兩大潛在頸部間隙",
+      "prose": "正常扁桃腺並不是一顆光滑的丸子，它的表面布滿向深處凹陷、有死胡同盡頭（dead end）的 **上皮盲端管道（blind tubules），稱為隱窩（crypt）**。這項設計有雙面刃：它一方面極大化免疫細胞接觸外來抗原的面積，另一方面卻也製造了容易藏污納垢與遮蔽早期病灶的盲區。",
       "bullets": [
         {
-          "head": "隱窩（Crypt）的生理與臨床意義",
-          "body": "1. **免疫功能**：大幅增加上皮表面積，讓淋巴組織直接接觸外來抗原。\n2. **良性問題**：易堆積食物殘渣與代謝脫落物，形成 @@扁桃腺結石（tonsillolith）@@ 與口臭，屬常見現象。\n3. **診斷陷阱**：隱窩深且表面凹凸不平，早期 **口咽癌** 若起源於隱窩深處，表面常看起來正常，極易漏診。",
+          "head": "隱窩（Crypt）的三大臨床意義",
+          "body": "1. **免疫接觸最大化**：像皺褶般大幅增加上皮表面積，讓淋巴組織直接採樣吸入與吞入的抗原。\n2. **良性結石形成**：死胡同內易堆積食物殘渣、脫落上皮與細菌代謝物，鈣化形成 **@@扁桃腺結石（tonsillolith）@@**，常伴隨異物感或口臭，屬於常見良性現象。\n3. **惡性腫瘤診斷陷阱**：因隱窩深且表面凹凸不平，早期 **口咽癌（OPSCC，尤其 HPV+）** 常起源於隱窩深處黏膜，肉眼看表面甚至完全平滑正常，極易漏診！",
           "exam": true
         },
         {
-          "head": "鄰近兩大潛在頸部間隙（Potential Spaces）",
-          "body": "- 咽部兩側：@@parapharyngeal space（咽旁間隙）@@。\n- 咽部後方：@@retropharyngeal space（後咽間隙）@@。\n平時保留咽部滑動與頸部轉動空間；一旦感染突破筋膜或腫瘤侵犯，即演變成深頸部感染或跨間隙擴散。",
+          "head": "口咽鄰近兩大潛在頸部間隙（Potential Spaces）",
+          "body": "- **兩側**：@@parapharyngeal space（咽旁間隙）@@，緊貼咽壁外側與頸動脈鞘。\n- **後方**：@@retropharyngeal space（後咽間隙）@@，位於咽後壁與頸椎之間。\n平時這些間隙只含鬆散結締組織，負責 **保留咽部吞嚥時的滑動空間與頸部轉動自由度**；但一旦感染突破筋膜或腫瘤侵犯，它們就會變成高速擴散的隧道（見 Part II 深頸部感染）。",
           "exam": true
         }
       ],
       "callout": {
         "kind": "warning",
-        "title": "臨床警覺",
-        "body": "當病人出現不明原因頸部淋巴轉移（CUP），即使扁桃腺表面看似平滑，仍可能藏在隱窩深處，必要時需行 **扁桃腺切除術（tonsillectomy）** 才能完整病理取樣。"
+        "title": "臨床警覺：隱匿性腫瘤取樣不可只「抓表面」",
+        "body": "當病人出現不明原因頸部淋巴轉移（CUP），即使肉眼與內視鏡下扁桃腺看起來平滑無異樣，腫瘤仍可能躲在 **隱窩（crypt）深處**；因此必要時需進行 **同側或雙側扁桃腺切除術（tonsillectomy）** 做完整連續切片檢查，而不是只做表面一小塊切片。"
       }
     },
     {
       "layout": "figure_study",
       "title": "正常吞嚥五階段（1 + 4 Phases）與交叉道防護",
-      "subtitle": "Part I｜口咽部是氣體與食團的十字路口",
+      "subtitle": "Part I｜口咽部是氣流與食團的十字路口：自主控制 vs. 腦幹反射的分界",
       "source_ref": "共筆 p.5–7；投影片 1.7–1.11",
       "fig_pos": "bottom",
       "fig_grid": true,
       "figures": [
         {
           "image": "lec_05_fig_3.jpg",
-          "caption": "吞嚥連續分解圖：A 為 Oral preparatory／Oral transfer phase；B、C、D 為反射性的 Pharyngeal phase（≤1 秒）；E 為 Esophageal phase（8–20 秒）。"
+          "caption": "吞嚥連續分解圖：A 為 Oral preparatory 與 Oral transfer phase（可自主控制）；B、C、D 為反射性的 Pharyngeal phase（≤1 秒）；E 為 Esophageal phase（8–20 秒）。"
         },
         {
           "image": "lec_05_fig_4.jpg",
-          "caption": "紅圈為口咽交叉處：上方為有菌叢定殖、IgA 主導的上呼吸道（複層扁平上皮）；下方為無菌、IgG 主導的下呼吸道（纖毛柱狀上皮）。"
+          "caption": "紅圈標示口咽「氣道 × 食道」交叉處：上段為有菌叢定殖、IgA 主導的上呼吸道（複層扁平上皮）；下段為無菌、IgG 主導的下呼吸道（纖毛柱狀上皮）。"
         }
       ],
-      "panel_title": "自主控制 vs. 反射動作（114-37 核心陷阱）",
-      "prose": "正常吞嚥需高度協調的神經肌肉控制，部分教材將「想吃東西的動機（anticipatory）」獨立出來，故稱 **1 + 4 階段**：",
+      "panel_title": "1 + 4 吞嚥階段總覽與防嗆咳邏輯",
+      "prose": "正常吞嚥（deglutition）是一個高度精密的神經肌肉接力賽。部分教材會把「看到食物、想吃東西的動機期（anticipatory）」獨立算作前導，因此稱為 **1 + 4 階段**。在考試中，第一件事就是切分清楚：**哪幾期由意識自主控制？哪幾期一旦啟動就變成腦幹反射？**",
       "bullets": [
         {
-          "head": "{{past:Oral preparatory}} 與 {{past:Oral phase}}（自主控制）",
-          "body": "前兩期 **可由意識自主控制**（決定咀嚼多久與何時吞嚥），並非全部由腦幹反射調控（==114-37 考點==）。@@Oral preparatory phase@@ 將食物咀嚼混合成食團（bolus）；@@Oral transfer phase@@ 約 **1–1.5 秒**，由舌頭往上頂住硬顎將食團往後送，接觸口咽觸發點後啟動咽期反射。",
+          "head": "前導＋口腔雙期（可由意識自主控制！）",
+          "body": "- **Anticipatory phase**（供參）：視覺／嗅覺刺激引發食慾與吞嚥動機。\n- **{{past:Oral preparatory}} phase（口腔準備期）**：咀嚼並以舌頭將食物與唾液翻拌成食團（bolus），**可用大腦意識決定要嚼多久**。\n- **{{past:Oral phase}}／Oral transfer phase（口腔傳送期，約 1–1.5 秒）**：**口腔舌（oral tongue）** 往上頂住硬顎，將食團向後送，觸及舌根／口咽觸發點後即交棒給咽期反射。",
           "exam": true
         },
         {
-          "head": "{{past:Pharyngeal phase}} 與 {{past:Esophageal phase}}（反射動作）",
-          "body": "食團進入舌根即觸發不可意識控制的 **吞嚥反射（swallow reflex）**：咽期 **≤ 1 秒** 完成、負責將食團安全送入食道並保護氣道；食道期耗時最長（約 **8–20 秒**，視食物質地而定）。若食物誤入氣管即為 @@aspiration（吸入）@@，可引發吸入性肺炎。",
+          "head": "咽期＋食道期（反射動作，不可自主控制）",
+          "body": "- **{{past:Pharyngeal phase}}（咽期，{{past:≤ 1 秒}}）**：吞嚥中 **最快也最關鍵** 的階段，受腦幹吞嚥中樞反射調控，負責安全送食入食道並嚴密保護呼吸道。\n- **Esophageal phase（食道期，約 8–20 秒）**：時間最長，取決於食物固／液態質地，經蠕動將食團送入胃部。",
           "exam": true
+        },
+        {
+          "head": "交叉口出錯會怎樣？",
+          "body": "若保護失敗導致食物或液體掉入氣管，稱為 **@@aspiration（吸入）@@**，可引發嚴重吸入性肺炎；反過來若吞嚥時將大量空氣灌入消化道，則會導致 **腹脹（aerophagia／bloating）**。"
         }
-      ]
+      ],
+      "callout": {
+        "kind": "exam",
+        "title": "114-37 必記分界陷阱",
+        "body": "若選項寫「四個吞嚥階段 **全部都是** 由腦幹所調控的反射動作」→ !!立刻選錯!! 只有 **咽期與食道期** 是反射動作；前兩期（口腔準備期與口腔傳送期）是可以由大腦意識自主控制的！"
+      }
     },
     {
       "layout": "pathway_steps",
       "title": "必考核心：咽期吞嚥（Pharyngeal Phase）四步驟",
-      "subtitle": "Part I｜113–116 連年必考：≤ 1 秒內一氣呵成的保護性反射",
+      "subtitle": "Part I｜113–116 連年必考：≤ 1 秒內一氣呵成的氣道保護反射",
       "source_ref": "共筆 p.5, 19, 25–28；投影片 1.9",
-      "prose": "咽期（{{past:pharyngeal phase}}）是吞嚥中 **最關鍵也最快** 的階段。老師與考古題反覆強調：整個咽期時間 **絕不超過 1 秒（{{past:≤ 1 秒}}）**！題目最愛把時間改成「2 秒」或把「開放／舒張」改成「收縮」來誘騙。",
+      "prose": "食團接觸舌根觸發點後，{{past:pharyngeal phase}} 立即啟動。這四個動作雖然拆解成 4 步驟教學，但實際上是在 **{{past:≤ 1 秒}}**（不到 1 秒！）內一氣呵成的反射。為什麼不能拖超過 1 秒？因為水與液體流速極快，一旦動作慢半拍，液體就會在會厭還沒蓋緊前滑進氣管引起嗆咳！",
       "steps": [
         {
           "step_label": "Step 1",
-          "title": "{{past:軟顎閉鎖}}（Soft palate closure）",
-          "detail": "軟顎上提緊貼後咽壁（velopharyngeal closure），**防止食團逆流進入鼻咽腔**（避免 nasopharyngeal regurgitation）。"
+          "title": "{{past:軟顎閉鎖}}（Soft palate / velopharyngeal closure）",
+          "detail": "軟顎向上抬起緊貼後咽壁，把通往鼻咽腔的大門關緊，**防止食團或液體逆流進入鼻腔**（避免 nasopharyngeal regurgitation，俗稱吃東西從鼻子噴出來）。"
         },
         {
           "step_label": "Step 2",
           "title": "{{past:咽壁蠕動}}（Pharyngeal peristalsis）",
-          "detail": "舌根後推搭配咽縮肌群依序由上往下收縮，產生推動力將食團壓向食道入口。"
+          "detail": "舌根強勁後推，搭配上、中、下咽縮肌由上往下依序收縮，形成向下的擠壓推進波，把食團推向食道入口。"
         },
         {
           "step_label": "Step 3",
           "title": "{{past:喉部關閉上提}}（Laryngeal elevation & closure）",
-          "detail": "喉頭上提（同時協助拉開食道入口），會厭軟骨被舌根下壓蓋住氣管、聲門暫時閉合，**吞嚥瞬間暫停呼吸、不出聲**，避免嗆咳吸入。"
+          "detail": "喉頭整體向上往前移動（此舉同時會 **機械性地拉開** 食道入口！）；會厭軟骨被舌根壓平蓋住氣管入口，聲門暫時閉合——因此正常人 **吞嚥那一瞬間會暫停呼吸且不出聲**。"
         },
         {
           "step_label": "Step 4",
-          "title": "{{past:上食道括約肌開放}}（UES opening）",
-          "detail": "食道入口處的 **環咽肌（cricopharyngeal m.）@@主動舒張（relaxation）@@**，食團順利進入食道。注意：靜止狀態下環咽肌係 **主動持續收縮維持關閉**，而非被動打開（@@117-46／112-42 觀念@@）。"
+          "title": "{{past:上食道括約肌開放}}（UES opening / 環咽肌舒張）",
+          "detail": "食道入口的 **環咽肌（cricopharyngeal m.）必須 @@主動舒張（relaxation）@@**，上食道括約肌（UES）才能開啟讓食團滑入食道。補記 **117-46／112-42 觀念**：在 **靜止狀態** 下，環咽肌是 **主動張力性收縮以維持關閉**（防胃酸逆流與空氣灌入食道），絕非被動保持開放！"
         }
       ],
       "footer": {
         "kind": "exam",
-        "title": "113–116 級秒殺陷阱",
-        "body": "- 看到「咽期約需 **2 秒** 或 **3 秒** 完成」→ !!直接選錯!!（正解：{{past:≤ 1 秒}}）。\n- 看到「四階段 **都是** 腦幹調控反射」→ !!直接選錯!!（前兩期可自主控制）。\n- 舊題／117 陷阱：環咽肌在 **靜止時主動收縮關閉**、**吞嚥時舒張開放**。"
+        "title": "113–116 連年秒殺陷阱",
+        "body": "- 看到「食團在 pharyngeal phase 約停 **2 秒** 或 **3 秒**」→ !!100% 錯誤!!（正解：{{past:≤ 1 秒}}）。\n- 看到「環咽肌 **收縮（contraction）** 讓食物進入食道」→ !!錯誤!!（應為 **舒張 relaxation**）。\n- 看到「靜止時環咽肌 **被動收縮保持開放**」→ !!錯誤!!（應為 **主動收縮保持關閉**）。"
       }
     },
     {
       "layout": "comparison_table",
-      "title": "吞嚥評估兩大工具：VFSS（MBSS）vs. FEES",
-      "subtitle": "Part I｜113–116 常考差異：動態範圍與「FEES 看不到食道」",
+      "title": "吞嚥評估兩大工具：VFSS（MBSS）vs. FEES 完整比較",
+      "subtitle": "Part I｜113–116 核心考點：動態透視範圍差異與「FEES 看不到食道」",
       "source_ref": "共筆 p.7–8, 20；投影片 1.12–1.15",
       "headers": [
         "比較項目",
@@ -186,240 +245,442 @@ window.ENT_LECTURES["05"] = {
       ],
       "rows": [
         [
-          "檢查原理",
-          "病患坐姿吞服 {{past:含鋇劑}} 顯影食物，經 **X 光連續動態攝影**",
-          "軟式鼻咽內視鏡經鼻腔置於 **軟顎後方**，吞服染色食物直接觀察"
+          "英文全名",
+          "Videofluoroscopic Swallow Study\n（Modified Barium Swallow Study, MBSS）",
+          "Flexible Endoscopic Evaluation of Swallow\n（加感覺測試稱為 @@FEESST@@）"
         ],
         [
-          "可視範圍",
-          "可完整評估 **口腔期、咽期至食道期** 的食團移動、走向與阻塞",
-          "**!!只能檢視咽期（pharyngeal phase）!!**（看不到口腔與食道內部）"
+          "操作與顯影原理",
+          "病患坐姿吞服 **{{past:含鋇劑}}** 的顯影食物，以 **X 光連續動態攝影**（側面或正面）",
+          "軟式鼻咽內視鏡經鼻腔置於 **軟顎後方**，請病患吞服 **染色食物**（如藍色液體）直接錄影觀察"
         ],
         [
-          "獨特優勢",
-          "能動態透視舌骨、喉頭上提、會厭覆蓋及食道入口開放",
-          "無輻射、**門診即可操作**；可直接看黏膜乾濕、食物殘留與聲門/laryngeal box 狀況"
+          "可視解剖範圍",
+          "可一路透視 **口腔期、咽期至食道期** 的整個吞嚥道移動與阻塞",
+          "!!**只能檢視咽期（pharyngeal phase）**!!（看不到口腔內部與食道內部）"
         ],
         [
-          "主要缺點",
-          "具 **輻射暴露**，且放射劑量相對較高",
-          "吞嚥瞬間有短暫白屏（white-out），且 **無法評估食道內移動**"
+          "獨特診斷優勢",
+          "可直接動態評估舌骨／喉頭上提幅度、會厭下蓋是否完整、食道入口是否卡住及氣管吸入",
+          "**無輻射、門診／床邊即可做**；能直接看到黏膜乾濕度、分泌物、食物殘留與 **laryngeal box** 狀況"
         ],
         [
-          "113–116 常見考法",
-          "敘述「透視含鋇劑物質在吞嚥道移動」多為正確選項",
-          "若寫「可直接觀察 **口腔、咽喉及食道** 動態狀況」→ ==116-17 正解陷阱=="
+          "主要缺點／限制",
+          "具 **輻射暴露** 且連續攝影劑量相對較高；需至放射科檢查室",
+          "吞嚥瞬間軟顎閉鎖會遮蔽鏡頭產生 **短暫白屏（white-out）**，且 **無法評估食道內移動**"
+        ],
+        [
+          "113–116 考法陷阱",
+          "「經 X-ray 連續攝影透視含鋇劑物質了解吞嚥機能」＝ **正確敘述**",
+          "若寫「直接觀察 **口腔、咽喉及食道** 動態移動」→ **==116-17 正解陷阱==**（必錯！）"
         ]
       ],
       "footer": {
         "kind": "warning",
-        "title": "放射治療後頭頸癌患者（NPC s/p RT）",
-        "body": "常見 **咽期時間延長、咽壁肌肉收縮不足、黏膜乾燥** 與食物堆積在梨狀窩／laryngeal box，超過容量即溢入氣管引發靜默吸入（silent aspiration）。"
+        "title": "放射治療後頭頸癌患者（NPC s/p RT）的典型吞嚥障礙",
+        "body": "常見 **咽期時間延長、咽壁肌肉收縮力不足、唾液減少黏膜乾燥**。食物因下不去而堆積在梨狀窩或 **laryngeal box（喉盒）**，超過容量負荷即滿溢掉進氣管；若病人合併感覺神經遲鈍而不咳嗽，就會形成危險的 **靜默吸入（silent aspiration）**。"
       }
     },
     {
       "layout": "figure_study",
-      "title": "FEES 檢查實務與 UADT 正常菌叢平衡",
-      "subtitle": "Part I｜驗出「致病菌」≠ 一定是病因，關鍵在菌叢平衡",
-      "source_ref": "共筆 p.8–9；投影片 1.14–1.17",
+      "title": "FEES 實務判讀與 UADT 正常菌叢微生態平衡",
+      "subtitle": "Part I｜上段有菌（IgA）vs. 下段無菌（IgG）；喉嚨驗到菌 ≠ 就是致病元兇",
+      "source_ref": "共筆 p.8–9；投影片 1.14–1.19",
       "fig_pos": "bottom",
       "fig_grid": true,
       "figures": [
         {
           "image": "lec_05_fig_5.jpg",
-          "caption": "FEES（軟式內視鏡吞嚥檢查）操作位置：經鼻進入停留在軟顎後方，俯瞰咽喉與聲門區域，因此無法直接檢視食道期內部。"
+          "caption": "FEES 內視鏡定位示意：軟式內視鏡經鼻腔停於軟顎後方，由上往下俯瞰咽喉與聲門（laryngeal box），因此完全看不到食道內食團移動。"
         },
         {
           "image": "lec_05_fig_6.jpg",
-          "caption": "UADT（上呼吸消化道）正常菌叢分佈：從鼻咽、口咽延伸至氣管前皆標有「+」（平時即有共生菌定殖，包含部分潛在致病菌）。"
+          "caption": "UADT（上呼吸消化道）正常菌叢分布圖：鼻咽、口咽直到氣管上方皆標示「+」（平時有共生菌定殖）；氣管下方進入無菌的下呼吸道。"
         }
       ],
-      "panel_title": "戴世光老師強調：{{prof:UADT 菌叢平衡}}",
-      "prose": "許多人誤以為喉嚨裡「完全無菌」，其實上呼吸消化道（UADT）從 **鼻咽、口咽直到氣管前** 都存在正常菌叢。",
+      "panel_title": "戴世光老師強調：{{prof:UADT 菌叢平衡}}與微生態觀念",
+      "prose": "正常人的上呼吸消化道（UADT）並不是無菌室。從 **鼻咽、口咽延伸至氣管前** 都駐紮著龐大的正常菌叢，這群共生菌甚至包含了課本上被稱為「致病菌」的成員（如 *Streptococcus pneumoniae*、*S. pyogenes*、*Haemophilus influenzae*、*Candida* 等）。",
       "bullets": [
         {
-          "head": "為何平時不致病？",
-          "body": "正常菌叢中甚至包含一般被視為致病菌的細菌，但彼此維持動態平衡。是否引起咽喉炎，取決於細菌的 **分布、濃度、宿主免疫力與 {{prof:UADT 菌叢平衡}}** 是否被打破（如特定菌種過度增生變成 dominant）。",
-          "exam": true
+          "head": "上段 vs. 下段免疫與上皮分工",
+          "body": "- **上呼吸道／口咽（有菌叢）**：覆蓋 **複層扁平上皮**（耐磨損），以黏膜 **@@分泌型 IgA（sIgA）@@** 為主導防禦，靠共生菌競爭空間維持動態和平。\n- **下呼吸道／氣管以下（無菌）**：覆蓋 **纖毛柱狀上皮**（黏液纖毛清除），以 **@@IgG@@** 體液免疫與肺泡巨噬細胞為主導；一旦上段菌群被誤吸入下段即引發肺炎。"
         },
         {
-          "head": "臨床判讀提醒",
-          "body": "口咽拭子驗到潛在致病菌，不代表它就是症狀元兇；必須結合 **臨床症狀、理學發現與局部病灶** 綜合判斷。",
-          "exam": false
+          "head": "好氧／兼性厭氧 vs. 厭氧菌比例意義",
+          "body": "口腔與口咽隱窩等缺氧死角中，**厭氧菌數量往往高於好氧／兼性厭氧菌**（常見如 *Peptostreptococcus*、*Fusobacterium*、*Bacteroides*、*Prevotella*、*Actinomyces*），與兼性革蘭氏陽性球菌（如 *viridans streptococci*）共存。這也解釋了為什麼 **深頸部感染（DNI）幾乎都是好氧＋厭氧的混合感染（mixed infection）**，必須使用廣效合併抗生素！"
+        },
+        {
+          "head": "老師核心提醒：何時才會變成「咽喉炎」？",
+          "body": "關鍵在於 **菌群的分布、濃度與 {{prof:UADT 菌叢平衡}} 是否被打破**（例如熬夜、免疫低下、抗生素濫用讓單一菌種過度繁殖成為 **dominant 菌種**）。因此臨床上 **喉嚨拭子培養驗出潛在致病菌，不代表它就是症狀元兇**，必須結合症狀與局部理學發現綜合判讀。",
+          "exam": true
         }
       ]
     },
     {
+      "layout": "criteria_checklist",
+      "title": "急性咽喉炎總論與病毒性咽喉炎（Viral Pharyngitis）",
+      "subtitle": "Part I｜佔所有咽喉炎 30–60% 為最常見；大多自限性，症狀治療即可",
+      "source_ref": "共筆 p.10–11, 20；投影片 1.20–1.24",
+      "criteria_meta": "咽喉炎定義：鼻咽至下咽黏膜與黏膜下層之發炎反應。因富含淋巴組織，咽喉對環境與病原變化極為敏感；多靠臨床診斷且常隨時間或治療回復平衡。",
+      "bullets": [
+        {
+          "head": "急性病毒性咽喉炎總原則",
+          "body": "- **地位**：==最常見的咽喉炎病因（佔 30–60%）==。\n- **病程**：大多屬於 **self-limiting（自限性）**，免疫正常者多喝水休息即會自行痊癒。\n- **處置**：通常 **不需檢驗特定病毒，也不常規使用抗病毒藥物**；以退燒止痛、抗組織胺等 **症狀支持治療（symptomatic care）** 為主。"
+        },
+        {
+          "head": "老師課堂點名四大重點病毒",
+          "body": "1. **Rhinovirus（鼻病毒）／普通感冒（Common cold）**：病程短且輕微，表現為流鼻水、鼻塞、打噴嚏、咳嗽、輕微喉嚨痛與倦怠。\n2. **Influenza types A/B（A／B 型流感）**：==全身性症狀較明顯且較重==（高燒、頭痛、肌肉痠痛 myalgia、虛弱、喉嚨痛、咳嗽、食慾不振，少數可進展為重症）。**每年有疫苗可預防，亦有抗病毒藥物（如 oseltamivir / Tamiflu）**。\n3. **Coronavirus（COVID-19 / SARS-CoV-2）**：咳嗽、喉嚨痛、發燒、寒顫、肌痛、呼吸困難、**嗅覺或味覺喪失**，重則肺炎；具多種變異株（alpha、delta、omicron 等），疫苗隨之更新。\n4. **HIV（人類免疫缺乏病毒）**：急性期可表現類似單核球增多症之咽喉炎、發燒與淋巴腫大，高風險史須警覺。"
+        },
+        {
+          "head": "投影片補充常見病毒（供完整辨識）",
+          "body": "- **Adenovirus（腺病毒）**：常見咽結膜熱（發燒＋咽喉炎＋結膜炎）。\n- **EBV（Epstein-Barr virus）**：傳染性單核球增多症，劇烈喉嚨痛、滲出性扁桃腺炎、後頸淋巴腫、肝脾腫大（誤用 amoxicillin 易出皮疹）。\n- **Parainfluenza、HSV-1/2、CMV**：皆為可能病毒性病因。",
+          "low_priority": true
+        }
+      ],
+      "trap": {
+        "kind": "basic",
+        "title": "零基礎鑑別提示：什麼時候比較像「病毒」而非「細菌」？",
+        "body": "若病人伴隨明顯的 **流鼻水、打噴嚏、聲音沙啞、咳嗽或結膜炎**，通常偏向 **病毒性咽喉炎**；反過來說，若 **無咳嗽**、卻出現 **突發高燒、扁桃腺化膿滲出物、壓痛性前頸淋巴結腫大**（尤其 5–15 歲兒童），就要高度懷疑 **GABHS 細菌性咽喉炎**！"
+      }
+    },
+    {
       "layout": "narrative_figure",
-      "title": "急性咽喉炎：病毒性 vs. GABHS 鏈球菌咽喉炎",
-      "subtitle": "Part I｜最常見是病毒；細菌最常見且必背併發症的是 GABHS",
-      "source_ref": "共筆 p.10–12, 20；投影片 1.20–1.27",
+      "title": "細菌性咽喉炎核心：GABHS 化膿性鏈球菌咽喉炎",
+      "subtitle": "Part I｜最常見的細菌性咽喉炎：60–70% 合併頸淋巴腫大、完整治療防心臟併發症！",
+      "source_ref": "共筆 p.11–12, 20；投影片 1.25–1.27",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_05_fig_7.jpg",
-          "caption": "急性鏈球菌咽喉炎（GABHS）典型表現：雙側扁桃腺明顯紅腫充血，隱窩與咽壁表面覆蓋黃白色化膿滲出物（exudate）。"
+          "caption": "急性鏈球菌咽喉炎（GABHS）典型口咽照：雙側顎扁桃腺明顯紅腫充血，隱窩與表面覆蓋黃白色化膿滲出物（exudate）。"
         }
       ],
-      "prose": "咽喉炎是鼻咽至下咽黏膜與黏膜下層發炎；因富含淋巴組織，對環境變化極敏感。**病毒性**（30–60%）為最常見病因，多自限且僅需症狀治療；細菌性則以 **{{past:GABHS}}** 為核心。",
+      "prose": "雖然大多數咽喉炎是病毒引起的，但在臨床上最不能漏診的細菌感染就是 **Group A β-hemolytic *Streptococcus pyogenes*（{{past:GABHS}}）**。它不僅會造成劇烈喉嚨痛，若沒有給足療程的抗生素，還可能引發局部膿瘍或全身性的免疫交叉反應併發症。",
       "bullets": [
         {
-          "head": "急性病毒性咽喉炎（最常見，30–60%）",
-          "body": "- 老師提及重點病毒：@@Rhinovirus（鼻病毒）@@、@@Coronavirus（COVID-19）@@、@@Influenza A/B（多全身性症狀，有疫苗與 Tamiflu）@@、@@HIV@@。\n- 多屬 **self-limiting**，無須常規檢驗特定病毒，採止痛、抗組織胺等症狀支持治療即可。",
-          "exam": false
-        },
-        {
-          "head": "GABHS 鏈球菌咽喉炎（最常見細菌性）",
-          "body": "- 病原：@@Group A β-hemolytic Streptococcus pyogenes@@（{{past:GABHS}}）；好發於 **5–15 歲兒童**（佔兒童 30–40%、成人 5–10%）。\n- 症狀：喉嚨痛、吞嚥困難、發燒、扁桃腺化膿滲出物；**約 60–70% 合併壓痛性{{past:頸部淋巴結腫大}}**（絕非 <10%！==113-27 陷阱==）。\n- 診斷與治療：細菌培養或 @@RADT（快速抗原檢測）@@；及早給予完整 **7–10 天抗生素**（Penicillin、Amoxicillin、Augmentin、Cephalosporin、Clindamycin、Erythromycin）。",
+          "head": "流行病學與典型症狀",
+          "body": "- **好發年齡**：高峰在 **5–15 歲兒童與青少年**（佔兒童咽喉炎 **30–40%**、成人僅 **5–10%**），有時繼發於病毒性咽喉炎之後。\n- **臨床表現**：喉嚨痛、吞嚥困難（dysphagia）、發燒、扁桃腺與後咽壁可見 **@@黃白色化膿滲出物（exudate）@@**；**約 60–70% 病患合併壓痛性 {{past:頸部淋巴結腫大}}**（絕非 <10%！**113-27 陷阱**）。",
           "exam": true
         },
         {
-          "head": "兩大類併發症（113–116 必考）",
-          "body": "- **化膿性（Suppurative）**：膿液向外擴散至鄰近空間 → @@peritonsillar／parapharyngeal／retropharyngeal abscess@@。\n- **{{past:非化膿性併發症}}（Nonsuppurative）**：源自 **抗體抗原交叉反應（antibody cross-reactivity）** → 猩紅熱、風濕熱（未治療盛行區約 0.3%）、**{{past:風濕性心臟病}}（RHD）**、鏈球菌感染後腎絲球腎炎（PSGN）。完整抗生素療程可大幅降低或避免！",
+          "head": "診斷與完整抗生素療程（7–10 天）",
+          "body": "- **診斷工具**：咽喉拭子 **細菌培養（throat culture，黃金標準）** 與 **@@RADT（rapid antigen detection test，快速抗原檢測）@@**（共筆補充：投影片亦標示 serologic test 概念）。\n- **治療**：及早給予 **足量抗生素持續 7–10 天**（不可症狀改善兩天就停藥！）。\n- **常用藥物**：首選 **Penicillin、Amoxicillin**；或 Augmentin（amoxicillin/clavulanic acid）、Cephalosporin；若對青黴素過敏則選 Clindamycin 或 Erythromycin。",
+          "exam": true
+        },
+        {
+          "head": "兩大類併發症（113–116 年年考）",
+          "body": "- **化膿性（Suppurative）**：膿液向外突破擴散至鄰近空間 → **@@peritonsillar、parapharyngeal、retropharyngeal abscess@@**。\n- **{{past:非化膿性併發症}}（Nonsuppurative）**：源自 **抗體抗原交叉反應（antibody cross-reactivity）** 攻擊自身器官 → 猩紅熱（scarlet fever）、風濕熱（ARF，未治療流行區約 0.3%）、**{{past:風濕性心臟病}}（RHD）**、鏈球菌感染後腎絲球腎炎（PSGN）。完整 7–10 天抗生素療程可大幅降低或避免！",
           "exam": true
         }
       ]
     },
     {
+      "layout": "criteria_checklist",
+      "title": "【僅供參考】風濕熱 Modified Jones Criteria 與交叉反應機轉",
+      "subtitle": "Part I｜老師未細講（供完整學習參考）：看懂為何 GABHS 會傷到心臟、關節與腎臟",
+      "source_ref": "共筆 p.12；投影片 1.27",
+      "low_priority": true,
+      "criteria_meta": "老師上課明確略帶過 Jones criteria（「看看就行」）；以下整理供完整醫學知識串聯，考前可快速跳讀。",
+      "bullets": [
+        {
+          "head": "為什麼會發生非化膿性併發症？（分子擬態 Molecular Mimicry）",
+          "body": "GABHS 表面的 **@@M protein@@** 與人體心臟瓣膜、心肌、關節滑膜與神經節苷脂的抗原結構高度相似。免疫系統產生對抗細菌的抗體與 T 細胞後，會發生 **@@抗原抗體交叉反應（cross-reactivity）@@** 誤傷自身組織；而 **PSGN** 則是腎毒性菌株的免疫複合物沉積在腎絲球引起（注意：早期抗生素能明確預防 ARF／RHD，但對 PSGN 的預防效果較有限）。"
+        },
+        {
+          "head": "診斷大前提 ＋ 5 項主要標準（Major Criteria｜口訣 J-O-N-E-S）",
+          "body": "須先具備 **近期 GABHS 感染證據**（如咽喉培養陽性、RADT 陽性、抗鏈球菌溶血素 **@@ASO 效價上升@@**），再符合 **「2 Major」或「1 Major + 2 Minor」**：\n- **J — Joints**：@@游走性多發性關節炎（migratory polyarthritis）@@。\n- **O — ❤（Carditis）**：@@全心炎（carditis）@@（心肌／心內膜／心包膜炎，可留永久瓣膜病變＝風濕性心臟病 RHD）。\n- **N — Nodules**：@@皮下結節（subcutaneous nodules）@@（伸側關節無痛結節）。\n- **E — Erythema marginatum**：@@邊緣性紅斑@@（軀幹／近端四肢環狀褪色紅疹）。\n- **S — Sydenham chorea**：@@席登漢舞蹈症@@（不自主舞動，可延遲數月出現）。"
+        },
+        {
+          "head": "4–5 項次要標準（Minor Criteria）",
+          "body": "1. **關節痛（Arthralgia）**（若已算 polyarthritis 則不重複計分）。\n2. **發燒（Fever）**。\n3. **發炎指標上升（↑ ESR 或 ↑ CRP）**。\n4. **心電圖 PR 間期延長（Prolonged PR interval）**（一級房室傳導阻滯；若已計 carditis 則不重複計分）。"
+        },
+        {
+          "head": "同場補充：猩紅熱（Scarlet Fever）與 PSGN",
+          "body": "- **猩紅熱**：GABHS 產生紅斑毒素（erythrogenic toxin）→ 砂紙樣紅疹、草莓舌、Pastia lines（皮膚皺褶瘀點線）。\n- **PSGN**：多於咽喉炎後 **1–3 週** 出現茶色／可樂色血尿、眼瞼水腫、高血壓與補體 C3 下降。"
+        }
+      ],
+      "trap": {
+        "kind": "basic",
+        "title": "學習權重提醒（今年未細教）",
+        "body": "戴世光老師僅要求記住「**RHD 是 GABHS 非化膿性併發症、完整抗生素 7–10 天可降低或避免**」；Jones criteria 細項在 113–116 並未直接出題，了解概念即可。"
+      }
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "【僅供參考】其他特殊細菌性與非感染性咽喉炎",
+      "subtitle": "Part I｜老師快速帶過（供完整鑑別學習）：白喉、淋病、Vincent angina、TB 與 LPR",
+      "source_ref": "共筆 p.13, 20；投影片 1.28",
+      "low_priority": true,
+      "columns": [
+        {
+          "title": "其他特殊細菌性咽喉炎（未細教・供參）",
+          "prose": "當急性咽喉炎表現不典型、化膿壞死劇烈、對常規青黴素無效或伴隨特定暴露史時，須考慮以下特殊致病菌：",
+          "bullets": [
+            {
+              "head": "白喉（Diphtheria｜*Corynebacterium diphtheriae*）",
+              "body": "咽壁／扁桃腺出現 **@@厚實灰白色且「緊黏不易撕除」的偽膜@@**（強行剝除會大出血！可與念珠菌鵝口瘡區別）；外毒素可致 **致命心肌炎與神經麻痺**，以及典型「@@牛頸（bull neck）@@」淋巴水腫。"
+            },
+            {
+              "head": "淋病性咽喉炎（Gonococcal｜*Neisseria gonorrhoeae*）",
+              "body": "常與口交性行為相關，許多患者無明顯症狀或僅輕微喉嚨痛；確診需以特殊培養或核酸檢測（NAAT），治療通常需 **ceftriaxone** 等針對淋菌之抗生素。"
+            },
+            {
+              "head": "文森氏咽峽炎（Vincent Angina / ANUG）",
+              "body": "由 **@@厭氧梭菌（*Fusobacterium*）與螺旋體（spirochetes）@@** 協同感染所致；典型為 **單側** 扁桃腺或牙齦深層壞死性潰瘍、覆蓋灰膜與極重惡臭口氣，好發於口腔衛生差或免疫力低下者，治療併用青黴素＋metronidazole 與口腔照護。"
+            },
+            {
+              "head": "百日咳、梅毒與結核（Pertussis / Syphilis / TB）",
+              "body": "- **百日咳（*Bordetella pertussis*）**：陣發性劇咳伴吸氣哮鳴。\n- **梅毒（*Treponema pallidum*）**：二期梅毒可見黏膜斑塊（mucous patches）或無痛潰瘍。\n- **咽喉結核（*M. tuberculosis*）**：慢性喉嚨痛、潰瘍或肉芽腫病變，常伴肺結核，須做抗酸染色與隔離。"
+            }
+          ]
+        },
+        {
+          "title": "非感染性咽喉炎（Non-infectious｜供參）",
+          "prose": "並非所有喉嚨痛都來自細菌或病毒——找不到病原體時，最常見的元兇其實是「酸」與「黏膜刺激」。",
+          "bullets": [
+            {
+              "head": "咽喉逆流性咽喉炎（LPR / Reflux Pharyngitis）",
+              "body": "為 **最常見的非感染性咽喉炎**！胃酸與胃蛋白酶向上逆流刺激下咽、喉部甚至達 **耳咽管開口**；誘發因子包含辛辣刺激飲食、烈酒、咖啡因、睡前進食等。病人常抱怨清喉嚨、異物感、聲音沙啞（不一定有典型火燒心）。"
+            },
+            {
+              "head": "肉芽腫性疾病（Granulomatous Diseases）",
+              "body": "自體免疫或發炎性疾病侵犯黏膜（如結節病 sarcoidosis、肉芽腫併多發性血管炎 GPA），形成慢性潰瘍或結節。"
+            },
+            {
+              "head": "放射治療黏膜炎（Radiation Mucositis）",
+              "body": "頭頸癌接受 RT 後直接造成上皮細胞凋亡破損與嚴重口乾，不僅極度疼痛，也大幅提高次發念珠菌感染風險。"
+            },
+            {
+              "head": "皮膚黏膜疾病（Integumentary Disorders）",
+              "body": "如天疱瘡（pemphigus）、類天疱瘡（pemphigoid）、扁平苔癬（lichen planus）或史蒂芬斯－強森症候群（SJS）皆可波及口腔與口咽黏膜。"
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "一句話鑑別「兩大白色偽膜」",
+        "body": "**鵝口瘡（Candida）** ＝ 乳酪狀白斑 **「輕輕一抹就掉」**；**白喉（*C. diphtheriae*）** ＝ 灰白厚偽膜 **「緊黏摳不掉、硬扯會出血」**；另外長期吸菸者 **口腔白斑（Leukoplakia）** 也是 **「刮不掉」**，須警覺癌前病變！"
+      }
+    },
+    {
       "layout": "figure_study",
-      "title": "口腔念珠菌症（鵝口瘡 Thrush）與其他咽喉炎",
-      "subtitle": "Part I｜老師多次點名：白斑「輕輕一抹即脫落」＋ 首選局部 Nystatin",
-      "source_ref": "共筆 p.13, 20；投影片 1.28–1.30",
+      "title": "口腔念珠菌症（鵝口瘡 Thrush）與抗黴菌治療階層",
+      "subtitle": "Part I｜老師多次點名：白斑「輕輕一抹即脫落」＋ 第 1 線首選局部 Nystatin",
+      "source_ref": "共筆 p.13, 20；投影片 1.29–1.30",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_05_fig_8.jpg",
-          "caption": "口腔／口咽偽膜性念珠菌症（pseudomembranous candidiasis／thrush）：黏膜上可見白色乳酪狀（whitish cheesy）斑塊，輕拭易脫落且可能滲血。"
+          "caption": "偽膜性口腔／口咽念珠菌症（thrush）：黏膜覆蓋白色乳酪狀（whitish cheesy / creamy）斑塊，特徵為輕拭即可脫落，底部紅腫疼痛且可能滲血。"
         }
       ],
-      "panel_title": "黴菌與非感染性咽喉炎",
-      "prose": "念珠菌原本即屬正常菌叢之一，唯有在 **宿主免疫力下降** 或局部菌叢失衡時才大量增生致病。",
+      "panel_title": "致病機轉、高風險族群與三線用藥",
+      "prose": "念珠菌（**{{prof:Candida sp.}}**，最常見為 *Candida albicans*）原本就是 UADT 的正常共生菌之一，平時不會惹事。唯有當 **宿主免疫力下降** 或 **微生態平衡被打壞**（例如長期抗生素殺光競爭菌、放射治療導致無口水），它才會大量過度增生變成致病性鵝口瘡。",
       "bullets": [
         {
-          "head": "{{prof:Candida sp.}}／口腔念珠菌症（Thrush）",
-          "body": "- 最常見的口咽黴菌感染（偽膜性念珠菌症，常見菌種 @@C. albicans@@）。\n- 典型特徵：**白色乳酪狀偽膜（whitish cheesy／creamy plaque）**，@@{{prof:easily wiped off}}@@（輕輕一抹即可去除，底部紅腫會痛或滲血，可造成吞嚥困難）。\n- 高風險族群：**頭頸部放射治療後**（口乾）、**HIV**、**類固醇使用者**（如氣喘吸入性類固醇）。",
+          "head": "典型臨床表現（最愛考外觀鑑別）",
+          "body": "- 口咽最常見的黴菌感染（**pseudomembranous candidiasis / thrush**），可一路分布至口腔、口咽甚至食道與喉部。\n- **經典外觀**：黏膜表面出現 **白色乳酪／奶油狀偽膜（whitish cheesy, creamy mucosal plaque）**，關鍵特徵是 **@@{{prof:easily wiped off}}（輕輕一抹即脫落）@@**！抹除後底部常發紅、疼痛、滲血，嚴重時造成吞嚥困難（dysphagia）。",
           "exam": true
         },
         {
-          "head": "治療層級（首選局部用藥）",
-          "body": "- **第 1 線首選**：局部漱口抗黴菌藥 {{prof:Nystatin}}（泡水漱口後盡量吞下，可覆蓋較深處）。\n- **嚴重／侵犯較深**：口服 @@fluconazole@@、ketoconazole。\n- **全身性感染（systemic involvement）**：靜脈注射 @@Amphotericin B@@（副作用多，僅少數使用）。",
+          "head": "三大高風險族群（必記）",
+          "body": "1. **頭頸部放射治療後（post-RT）**：唾液腺受損造成嚴重口乾（xerostomia），失去唾液沖洗與抗菌保護。\n2. **HIV／癌症／免疫抑制患者**：重度低下時甚至可能擴散為全身性黴菌感染（systemic mycosis）。\n3. **類固醇使用者**：特別是氣喘／COPD 病患長期使用 **吸入性類固醇** 後未漱口！",
           "exam": true
         },
         {
-          "head": "其他原因咽喉炎（供參）",
-          "body": "其他細菌（Staph、白喉 C. diphtheriae、百日咳、淋病、梅毒）；非感染性如 **胃食道／咽喉逆流（LPR）**、肉芽腫疾病、放射治療、皮膚黏膜疾病。",
-          "low_priority": true
+          "head": "三線抗黴菌治療階層",
+          "body": "- **第 1 線首選（局部治療）**：**{{prof:Nystatin}}** 懸液劑（泡水漱口含著，**盡量吞下去** 才能一併覆蓋較深處咽喉黏膜；不經腸道吸收，安全性高）。\n- **第 2 線（嚴重／侵犯較深或局部無效）**：口服 **@@fluconazole、ketoconazole@@**。\n- **第 3 線（全身性感染 systemic involvement）**：靜脈注射 **@@Amphotericin B@@**（腎毒性等副作用多，僅少數重症病患使用）。",
+          "exam": true
         }
       ],
       "callout": {
-        "kind": "tip",
-        "title": "舊老師考點：口腔念珠菌陷阱（108s-41）",
-        "body": "Thrush 白色斑塊 **可以輕易抹除**（若寫「無法輕易去除」則是錯的，臨床上難以刮除者反而要警覺白斑 leukoplakia 等癌前病變！）。口角炎（angular cheilitis）亦部分與念珠菌或金黃葡萄球菌相關。"
+        "kind": "basic",
+        "title": "舊老師考點：108s-41 念珠菌兩大細節",
+        "body": "① Thrush 白色斑塊 **可以輕易抹除**（選項若寫「無法輕易去除」則是錯的！）；② **口角炎（angular cheilitis）** 部分與 *Candida albicans* 或金黃色葡萄球菌（*S. aureus*）感染相關。"
       }
     },
     {
       "layout": "comparison_table",
-      "title": "Waldeyer's Ring 四大淋巴組織與核心生理特性",
-      "subtitle": "Part I｜連續 7 年必考兩大觀念：Adenoid 在鼻咽、扁桃腺無傳入淋巴管",
+      "title": "Waldeyer's Ring 四大淋巴組織與核心免疫生理",
+      "subtitle": "Part I｜連續多年必考雙鐵律：Adenoid 在鼻咽、扁桃腺「無傳入淋巴管」！",
       "source_ref": "共筆 p.14, 21, 29；投影片 1.32–1.33",
       "headers": [
         "構造名稱",
-        "解剖位置（必背）",
-        "共同特徵與臨床重點"
+        "精確解剖位置（必背）",
+        "年齡變化與臨床關鍵"
       ],
       "rows": [
         [
-          "Pharyngeal tonsil\n（{{past:腺樣體}} Adenoid）",
-          "**{{past:鼻咽}}（Nasopharynx）**\n!!不屬於口咽!!",
-          "約 **{{past:7 歲}}** 相對於鼻咽體積最大；**15 歲後快速退縮**。肥大易堵塞後鼻道造成口呼吸與中耳炎積液（OME）"
+          "Pharyngeal tonsil\n（**{{past:腺樣體}} Adenoid**）",
+          "**{{past:鼻咽}}（Nasopharynx）** 後上壁\n!!**絕對不屬於口咽**!!",
+          "相對於鼻咽體積在 **{{past:7 歲}}** 達高峰；**15 歲後** 因骨骼向外擴展而快速退縮。肥大易堵塞後鼻道與耳咽管開口（造成口呼吸、OME）"
         ],
         [
-          "Palatine tonsil\n（顎扁桃腺，俗稱扁桃腺）",
+          "Palatine (faucial) tonsil\n（顎扁桃腺，俗稱扁桃腺）",
           "**口咽側壁**\n（前柱與後柱之間）",
-          "發炎稱 tonsillitis；表面有隱窩（crypt）易卡結石或藏深層口咽癌"
+          "急性發炎稱 tonsillitis；表面有深邃隱窩（crypt），易卡結石或藏隱匿性口咽癌"
         ],
         [
           "Lingual tonsil\n（舌扁桃腺）",
           "**舌根（Base of tongue）**\n（屬口咽）",
-          "位於舌後 1/3，易與咽喉炎或逆流合併腫大發炎"
+          "位於舌後 1/3，常隨咽喉炎、逆流（LPR）或發炎而反應性腫大"
         ],
         [
           "Lateral pharyngeal wall\nlymphoid tissue",
-          "**後／側咽壁**\n（散佈淋巴組織）",
-          "四者距離極近、暴露於相同氣流與食物，常同時受到相同病程影響"
+          "**後／側咽壁**\n（散佈的淋巴濾泡）",
+          "四者彼此距離極近、共用氣流與食物通道，因此 **常同時受相同病程波及**，臨床上難以完全切割"
         ]
       ],
       "footer": {
         "kind": "exam",
         "title": "核心鐵律：扁桃腺「無傳入淋巴管」（{{past:no afferent lymphatics}}）",
-        "body": "Waldeyer's ring 屬於 **黏膜相關淋巴組織（MALT）**，負責直接接觸吸入／吞入的抗原並進行 **抗原呈現（antigen presentation）**。它們 **不是淋巴結**，因此 **!!沒有傳入淋巴管（no afferent lymphatics）!!**，只會有 **傳出淋巴管（efferent）** 引流至頸部淋巴結！只要考題寫「頸部淋巴結引流進入顎扁桃腺」→ 立刻秒殺選錯！"
+        "body": "Waldeyer's ring 屬於 **黏膜相關淋巴組織（MALT）**，是人體呼吸消化道入口的「第一線抗原採樣站」，表面皆有隱窩（crypt）直接接觸吸入／吞入的外來抗原並進行 **抗原呈現（antigen presentation）**。\n**它們不是淋巴結！** 因此 **!!沒有傳入淋巴管（no afferent lymphatics）!!**，只有 **傳出淋巴管（efferent）** 向外引流至頸部淋巴結！只要考題寫「上頸部淋巴結會引流進入顎扁桃腺」→ 立刻秒殺選錯！"
+      }
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "急性／復發性扁桃腺炎、腺樣體肥大與 Adenoid Facies",
+      "subtitle": "Part I｜高位（鼻咽腺樣體）影響鼻耳；低位（口咽扁桃腺）影響喉嚨與吞嚥",
+      "source_ref": "共筆 p.14–15, 21；投影片 1.34–1.35",
+      "columns": [
+        {
+          "title": "急性腺樣體炎 vs. 急性／復發性扁桃腺炎",
+          "prose": "兩者在兒童時期常同時發作（因為屬同一個 Waldeyer's ring），最常見細菌病原皆為 **{{past:GABHS}}**，但臨床表現依「高低位置」有所不同。",
+          "bullets": [
+            {
+              "head": "急性腺樣體炎（Adenoiditis｜高位：鼻耳為主）",
+              "body": "位置在鼻咽，腫脹阻塞後鼻道與耳咽管開口 → 表現為 **流鼻水、鼻塞、鼻涕倒流、咳嗽**，以及兒童極常見的 **急性中耳炎／中耳積液（OME）**。"
+            },
+            {
+              "head": "急性扁桃腺炎（Tonsillitis｜低位：喉嚨為主）",
+              "body": "位置在口咽 → 表現為 **發燒、劇烈喉嚨痛、吞嚥困難、壓痛性 {{past:頸部淋巴結腫大}}**。理學檢查可見紅腫（erythema）、化膿滲出物（exudate）。",
+              "exam": true
+            },
+            {
+              "head": "治療原則與復發性扁桃腺炎",
+              "body": "確定或高度懷疑細菌性時，給予完整 **7–10 天抗生素**。\n若反覆發炎，常與隱窩內 **生物膜（biofilm）與殘渣滯留** 有關，使得抗生素不易根除而反覆復發（甚至演變成扁桃腺周圍膿瘍 PTA）。"
+            }
+          ]
+        },
+        {
+          "title": "慢性腺樣體肥大與「腺樣體臉」（Adenoid Facies）",
+          "prose": "若兒童長期腺樣體肥大堵住鼻咽氣道（尤其在 **{{past:7 歲}}** 相對體積高峰期），會被迫整天張嘴呼吸；在骨骼仍在塑形的童年期，這會改變整個顎面發育！",
+          "bullets": [
+            {
+              "head": "Adenoid Facies 典型外觀特徵",
+              "body": "- **長期張口呼吸（@@open-mouth breathing@@）** 與嘴唇無法自然閉合。\n- **@@狹長臉型（long, narrow face）@@** 與 **@@高拱形硬顎（high-arched palate）@@**。\n- **@@齒列擁擠、暴牙與咬合不正（malocclusion）@@**。\n- **@@閉塞性鼻音（hyponasal voice）@@** 與眼下暗沉（類似黑眼圈）。"
+            },
+            {
+              "head": "功能性後果與家長警覺",
+              "body": "- **睡眠問題**：嚴重打鼾、夜間張口呼吸、睡眠中呼吸暫停（兒童 **OSA**），進而造成白天注意力不集中、過動或發育遲緩。\n- **耳部與學習問題**：慢性耳咽管阻塞造成 **持續性中耳積液（OME）** 與傳導性聽力損失，可能導致語言與學習障礙！"
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "零基礎小提醒：為什麼小孩中耳炎一直好不了，要看鼻咽的 Adenoid？",
+        "body": "耳咽管（Eustachian tube）的內側開口就開在 **鼻咽側壁**，緊貼著腺樣體！腺樣體腫大或慢性發炎時，就像一塊濕海綿堵住通風管，中耳腔積水排不出來，因此小孩頑固性中耳積液（OME）常常需要 **adenoidectomy（腺樣體切除術）** 才能根治。"
       }
     },
     {
       "layout": "criteria_checklist",
-      "title": "急性扁桃腺／腺樣體炎與切除手術（T&A）適應症",
-      "subtitle": "Part I｜很少有絕對適應症；不對稱不等於 90% 是癌症",
-      "source_ref": "共筆 p.14–15, 21, 31；投影片 1.35–1.38",
-      "criteria_meta": "對整體免疫影響：4–10 歲兒童切除後影響極小（但幼兒仍有製造抗體功能，無嚴重困擾不輕易切除）",
+      "title": "扁桃腺與腺樣體切除術（T&A）適應症與併發症",
+      "subtitle": "Part I｜很少有「絕對適應症」；記住不對稱不等於 >90% 癌症與術後雙期出血！",
+      "source_ref": "共筆 p.15, 21, 31；投影片 1.36–1.38",
+      "criteria_meta": "整體免疫影響：4–10 歲兒童接受 T&A 後對整體免疫完整性影響極小（其他 MALT 與消化道免疫已成熟）；但 3–4 歲以前幼童仍具製造抗體功能，非嚴重困擾不輕易切除。",
       "bullets": [
         {
-          "head": "急性腺樣體炎 vs. 急性扁桃腺炎",
-          "body": "- **Adenoiditis（高位）**：以鼻與耳為主 → 流鼻水、鼻塞、咳嗽、**中耳炎／中耳積液（小孩常見）**。\n- **Tonsillitis（低位）**：以喉嚨為主 → 發燒、喉嚨痛、吞嚥困難、**壓痛性頸部淋巴結腫大**。\n- 致病菌最常見為 {{past:GABHS}}，完整抗生素治療 **7–10 天**。",
+          "head": "五大臨床適應症（多數為相對適應症，需醫病溝通）",
+          "body": "1. **呼吸道阻塞（Airway obstruction）**：扁桃腺／腺樣體肥大造成睡眠呼吸障礙或 **阻塞性睡眠呼吸中止症（OSA，成人極常見適應症）**。\n2. **懷疑惡性腫瘤（Suspected neoplasm）**：單側不對稱扁桃腺——但單純 **大小不一致** 很常見（正常變異）；若合併 **硬度異常、黏膜潰瘍或近期進行性變大** 才高度懷疑惡性而須切除。\n3. **反覆感染與併發症**：投影片寫 **一年 > 4–7 次**（非絕對數字；可避免進一步膿瘍／風濕熱等併發症）。\n4. **耳部問題**：兒童頑固性中耳炎／中耳積液影響聽力與學習（常行 **adenoidectomy**）。\n5. **慢性困擾**：扁桃腺結石、口臭（需先排除牙周／逆流等他因）或頑固帶菌者。",
           "exam": true
         },
         {
-          "head": "扁桃腺／腺樣體切除術（T&A）五大適應症",
-          "body": "1. **呼吸道阻塞**：睡眠呼吸障礙／阻塞性睡眠呼吸中止症（OSA，成人常見適應症）。\n2. **懷疑惡性腫瘤（不對稱扁桃腺）**：單純**大小不一致**常屬正常；若合併 **硬度異常、近期變化或持續進行性增大** 才需警覺惡性。\n3. **反覆感染與併發症**：約 **一年 > 4–7 次**（非絕對指標）。\n4. **耳部問題**：兒童中耳炎／中耳積液影響聽力學習（常行 adenoidectomy）。\n5. **其他慢性困擾**：口臭（先排除他因）、扁桃腺結石或帶菌者。",
-          "exam": true
+          "head": "零基礎標準補充：Paradise Criteria（反覆感染量化指標）",
+          "body": "醫學界常用來評估「反覆扁桃腺炎是否夠嚴重到開刀」的經典標準：\n- **@@1 年 ≥ 7 次@@**，或\n- **@@連續 2 年，每年 ≥ 5 次@@**，或\n- **@@連續 3 年，每年 ≥ 3 次@@**。\n每次發作皆須有醫療紀錄（如發燒 >38.3°C、頸淋巴腫 >2 cm、扁桃腺滲出物或 GABHS 檢測陽性）。"
         },
         {
-          "head": "T&A 三大潛在併發症",
-          "body": "1. **!!術後出血（急性或延遲）!!**：傷口屬開放性癒合（需 7–10 天），術後 1–2 週避免劇烈運動與刺激食物；嚴重出血可致嘔吐或吸入性窒息。\n2. **疤痕性鼻咽狹窄（nasopharyngeal stenosis）**：與手術技術相關。\n3. **組織腫脹致呼吸道阻塞**：高風險於原本肥胖或嚴重 OSA 病人。",
+          "head": "T&A 三大潛在併發症（術後出血必分原發 vs. 次發！）",
+          "body": "1. **!!術後出血（Postoperative hemorrhage）!!**：傷口屬開放性二級癒合（需 7–10 天長回黏膜），術後 1–2 週須避免劇烈運動與堅硬刺激食物；出血吞入胃中會導致嘔吐，甚至 **吸入性窒息**！\n   - **原發性出血（@@Primary，< 24 小時@@）**：多因 **術中止血不全或血管結紮鬆脫**。\n   - **次發性出血（@@Secondary，術後 5–10 天@@）**：多因 **表面焦痂脫落（sloughing of eschar）** 暴露下方肉芽血管！\n2. **疤痕性鼻咽狹窄（Nasopharyngeal stenosis）**：與手術技術及過度熱傷害相關。\n3. **組織腫脹致呼吸道阻塞**：高風險於原本即 **肥胖或重度 OSA** 病患，術後需密集監測血氧。",
           "exam": true
         }
       ],
       "trap": {
-        "title": "113-27 釋疑必記陷阱",
-        "body": "題目若寫「不對稱大小顎扁桃腺 **>90% 都是腫瘤**」→ **!!錯誤!!**（大多數僅為正常或良性變異，唯有懷疑惡性才考慮切除）。"
+        "title": "113-27 釋疑必記陷阱：不對稱扁桃腺",
+        "body": "題目若寫「不對稱大小的顎扁桃腺，**> 90% 都是腫瘤造成**，需急迫切除」→ !!完全錯誤!! 老師於 113 級釋疑明言：不對稱僅「有可能」為腫瘤，實際比例遠低於 90%，多數為正常或良性差異；唯有 **懷疑惡性（硬度異常／進行性變大）** 時才應切除送檢。"
       }
     },
     {
       "layout": "figure_study",
-      "title": "口咽癌（OPSCC）概論與 HPV 流行病學趨勢",
-      "subtitle": "Part I｜早期無明顯症狀、卻極易早期頸部淋巴轉移",
+      "title": "口咽癌（OPSCC）概論、HPV 病毒學與流行病學趨勢",
+      "subtitle": "Part I｜早期幾乎無症狀卻極易頸轉移；台灣 HPV(+) 佔比約 20–40% 且上升中",
       "source_ref": "共筆 p.16–17, 22；投影片 1.40–1.41",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_05_fig_9.jpg",
-          "caption": "美國口咽癌發生率趨勢（JCO 2011）：總病例（橘線）微升，但 HPV(+) 口咽癌（藍線）快速攀升，而傳統 HPV(−) 口咽癌（灰線）逐年下降。"
+          "caption": "美國口咽癌發生率趨勢圖（JCO 2011）：總病例（橘線）緩步上升，主因是 HPV(+) 口咽癌（藍線）暴增，而傳統菸酒型 HPV(−) 口咽癌（灰線）反而逐年下降。"
         }
       ],
-      "panel_title": "病理、危險因子與 HPV 病毒學",
-      "prose": "口咽癌絕大多數為鱗狀細胞癌（{{past:OPSCC}}）。因位置較深且淋巴極度豐富，{{past:早期症狀不明顯}}（僅異物感、輕微喉嚨痛），往往以 **{{past:頸部轉移}}（頸部腫塊／CUP）** 作為最初就診表徵。",
+      "panel_title": "臨床表徵、致癌亞型與 HPV 疫苗預防",
+      "prose": "口咽癌絕大多數為鱗狀細胞癌（**{{past:OPSCC}}**）。因位置深在且隱藏於隱窩內，**{{past:早期症狀及臨床表現常不明顯}}**（僅有喉嚨卡卡的異物感或輕微疼痛——如同食道癌越深越難早期發現），晚期才會出現明顯吞嚥困難；但由於淋巴管極為豐富，往往以 **{{past:頸部轉移}}（無痛頸部腫塊／CUP）** 作為病患就醫的最初症狀！",
       "bullets": [
         {
-          "head": "致病因子與 HPV 亞型",
-          "body": "- 傳統因子：抽菸、喝酒、檳榔；新興關鍵：**HPV 感染**。\n- **HPV（DNA 病毒，終身感染率 80%，多可自癒）**：\n  - 低風險（尖銳濕疣菜花）：@@HPV 6、11@@（!!絕非主要致癌型，115-13 陷阱!!）。\n  - 高風險（子宮頸癌、口咽癌、肛門／外陰癌）：**{{past:HPV 16}}**、18、31、33、45、52、**58**（16 與 58 為台灣常見型）。",
+          "head": "危險因子與流行病學（美 vs. 台）",
+          "body": "- **傳統因子**：抽菸、喝酒、吃檳榔。\n- **新興關鍵**：**HPV 感染**（相關者年齡層較年輕、與特定性行為／口交接觸史相關）。\n- **區域差異**：美國 HPV(+) 已佔所有 OPSCC 的 **70–90%**（過去十年成長最快的頭頸癌）；**台灣目前約佔 20–40%**，但仍在持續攀升！",
           "exam": true
         },
         {
-          "head": "為何用 p16 當替代指標（Surrogate Marker）？",
-          "body": "HPV 的 **{{prof:E7 oncoprotein}}** 會降解抑癌蛋白並導致 **{{prof:p16 堆積}}**，因此臨床上常以 **p16 免疫染色（IHC）** 作為快速區分 HPV(+) 與 HPV(−) OPSCC 的替代標記；亦可做 @@HPV ISH、HPV PCR@@ 直接偵測病毒 DNA。",
+          "head": "HPV 病毒學與低風險 vs. 高風險亞型",
+          "body": "HPV 為 **雙股 DNA 病毒（約 8 kb，含 E 早期與 L 晚期基因）**，主要經接觸／性行為傳染，**終身感染率高達 80%**，但絕大多數會自行清除痊癒；唯有長期持續感染才會致病：\n- **低風險型（Low risk）**：@@HPV 6、11@@ → 主要引起 **尖銳濕疣（genital warts，菜花）**（!!絕非 OPSCC 主因，115-13 必殺陷阱!!）。\n- **高風險型（High risk）**：**{{past:HPV 16}}**、18、31、33、45、52、**58** → 誘發子宮頸癌、**口咽癌（OPSCC）**、肛門／外陰／陰道癌（**16 與 58 為台灣常見高風險型**）。",
           "exam": true
         },
         {
-          "head": "台灣現況與 HPV 疫苗",
-          "body": "美國 HPV(+) 已佔 OPSCC **70–90%**；台灣目前約 **20–40%**（持續上升）。九價疫苗（Gardasil-9）現已納入 **男性預防 OPSCC** 適應症（另有四價與二價 Cervarix）。",
-          "exam": false
+          "head": "HPV 疫苗（預防範圍已擴及男性 OPSCC）",
+          "body": "- **二價（Cervarix）**：16、18。\n- **四價（Gardasil-4）**：6、11、16、18。\n- **九價（Gardasil-9）**：涵蓋 6、11、16、18、31、33、45、52、58；過去主要用於女性防子宮頸癌，**現已正式納入男性預防 OPSCC 適應症！**"
         }
       ]
     },
     {
+      "layout": "pathway_steps",
+      "title": "HPV(+) 致癌機轉：為何用 p16 當替代指標？",
+      "subtitle": "Part I｜零基礎打通分子生物學：E6 拆掉 p53、E7 拆掉 pRb → p16 失控堆積！",
+      "source_ref": "共筆 p.16, 22；投影片 1.40, 1.42",
+      "prose": "許多同學只死背「p16(+) ＝ HPV(+)」，卻搞不懂為什麼一個「抑癌蛋白」變多反而是壞事！只要跟著這四步走，你就再也不會忘記：**{{prof:E7 oncoprotein}}** 破壞了煞車踏板，導致細胞徒勞地狂踩訊號而讓 **{{prof:p16 堆積}}**。",
+      "steps": [
+        {
+          "step_label": "Step 1",
+          "title": "病毒入侵扁桃腺隱窩基底細胞",
+          "detail": "高風險型 **{{past:HPV 16}}** 經接觸感染扁桃腺或舌根隱窩（crypt）的基底上皮細胞，並將病毒早期致癌基因 **E6、E7** 整合並持續表現。"
+        },
+        {
+          "step_label": "Step 2",
+          "title": "E6 蛋白降解抑癌基因 p53",
+          "detail": "**@@E6 oncoprotein@@** 會結合並加速 **@@p53@@** 降解，使細胞失去 **DNA 修復與細胞凋亡（apoptosis）** 保護機制，但並不像菸酒型癌症那樣常有 *TP53* 基因突變（這也是為何 HPV(+) 對放療更敏感的原因之一！）。"
+        },
+        {
+          "step_label": "Step 3",
+          "title": "{{prof:E7 oncoprotein}} 破壞 pRb 煞車",
+          "detail": "**E7** 結合並使抑癌蛋白 **@@pRb（retinoblastoma protein）@@** 失活，釋放轉錄因子 **@@E2F@@**，強迫細胞失控衝過 G1/S 檢查點、不斷分裂增生。"
+        },
+        {
+          "step_label": "Step 4",
+          "title": "負回饋失靈 → {{prof:p16 堆積}}（檢測替代指標）",
+          "detail": "正常情況下 pRb 會壓抑 p16 表現；一旦 pRb 被 E7 拆掉，負回饋斷裂反而促使細胞瘋狂過量製造 p16——因此病理切片染出 **強烈瀰漫性 {{prof:p16 堆積}}**，就成為臨床最快速判斷 HPV(+) 的 **替代標記（surrogate marker）**！"
+        }
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "臨床三大 HPV 檢測工具一次看懂",
+        "body": "1. **@@p16 免疫組織化學染色（p16 IHC）@@**：最常用、快速便宜的 **替代指標（surrogate marker）**，AJCC 第八版即以 p16 區分兩大族群。\n2. **@@原位雜交（HPV ISH）@@**：直接定位並偵測腫瘤細胞核內的病毒 DNA／mRNA。\n3. **@@聚合酶連鎖反應（HPV PCR）@@**：直接放大偵測病毒 DNA（敏感度最高）。"
+      }
+    },
+    {
       "layout": "comparison_table",
-      "title": "必考核心：HPV(+) vs. HPV(−) 口咽癌（OPSCC）對照表",
-      "subtitle": "Part I｜AJCC 第八版正式將兩者視為「兩種不同癌症」，分期標準完全不同！",
-      "source_ref": "共筆 p.16–18, 22, 30–31；投影片 1.40, 1.42–1.44",
+      "title": "必考核心：HPV(+) vs. HPV(−) 口咽癌（OPSCC）全面對照表",
+      "subtitle": "Part I｜AJCC 第八版明訂「{{prof:兩者為不同癌症}}」：務必牢記四句差別！",
+      "source_ref": "共筆 p.16–18, 22, 30–31；投影片 1.40, 1.44",
       "headers": [
         "比較項目",
         "HPV-related（HPV+／p16+）OPSCC",
@@ -427,418 +688,702 @@ window.ENT_LECTURES["05"] = {
       ],
       "rows": [
         [
-          "疾病定位（{{prof:兩者為不同癌症}}）",
-          "獨立 {{past:AJCC}} 第八版 {{past:TNM 分期}}（條件較寬鬆）",
-          "獨立 {{past:AJCC}} 第八版 {{past:TNM 分期}}（條件較嚴格）"
+          "疾病定位與分期系統",
+          "獨立癌症實體；採寬鬆版 **{{past:AJCC}} 第 8 版 {{past:TNM 分期}}**",
+          "獨立癌症實體；採嚴格版 **{{past:AJCC}} 第 8 版 {{past:TNM 分期}}**"
         ],
         [
-          "流行病學與風險",
-          "美國佔 70–90%、台灣 20–40%（上升中）；**較年輕**、與性行為接觸史相關",
-          "傳統與 **菸、酒、檳榔** 高度相關；年齡層通常較高"
+          "主要致病因子",
+          "高風險 HPV（最常見 **{{past:HPV 16}}**，台灣亦常見 58）",
+          "傳統 **抽菸、喝酒、吃檳榔**"
         ],
         [
-          "頸部轉移傾向",
-          "**極易早期{{past:頸部轉移}}**（常見初始表徵，切勿誤寫「較少轉移」！）",
-          "亦易轉移，但常伴隨較大原發腫瘤"
+          "流行病學／年齡",
+          "美國 70–90%、台灣 20–40%（上升中）；**較年輕**、與性行為接觸史相關",
+          "年齡層通常較高；整體發生率相對下降"
+        ],
+        [
+          "分子與檢測特徵",
+          "E6/E7 降解 p53/pRb；**{{prof:p16 堆積}}（IHC+）**、ISH／PCR+",
+          "常見 *TP53* 等基因突變；p16(−)"
+        ],
+        [
+          "頸部淋巴轉移傾向",
+          "**極易早期 {{past:頸部轉移}}**（常見初始表現，!!絕非「較少轉移」!!）",
+          "亦易頸部轉移，但常伴隨較大原發腫瘤"
         ],
         [
           "{{past:放射治療敏感性}}",
-          "**最高**（顯著高於 HPV− 與口腔癌！）",
-          "仍較 **口腔癌（Oral SCC）** 敏感"
+          "**最高！**（顯著高於 HPV− OPSCC 與 Oral SCC）",
+          "中高度（**仍明顯優於口腔癌 Oral SCC**）"
         ],
         [
           "整體預後與存活率",
-          "**{{past:預後較佳}}、存活率較高**（儘管常帶 N1/N2 頸轉移）",
-          "預後較差"
+          "**{{past:預後較佳}}、存活率顯著較高**（但吸菸史仍會拉低預後）",
+          "預後較差、存活率較低"
         ],
         [
-          "主流治療原則",
-          "化放療（CRT）為主；或 **經口手術（transoral surgery）± 降階放化療** 以減少長期後遺症",
-          "手術切除或化放療（CRT）綜合治療"
+          "主流治療策略",
+          "化放療（CRT）為主；或 **經口手術（transoral surgery）± 降階放化療** 以減少後遺症",
+          "手術切除或合併放化療（CRT）綜合積極治療"
         ]
       ],
       "footer": {
         "kind": "exam",
-        "title": "113–116 連 4 年 ＋ 117 必殺口訣",
-        "body": "- 記住 **「HPV+ 易轉移、超怕放療、活較久、分期較鬆」**！\n- 113-28 錯在「預後較差」；114-39 錯在「較少頸轉移」；115-13 錯在「HPV 6/11 致癌」；116-19 錯在「放療敏感性較差」。"
+        "title": "113–116 連 4 年必殺口訣：「放療敏感度排行 ＋ 四大錯誤誘餌」",
+        "body": "- **放療敏感度排序**：**HPV(+) OPSCC ＞ HPV(−) OPSCC ＞ 口腔癌（Oral SCC）**！\n- **秒殺連環陷阱**：113-28 錯在「HPV+ 預後較差」；114-39 錯在「HPV+ 較少頸轉移」；115-13 錯在「HPV 6/11 致癌」；116-19 錯在「OPSCC 放療敏感性比口腔癌差」。"
       }
     },
     {
       "layout": "figure_study",
-      "title": "AJCC 第八版分期表對照：為何 HPV(+) 預後顯著較佳？",
-      "subtitle": "Part I｜左表 HPV(+) 只有遠端轉移 M1 才算第四期；右表 HPV(−) 有 N1 就已第三期！",
-      "source_ref": "共筆 p.17；投影片 1.42–1.43",
+      "title": "AJCC 第八版分期表判讀、降期理由與治療預後",
+      "subtitle": "Part I｜左表 HPV(+) 只有 M1 才是第四期；右表 HPV(−) 光 N1 就已升到第三期！",
+      "source_ref": "共筆 p.17–18；投影片 1.42–1.44",
       "fig_pos": "bottom",
       "fig_grid": true,
       "figures": [
         {
           "image": "lec_05_fig_10.jpg",
-          "caption": "HPV-related（p16+）OPSCC 病理分期（AJCC 8th）：T0–2 即使合併 N1 仍屬 Stage I；唯有出現遠端轉移（M1）才定義為 Stage IV。"
+          "caption": "HPV-related（p16+）OPSCC 分期表（AJCC 8th）：T0–T2 即使合併 N1 仍屬 Stage I；必須出現遠端轉移（M1）才定義為 Stage IV。"
         },
         {
           "image": "lec_05_fig_11.jpg",
-          "caption": "Non-HPV-related（p16−）OPSCC 分期（AJCC 8th）：條件明顯較嚴格，只要出現 N1 即升為 Stage III，T4b 或 N3 皆已進入 Stage IVB。"
+          "caption": "Non-HPV-related（p16−）OPSCC 分期表（AJCC 8th）：分期門檻明顯嚴格許多，只要出現 N1 即跳升為 Stage III，T4b 或 N3 皆屬 Stage IVB。"
         }
       ],
-      "panel_title": "看懂分期差異的臨床意義",
-      "prose": "臨床病歷紀錄 OPSCC 時，**必須明確標記 HPV(+／p16+) 或 HPV(−／p16−)**，否則無法對應正確的 TNM 分期與預後預測。",
+      "panel_title": "為什麼要「分開分期」？治療怎麼兼顧存活與生活品質？",
+      "prose": "早期把兩種口咽癌混用同一套分期表時，醫師發現大量「T2N2」的 HPV(+) 病人明明活得很好，卻被誤貼上「第四期癌症」標籤，導致過度治療與無謂毒性。因此 AJCC 第八版正式設立獨立寬鬆分期，並要求臨床病歷紀錄 OPSCC 時 **必須明確標註 HPV(+/p16+) 或 HPV(−/p16−)**。",
       "bullets": [
         {
-          "head": "HPV(+) 的「降期（Down-staging）」效果",
-          "body": "因對放化療高度敏感、存活率高，即使出現頸部淋巴結轉移（如 T2N1M0），在 HPV(+) 分期中仍是 **Stage I**；而在 HPV(−) 中則已被歸類為 **Stage III**。",
+          "head": "看懂分期表兩大差異（必背）",
+          "body": "- **HPV(+) 的「降期（Down-staging）」**：T0–T2 且合併單側淋巴轉移（N1）仍只是 **Stage I**；**唯有出現遠端轉移（M1）才算 Stage IV**（無 Stage IVB/C）。\n- **HPV(−) 條件嚴格**：即使 N0、只要 T3 即為 Stage III；只要出現 **N1 即為 Stage III**，T4b 或 N3 就進入 **Stage IVB**。",
           "exam": true
         },
         {
-          "head": "為何仍要評估吸菸史？（117-30 補充）",
-          "body": "雖然 HPV(+) 整體預後佳，但若患者同時具重度 **吸菸史**，仍會明顯拉低治療反應與存活率，治療方式（如手術、CRT）也會直接影響預後。",
-          "exam": false
+          "head": "治療選擇：CRT vs. 經口微創手術（Transoral Surgery）",
+          "body": "- **@@化放療（Chemoradiotherapy, CRT）@@**：目前主流，利用 OPSCC 高度放療敏感性達到器官保留，但長期可能有 **口乾、吞嚥困難、纖維化與靜默吸入** 等後遺症。\n- **@@經口微創手術（TORS / 雷射微創）@@ ± 輔助降階放化療**：近年對適合的早期／選擇性 HPV(+) 病患，先經口完整切除腫瘤，可藉此 **降低後續放療劑量（de-escalation）**，讓病人更容易恢復到術前吞嚥狀態。"
+        },
+        {
+          "head": "重要預後提醒（117-30 補充觀念）",
+          "body": "雖然 HPV(+) 整體預後顯著較佳，但 **若病患同時有重度吸菸／飲酒史，仍會明顯拉低治療反應與存活率**；而且不同的 **治療方式選擇**（手術 vs. CRT）當然也會影響最終預後。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "Part II｜深頸筋膜（Deep Cervical Fascia）與潛在間隙",
-      "subtitle": "理解三層筋膜包覆，才能看懂深頸部感染為何一路擴散到胸腔！",
-      "source_ref": "共筆 p.36, 40, 44；投影片 2.5",
+      "title": "Part II 總論｜頸部前後三角界線與淋巴結 Level I–VII",
+      "subtitle": "讀懂頸部「地圖座標」：看到腫塊長在哪一區，立刻聯想最可能的原發癌！",
+      "source_ref": "共筆 p.35, 39, 44–45；投影片 2.1–2.4",
       "fig_pos": "right",
       "figures": [
         {
-          "image": "lec_05_fig_12.jpg",
-          "caption": "頸部橫切筋膜與間隙圖：藍＝淺層（investing）、黃＝中層（visceral）、紅＝深層（prevertebral）；三層之間夾出頸動脈鞘（carotid space，青色）與咽後／危險間隙。"
+          "image": "lec_05_fig_23.jpg",
+          "caption": "頸部淋巴結 Level I–VI 分區示意圖（以 SCM、二腹肌、舌骨與環狀軟骨下緣為關鍵地標）；Level VII 位於胸骨上切跡下方之上縱膈腔。"
         }
       ],
-      "panel_title": "深頸筋膜三層與頸動脈鞘",
-      "prose": "深頸筋膜將頸部肌肉、臟器與血管區隔出數個相通的潛在空間（potential spaces），一旦感染突破即沿筋膜面縱向蔓延（**顱底 → 橫膈／縱膈腔**）。",
+      "panel_title": "前後三角解剖界線與 Level I–VII 原發轉移對應",
+      "prose": "進入頸部腫塊之前，先把脖子想像成一張座標地圖。**胸鎖乳突肌（SCM）** 斜跨整條側頸，是將頸部切成「前三角」與「後三角」的最重要地標；耳鼻喉科與放射科則進一步用 **Level I–VII** 淋巴結分區，精準追蹤頭頸癌的轉移路徑。",
       "bullets": [
         {
-          "head": "淺層（Superficial／Investing layer）",
-          "body": "包覆 **SCM、trapezius、strap muscles** 與兩大唾液腺（**parotid、submandibular glands**），沿舌骨 → SCM → 下頷骨 → 顴骨弓連結上頸部。",
-          "exam": true
+          "head": "前三角 vs. 後三角（與重要次三角）",
+          "body": "- **前三角（Anterior triangle）**：由 **前正中線、下頷骨下緣、SCM 前緣** 圍成；內含下頷下（submandibular）、頦下（submental）、頸動脈（carotid）、肌（muscular）四個次三角。\n- **後三角（Posterior triangle）**：由 **SCM 後緣、斜方肌（trapezius）前緣、鎖骨上緣** 圍成；以肩胛舌骨肌下腹分成枕三角（occipital）與鎖骨上三角（omoclavicular），內走 **CN XI（副神經）** 與臂神經叢。"
         },
         {
-          "head": "中層（Middle／Visceral layer）",
-          "body": "包覆頸部 **臟器**：氣管（trachea）、喉頭（larynx）、食道（esophagus）、甲狀腺（thyroid）。",
-          "exam": true
-        },
-        {
-          "head": "深層（Deep／Prevertebral layer）",
-          "body": "包覆 **深頸部肌肉與頸椎（cervical vertebrae）**（含斜角肌與 phrenic n. 所在層面）。",
-          "exam": true
-        },
-        {
-          "head": "頸動脈鞘（Carotid sheath）",
-          "body": "由三層筋膜共同組成，內含 **內頸靜脈（IJV）、總／內頸動脈（CCA/ICA）、迷走神經（CN X）** 與深頸淋巴結；舊老師考點中亦稱貫穿顱底至胸腔的 @@Lincoln highway@@。",
+          "head": "頸部淋巴結 Level I–VII 與常見原發位對應",
+          "body": "- **@@Level IA（頦下）／IB（下頷下）@@**：唇、**口腔（oral cavity）**、前鼻腔、下頷下腺。\n- **@@Level IIA／IIB（上頸靜脈鏈）@@**：**口咽、鼻咽、口腔、下咽、喉、腮腺**（最常見頭頸癌轉移站！）。\n- **@@Level III（中頸靜脈鏈）@@**：**口咽、下咽、喉、甲狀腺**。\n- **@@Level IV（下頸靜脈鏈）@@**：下咽、喉、甲狀腺、食道；**@@左側鎖骨上（Virchow node）@@** 警覺胸腹內臟（胃、肺、乳房）轉移！\n- **@@Level VA／VB（後三角，副神經鏈）@@**：**鼻咽癌（NPC）**、頭皮皮膚癌、甲狀腺。\n- **@@Level VI（前頸中央區）@@**：**甲狀腺癌**、聲門／聲門下喉癌、頸部食道。\n- **@@Level VII（上縱膈腔）@@**：甲狀腺癌、食道癌、胸腔腫瘤。",
           "exam": true
         }
-      ]
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "零基礎口訣： Level II–IV 怎麼分界？",
+        "body": "在電腦斷層與觸診上，順著內頸靜脈（IJV）由上往下找兩個水平線：**舌骨（hyoid bone）** 是 II 與 III 的分界；**環狀軟骨（cricoid cartilage）下緣** 是 III 與 IV 的分界。"
+      }
     },
     {
       "layout": "comparison_table",
-      "title": "頸部重要肌肉與神經支配速查表",
-      "subtitle": "Part II｜上課快速帶過，但理解頭頸解剖與手術界線必備",
-      "source_ref": "共筆 p.35, 44；投影片 2.2–2.3",
+      "title": "頸部重要肌肉、神經、血管與手術辨識標誌",
+      "subtitle": "Part II｜老師講解較快，但熟悉 SCM 與二腹肌後腹是看懂手術與先天腫塊的鑰匙",
+      "source_ref": "共筆 p.35–36, 44；投影片 2.2–2.4",
       "headers": [
-        "肌肉／解剖構造",
-        "支配神經",
-        "主要功能／臨床意義"
+        "肌肉／神經／血管構造",
+        "神經支配／來源",
+        "主要功能與手術辨識意義"
       ],
       "rows": [
         [
           "SCM（胸鎖乳突肌）\nTrapezius（斜方肌）",
           "@@CN XI（spinal accessory n.）@@",
-          "轉頭、聳肩、手臂外展 >15°；重要側頸部手術地標"
+          "轉頭、聳肩、手臂外展 >15°；劃分前後三角與 **第二鰓裂囊腫前緣** 之關鍵地標（傷到副神經會掉肩）"
         ],
         [
-          "Strap muscles（帶狀肌）\n（sternohyoid, sternothyroid,\nomohyoid, thyrohyoid）",
-          "@@Ansa cervicalis（C1–C3）@@\n（thyrohyoid 經 CN XII 之 C1）",
-          "調控舌骨與喉頭升降，參與說話與吞嚥"
+          "Strap muscles（帶狀肌群）\n（sternohyoid, sternothyroid,\nomohyoid, thyrohyoid）",
+          "@@Ansa cervicalis（C1–C3）@@\n（例外：thyrohyoid 經 CN XII 之 C1）",
+          "控制舌骨與喉頭升降，參與發聲與吞嚥；前頸部甲狀腺／氣切手術須撥開之構造"
         ],
         [
-          "Digastric m.（二腹肌）\n前腹 ／ 後腹",
-          "前腹：@@CN V3@@\n後腹：@@CN VII@@",
-          "圍出下頷下三角；後腹是深頸部手術與第二鰓裂囊腫關鍵地標"
+          "Digastric m.（二腹肌）\n前腹 ／ 後腹（＋Stylohyoid m.）",
+          "前腹：@@CN V3@@\n後腹與莖突舌骨肌：@@CN VII@@",
+          "圍出下頷下三角；**二腹肌後腹是頭頸手術最可靠的「安全路標」**——位於其淺層較安全，深層緊貼大血管（IJV/ICA）與 CN X/XI/XII！"
         ],
         [
-          "橫膈（Diaphragm）",
-          "@@Phrenic n.（C3–C5）@@",
-          "呼吸（舊老師考點：位於 prevertebral space）"
+          "CN X（迷走神經）\nCN XII（舌下神經）",
+          "自頸動脈鞘（CN X）與\n舌下神經管發出",
+          "CN X 分出 **喉返神經（RLN）** 支配聲帶；CN XII 支配舌運動（影響說話與吞嚥）"
         ],
         [
-          "頸部皮膚 ／ 上肢",
-          "Cervical plexus（C1–C4）\nBrachial plexus（C5–C8, T1）",
-          "頸部感覺 ／ 上肢運動（主要）與感覺"
+          "Phrenic n.（膈神經）\nCervical / Brachial plexus",
+          "Phrenic：@@C3–C5@@\nCervical：C1–C4；Brachial：C5–T1",
+          "膈神經支配橫膈呼吸（舊老師考點：位於 prevertebral space）；頸叢管皮膚感覺，臂叢管上肢運動與感覺"
         ],
         [
-          "舌頭 ／ 喉部",
-          "@@CN XII@@ ／ @@CN X（RLN）@@",
-          "舌運動 ／ 喉內肌運動與副交感功能"
+          "大血管與臟器排列",
+          "主動脈弓向上延伸：\nCarotid system ＋ Subclavian a.",
+          "右鎖骨下動脈經頭臂幹分出；頸動脈鞘內含 CCA/ICA、IJV、CN X。臟器由外而內：**甲狀腺 → 喉 → 咽 → 頸部食道**；上頸有腮腺與下頷下腺"
         ]
       ],
       "footer": {
-        "kind": "tip",
+        "kind": "basic",
         "title": "學習權重提醒",
-        "body": "戴世光老師此段講解較快，113–116 未直接考肌肉神經表格，但熟悉 **SCM 與二腹肌後腹** 可幫助掌握後續第二鰓裂異常與 DNI 手術路徑。"
+        "body": "戴世光老師此段講解較快，113–116 並未直接出純解剖表格題；但記熟 **SCM、二腹肌後腹、頸動脈鞘與 CN XI／XII**，後面讀鰓裂囊腫定位、DNI 引流路徑（順二腹肌後腹與莖突舌骨肌進入中心）都會瞬間變得立體好記！"
       }
     },
     {
       "layout": "figure_study",
-      "title": "頸部腫塊（Neck Mass）：年齡機率與標準處置順序",
-      "subtitle": "Part II｜113–116 年年必考「王先生 60 歲」：切記內視鏡先於 Open Biopsy！",
-      "source_ref": "共筆 p.37, 39, 45, 48–53；投影片 2.6–2.9",
+      "title": "深頸筋膜三層（Deep Cervical Fascia）與垂直相通間隙",
+      "subtitle": "Part II｜看懂這三層「筋膜夾層」，就懂為什麼蛀牙會往下爛到胸腔縱膈！",
+      "source_ref": "共筆 p.36, 40, 44；投影片 2.5",
+      "fig_pos": "bottom",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_05_fig_12.jpg",
+          "caption": "頸部橫切面筋膜圖：藍＝淺層（investing）、黃＝中層（visceral）、紅＝深層（prevertebral）；三層共同圍出青色的頸動脈鞘（carotid space），後方夾出後咽間隙與危險間隙。"
+        },
+        {
+          "image": "lec_05_fig_24.jpg",
+          "caption": "頸部矢狀剖面圖（A 淺層、B 中層、C 深層）：清楚呈現 retropharyngeal space 止於上胸段，而更後方的 danger space（介於 alar 與 prevertebral fascia 之間）一路垂直直通後縱膈腔與橫膈！"
+        }
+      ],
+      "panel_title": "深頸筋膜三層 ＋ 頸動脈鞘",
+      "prose": "深頸筋膜就像是把脖子裡的肌肉、血管與器官分門別類打包好的「彈性套袋」。問題在於這些套袋之間的 **潛在間隙（potential spaces）大多是縱向連通的**——平時乾淨無物，一旦細菌突破防線，膿液就會順著重力與筋膜滑梯 **從顱底一路垂直墜落至胸腔／縱膈腔**！",
+      "bullets": [
+        {
+          "head": "淺層（Superficial / Investing layer）",
+          "body": "包覆兩大肌群（**SCM、trapezius**）＋ **帶狀肌（strap muscles）** 與兩大唾液腺（**parotid、submandibular glands**）。沿著 **舌骨 → SCM → 下頷骨 → 顴骨弓** 連結上頸部結構（並包附咀嚼肌）。\n- *舊老師考點提醒（110/109/108）*：該題認為「完全均勻包覆整個頸部」屬錯誤敘述（實際包覆重點與走向以上頸部肌群／腺體為主）。",
+          "exam": true
+        },
+        {
+          "head": "中層（Middle / Visceral layer）",
+          "body": "包覆頸部中央所有 **臟器**：**氣管（trachea）、喉（larynx）、食道（esophagus）、甲狀腺（thyroid gland）**。",
+          "exam": true
+        },
+        {
+          "head": "深層（Deep / Prevertebral layer）",
+          "body": "包覆 **深頸部肌肉（含斜角肌、提肩胛肌）與頸椎（cervical vertebrae）**；內含 **膈神經（phrenic n.）**（舊老師考點：位於 prevertebral space）。\n- 向前延伸分裂出 **alar fascia** 與 **prevertebral fascia** 兩葉，之間夾出致命的 **{{prof:danger space}}**！",
+          "exam": true
+        },
+        {
+          "head": "頸動脈鞘（Carotid sheath / Carotid space）",
+          "body": "由淺、中、深 **三層筋膜共同貢獻構成**，內含 **內頸靜脈（IJV）、總／內頸動脈（CCA/ICA）、迷走神經（CN X）** 與深頸淋巴結。舊老師考點中亦被比喻為貫穿顱底至氣管隆突（carina）的 **@@Lincoln highway@@**（頸部高速公路）。",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "頸部腫塊（Neck Mass）臨床評估：年齡分布與紅旗徵象",
+      "subtitle": "Part II｜看到頸部腫塊第一步永遠先看「年齡」：>40 歲一律先當腫瘤／惡性查！",
+      "source_ref": "共筆 p.37, 39, 45；投影片 2.6, 2.9",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_05_fig_13.jpg",
-          "caption": "不同年齡層頸部腫塊病因比例：0–15 歲以發炎／先天性為主；16–40 歲三者皆可能；>40 歲絕大多數為腫瘤性（Neoplastic，需高度警覺惡性）。"
+          "caption": "不同年齡層頸部腫塊病因比例圖：0–15 歲以發炎／先天為主；16–40 歲三者皆有可能；一旦超過 40 歲，腫瘤性（Neoplastic，紅柱）壓倒性居首，須高度警覺惡性轉移。"
         }
       ],
-      "panel_title": "頸部腫塊評估五步驟（照順序記！）",
-      "prose": "遇到頸部腫塊第一步永遠先看 **年齡與危險因子**。超過 **40 歲** 合併無痛、固定、邊界不清、逐漸增大之腫塊，即使「感冒兩週後出現」也必須優先懷疑 **{{past:惡性頸部轉移}}**！",
+      "panel_title": "三大年齡層比例與病史／理學檢查重點",
+      "prose": "頸部腫塊只是一個臨床描述，背後可能藏著良性囊腫、致命感染或轉移性頭頸癌。評估的黃金起點是 **病人的年齡**——俗稱「**Rule of 80**」概念也呼應右圖：超過 **40 歲** 的成人非甲狀腺持續性頸腫塊，絕大多數是 **腫瘤性且偏惡性**；哪怕病人剛說「兩週前感冒才冒出來」，也絕不能鬆懈！",
       "bullets": [
         {
-          "head": "標準處置順序（113–116 連 4 年必考）",
-          "body": "1. **病史詢問（History）**：出現時間、變化速度（長太快較像感染）、菸酒檳榔、耳朵悶塞或喉嚨異物感。\n2. **理學檢查（PE）**：位置、大小、硬度、壓痛、與周圍沾黏（fixation）。\n3. **{{past:頭頸部內視鏡}}檢查（Endoscopy）**：尋找上呼吸道／消化道原發癌；若看到可疑原發病灶，直接做 **{{past:懷疑原發部位切片}}**！\n4. **{{past:細針穿刺細胞學檢查}}（FNAC）＋ 影像學（CT／MRI）**：確認頸部腫塊細胞性質與深層解剖關聯。\n5. **開放性切片（Open biopsy）**：!!{{prof:不可一開始就切}}!! 僅在前述檢查皆無法確診時最後考慮（防腫瘤播散 oncologic seeding；唯一例外為高度懷疑 **淋巴癌 lymphoma**）。",
+          "head": "年齡分層機率（第一眼先判斷方向）",
+          "body": "- **兒童（0–15 歲）**：以 **發炎性（inflammatory）與先天性（congenital）** 為主（惡性相對少）。\n- **青壯年（16–40 歲）**：發炎性、先天性、腫瘤性 **三者皆很有可能**，不可輕易排除。\n- **中老年人（> 40 歲）**：以 **腫瘤性（neoplastic）** 佔壓倒性多數，未排除之前 **一律視同 {{past:惡性頸部轉移}} 積極查明**！",
           "exam": true
         },
         {
-          "head": "常見隱匿性原發位（Occult Primary Sites）",
-          "body": "順序：**口咽（tonsil、base of tongue）＞ 鼻咽 ＞ 下咽**。若仍找不到原發位，可測腫塊 **p16**：若陽性視同 HPV(+) 口咽癌（T0）處置。",
-          "exam": true
+          "head": "病史詢問（History）四大關鍵線索",
+          "body": "1. **時間與變化速度**：幾天內爆大伴發燒紅腫 → 偏向 **感染**；數週至數月 **持續漸進增大** → 高度懷疑 **腫瘤**。\n2. **危險因子**：菸、酒、檳榔暴露史，或頭頸部放射治療史。\n3. **伴隨上呼吸消化道症狀**：單側耳悶／聽損（警覺鼻咽癌）、吞嚥困難、喉嚨異物感、聲音沙啞、痰中帶血、不明體重減輕。"
         },
         {
-          "head": "舊老師考點：耳咽管受阻線索（110/109/108）",
-          "body": "單側上頸腫塊合併 **同側聽力減退／耳悶**，須警覺 **鼻咽癌** 壓迫耳咽管開口（造成中耳積液），務必安排鼻咽內視鏡檢查。",
-          "exam": false
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "先天性頸部腫塊：第二鰓裂異常與甲狀舌骨囊腫",
-      "subtitle": "Part II｜側頸最常見＝第二鰓裂異常（95%）；中線最常見＝甲狀舌骨囊腫",
-      "source_ref": "共筆 p.38, 45, 51, 53；投影片 2.12–2.13",
-      "fig_pos": "bottom",
-      "fig_grid": true,
-      "figures": [
-        {
-          "image": "lec_05_fig_14.jpg",
-          "caption": "胚胎鰓裂與咽囊發育示意：第二咽弓向下覆蓋時若未完全閉合形成 cervical sinus，即產生最常見的第二鰓裂囊腫／瘻管（佔 95%）。"
-        },
-        {
-          "image": "lec_05_fig_15.jpg",
-          "caption": "甲狀舌骨囊腫路徑：甲狀腺自舌盲孔（foramen cecum）下降並繞過舌骨（hyoid bone）下方，因此手術必須切除舌骨中段（Sistrunk operation）。"
-        }
-      ],
-      "panel_title": "兩大先天性頸部腫塊關鍵比較",
-      "prose": "先天性腫塊雖好發於兒童與 40 歲以下青壯年，但任何年齡皆可能表現（尤其合併感染時才被發現），治療原則多為 **手術切除**。",
-      "bullets": [
-        {
-          "head": "第二鰓裂異常（2nd Branchial Anomalies）",
-          "body": "- 佔所有鰓裂異常 **95%**，為最常見 **側頸部（lateral）** 先天腫塊。\n- **精準位置（@@117-16 獨立考點@@）**：位於 **SCM 前緣（anterior to SCM）**；**較第二咽弓結構（ECA、莖突舌骨肌、二腹肌後腹）深層**，**較第三咽弓結構（ICA）淺層**，穿過外／內頸動脈之間，止於 **tonsillar fossa**。\n- 表現：無痛波動性囊腫或瘻管，治療為完整手術切除。",
-          "exam": true
-        },
-        {
-          "head": "甲狀舌骨囊腫（Thyroglossal Duct Cyst, TGDC）",
-          "body": "- 最常見的 **中線（midline）** 先天性頸部腫塊，可位於舌盲孔至甲狀腺下降路徑任一處。\n- 典型理學徵象：**吐舌時囊腫會隨舌骨一起上提（elevates on tongue protrusion）**。\n- 標準術式：確認正常甲狀腺存在後施行 **Sistrunk operation**（**切除部分舌骨** 以防復發，復發率 <3%）。",
+          "head": "理學檢查（PE）紅旗徵象",
+          "body": "記錄 **位置（Level）、大小、形狀、邊界、硬度、壓痛、表面紅腫熱**，以及最重要的 **沾黏固定度（fixation）**：\n- **軟、可滑動、有壓痛熱感** → 偏發炎／反應性淋巴結。\n- **硬如石、無痛、邊界不清、固定黏連深層組織（fixation）** → ==高度懷疑惡性侵犯==！",
           "exam": true
         }
       ]
     },
     {
-      "layout": "figure_study",
-      "title": "深頸部感染（DNI）總論與標準處置流程",
-      "subtitle": "Part II｜113–116 年年必考：絕對不可「等培養結果出來」才打抗生素！",
-      "source_ref": "共筆 p.40–41, 46, 48–53；投影片 2.16–2.22",
-      "fig_pos": "right",
-      "figures": [
+      "layout": "pathway_steps",
+      "title": "頸部腫塊標準處置順序：為何絕不可先做 Open Biopsy？",
+      "subtitle": "Part II｜113–116 連 4 年原題「60 歲王先生」：頭頸部內視鏡永遠排在切腫塊之前！",
+      "source_ref": "共筆 p.37, 45, 48–53；投影片 2.8",
+      "prose": "遇到懷疑惡性轉移的頸部腫塊，同學最容易犯的直覺錯誤就是「趕快把頸部腫塊切下來化驗不是最快嗎？」——錯！在頭頸外科，**貿然對頸部轉移淋巴結進行開放性切片（open biopsy）是嚴重禁忌**，因為它會破壞腫瘤包膜、造成 **癌細胞沿傷口播散（oncologic seeding）**、打亂後續頸部淋巴廓清的手術平面並拉低治癒率。請把以下五步驟照順序刻進腦袋：",
+      "steps": [
         {
-          "image": "lec_05_fig_16.jpg",
-          "caption": "深頸部感染（DNI）處置流程圖：病史與理學檢查 → 確保氣道暢通 → 採培養＋立即給經驗性合併 IV 抗生素 → 安排 CT 評估有無膿瘍與大小。"
-        }
-      ],
-      "panel_title": "致病來源、急症與治療鐵律",
-      "prose": "抗生素年代前 DNI 主要來自扁桃腺與咽部感染；現今最常見來源轉為 **齒源性（odontogenic）**，其他包含唾液腺炎、外傷、魚刺異物及不潔針頭。高風險群為 **糖尿病、惡性腫瘤、器官移植、AIDS 等免疫低下者**（糖尿病常感染 **Klebsiella pneumoniae**）。",
-      "bullets": [
-        {
-          "head": "典型症狀與三大致命急症",
-          "body": "- 症狀：頸部紅腫熱痛、吞嚥困難／痛、**{{past:trismus}}（牙關緊閉）**、呼吸困難、牙痛。\n- 併發症：**{{past:mediastinitis}}（縱膈腔炎，死亡率大增）**、IJV／海綿竇血栓、**舊老師考點：Horner syndrome（交感神經鏈受壓 → ptosis、anhidrosis、miosis；非副交感！）**。\n- 急症：**呼吸道阻塞（主要死因）**、敗血性休克、頸動脈破裂（carotid blowout，罕見但致命）。",
-          "exam": true
+          "step_label": "Step 1",
+          "title": "病史詢問（History）",
+          "detail": "先確認 **年齡（>40 歲警覺惡性）**、發病時間、成長速度、菸酒檳榔史及有無耳悶／喉痛／沙啞等相關警訊。"
         },
         {
-          "head": "處置四大鐵律（113–116 必考核心）",
-          "body": "1. **積極住院與保護呼吸道**：懷疑 DNI 不可放回家，若氣道壓迫合併牙關緊閉需 **緊急氣切**。\n2. **!!立即給予{{past:經驗性抗生素}}!!**：採集檢體後 **{{past:不需等候細菌培養}}**，立刻靜脈給予 **廣效性合併抗生素**（多為混合菌種 mixed infection），待培養回來再調整。\n3. **充足輸液（fluid replacement）**：預防敗血性休克。\n4. **引流時機（CT 導引）**：**影像確定膿瘍**、**治療 24 小時未改善** 或觀察期間惡化（小膿瘍可針抽，大膿瘍行手術引流）。",
-          "exam": true
+          "step_label": "Step 2",
+          "title": "完整理學檢查（PE）",
+          "detail": "觸診頸腫塊位置（Level I–VII）、大小、硬度、邊界、壓痛與固定度（fixation），並仔細視診觸診口腔、口咽、扁桃腺與舌根。"
+        },
+        {
+          "step_label": "Step 3",
+          "title": "{{past:頭頸部內視鏡}}檢查（Endoscopy）",
+          "detail": "用軟式內視鏡仔細掃描 **鼻咽、口咽、下咽、喉部**（甚至食道）尋找原發腫瘤；**一旦看到可疑原發病灶，直接進行 {{past:切片檢查原發部位}}**！這是診斷效率最高且不破壞頸部的黃金步驟。"
+        },
+        {
+          "step_label": "Step 4",
+          "title": "{{past:細針穿刺細胞學檢查}}（FNAC）＋ 影像學（CT／MRI／US）",
+          "detail": "若內視鏡暫時沒找到原發位，就對頸部腫塊安排 **FNAC**（細針抽吸細胞學，幾乎不造成腫瘤播散！）確認細胞性質；同時以 **CT 或 MRI**（或超音波）定位腫塊大小、囊實性與血管／深層組織關聯。"
+        },
+        {
+          "step_label": "Step 5",
+          "title": "開放性切片（Open Biopsy）＝ 最後手段",
+          "detail": "!!**{{prof:不可一開始就切}}！**!! 僅在前述檢查全部無法確診時才考慮。**唯一例外**：高度懷疑 **淋巴癌（lymphoma）** 時（因淋巴癌需完整淋巴結架構判斷分型，且不採頸部淋巴廓清術），可在完成上述評估後儘快切片。"
         }
       ],
-      "callout": {
-        "kind": "warning",
-        "title": "113-30／115-15／116-21 連續三年原題陷阱",
-        "body": "只要看到「**等候細菌培養報告結果** 再開立抗生素靜脈注射」→ !!100% 是錯誤敘述!! DNI 進展極快，等待培養會錯失黃金時間導致休克與窒息。"
+      "footer": {
+        "kind": "exam",
+        "title": "113–116 年年必考「王先生 60 歲」秒殺解析",
+        "body": "題幹套路：「60 歲男性、一個月前感冒後、2 週前右上頸出現 **3×3 cm 固定、邊界不清、無痛、無紅腫** 腫塊」。別被「感冒後兩週」騙了！正解唯一核心：**高度懷疑 {{past:惡性頸部轉移}} → 先安排 {{past:頭頸部內視鏡}} 檢查，異常處進行 {{past:切片檢查原發部位}}（若無發現再做 {{past:細針穿刺細胞學檢查}}）**。"
+      }
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "腫瘤性頸腫塊與隱匿性原發位（Occult Primary / CUP）",
+      "subtitle": "Part II｜找不到原發腫瘤怎麼辦？「扁桃腺、舌根、鼻咽、下咽」四大藏身處！",
+      "source_ref": "共筆 p.39, 45, 52；投影片 2.7, 2.14",
+      "columns": [
+        {
+          "title": "良性 vs. 惡性鑑別與舊老師耳悶線索",
+          "prose": "遇到懷疑腫瘤性的頸部腫塊時，需要綜合判斷良惡性與可能來自頭頸部還是遠處胸腹器官：",
+          "bullets": [
+            {
+              "head": "四大臨床鑑別維度",
+              "body": "1. **年齡**：> 40 歲惡性比率明顯上升。\n2. **成長模式**：數天驟大偏感染；持續數週以上穩定漸進增大偏腫瘤。\n3. **理學質地與沾黏**：硬、邊界模糊、**固定沾黏（fixation）** 暗示惡性腫瘤已突破淋巴結包膜侵犯鄰近組織。\n4. **位置提示**：上中頸部（Level II–III）多來自頭頸上呼吸消化道；**鎖骨上（Level IV/VB）** 須警覺 **胸腔、肺臟、縱膈腔或胃腸道** 轉移！"
+            },
+            {
+              "head": "舊老師考點：單側耳悶／聽損警覺鼻咽癌（110/109/108）",
+              "body": "若病人除了單側上頸腫塊（Level IIA）外，還合併 **同側聽力減退或耳悶塞感**，務必想到 **鼻咽癌（NPC）** 腫瘤壓迫阻塞同側 **耳咽管開口** 造成單側中耳積液（OME）！此時必須立即安排鼻咽內視鏡檢查（註：早期聲門癌不易淋巴轉移，故不屬於常見隱匿轉移原發位）。"
+            }
+          ]
+        },
+        {
+          "title": "隱匿性原發位（Occult Primary / CUP）工作流程",
+          "prose": "如果 FNAC 證實頸部腫塊是 **轉移性鱗狀細胞癌（SCC）**，但肉眼與初步內視鏡卻找不到原發腫瘤，就稱為 **原發不明轉移癌（Carcinoma of Unknown Primary, CUP）**。此時必須依「好發順序」地毯式搜索！",
+          "bullets": [
+            {
+              "head": "四大常見隱匿原發位（記牢順序！）",
+              "body": "**口咽（Oropharynx：@@扁桃腺 tonsil、舌根 base of tongue@@）＞ 鼻咽（Nasopharynx）＞ 下咽（Hypopharynx）**。\n幾乎都藏在咽部（pharynx）深邃的黏膜皺褶與隱窩內！",
+              "exam": true
+            },
+            {
+              "head": "關鍵檢測：p16 免疫染色決定方向",
+              "body": "可對頸部腫塊檢體偵測 **p16 蛋白**：若為 **p16(+)**，高度指向隱匿的 **HPV(+) 口咽癌（視為 T0 OPSCC）**，指引團隊鎖定扁桃腺與舌根進行更細緻檢查與治療。"
+            },
+            {
+              "head": "標準病理取樣策略",
+              "body": "- **扁桃腺（Tonsil）**：常規只切表面極易漏診，因此常施行 **扁桃腺切除術（tonsillectomy）** 完整送病理連續切片。\n- **舌根（Base of tongue）**：以 **切片／切除取樣（excision）** 為主。\n- 若經過全面內視鏡、影像（CT/MRI）與取樣後仍找不到原發位，治療時就須 **廣泛涵蓋上述好發黏膜部位** 一併處理。"
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "小整理：為什麼口咽癌常以「CUP」現身，聲門癌卻不會？",
+        "body": "因為 **扁桃腺隱窩與舌根淋巴網極其密布** 且早期幾乎不痛，癌細胞極早就能偷渡到頸部；相反地，**聲帶（glottis）本身幾乎沒有淋巴管**，且一點小病變就會造成明顯聲音沙啞，所以早期聲門癌很難發生頸部轉移。"
       }
     },
     {
       "layout": "figure_study",
-      "title": "扁桃腺周圍膿瘍（PTA）與下頷下間隙解剖",
-      "subtitle": "Part II｜急性發炎期避免「熱切（Hot tonsillectomy）」防大出血",
-      "source_ref": "共筆 p.42, 47；投影片 2.24–2.26",
-      "fig_pos": "bottom",
-      "fig_grid": true,
+      "title": "先天性頸部腫塊（一）：鰓裂異常（1st–4th Branchial Anomalies）",
+      "subtitle": "Part II｜最常見的「側頸部」先天腫塊＝第二鰓裂異常（佔 95%！）",
+      "source_ref": "共筆 p.38, 45, 51, 53；投影片 2.11–2.12",
+      "fig_pos": "right",
       "figures": [
         {
-          "image": "lec_05_fig_17.jpg",
-          "caption": "右側扁桃腺周圍膿瘍（peritonsillar abscess）軸切 CT：可見典型邊緣增強（rim-enhancing）低密度膿腔將咽腔氣道推向對側。"
-        },
-        {
-          "image": "lec_05_fig_18.jpg",
-          "caption": "冠狀切面顯示下頷舌骨肌（mylohyoid muscle）將上方舌下間隙（sublingual）與下方下頷下間隙（submandibular）分隔；下頷大臼齒牙根常直通下方。"
+          "image": "lec_05_fig_14.jpg",
+          "caption": "胚胎鰓裂與咽囊發育示意：當第二咽弓（2nd arch）向下生長覆蓋第 2–4 鰓裂時，若未完全閉合殘留 cervical sinus，即形成最常見的第二鰓裂囊腫或瘻管（佔 95%）。"
         }
       ],
-      "panel_title": "兩大常見淺中層深頸間隙感染",
+      "panel_title": "第二鰓裂異常精準定位 ＋ 其他三型補充",
+      "prose": "先天性頸部腫塊源自胚胎發育遷徙路徑的殘留，雖好發於 **兒童與 40 歲以下青壯年**，但任何年齡都可能因為 **合併上呼吸道感染突然腫大** 才第一次就診。其中 **鰓裂異常（branchial cleft anomalies）** 可表現為囊腫（cyst，封閉無開口）、竇道（sinus，單端開口）或瘻管（fistula，內外皆通），治療原則為 **完整手術切除**。",
       "bullets": [
         {
-          "head": "扁桃腺周圍膿瘍（Peritonsillar Abscess, PTA）",
-          "body": "- 源自反覆扁桃腺炎或急性感染治療不足，好發於 **青少年與青壯年**。\n- 典型表現：劇痛、**轉移性耳痛**、發燒、**牙關緊閉（trismus）**。\n- 治療：針抽（aspiration）→ 切開引流（I&D）＋ 抗生素；反覆發作者可於消炎後評估扁桃腺切除（**!!急性發炎期不建議熱切，會大出血!!**）。",
+          "head": "第二鰓裂異常（2nd Branchial Anomaly｜核心必記，佔 95%）",
+          "body": "- **地位**：佔所有鰓裂異常 **95%**，是 **@@最常見的側頸部（lateral）先天性腫塊@@**。\n- **精準解剖路徑（117-16 獨立考點）**：位於 **@@胸鎖乳突肌前緣（anterior border of SCM）@@**；路徑穿行於 **第二咽弓結構（ECA、莖突舌骨肌 stylohyoid m.、二腹肌後腹 posterior belly of digastric m.）的深層**，同時位於 **第三咽弓結構（ICA）的淺層**（也就是 **穿過 ECA 與 ICA 分叉之間**！），最後止於口咽 **@@扁桃腺窩（tonsillar fossa）@@**。\n- **臨床表現**：平常為無痛、波動性（fluctuant）側頸腫塊，隨分泌物累積變大，反覆感染化膿可能破出形成瘻管。治療為完整手術切除。",
           "exam": true
         },
         {
-          "head": "下頷下間隙（Submandibular Space）",
-          "body": "- 上方以 **mylohyoid m.** 與舌下間隙相隔，下方由 **二腹肌（digastric m.）前／後腹** 圍成；內含下頷下腺、Wharton's duct、舌神經／舌下神經、顏面動脈。\n- 多源自 **齒源性感染**，急症控制後務必轉介牙科處理病灶齒。",
-          "exam": false
+          "head": "【僅供參考】第 1、3、4 鰓裂異常快速辨識",
+          "body": "- **第 1 鰓裂（1st，約 1–4%）**：靠近耳周、外耳道或腮腺區，分 Work type I（外胚層，與外耳道平行）與 type II（外＋中胚層，經腮腺）；手術最大風險是 **傷及顏面神經（CN VII）**！\n- **第 3 鰓裂（3rd，罕見）**：位於 SCM 前緣較低處，穿行於 **ICA 後方（深層）**，穿透甲狀舌骨膜止於 **梨狀窩（pyriform sinus）**。\n- **第 4 鰓裂（4th，極罕見）**：**絕大多數位於左側**，止於梨狀窩尖端（apex）；兒童臨床常以 **「反覆左側急性化膿性甲狀腺炎」** 表現！",
+          "low_priority": true
+        }
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "零基礎定位速記：2nd 鰓裂「前、深、淺、窩」",
+        "body": "在 **SCM 前緣** → **深於第 2 弓**（ECA、二腹肌後腹、莖突舌骨肌）→ **淺於第 3 弓**（ICA）→ 終點開在 **@@扁桃腺窩（tonsillar fossa）@@**！"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "先天性頸部腫塊（二）：甲狀舌骨囊腫（TGDC）與 Sistrunk 術式",
+      "subtitle": "Part II｜最常見的「中線」先天腫塊：吐舌會上提、開刀必切一小段舌骨！",
+      "source_ref": "共筆 p.38, 45；投影片 2.13",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_05_fig_15.jpg",
+          "caption": "甲狀舌骨管胚胎下降路徑：甲狀腺自舌根的舌盲孔（foramen cecum）向下遷移，緊貼並常穿繞舌骨（hyoid bone）下方後抵達氣管前方。殘留未閉合處即形成 TGDC。"
+        }
+      ],
+      "panel_title": "胚胎來源、理學特徵與標準根除手術",
+      "prose": "如果病人脖子 **正中央（midline）** 長了一顆圓圓的囊腫，第一個想到的先天診斷就是 **甲狀舌骨囊腫（thyroglossal duct cyst, TGDC）**。它佔第二大常見先天頸腫塊，但卻是 **中線位置最常見的冠軍**！",
+      "bullets": [
+        {
+          "head": "胚胎路徑與好發位置",
+          "body": "胚胎期甲狀腺從舌背交界處的 **舌盲孔（foramen cecum）** 出發，一路向下穿過／繞過舌骨前方抵達氣管前最終位置。若這條「甲狀舌骨管」沒有順利萎縮閉合，任何一段都可能積液形成囊腫（最多見於 **舌骨下方**）。"
+        },
+        {
+          "head": "經典理學檢查徵象（診斷利器）",
+          "body": "因為囊腫與管道緊密連著舌骨與舌根，請病人 **「把舌頭伸出來（tongue protrusion）」或吞嚥時，囊腫會跟著舌骨明顯向上移動！**（若為單純皮下表皮囊腫 dermoid/epidermoid cyst，吐舌時不會明顯上提。）",
+          "exam": true
+        },
+        {
+          "head": "術前必做檢查 ＋ Sistrunk 術式（復發率 < 3%）",
+          "body": "- **術前安全檢查**：==務必先以超音波確認頸部正常位置存在甲狀腺（confirm normal thyroid gland）！==（極少數病人唯一有功能的異位甲狀腺就藏在這個「囊腫」裡，盲目切掉會造成終生甲狀腺低下！）\n- **標準手術：@@Sistrunk operation@@**：完整切除囊腫＋整條管道＋ **連同「舌骨中段（central body of hyoid bone）」一併切除**，並往上追蹤至舌盲孔附近。若漏切舌骨極易復發；標準 Sistrunk 術式可將復發率壓低至 **< 3%**！",
+          "exam": true
+        }
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "快速對照：側頸 vs. 中線先天腫塊雙王",
+        "body": "- **側頸（Lateral）最常見**：**2nd branchial anomaly**（佔鰓裂異常 95%，位於 SCM 前緣，穿過 ECA 與 ICA 之間止於扁桃腺窩）。\n- **中線（Midline）最常見**：**Thyroglossal duct cyst（TGDC）**（吐舌上提，確認正常甲狀腺後行 Sistrunk 術式切舌骨中段）。"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "深頸部感染（DNI）總論：來源、危險族群與臨床表現",
+      "subtitle": "Part II｜進展極快、可致窒息與縱膈腔炎的耳鼻喉科真急症！",
+      "source_ref": "共筆 p.40–41, 46, 48–53；投影片 2.15–2.17",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_05_fig_16.jpg",
+          "caption": "深頸部感染（DNI）標準處理流程：病史＋理學檢查 → 確保氣道暢通 → 採檢體培養＋立即給予經驗性合併 IV 抗生素 → 安排 CT 評估有無膿瘍與範圍。"
+        }
+      ],
+      "panel_title": "感染起源演變、高風險宿主與典型警訊",
+      "prose": "深頸部感染（**Deep Neck Infection, DNI**）是指細菌入侵深頸筋膜所圍出的潛在間隙，引發蜂窩組織炎（cellulitis）或膿瘍（abscess）。由於這些空間緊貼氣管、頸動脈與通往胸腔的滑梯，一旦延誤治療，可以在短短數小時到數天內惡化成 **氣道窒息或敗血性休克**。",
+      "bullets": [
+        {
+          "head": "感染來源演變（含舊老師考點：110/109/108）",
+          "body": "- **前抗生素時代**：主要源自 **扁桃腺與咽部感染**。\n- **現代（抗生素使用後）**：**齒源性感染（odontogenic sources，蛀牙／牙周膿瘍）** 已成為最常見起源！\n- 其他常見原因：扁桃腺周圍感染、上呼吸道感染、唾液腺炎、創傷、異物（**如魚刺穿破咽壁**）、先天囊腫繼發感染、**不潔針頭靜脈注射**。"
+        },
+        {
+          "head": "高風險族群與關鍵致病菌",
+          "body": "- **免疫低下宿主**：**@@糖尿病（DM）@@**、惡性腫瘤、器官移植、AIDS、藥癮者、以及年幼兒童。\n- **菌種特性**：多為 **@@好氧＋厭氧之混合菌種（mixed infection）@@**；舊老師考點特別提醒：**血糖控制不佳之糖尿病患者，尤須警覺 @@*Klebsiella pneumoniae*@@（克雷伯氏肺炎菌）感染！**"
+        },
+        {
+          "head": "典型症狀與三大警訊徵象",
+          "body": "局部 **紅、腫、熱、痛** 與頸部腫塊、發燒、吞嚥困難（dysphagia）／吞嚥痛（odynophagia）、一口爛牙／牙痛、口咽或下咽腫脹偏移；特別留意兩大危險警訊：\n1. **{{past:牙關緊閉}}（牙關緊閉／張口困難）**：暗示感染已刺激翼狀肌群（如扁桃腺周圍、咽旁間隙），同時會讓 **經口插管變得極度困難！**\n2. **呼吸困難（shortness of breath／stridor）**：提示氣道受壓迫或喉頭水腫，屬緊急狀態！",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "pathway_steps",
+      "title": "DNI 標準處置五大鐵律與致命急症管理",
+      "subtitle": "Part II｜113–116 連年原題必考：絕對不可「等培養結果出來」才打抗生素！",
+      "source_ref": "共筆 p.40–41, 46, 49–53；投影片 2.19, 2.22",
+      "prose": "遇到懷疑 DNI 的病人，時間就是呼吸道與生命。戴世光老師連續多年重複出同一核心陷阱——就是考驗你是否記得「**先給 {{past:經驗性抗生素}}，{{past:不需等候細菌培養}}報告！**」。",
+      "steps": [
+        {
+          "step_label": "Step 1",
+          "title": "積極住院觀察 ＋ 保護氣道（首位！）",
+          "detail": "懷疑 DNI **絕不可放回家吃口服藥**！須住院密集監測呼吸、心跳、血壓與血氧。**氣道阻塞（hypoxia / asphyxia）是主要死因**；若出現氣道壓迫合併 **{{past:牙關緊閉}}（張口困難）**，須準備 **@@緊急氣管切開術（tracheostomy）@@**。"
+        },
+        {
+          "step_label": "Step 2",
+          "title": "採集培養 ＋ !!立即給予 {{past:經驗性抗生素}}!!",
+          "detail": "抽血／採集檢體送培養後，**{{past:不需等候細菌培養}} 報告**，立刻靜脈注射 **廣效性、合併兩種以上之經驗性抗生素（empiric combination IV antibiotics）**（涵蓋好氧＋厭氧混合菌種），待數天後培養與藥敏出來再降階調整！"
+        },
+        {
+          "step_label": "Step 3",
+          "title": "充足輸液補充（Fluid replacement）",
+          "detail": "發燒與吞嚥困難會導致嚴重脫水，加上感染擴散，務必給予充足靜脈輸液以預防 **敗血性休克（septic shock）**。"
+        },
+        {
+          "step_label": "Step 4",
+          "title": "對比劑 CT 掃描定位膿瘍與範圍",
+          "detail": "穩定氣道後安排 **頸部對比劑 CT**，區分單純蜂窩組織炎（可內科治療）與實質膿瘍（需引流），並確認是否已向 **縱膈腔** 或頸動脈鞘蔓延。無膿瘍且改善者持續觀察 24–48 小時。"
+        },
+        {
+          "step_label": "Step 5",
+          "title": "膿瘍引流時機與途徑（Drainage）",
+          "detail": "三大適應症：**① 影像確認有膿瘍（abscess）**、**② 抗生素治療 24 小時仍未改善**、**③ 觀察期間臨床惡化**。小膿瘍可採 **針抽（needle aspiration）** 並送培養；大膿瘍或壓迫氣道者須 **手術引流**（常採外側頸部切口，順著 **二腹肌後腹與莖突舌骨肌** 安全進入中心）。"
+        }
+      ],
+      "footer": {
+        "kind": "warning",
+        "title": "113-30／114-41／115-15／116-21 連續 4 年必殺紅線",
+        "body": "只要考題選項寫「**待獲得細菌培養報告結果之後**，再選擇有效敏感性抗生素靜脈注射」→ !!100% 錯誤（必為正解陷阱）!! 正確作法永遠是：**採集檢體後立刻給予經驗性合併 IV 抗生素，報告回來再調整！**"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "深頸間隙專論（一）：扁桃腺周圍膿瘍（PTA / Quinsy）",
+      "subtitle": "Part II｜年輕人單側劇痛＋牙關緊閉＋熱馬鈴薯音；急性期絕不做「熱切」！",
+      "source_ref": "共筆 p.42, 47；投影片 2.24",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_05_fig_17.jpg",
+          "caption": "右側扁桃腺周圍膿瘍（PTA）軸切 CT：箭頭可見扁桃腺外側典型的「邊緣增強（rim-enhancing）」低密度膿腔，並將咽腔氣道推向左側偏移。"
+        }
+      ],
+      "panel_title": "位置、典型徵象與治療時機",
+      "prose": "扁桃腺周圍膿瘍（**Peritonsillar Abscess, PTA**，俗稱 **Quinsy**）是臨床最常見的深頸部膿瘍之一，指膿液蓄積在 **扁桃腺被膜（capsule）與咽上縮肌（superior pharyngeal constrictor m.）之間** 的潛在空間。大多源自反覆扁桃腺炎或急性感染治療不完整。",
+      "bullets": [
+        {
+          "head": "好發族群與經典四聯表現",
+          "body": "- **好發族群**：**青少年與青壯年**、或免疫力低下患者。\n- **症狀**：單側劇烈喉嚨痛、同側 **轉移性耳痛（經 CN9 Jacobson's n.）**、發燒、吞嚥困難流口水、以及 **{{past:牙關緊閉}}（牙關緊閉，因發炎波及內翼狀肌）**。\n- **理學特徵**：患側軟顎前柱明顯紅腫膨隆，把扁桃腺與 **@@懸雍垂（uvula）推向對側（健側）@@**，說話像嘴裡含著熱食物的 **「@@熱馬鈴薯音（hot potato voice）@@」**。",
+          "exam": true
+        },
+        {
+          "head": "標準治療與「避免熱切」鐵律",
+          "body": "- **第一步**：抽吸確認膿液並減壓（**needle aspiration**）或 **切開引流（incision & drainage, I&D）**，搭配廣效抗生素（涵蓋 GABHS 與厭氧菌）與輸液止痛。\n- **復發者處理**：反覆發作者可建議切除扁桃腺預防復發；但 **!!急性發炎期不建議進行「熱切（hot tonsillectomy）」!!**——因周圍組織極度充血脆化，術中術後 **大出血風險大幅升高**！通常會待消炎數週後再安排間隔性扁桃腺切除術（interval tonsillectomy）。",
+          "exam": true
+        }
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "零基礎小提醒：為什麼 PTA 不放著只打抗生素？",
+        "body": "膿瘍外層有纖維化膿壁阻擋血流，單靠抗生素很難有效滲入膿腔中央；唯有透過 **針抽或 I&D 把膿排出來**，症狀（尤其劇痛與牙關緊閉）才能立即大幅緩解並防止向外突破變成咽旁間隙膿瘍。"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "深頸間隙專論（二）：下頷下間隙（Submandibular Space）",
+      "subtitle": "Part II｜一塊下頷舌骨肌（Mylohyoid）決定大臼齒蛀牙「往上推舌」還是「往下腫脖子」",
+      "source_ref": "共筆 p.42, 47；投影片 2.25–2.26",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_05_fig_18.jpg",
+          "caption": "冠狀切面解剖示意：下頷舌骨肌（mylohyoid muscle）像吊床般橫跨下頷骨，將上方舌下間隙（sublingual）與下方下頷下間隙（submandibular）分隔開來；後段大臼齒牙根尖常延伸至該肌線之下方。"
+        }
+      ],
+      "panel_title": "邊界、內容物與齒源性感染路線",
+      "prose": "要看懂接下來最致命的 Ludwig angina，必須先認識這個像吊床一樣的空間。**下頷下間隙（submandibular space）** 位於口底下方，幾乎所有嚴重的成人深頸部感染源頭，都是從這裡的一顆爛大臼齒開始點燃的！",
+      "bullets": [
+        {
+          "head": "精確解剖邊界",
+          "body": "- **上方（分隔）**：以 **@@下頷舌骨肌（mylohyoid muscle）@@** 與上方的 **@@舌下間隙（sublingual space）@@** 分開——但兩者在該肌後緣繞道處其實是 **相通的**！\n- **下方**：由 **二腹肌（digastric m.）前腹與後腹** 圍成。\n- **外側**：皮膚、淺筋膜、頸闊肌（platysma）與淺層深頸筋膜。\n- **前方**：直接連通 **@@頦下間隙（submental space）@@**。\n- **後方**：直接連通 **@@咽旁間隙（parapharyngeal space）@@**。"
+        },
+        {
+          "head": "內含重要構造（手術保護清單）",
+          "body": "下頷下腺（submandibular gland）、**Wharton's duct（顎下腺導管）**、**舌神經（lingual n.）**、**舌下神經（hypoglossal n., CN XII）**、**顏面動脈（facial a.）**、淋巴結與脂肪。"
+        },
+        {
+          "head": "為什麼大臼齒最危險？",
+          "body": "下頷骨齒列中，**前牙、小臼齒與第一大臼齒** 的牙根尖多位於 mylohyoid line **上方**（感染先衝進 **舌下間隙 sublingual space**）；而 **第二、第三大臼齒（智慧齒）** 的牙根尖常延伸到 mylohyoid line **下方**（感染直接掉進 **下頷下間隙**）。一旦雙側全部失守，就演變成致命的 **{{past:Ludwig angina}}**！急症控制後 **務必轉介牙科拔除／治療病灶齒**。"
         }
       ]
     },
     {
       "layout": "narrative_figure",
-      "title": "致命急症：Ludwig Angina 臨床表現與氣道管理",
-      "subtitle": "Part II｜113–116 每年必登場：雙側三間隙感染、舌頭後推窒息！",
+      "title": "深頸間隙專論（三）：致命急症 Ludwig Angina",
+      "subtitle": "Part II｜113–116 每年必登場：雙側三間隙感染、舌頭上後推擠扭曲聲門窒息！",
       "source_ref": "共筆 p.42, 47, 49–53；投影片 2.27–2.29",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_05_fig_19.jpg",
-          "caption": "Ludwig angina 典型臨床照：A 圖見雙側上頸與下巴瀰漫性木板狀水腫（brawny edema，已插管保護氣道）；B 圖見口底嚴重腫脹抬高、不良下頷臼齒與舌頭被頂向上後方。"
+          "caption": "Ludwig angina 典型臨床照：A 圖可見雙側上頸與下巴瀰漫性木板狀水腫（collar of brawny edema，已先插管保護氣道）；B 圖可見嚴重爛掉的下頷臼齒、口底明顯腫脹抬高，整條舌頭被頂向上後方。"
         }
       ],
-      "prose": "**{{past:Ludwig angina}}** 是進展極快且致命的蜂窩組織炎，同時侵犯 **雙側 submandibular、雙側 sublingual 與 submental spaces**。",
+      "prose": "**{{past:Ludwig angina}}** 是一種進展極快、死亡率極高的 **雙側瀰漫性蜂窩組織炎**（早期常不是單一清楚膿腔，而是整片硬化腫脹！），定義上同時侵犯 **雙側 submandibular、雙側 sublingual 與 submental 三大間隙**。",
       "bullets": [
         {
-          "head": "感染來源與關鍵機轉",
-          "body": "- 最常見來源：**{{past:下頷骨大臼齒}}（mandibular molar teeth）** 感染（少數來自小臼齒 bicuspids）。\n- 致死機轉：膿液／腫脹進入 **sublingual space** 受下頷舌骨肌牽制而 **向上向後推擠舌頭**，使聲門上區域扭曲造成快速 **{{past:氣道阻塞}}（airway obstruction）**。（注意 **114-41 陷阱**：並非單純由 submental space 導致！）",
+          "head": "感染來源與致死機轉（114-41 核心考點）",
+          "body": "- **最常見來源**：**{{past:下頷骨大臼齒}}（mandibular molar teeth）** 齒源性感染（少數源自小臼齒 bicuspids）。\n- **致死機轉**：因下方與外側有筋膜與下頷骨擋住，當腫脹蔓延進入 **sublingual space（位於 mylohyoid m. 上方）** 時，無處可去的組織壓力會把 **舌頭狠狠向上、向後推擠**，導致聲門上氣道扭曲（kinking）而在短時間內發生致命 **{{past:氣道阻塞}}（airway obstruction）**！（注意 **114-41 陷阱**：並非單純由 submental space 引起！）",
           "exam": true
         },
         {
           "head": "典型臨床徵象",
-          "body": "頸部與下巴出現 **collar of brawny edema（木板狀／褐色硬性水腫）**、口底腫脹硬化抬高、流口水、牙關緊閉、吞嚥與呼吸困難。",
+          "body": "上頸部前外側與下巴出現典型的 **「@@木板狀／褐色硬性水腫圈（collar of brawny edema）@@」**、口底嚴重腫脹抬高硬化（如雙舌徵象）、流口水、牙關緊閉、吞嚥與說話困難、呼吸急促。",
           "exam": true
         },
         {
-          "head": "處置首位：主動建立安全氣道",
-          "body": "- **絕對不可等發紺或呼吸困難才處理！**\n- 首選：**經鼻光纖插管（fiberoptic nasotracheal intubation）** 或 **局部麻醉下選擇性氣切（elective tracheotomy）**。\n- !!禁忌：不可盲目經鼻或困難經口強行插管!! 引流建議採 **頸外途徑（external cervical approach）**（避免經口引流導致吸入性肺炎），並給予 **≥1 週** 靜脈抗生素。",
+          "head": "處置最高原則：主動建立安全氣道（絕不等發紺！）",
+          "body": "- **絕對不可等出現呼吸困難或發紺（cyanosis）才動作！** 須立即收入 **ICU 連續監測血氧**。\n- **首選氣道建立**：**@@清醒下經鼻光纖插管（awake fiberoptic nasotracheal intubation）@@** 或 **@@局部麻醉下選擇性氣切（elective tracheotomy under LA）@@**。\n- **!!嚴格禁忌!!**：因口底硬化與聲門上嚴重變形，**不可嘗試常規經口插管或盲目經鼻插管**（極易出血、喉痙攣導致瞬間窒息！）。\n- **引流與抗生素**：引流建議採 **@@頸外途徑（external cervical approach）@@**，避免經口引流導致膿液嗆入肺部引發吸入性肺炎；靜脈抗生素至少 **≥ 1 週**。",
           "exam": true
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "咽旁間隙（Parapharyngeal）與後咽間隙／Danger Space",
-      "subtitle": "Part II｜咽旁是「所有間隙的樞紐」；後咽與 Danger Space 直通縱膈腔！",
-      "source_ref": "共筆 p.42–43, 47；投影片 2.31–2.35",
+      "title": "深頸間隙專論（四）：咽旁間隙（Parapharyngeal Space）",
+      "subtitle": "Part II｜所有深頸間隙的「樞紐通道」：莖突前看肌肉，莖突後藏頸動脈與迷走神經！",
+      "source_ref": "共筆 p.42–43, 47；投影片 2.31–2.32",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_05_fig_20.jpg",
+          "caption": "咽旁間隙（parapharyngeal / lateral pharyngeal space）軸切解剖圖：內側鄰接咽上縮肌、外側為下頷骨升枝／翼狀肌與腮腺被膜，後方緊貼頸動脈鞘；並由莖突（styloid process）劃分為前、後兩隔間。"
+        }
+      ],
+      "panel_title": "邊界、莖突前後分區與樞紐危險性",
+      "prose": "咽旁間隙（**Parapharyngeal / pharyngomaxillary / lateral pharyngeal space**）形如一個倒立的三角錐，頂端在 **顱底（skull base）**、尖端止於 **舌骨（hyoid bone）**。它最可怕的地方在於 **它是頸部所有潛在間隙的「交通樞紐（common pathway）」**——幾乎任何一個鄰近感染都能匯入這裡，再從這裡擴散至大血管或胸腔！",
+      "bullets": [
+        {
+          "head": "解剖邊界與莖突（Styloid Process）兩大隔間",
+          "body": "內側為咽壁、外側為下頷骨升枝／翼狀肌與腮腺被膜，中間被下頷下腺筋膜、莖突舌骨肌與二腹肌後腹分隔；依 **莖突（styloid process）** 劃分為前後兩區：\n- **@@前隔間（Pre-styloid，肌肉區）@@**：含 **翼狀肌、脂肪、淋巴結、深葉腮腺與內上頷動脈**。發炎常引發明顯 **牙關緊閉（trismus）** 與扁桃腺／側咽壁內推。\n- **@@後隔間（Post-styloid，大血管神經區）@@**：包含整個 **頸動脈鞘（CCA/ICA、IJV、CN X）**，另有 **CN IX、CN XI、CN XII 與交感神經鏈（sympathetic trunk）**！侵犯此處易引發致命血管併發症與腦神經麻痺（或 **舊老師考點：Horner syndrome**）。",
+          "exam": true
+        },
+        {
+          "head": "擴散風險與治療原則",
+          "body": "- 感染可從咽旁間隙無阻礙蔓延至 **頸動脈鞘（引發 IJV 血栓／Lemierre syndrome、carotid blowout）**、**後咽間隙 → 縱膈腔**。\n- **治療**：積極給予 **2–3 種合併廣效靜脈抗生素**、充足輸液、密切監測氣道與神經血管徵象；形成膿瘍時採 **頸外手術引流或超音波導引抽吸**。",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "深頸間隙專論（五）：後咽間隙、Danger Space 與影像判讀",
+      "subtitle": "Part II｜<5 歲兒童鼻／腺樣體感染警訊；側面 X 光「後咽壁變厚＋氣泡影」＝警鈴大作！",
+      "source_ref": "共筆 p.43, 47；投影片 2.34–2.35",
       "fig_pos": "bottom",
       "fig_grid": true,
       "figures": [
         {
-          "image": "lec_05_fig_20.jpg",
-          "caption": "咽旁間隙（parapharyngeal space）軸切面：內側鄰咽壁上縮肌，外側為腮腺與翼狀肌，後方鄰接頸動脈鞘；以莖突（styloid process）分為前、後兩隔間。"
+          "image": "lec_05_fig_21.jpg",
+          "caption": "咽部矢狀切面圖：buccopharyngeal fascia 與 alar fascia 之間為後咽間隙（retropharyngeal space）；alar fascia 更後方即為直通後縱膈腔與橫膈的 danger space（藍色箭頭示感染下墜路徑）。"
         },
         {
-          "image": "lec_05_fig_21.jpg",
-          "caption": "咽部矢狀切面顯示三層縱向間隙：buccopharyngeal 與 alar fascia 之間為後咽間隙（retropharyngeal space）；alar fascia 後方即為直通後縱膈腔的 danger space。"
+          "image": "lec_05_fig_22.jpg",
+          "caption": "兒童頸部側面 X 光：箭頭所指可見咽後壁軟組織陰影異常明顯增厚，內部出現小氣泡（gas bubble），並將前方氣管明顯向前壓迫推擠，高度提示後咽間隙膿瘍。"
         }
       ],
-      "panel_title": "兩大深層關鍵空間",
+      "panel_title": "兩層縱向間隙解剖差異與兒童 X 光判讀重點",
+      "prose": "咽喉後壁到頸椎之間並不是一堵實心牆，而是貼著兩條極度危險的垂直走廊——感染一旦從這裡滑進胸腔造成 **下降性壞死性縱膈腔炎（{{past:mediastinitis}}）**，死亡率會瞬間飆升！",
       "bullets": [
         {
-          "head": "咽旁間隙（Parapharyngeal／Lateral Pharyngeal Space）",
-          "body": "- 範圍自顱底至舌骨，被 **莖突（styloid process）** 分為 **前隔間（肌肉與脂肪為主）** 與 **後隔間（頸動脈鞘大血管與腦神經為主）**。\n- 核心重要性：**為所有頸部潛在間隙的樞紐通道（common pathway）**，感染可輕易蔓延至頸動脈鞘、後咽間隙，進而下衝縱膈腔。",
+          "head": "後咽間隙（Retropharyngeal Space）",
+          "body": "- **範圍**：位於 **buccopharyngeal fascia 與 alar fascia 之間**，自顱底延伸至 **氣管分岔／上胸段（T1–T2）**。\n- **為何好發於 5 歲以下兒童？**：因為內含的 **後咽淋巴結（retropharyngeal lymph nodes，舊老師考點：Node of Rouviere）** 在幼年接收大量呼吸道抗原刺激而易化膿，但 **大約 5 歲以前會自然萎縮退縮消失**！\n- **常見感染源**：**鼻腔、腺樣體（adenoid）、副鼻竇** 感染（成人則常見於魚刺／異物穿刺或醫療操作外傷）。",
           "exam": true
         },
         {
-          "head": "後咽間隙（Retropharyngeal）與 {{prof:danger space}}",
-          "body": "- 位於咽後壁與脊椎之間。**好發於 5 歲以下兒童**（因 **retropharyngeal lymph nodes 約在 5 歲前自然退縮消失**），感染源常來自 **鼻腔、腺樣體（adenoid）、鼻竇**。\n- **{{prof:danger space}}**（老師簡述：延伸至胸腔即可稱之）：位於 alar fascia 後方，感染會無阻礙垂直下墜造成致命 **{{past:mediastinitis}}（縱膈腔炎）**！",
+          "head": "{{prof:Danger Space}}（危險間隙）",
+          "body": "- **範圍**：位於 **alar fascia 與 prevertebral fascia 之間**，自顱底 **毫無阻擋地一路貫穿到後縱膈腔與橫膈**！（老師簡述：只要延伸到胸腔即可稱為 danger space。）\n- **臨床威脅**：後咽間隙膿瘍一旦向後突破薄薄的 alar fascia 進入 danger space，就會順著重力直墜胸腔引發 **致命的 {{past:mediastinitis}}（縱膈腔炎）**！",
           "exam": true
+        },
+        {
+          "head": "兒童頸部側面 X 光判讀三大重點",
+          "body": "1. **@@咽後壁軟組織明顯增厚@@**（檢查時頸部須適度伸展吸氣，避免哭鬧摺疊造成假性變厚）。\n2. **@@內部出現氣泡影（gas bubble / air-fluid level）@@**：提示產氣細菌感染或膿瘍！\n3. **@@前方氣管受壓往前偏移、頸椎生理前凸消失@@**；一旦高度懷疑，立即安排 **頸部（必要時連同胸部）對比劑 CT** 確認範圍。"
         }
       ]
     },
     {
-      "layout": "figure_study",
-      "title": "後咽膿瘍影像判讀與四大 DNI 間隙總比較",
-      "subtitle": "Part II｜看到小朋友咽後壁厚起來＋氣泡影，立刻想到後咽膿瘍！",
-      "source_ref": "共筆 p.43, 47；投影片 2.34–2.35",
-      "fig_pos": "right",
-      "figures": [
-        {
-          "image": "lec_05_fig_22.jpg",
-          "caption": "兒童側面頸部 X 光：箭頭指向明顯增厚的咽後軟組織陰影內出現小氣泡（gas bubble），壓迫前方氣管，高度提示後咽間隙膿瘍（retropharyngeal abscess）。"
-        }
+      "layout": "comparison_table",
+      "title": "四大深頸間隙總比較與致命血管／神經併發症",
+      "subtitle": "Part II｜考前一張表橫掃所有 DNI 空間特徵與四大致命急症",
+      "source_ref": "共筆 p.40–43, 46–47；投影片 2.16–2.35",
+      "headers": [
+        "深頸間隙／致命併發症",
+        "好發族群與主要來源",
+        "關鍵臨床特徵與處置核心"
       ],
-      "panel_title": "四大深頸部間隙感染速記表",
-      "prose": "遇到懷疑深頸部感染病人，務必同時評估 **氣道是否偏移** 與 **影像有無積膿／氣泡**（CT 較 X 光精準）。",
-      "bullets": [
-        {
-          "head": "Peritonsillar abscess（PTA）",
-          "body": "青少年／青壯年、反覆扁桃腺炎；表現為喉痛、轉移耳痛、牙關緊閉；針抽或 I&D，急性期勿熱切。",
-          "exam": false
-        },
-        {
-          "head": "Ludwig angina（三間隙雙側）",
-          "body": "下頷大臼齒來源；木板狀頸部水腫＋舌後推窒息；**光纖經鼻插管或局麻氣切**＋頸外引流。",
-          "exam": true
-        },
-        {
-          "head": "Parapharyngeal space（樞紐）",
-          "body": "通往所有頸部間隙，內鄰頸動脈鞘；留意 carotid blowout 與 IJV 血栓。",
-          "exam": true
-        },
-        {
-          "head": "Retropharyngeal／Danger space",
-          "body": "**<5 歲兒童**、鼻／腺樣體／鼻竇感染；後咽壁凸起與 X 光增厚＋氣泡，慎防 **{{past:mediastinitis}}**。",
-          "exam": true
-        }
-      ]
+      "rows": [
+        [
+          "Peritonsillar abscess\n（扁桃腺周圍膿瘍／PTA）",
+          "青少年／青壯年；\n反覆或治療不足扁桃腺炎",
+          "單側劇痛、轉移耳痛、**hot potato voice**、{{past:牙關緊閉}}、懸雍垂偏對側；針抽／I&D＋抗生素，!!急性期勿熱切!!"
+        ],
+        [
+          "{{past:Ludwig angina}}\n（雙側三間隙蜂窩炎）",
+          "成人為主；\n**{{past:下頷骨大臼齒}}** 感染",
+          "**木板狀水腫（brawny edema）**＋舌頭上後推擠致窒息；首選 **清醒光纖經鼻插管或局麻氣切**＋頸外引流（≥1 週抗生素）"
+        ],
+        [
+          "Parapharyngeal space\n（咽旁間隙）",
+          "各年齡；\n咽部、扁桃腺、牙齒、腮腺",
+          "**所有間隙之樞紐（common pathway）**；莖突前＝肌肉、莖突後＝**頸動脈鞘**；2–3 種 IV 抗生素＋頸外／US 引流"
+        ],
+        [
+          "Retropharyngeal／\n{{prof:Danger space}}",
+          "**< 5 歲兒童**（Node of Rouviere）；\n鼻、腺樣體、鼻竇感染",
+          "咽後壁隆起、吞嚥困難、側面 X 光 **增厚＋氣泡影**；突破 alar fascia 直墜胸腔致 **{{past:mediastinitis}}**"
+        ],
+        [
+          "IJV 血栓／**Lemierre\nsyndrome** ＆ 海綿竇血栓",
+          "咽旁或口咽感染（常見厭氧\n*Fusobacterium necrophorum*）",
+          "內頸靜脈（IJV）化膿性血栓，可掉出 **@@敗血性肺栓塞@@** 或逆行引發 **@@海綿竇血栓（CST）@@**；須高警覺積極抗生素與影像評估"
+        ],
+        [
+          "Carotid blowout &\n{{past:Mediastinitis}}",
+          "侵襲性頸動脈鞘／\nDanger space 深層感染",
+          "**頸動脈破裂（carotid blowout）** 罕見但極度致命；**縱膈腔炎** 伴胸痛、高燒與敗血性休克，死亡率大幅攀升（須連胸腔清創引流）"
+        ],
+        [
+          "舊老師考點：\nHorner syndrome",
+          "後咽旁間隙／\n頸動脈鞘旁腫塊或膿瘍",
+          "**@@交感神經鏈（sympathetic trunk）@@** 受壓迫受損（!!絕非副交感!!）→ 患側 **@@ptosis（眼瞼下垂）、miosis（縮瞳）、anhidrosis（無汗）@@**"
+        ]
+      ],
+      "footer": {
+        "kind": "warning",
+        "title": "DNI 四大即刻致死急症清單",
+        "body": "① **氣道阻塞（最常見死因）**、② **敗血性休克（septic shock）**、③ **內頸靜脈血栓（IJV thrombosis）／海綿竇血栓**、④ **頸動脈破裂（carotid blowout，罕見但致命）**。面對任何 DNI，永遠先把「氣道」和「立即經驗性抗生素」擺在第一位！"
+      }
     },
     {
       "layout": "clinical_takeaways",
       "title": "考前秒殺總整理與防錯口訣",
-      "subtitle": "Diseases of Oropharynx and Neck Mass｜戴世光 113–116 核心濃縮",
-      "source_ref": "全篇重點與 113–117＋≤112 考古題彙整",
+      "subtitle": "Diseases of Oropharynx and Neck Mass｜戴世光 113–116 核心濃縮＋零基礎速記",
+      "source_ref": "全篇 37 頁重點與 113–117＋≤112 考古題彙整",
       "take_homes": [
         {
           "head": "口咽解剖五大鐵律（Part I）",
-          "body": "口咽只到軟顎（{{prof:不含硬顎}}）；{{past:腺樣體}}在{{past:鼻咽}}（{{past:7 歲}}最大、15 歲後退縮）；扁桃腺 **{{past:無傳入淋巴管}}**（{{past:no afferent lymphatics}}）；轉移性耳痛經 {{prof:CN9}}（Jacobson）／{{prof:CN10}}（Arnold）；舌根運動 CN12。"
+          "body": "口咽上界只到軟顎（{{prof:不含硬顎}}）、下界舌骨；{{past:腺樣體}}位於{{past:鼻咽}}（{{past:7 歲}}相對最大、15 歲後退縮）；扁桃腺 **{{past:無傳入淋巴管}}（{{past:no afferent lymphatics}}）**；轉移性耳痛經 {{prof:CN9}}（Jacobson）／{{prof:CN10}}（Arnold）；舌根運動 CN12、淋巴 Level II/III（中線雙側引流）。"
         },
         {
-          "head": "吞嚥與檢查鐵律（Part I）",
-          "body": "Oral phase **可自主控制**；{{past:pharyngeal phase}} 為反射且 **{{past:≤ 1 秒}}**（軟顎閉鎖→咽壁蠕動→喉關閉上提→環咽肌舒張開放 UES；靜止時環咽肌主動收縮關閉）。VFSS 看含鋇劑全程但有輻射；{{past:FEES}} **只看咽期**（看不到食道）。"
+          "head": "吞嚥生理與檢查鐵律（Part I）",
+          "body": "Oral preparatory／transfer 期 **可自主控制**；{{past:pharyngeal phase}} 為腦幹反射、耗時 **{{past:≤ 1 秒}}**（軟顎閉鎖→咽壁蠕動→喉關閉上提→環咽肌舒張開放 UES；靜止時環咽肌主動收縮關閉）。VFSS 含鋇劑看全程但有輻射；{{past:FEES}} **只看咽期**（看不到食道與口腔）。"
         },
         {
-          "head": "咽喉炎核心（Part I）",
-          "body": "病毒性最常見（30–60%，自限）；細菌性最常見 {{past:GABHS}}（兒童多、60–70% 頸淋巴腫、7–10 天抗生素防 {{past:風濕性心臟病}}）；黴菌最常見 {{prof:Candida sp.}}（白色乳酪偽膜 **{{prof:easily wiped off}}**，首選局部 {{prof:Nystatin}}）。"
+          "head": "UADT 菌叢、咽喉炎與 T&A（Part I）",
+          "body": "上段複層扁平有菌（IgA）vs. 下段纖毛柱狀無菌（IgG），關鍵在 **{{prof:UADT 菌叢平衡}}**。病毒性最常見（30–60%）；細菌性最常見 **{{past:GABHS}}**（60–70% 頸淋巴腫、7–10 天抗生素防 **{{past:風濕性心臟病}}**）；黴菌最常見 **{{prof:Candida sp.}}**（白斑 **{{prof:easily wiped off}}**，首選局部 {{prof:Nystatin}}）。T&A 不對稱絕非 >90% 癌症；術後出血分原發（<24h 止血不全）與次發（5–10d 焦痂脫落）。"
         },
         {
           "head": "HPV(+) vs. HPV(−) OPSCC（Part I）",
-          "body": "AJCC 第八版分為兩種癌症、**{{past:TNM 分期}}不同**。HPV(+)（主要 {{past:HPV 16}}，p16 堆積）較年輕、**極易頸部轉移、{{past:放射治療敏感性}}最高、{{past:預後較佳}}**（僅 M1 為 Stage IV）。"
+          "body": "AJCC 第八版分為兩種癌症、**{{past:TNM 分期}}不同**。高風險 **{{past:HPV 16}}**（台灣亦常見 58，非菜花 6/11）之 E6→p53、{{prof:E7 oncoprotein}}→pRb→**{{prof:p16 堆積}}**。HPV(+) 較年輕、**極易 {{past:頸部轉移}}、{{past:放射治療敏感性}}最高、{{past:預後較佳}}**（僅 M1 為 Stage IV）；放療敏感度：**HPV(+) ＞ HPV(−) ＞ Oral SCC**。"
         },
         {
-          "head": "頸部腫塊黃金順序（Part II）",
-          "body": "**>40 歲** 無痛固定腫塊先懷疑 **{{past:惡性頸部轉移}}**！順序：**History → PE → {{past:頭頸部內視鏡}}（可疑原發處切片）→ FNAC／CT/MRI → 最後才考慮 Open biopsy**。先天側頸＝2nd branchial（SCM 前方）；中線＝TGDC（吐舌上提、Sistrunk）。"
+          "head": "頸部腫塊黃金順序與先天囊腫（Part II）",
+          "body": "**>40 歲** 無痛固定腫塊先懷疑 **{{past:惡性頸部轉移}}**！順序：**History → PE → {{past:頭頸部內視鏡}}（{{past:切片檢查原發部位}}）→ {{past:細針穿刺細胞學檢查}}／CT/MRI → 最後才考慮 Open biopsy**（防 seeding；lymphoma 例外）。隱匿原發位：口咽（tonsil/BOT）＞ 鼻咽 ＞ 下咽。側頸＝2nd 鰓裂（95%、SCM 前緣）；中線＝TGDC（吐舌上提、確認正常甲狀腺後 **Sistrunk**）。"
         },
         {
           "head": "深頸部感染急症鐵律（Part II）",
-          "body": "先顧氣道＋抽培養＋**!!立刻給{{past:經驗性抗生素}}（絕不等培養）!!** ＋ 輸液 ＋ CT（24h 未改善或見膿瘍則引流）。{{past:Ludwig angina}}（{{past:下頷骨大臼齒}}）易舌後推窒息；後咽／{{prof:danger space}} 易向下致 **{{past:mediastinitis}}**。"
+          "body": "先顧氣道＋採培養＋**!!立刻給 {{past:經驗性抗生素}}（{{past:不需等候細菌培養}}）!!**＋輸液＋CT（膿瘍／24h 未改善／惡化即引流）。{{past:Ludwig angina}}（{{past:下頷骨大臼齒}}）易舌上後推窒息（光纖經鼻插管或局麻氣切＋頸外引流）；後咽／**{{prof:danger space}}** 直墜胸腔致 **{{past:mediastinitis}}**。"
         }
       ],
       "mnemonic_title": "戴世光 113–116 五題秒殺口訣",
-      "mnemonics": "- **吞嚥 1 秒內**：看到 **「2 秒」「全都是反射」「FEES 看食道」** → 直接打叉！\n- **扁桃與腺樣**：**「無傳入、鼻咽 7、淋巴多、90% 假」**（無 afferent lymphatics；腺樣體在鼻咽 7 歲最大；GABHS 常伴頸淋巴腫；不對稱非 >90% 腫瘤）。\n- **口咽癌 HPV+**：**「年輕轉移怕放療、活得較久分期鬆、HPV 16/58 非 6/11」**。\n- **60 歲王先生**：**「大於四十想癌症，先內視鏡找原發，切頸腫塊擺最後」**。\n- **深頸部感染**：**「先通氣、馬上打、不等培養、防縱膈；大臼齒推舌頭＝Ludwig」**。"
+      "mnemonics": "- **吞嚥 1 秒內**：看到 **「2 秒」「全都是反射」「FEES 看食道」** → 立刻打叉！\n- **扁桃與腺樣**：**「無傳入、鼻咽 7、淋巴多、90% 假」**（無 afferent lymphatics；腺樣體在鼻咽 7 歲最大；GABHS 60–70% 淋巴腫；不對稱非 >90% 腫瘤）。\n- **口咽癌 HPV+**：**「E7 拆 Rb 堆 p16、年輕轉移超怕電、活久分期鬆、16/58 非 6/11」**。\n- **60 歲王先生**：**「大於四十想癌症，先內視鏡找原發，切頸腫塊擺最後」**。\n- **深頸部感染**：**「先通氣、馬上打、不等培養、防縱膈；大臼齒推舌頭＝Ludwig；Horner 是交感」**。"
     }
   ],
   "quizzes": [

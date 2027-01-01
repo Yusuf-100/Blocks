@@ -15,38 +15,43 @@ window.ENT_LECTURES["04"] = {
     {
       "layout": "editorial_lead",
       "title": "Anatomy & Physiology of Nose and Paranasal Sinuses",
-      "subtitle": "外鼻／鼻腔／鼻閥與鼻甲解剖、呼吸與嗅覺生理、鼻腔血管神經及四大鼻竇",
+      "subtitle": "從零建立鼻腔與四大鼻竇的立體解剖、呼吸嗅覺生理、血管神經與顱底手術視野",
       "source_ref": "20260909 共筆 pp. 1–36・趙勻廷醫師投影片 81 頁",
       "paragraphs": [
-        "本堂由臺北榮總耳鼻喉頭頸醫學部@@趙勻廷醫師@@講授，是 118 級==全新老師==的第一堂鼻科基礎課。投影片共 81 頁，特色是@@圖多文少、脈絡精簡@@，把鼻科後續所有疾病（鼻中隔彎曲、流鼻血、過敏性鼻炎、慢性鼻竇炎與內視鏡顱底手術）所需的立體解剖一次打底。",
-        "雖然 113–117 級考古題高度相似，但因今年==改由新老師命題==，所有 ≤117 級區段考古與國考題皆屬@@舊老師題庫@@。老師明確表示題目會出得偏基本，故讀書策略應回歸@@看懂構造位置、血管神經走向與四大鼻竇引流@@。"
+        "本堂由臺北榮總耳鼻喉頭頸醫學部@@趙勻廷醫師@@講授，是 118 級==全新授課老師==的第一堂鼻科基礎課。投影片共 81 頁，風格@@圖多文少、脈絡精簡@@，把鼻科後續所有疾病（鼻中隔彎曲、流鼻血、過敏性鼻炎、急慢性鼻竇炎與內視鏡顱底手術）所需的立體解剖與生理機轉一次打底。",
+        "對零基礎的同學來說，讀懂這堂課的關鍵不是死背名詞，而是沿著空氣與血管的路線思考：@@空氣怎麼通過內外鼻閥與鼻甲（層流→擾流→鼻循環）？灰塵與氣味怎麼被處理（黏液纖毛與嗅覺 GPCR）？流鼻血從哪條動脈來（ECA vs ICA）？神經怎麼調控鼻水與乾眼（SCG vs PPG、PNN）？四大鼻竇最後怎麼通回鼻腔與顱底（OMC、Agger nasi 與蝶竇）？@@",
+        "因今年==改由新老師命題==，所有 ≤117 級區段考古與投影片內嵌國考題皆屬@@舊老師題庫@@。老師明確表示題目會偏重基本解剖，本講義已完整補齊生理力學、神經路徑與手術關聯，並將未講／舊老師補充項目以灰底降階標示，方便兼顧完整理解與考前衝刺。"
       ],
       "bullets": [
         {
-          "head": "外鼻與鼻腔骨架",
-          "body": "外鼻體表標誌（Nasion、Rhinion）、@@內／外鼻閥@@、@@鼻中隔三構造@@、側壁六塊骨頭與@@鼻甲／鼻道／層板@@。"
+          "head": "外鼻、鼻腔與鼻閥骨架",
+          "body": "外鼻體表標誌（Nasion、Rhinion、Keystone area）、@@內／外鼻閥與 Cottle maneuver@@、@@鼻中隔三構造@@、側壁六塊骨頭與@@鼻甲／鼻道／五層板@@。"
         },
         {
-          "head": "三大生理功能",
-          "body": "呼吸（層流與擾流）、保護（黏液纖毛清除 Gel/Sol layer）、嗅覺（嗅裂、嗅覺上皮與 CN I）。"
+          "head": "呼吸、鼻循環、清除與嗅覺",
+          "body": "層流 vs 擾流與空鼻症、@@靜脈血竇與鼻循環（Nasal cycle）@@、黏液纖毛雙層結構（@@Sol vs Gel layer@@ 與 PCD 失能意義）、嗅覺上皮細胞層次與 @@GPCR 訊號傳導路徑@@。"
         },
         {
-          "head": "血管與神經支配",
-          "body": "@@內／外頸動脈系統@@、@@Kiesselbach vs Woodruff@@ 易出血區、@@危險三角靜脈@@、CN V2 與@@自主神經／翼顎窩手術@@。"
+          "head": "雙重血管供應與危險三角",
+          "body": "@@ECA（SPA／大顎／上唇）vs ICA（AEA／PEA／鼻背）@@、@@Kiesselbach vs Woodruff@@ 易出血區、@@危險三角無瓣膜靜脈@@與海綿竇血栓。"
         },
         {
-          "head": "四大鼻竇與手術",
-          "body": "上頜竇、篩竇、額竇、蝶竇之發育順序、自然開口引流（OMC）、蝶竇分型與鄰近危急構造（ON、ICA、海綿竇）。"
+          "head": "感覺、自主神經與翼顎窩手術",
+          "body": "@@CN V2 走圓孔（不走眶上裂）@@、交感（@@SCG 換元@@）vs 副交感（@@GSPN→Vidian→PPG 換元@@）、@@Vidian neurectomy vs PNN@@ 乾眼差異。"
+        },
+        {
+          "head": "四大鼻竇、OMC 與蝶竇手術",
+          "body": "發育時序（@@E→M→S→F@@）、上頜竇高位開口／齒源性／牙苞、OMC 與 FESS、額竇繞行與 @@Agger nasi@@、蝶竇氣化三型與周邊危急構造（ON、ICA、海綿竇、垂體）。"
         }
       ],
-      "exam_focus": "- ==今年為新老師（趙勻廷醫師）==：PPT 內嵌 11 題國考題供參考，自述出題簡單，重點鎖定基本解剖。\n- ==投影片紅字親點==（重點名詞）：{{prof:Vidian nerve}}、{{prof:Eustachian tube}}、蝶竇分型（{{prof:conchal type: 3%}}、{{prof:presellar type: 21%}}、{{prof:sellar type: 76%}}）。\n- @@高價值核心主軸@@：\n  1. 內鼻閥（ULC、最窄處、Cottle maneuver）與鼻中隔／下鼻甲獨立骨。\n  2. 下鼻道（鼻淚管）、中鼻道（上頜／額／前篩竇）、上鼻道（後篩／蝶竇）。\n  3. 外頸 vs 內頸動脈分支、Kiesselbach vs Woodruff、危險三角海綿竇栓塞。\n  4. 交感（SCG 換元）vs 副交感（PPG 換元）、PNN 為何少乾眼。\n  5. 四大鼻竇發育（E→M→S→F）、OMC 引流、Agger nasi 與蝶竇鄰近構造。",
-      "skip_scope": "- @@共筆標註灰字／僅供參考項目@@（本講義已以灰色降階呈現）：\n  - 降顎動脈（DPA）大／小顎動脈詳細走行與外頸動脈八分支口訣。\n  - 鼻整形術前照相角度、Nasofrontal/Nasofacial angle 細節、Killian/transfixion 切口與皮瓣重建（皆為舊老師補充，非本堂主軸）。\n  - 擠痘痘／拔鼻毛引發海綿竇感染屬 117 共筆補充提醒。\n- !!重要提醒!!：所有 ≤117 級區段考古與國考題均屬「舊老師」題目，切勿把舊老師偏門數字（如 Onodi cell 方位、optic nerve dehiscence 12%、嗅覺受體基因數等）誤認成今年必考。",
-      "study_route": "- @@p.1–2@@：考情總覽與閱讀策略\n- @@p.3–8@@：外鼻標誌、內／外鼻閥、鼻中隔、側壁鼻甲與層板、頂／底部解剖\n- @@p.9–10@@：鼻腔生理功能（氣流、黏液纖毛清除、嗅覺上皮）\n- @@p.11–13@@：動脈供應、Kiesselbach vs Woodruff 易出血區與危險三角靜脈\n- @@p.14–15@@：感覺神經（CN I、V1/V2）與自主神經／翼顎窩手術（Vidian / PNN）\n- @@p.16–21@@：四大鼻竇發育、OMC、篩／額／蝶竇解剖、CT 影像與總對照表\n- @@p.22@@：全篇重點整理與速記口訣"
+      "exam_focus": "- ==今年為新老師（趙勻廷醫師）==：PPT 內嵌 11 題國考題供觀念練習，老師自述出題簡單，聚焦基本立體解剖。\n- ==投影片紅字親點核心==：{{prof:Vidian nerve}}、{{prof:Eustachian tube}}、蝶竇氣化分型（{{prof:conchal type: 3%}}、{{prof:presellar type: 21%}}、{{prof:sellar type: 76%}}）。\n- @@高價值核心主軸@@：\n  1. 內鼻閥（ULC、全鼻腔最窄、Cottle maneuver）與鼻中隔／下鼻甲獨立骨。\n  2. 鼻道開口（下淚、中前額上頜、上後篩、蝶篩隱窩接蝶竇）與第 3 層板基板。\n  3. ECA vs ICA 供血、Kiesselbach vs Woodruff、危險三角無瓣膜靜脈逆流。\n  4. CN V2 圓孔路徑、交感 SCG vs 副交感 PPG、PNN 為何少乾眼、翼顎窩血管在神經前方。\n  5. 四大鼻竇發育、OMC 組成、Agger nasi 標誌與蝶竇鄰近危急構造（ON、ICA、海綿竇、垂體）。",
+      "skip_scope": "- @@已完整收錄但標記 low_priority: true（今年未教／舊老師補充，供完整學習參考）@@：\n  - 外鼻美學角度（Nasofrontal／Nasofacial angle）、術前照相、L-strut／Killian vs transfixion 切口與游離皮瓣重建（舊老師補充）。\n  - 鼻免疫學圖示延伸（PPT p.28：IL-33/25/TSLP、ILC2、肥大細胞早晚期反應與 Th2 嗜酸性球發炎）。\n  - 降顎動脈（DPA）大／小顎動脈細節、外頸動脈八分支口訣、CN V1 細部路徑與拔鼻毛／擠痘痘衛教。\n- !!重要提醒!!：本堂所有 44 題考古與國考題均屬「舊老師」題目（本講義零黃底螢光），切勿把偏門數字（如 Onodi cell 方位、optic nerve dehiscence 12%、嗅覺基因數等）誤認成今年必考。",
+      "study_route": "- p.1–2 總覽攻略 → p.3–9 外鼻、鼻閥、鼻腔側壁骨學與五層板（p.4 美學／重建為舊師低優先）\n- p.10–15 氣流力學、鼻循環、Sol/Gel 黏液纖毛、免疫（p.13 低優先）與嗅覺 GPCR 傳導\n- p.16–21 ECA/ICA 動脈、易出血區、危險三角、CN V2 與自主神經／Vidian vs PNN 手術\n- p.22–28 四大鼻竇發育、OMC、額／篩竇與蝶竇 CT／FESS／EEA 及總對照表 → p.29 全篇重點整理。"
     },
     {
       "layout": "figure_study",
-      "title": "一、外鼻體表解剖標誌與軟硬骨結構",
-      "subtitle": "從額頭往下認識鼻背骨架與軟骨支撐——區分 Nasion 與 Rhinion 是基本功",
+      "title": "一、外鼻體表解剖標誌與軟硬骨支架",
+      "subtitle": "從額頭往下認識鼻背骨架與軟骨支撐——區分骨交界 Nasion 與軟硬骨交界 Rhinion",
       "source_ref": "共筆 p. 3・PPT pp. 4–5",
       "fig_pos": "right",
       "figures": [
@@ -55,191 +60,231 @@ window.ENT_LECTURES["04"] = {
           "caption": "圖 1：外鼻側面三等分比例與體表標誌（左），以及鼻骨、上／下外側軟骨、鼻中隔支撐與鼻小柱立體關係（右）。"
         }
       ],
-      "panel_title": "由上而下必識標誌",
-      "prose": "外鼻上 1/3 為@@硬骨支架@@（nasal bone 與上頜骨額突），下 2/3 為@@軟骨與纖維脂肪組織@@（上、下外側軟骨與鼻中隔軟骨）。熟悉下列交界點有助於判讀外傷、整形與鼻閥問題：",
+      "panel_title": "由上而下的外鼻地標",
+      "prose": "外鼻像一座「上硬下軟」的帳篷：@@上 1/3 為硬骨支架@@（nasal bone 與上頜骨額突 frontal process），@@下 2/3 為軟骨與纖維脂肪組織@@（上外側軟骨 ULC、下外側軟骨 LLC 與鼻中隔軟骨）。看懂下列交界處，就能理解外傷骨折、隆鼻植體與鼻閥塌陷的位置：",
       "bullets": [
         {
           "head": "Glabella（眉間）",
-          "body": "兩眉之間的額骨平面；輕敲此處會引發@@眨眼反射（Glabella reflex）@@。"
+          "body": "兩眉之間的額骨平面；輕敲此處會引發雙眼@@眨眼反射（Glabella reflex）@@。"
         },
         {
           "head": "Radix（鼻根）vs Nasion（鼻額交界）",
-          "body": "@@Radix@@ 是軟組織表面最凹陷處（俗稱山根起點）；@@Nasion@@ 則是深層@@硬骨與硬骨交界處@@（frontal bone 與 nasal bone 相接）。"
+          "body": "@@Radix@@ 是側面觀軟組織表面最凹陷處（俗稱山根起點）；@@Nasion@@ 則是深層@@硬骨與硬骨交界@@（frontal bone 與 nasal bone 相接，該處軟組織皮膚偏厚）。"
         },
         {
           "head": "Rhinion（軟硬骨交界）",
-          "body": "位於 @@nasal bone@@ 與 @@upper lateral cartilage（ULC）@@ 相接處；此處是外鼻鼻背皮膚==最薄處==（鼻尖與鼻翼因皮脂腺豐富而較厚）。",
+          "body": "位於 @@nasal bone@@ 與 @@upper lateral cartilage（ULC）@@ 相接處。此處皮下脂肪最少，是整個外鼻鼻背皮膚==最薄處==；相對地，@@鼻尖（nasal tip）與鼻翼（nasal ala）因皮脂腺豐富而較厚@@。",
           "exam": true
         },
         {
           "head": "Nasal tip 與 Columella（鼻小柱）",
-          "body": "@@Nasal tip@@ 為整個外鼻最突出頂點；@@Columella@@ 位在兩個鼻孔正中央，內由下外側軟骨內腳（medial crus）支撐。"
+          "body": "@@Nasal tip@@ 為整個外鼻最突出的頂點；@@Columella@@ 位在兩鼻孔正中央，內由下外側軟骨內腳（medial crus）支撐，決定鼻尖支撐力與投影高度。"
         },
         {
-          "head": "Keystone area 與 Saddle nose 臨床提醒",
-          "body": "鼻背中央由 nasal bone、ULC、篩骨垂直板與鼻中隔軟骨交會形成的支撐關鍵區稱 @@Keystone area@@。鼻中隔手術或縫合時若破壞此處支撐，鼻樑會塌陷形成 !!鞍鼻（saddle nose）!!（畸形）。"
+          "head": "Keystone area（關鍵支撐區）",
+          "body": "鼻背中央由 @@nasal bone、ULC、篩骨垂直板與鼻中隔軟骨@@交會而成的力學拱心石（不含位於鼻尖旁的 LLC）。手術剝離或縫合時若破壞此處，鼻樑會塌陷形成 !!鞍鼻（saddle nose）畸形!!。"
         }
       ],
       "callout": {
-        "kind": "tip",
-        "title": "舊老師考點辨析：Nasion 與 Rhinion 別搞混",
-        "body": "記法：@@Nasion = Bone + Bone@@（Frontal bone 接 Nasal bone）；@@Rhinion = Bone + Cartilage@@（Nasal bone 接 ULC，皮膚最薄、也是 Keystone area 核心）。"
+        "kind": "basic",
+        "title": "零基礎口訣：Nasion 與 Rhinion 別搞混",
+        "body": "@@Nasion = Bone + Bone@@（Frontal bone 接 Nasal bone，皮膚較厚）；@@Rhinion = Bone + Cartilage@@（Nasal bone 接 ULC，鼻背皮膚最薄、緊貼 Keystone area 核心）。"
+      }
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "二、外鼻美學角度、鼻中隔矯正與皮瓣重建（今年未教／舊老師補充）",
+      "subtitle": "以下內容非趙老師本堂主軸，完整保留概念與數值以供延伸理解及看懂舊題",
+      "source_ref": "舊老師考古 112–116 級・共筆 pp. 24, 27–31",
+      "low_priority": true,
+      "prose": "雖然本堂重點在基本解剖與生理，但 ≤116 級舊老師曾從鼻整形與鼻中隔矯正角度出題。以下將相關術前評估、安全支撐原則與皮瓣分類整理完整，考前可快速略過。",
+      "bullets": [
+        {
+          "head": "舊老師考點：術前標準攝影角度",
+          "body": "鼻整形術前紀錄至少須含三個基本角度（並常加上仰視 base view）：Frontal view（正面看鼻頭對稱與鼻翼寬度）、Lateral view（側面看山根高度、鼻背曲線與鼻唇角）、Oblique view（45° 斜側面看鼻基底凹陷與立體輪廓）。",
+          "low_priority": true
+        },
+        {
+          "head": "舊老師考點：外鼻側面美學角度",
+          "body": "- Nasofrontal angle（額鼻角）：額頭—山根連線與山根—鼻尖連線夾角，正常約 115–135°（女性常略大於男性）。\n- Nasofacial angle（鼻面角）：山根—鼻尖連線與面部垂直線夾角，正常約 30–40°（理想值約 36°）。",
+          "low_priority": true
+        },
+        {
+          "head": "舊老師考點：鼻整形翻皮層面（Dissection plane）",
+          "body": "剝離外鼻皮膚應沿深層的軟骨膜／骨膜下平面（subperichondrial／subperiosteal plane），而非淺層皮下脂肪層（superficial fatty layer），以避開皮下血管網、降低出血與皮膚缺血壞死。",
+          "low_priority": true
+        },
+        {
+          "head": "舊老師考點：鼻中隔矯正手術 L-strut 與切口",
+          "body": "矯正鼻中隔彎曲時不可無條件全切除軟骨，必須保留鼻背與鼻尾端各 1–1.5 cm 寬的軟骨支架形成「L-strut」，否則會造成鞍鼻或鼻尖塌陷。切口選擇上，Killian incision 適用較後方彎曲；尾端（caudal）彎曲則須採 transfixion（或 hemitransfixion）切口暴露處理。",
+          "low_priority": true
+        },
+        {
+          "head": "舊老師考點：鼻部重建皮瓣比較",
+          "body": "Nasolabial flap、Bilobed rotational flap 與 Forehead flap（靠滑車上動脈 supratrochlear a. 供血）皆屬保留原有血管蒂的局部皮瓣（local flap），不需顯微重接血管；唯有 Free radial forearm flap（前臂游離皮瓣）需要顯微吻合動靜脈。",
+          "low_priority": true
+        }
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "閱讀策略提示",
+        "body": "本頁整頁為「今年未教／舊老師補充，供完整學習參考」，建議先懂概念（例如為什麼一定要留 L-strut、為什麼局部皮瓣不用接血管），考前衝刺時可優先跳過不背角度數字。"
       }
     },
     {
       "layout": "figure_study",
-      "title": "二、鼻腔功能分區與內／外鼻閥（Nasal Valve）",
-      "subtitle": "內鼻閥是整條呼吸道最窄、氣流阻力最大的關卡",
+      "title": "三、鼻腔功能分區與內／外鼻閥（Nasal Valve）",
+      "subtitle": "內鼻閥是整條呼吸道最窄、氣流阻力最大的關卡——常與外鼻閥混淆",
       "source_ref": "共筆 p. 3・PPT pp. 6–10",
       "fig_pos": "right",
       "fig_grid": true,
       "figures": [
         {
           "image": "lec_04_fig_2.jpg",
-          "caption": "圖 2：內鼻閥（Internal nasal valve，上）與外鼻閥（External nasal valve，下）位置；內鼻閥由 ULC 與鼻中隔夾成 10–15° 銳角，下方為下鼻甲頭端。"
+          "caption": "圖 2：內鼻閥（上）與外鼻閥（下）；內鼻閥由 ULC 與鼻中隔夾成 10–15° 銳角，下方鄰近下鼻甲頭端。"
         },
         {
           "image": "lec_04_fig_3.jpg",
-          "caption": "圖 3：仰視圖呈現外鼻閥（External nasal valve）邊界：鼻小柱（columella）、鼻翼邊緣（alar rim／ala）與鼻檻（nasal sill）。"
+          "caption": "圖 3：仰視圖呈現外鼻閥邊界：鼻小柱（columella）、鼻翼邊緣（alar rim）與鼻檻（nasal sill）。"
         }
       ],
-      "panel_title": "功能分區與鼻閥構造對照",
-      "prose": "鼻腔依黏膜與功能分為三區：@@前庭區（vestibule）@@（複層扁平上皮，有鼻毛過濾大顆粒）、@@呼吸區（respiratory region）@@（面積最大，假複層纖毛柱狀上皮負責加溫加濕）與@@嗅覺區（olfactory region）@@（鼻腔頂部嗅裂）。氣流進入鼻腔須先通過兩道「鼻閥」：",
+      "panel_title": "功能分區與兩道鼻閥",
+      "prose": "鼻腔依黏膜與功能分三區：@@前庭區（vestibule）@@（複層扁平上皮，鼻毛擋大顆粒）、@@呼吸區（respiratory region）@@（面積最大，假複層纖毛柱狀上皮負責加溫加濕）與@@嗅覺區（olfactory region）@@（頂部嗅裂）。氣流入口有兩道關卡：",
       "bullets": [
         {
-          "head": "內鼻閥（Internal nasal valve）",
-          "body": "位於鼻前庭後約 1.3 cm 處，是==整個鼻腔與呼吸道最窄處==（阻力最大）。正常夾角僅 @@10–15°@@，四大邊界為：\n- @@上外側軟骨（Upper lateral cartilage, ULC）@@尾端\n- @@鼻中隔（Nasal septum）@@\n- @@下鼻甲頭端（Head of inferior turbinate）@@\n- @@鼻腔底（Nasal floor）@@",
+          "head": "==內鼻閥（Internal nasal valve）— 最窄處==",
+          "body": "位於鼻前庭後約 @@1.3 cm@@，夾角僅 @@10–15°@@，是==全呼吸道阻力最大處==。\n- 四大邊界：@@ULC 尾端@@、@@鼻中隔@@、@@下鼻甲頭端@@、@@鼻底@@。",
           "exam": true
         },
         {
           "head": "外鼻閥（External nasal valve）",
-          "body": "位於鼻孔入口處，由@@下外側軟骨（Lower lateral cartilage, LLC）@@、@@鼻小柱（columella）@@、@@鼻翼邊緣（alar rim）@@與@@鼻檻（nasal sill）@@構成。"
+          "body": "位於鼻孔入口，由@@下外側軟骨（LLC）@@、@@鼻小柱（columella）@@、@@鼻翼邊緣（alar rim）@@與@@鼻檻（nasal sill）@@構成。"
         },
         {
-          "head": "鼻閥塌陷（Nasal valve collapse）與床邊檢查",
-          "body": "當鼻閥過窄或軟骨支撐不足時，用力吸氣會因白努力效應內縮造成鼻塞。\n- @@Cottle maneuver@@：以外拉臉頰方式撐開鼻閥，若患者瞬間感到暢通即為陽性。\n- @@Modified Cottle maneuver@@：直接用細棉棒或器械伸入鼻孔，精準撐起 ULC 或 LLC，更能定位阻塞點在內或外鼻閥。"
+          "head": "鼻閥塌陷與床邊檢查",
+          "body": "軟骨無力或狹窄時，吸氣受白努力效應吸引內縮致鼻塞。\n- @@Cottle maneuver@@：外拉臉頰撐開鼻閥，變暢通即陽性。\n- @@Modified Cottle maneuver@@：以細棉棒撐起 ULC 或 LLC，精準定位阻塞處（內鼻閥狹窄可用 spreader graft 撐寬）。"
         }
       ],
       "callout": {
         "kind": "warning",
-        "title": "最常見舊老師考點陷阱：內外鼻閥軟骨別寫反！",
-        "body": "內鼻閥配 ==ULC（上）== 且「==最窄==」；外鼻閥配 @@LLC（下）@@。考試最愛把「最窄處」寫成外鼻閥，或把內鼻閥軟骨偷換成 lower lateral cartilage。"
+        "title": "最常見陷阱：內外鼻閥軟骨別寫反！",
+        "body": "內鼻閥配 ==ULC（上）==且「==最窄==」；外鼻閥配 @@LLC（下）@@。國考與舊題最愛把「最窄處」誤寫成外鼻閥或偷換軟骨名稱。"
       }
     },
     {
       "layout": "figure_study",
-      "title": "三、鼻中隔與鼻腔側壁骨頭組成",
-      "subtitle": "鼻腔內側壁是「三塊結構拼圖」，外側壁則由六塊骨頭圍成",
-      "source_ref": "共筆 p. 5・PPT pp. 11–16",
+      "title": "四、鼻中隔與鼻腔側壁骨學組成",
+      "subtitle": "內側壁是「三塊結構拼圖」，外側壁則由六塊骨頭圍成——只有下鼻甲獨立成骨",
+      "source_ref": "共筆 p. 4・PPT pp. 11–16",
       "fig_pos": "right",
       "fig_grid": true,
       "figures": [
         {
           "image": "lec_04_fig_4.jpg",
-          "caption": "圖 4：鼻中隔內側壁三大構造：前方中隔軟骨（Septal／quadrangular cartilage）、後上方篩骨垂直板（Perpendicular plate of ethmoid bone）與後下方犁骨（Vomer）。"
+          "caption": "圖 4：鼻中隔內側壁三大構造：前方中隔軟骨（quadrangular cartilage）、後上方篩骨垂直板與後下方犁骨（vomer）。"
         },
         {
           "image": "lec_04_fig_5.jpg",
-          "caption": "圖 5：組成鼻腔側壁的六塊骨頭（由 A 至 E 依序疊加）：Maxilla、Lacrimal、Palatine、Sphenoid、Inferior turbinate（獨立一塊）與 Ethmoid bone。"
+          "caption": "圖 5：鼻腔側壁六塊骨頭：Maxilla、Lacrimal、Palatine、Sphenoid、Inferior turbinate（獨立）與 Ethmoid。"
         }
       ],
-      "panel_title": "內壁（鼻中隔）與側壁骨學",
+      "panel_title": "內壁與側壁骨頭清點",
       "bullets": [
         {
-          "head": "鼻中隔三大組成（Nasal septum）",
-          "body": "由前到後依序為：\n1. @@中隔軟骨（Septal cartilage／quadrangular cartilage）@@\n2. @@篩骨垂直板（Perpendicular plate of ethmoid bone）@@（後上方）\n3. @@犁骨（Vomer）@@（後下方）\n- !!易錯陷阱!!：@@鼻骨（nasal bone）@@位於外鼻背，==不屬於==鼻中隔。鼻中隔明顯彎曲易引發單側或雙側鼻塞。",
+          "head": "==鼻中隔三大組成（Nasal septum）==",
+          "body": "由前到後依序為：\n1. @@中隔軟骨（Septal／quadrangular cartilage）@@\n2. @@篩骨垂直板（Perpendicular plate of ethmoid）@@（後上方）\n3. @@犁骨（Vomer）@@（後下方）\n- !!常考陷阱!!：@@鼻骨（nasal bone）@@在外鼻背，==不屬於==鼻中隔。",
           "exam": true
         },
         {
-          "head": "組成鼻腔側壁的六塊骨頭",
-          "body": "@@Maxilla@@（上頜骨）、@@Lacrimal bone@@（淚骨）、@@Palatine bone@@（顎骨）、@@Sphenoid bone@@（蝶骨）、@@Inferior turbinate@@（下鼻甲）、@@Ethmoid bone@@（篩骨）。"
+          "head": "組成側壁的六塊骨頭",
+          "body": "@@Maxilla@@、@@Lacrimal@@、@@Palatine@@、@@Sphenoid@@、@@Inferior turbinate@@、@@Ethmoid@@。由前至後注意 @@Palatine 在 Sphenoid 前方@@。"
         },
         {
-          "head": "唯一獨立骨頭：下鼻甲",
-          "body": "上鼻甲、中鼻甲與最高鼻甲（supreme turbinate）全屬@@篩骨@@的一部分；==只有下鼻甲（Inferior turbinate）是獨立一塊面骨==。",
+          "head": "==唯一獨立骨頭：下鼻甲==",
+          "body": "上鼻甲、中鼻甲與最高鼻甲全屬@@篩骨@@的一部分；==只有下鼻甲（Inferior turbinate）是獨立面骨==。",
           "exam": true
         },
         {
-          "head": "鼻淚管骨性通道（Lacrimal duct）",
-          "body": "位於鼻腔前側壁，由 @@maxilla 的 frontal process@@ 與 @@lacrimal bone@@ 之間夾成，往下開口於下鼻道前方。"
+          "head": "鼻淚管骨性通道",
+          "body": "位於鼻腔前側壁，由 @@maxilla 的 frontal process@@ 與 @@lacrimal bone@@ 夾成，往下開口於下鼻道前方。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "四、鼻腔側壁：鼻甲、鼻道與篩竇層板（Lamellae）",
-      "subtitle": "鼻甲不僅有「上中下」，還有「前中後」；第三層板是前後引流的分水嶺",
-      "source_ref": "共筆 pp. 5–6・PPT pp. 17–18",
+      "title": "五、鼻腔側壁：鼻甲、鼻道與篩竇五層板（Lamellae）",
+      "subtitle": "鼻甲不僅分「上中下」，也分「前中後」；第 3 層板基板是前後引流的分水嶺",
+      "source_ref": "共筆 pp. 4–5・PPT pp. 17–18",
       "fig_pos": "right",
       "fig_grid": true,
       "figures": [
         {
           "image": "lec_04_fig_6.jpg",
-          "caption": "圖 6：鼻腔側壁三大鼻甲（Inferior、Middle、Superior turbinate），可見前方 Agger nasi cell、後上方蝶竇開口（sphenoid sinus ostium）與下鼻甲後端之耳咽管開口。"
+          "caption": "圖 6：側壁三大鼻甲，可見前方 Agger nasi cell、後上方蝶竇開口（SO）與下鼻甲後端之耳咽管開口。"
         },
         {
           "image": "lec_04_fig_7.jpg",
-          "caption": "圖 7：篩竇五層板（Lamellae）立體示意：從前到後為鉤突（1）、篩泡（2）、中鼻甲基板（3，唯一完整分隔前後篩竇）、上鼻甲層板（4）與最高鼻甲層板（5）。"
+          "caption": "圖 7：篩竇五層板由前到後：鉤突（1）、篩泡（2）、中鼻甲基板（3，唯一完整分隔前後篩竇）、上鼻甲層板（4）與最高鼻甲層板（5）。"
         }
       ],
-      "panel_title": "立體空間與引流分界",
-      "prose": "鼻甲（turbinate = concha）呈捲曲狀凸入鼻腔，用來增加黏膜表面積、調節層流並加溫加濕。依有無最高鼻甲（supreme turbinate），側壁具有 @@3 或 4 個鼻甲／鼻道@@與 @@4 或 5 個層板（lamellae）@@：",
+      "panel_title": "立體空間與前後分界",
+      "prose": "捲曲狀的鼻甲（turbinate = concha）大幅增加黏膜表面積以利加溫加濕。依有無最高鼻甲（supreme turbinate），側壁具 @@3 或 4 個鼻甲／鼻道@@與 @@4 或 5 個層板（lamellae）@@：",
       "bullets": [
         {
           "head": "由前到後的排列順序",
-          "body": "@@下鼻甲@@位於最前下方（平常鼻塞最常源自下鼻甲黏膜肥厚）→ @@中鼻甲@@居中 → @@上鼻甲@@位於最上後方。"
+          "body": "@@下鼻甲@@位於最前下方（平常鼻塞最常源自下鼻甲肥厚）→ @@中鼻甲@@居中 → @@上鼻甲@@位於最上後方。"
         },
         {
-          "head": "中鼻甲基板（Basal lamella，第 3 層板）",
-          "body": "是==唯一完整分隔前後篩竇的骨板==：\n- @@基板以前（前組）@@：由@@中鼻道（middle meatus）@@引流，包含上頜竇、額竇與前篩竇。\n- @@基板以後（後組）@@：由@@上鼻道（superior meatus）與蝶篩隱窩@@引流，包含後篩竇與蝶竇。",
+          "head": "==中鼻甲基板（Basal lamella，第 3 層板）==",
+          "body": "是==唯一完整分隔前、後篩竇的骨板==：\n- 基板以前（前組）→ @@中鼻道@@（上頜竇、額竇、前篩竇）。\n- 基板以後（後組）→ @@上鼻道@@（後篩竇）與@@蝶篩隱窩@@（蝶竇）。",
           "exam": true
         },
         {
-          "head": "下鼻甲後端鄰近耳咽管",
-          "body": "下鼻道前側壁有@@鼻淚管開口@@，而下鼻甲後端緊鄰鼻咽側壁的 {{prof:Eustachian tube}}（歐氏管）開口（中耳炎／鼻咽癌常與此解剖位置相關）。"
+          "head": "下鼻甲前、後端的兩個重要開口",
+          "body": "下鼻道前側壁有@@鼻淚管開口@@；下鼻甲後端則緊鄰鼻咽側壁的 {{prof:Eustachian tube}}（歐氏管）開口。"
         }
       ],
       "callout": {
-        "kind": "tip",
+        "kind": "basic",
         "title": "共筆重點整理勘誤提醒",
-        "body": "原共筆 p.18 重點整理誤將下／上鼻甲英文括號顛倒；正確對應為：@@下鼻甲 = Inferior turbinate@@、@@中鼻甲 = Middle turbinate@@（非 medial）、@@上鼻甲 = Superior turbinate@@。"
+        "body": "原共筆 p.18 誤把下／上鼻甲英文括號寫反。正確對應為：@@下鼻甲 = Inferior turbinate@@、@@中鼻甲 = Middle turbinate@@（非 medial）、@@上鼻甲 = Superior turbinate@@。"
       }
     },
     {
       "layout": "comparison_table",
-      "title": "五、鼻道開口與篩竇五大層板總整理",
-      "subtitle": "一張表把側壁各個「門牌號碼」與鼻竇引流出口背熟",
-      "source_ref": "共筆 pp. 5–6, 30・PPT pp. 17–18",
+      "title": "六、鼻道開口與篩竇五大層板總整理",
+      "subtitle": "一張表把側壁各個「門牌號碼」與鼻竇引流出口一次對齊",
+      "source_ref": "共筆 pp. 4–5, 30・PPT pp. 17–18",
       "headers": [
         "構造名稱",
         "位置／骨學歸屬",
         "涵蓋的開口／引流構造",
-        "臨床與解剖意義"
+        "臨床與手術意義"
       ],
       "rows": [
         [
           "@@下鼻道@@\n(Inferior meatus)",
           "最前下方；@@下鼻甲@@為獨立骨頭",
           "==鼻淚管（Nasolacrimal duct）==\n（瓣膜：valve of Hasner）",
-          "哭泣會流鼻水的原因；下鼻甲後端緊鄰 {{prof:Eustachian tube}} 開口"
+          "哭泣流鼻水的原因；下鼻甲後端緊鄰 {{prof:Eustachian tube}} 開口"
         ],
         [
           "@@中鼻道@@\n(Middle meatus)",
           "居中；中鼻甲屬篩骨",
-          "@@上頜竇、額竇、前篩竇@@\n（構成 OMC 引流區）",
-          "鼻竇炎最常塞在這裡！也是 FESS 手術核心目標區域"
+          "@@上頜竇、額竇、前篩竇@@\n（構成 OMC 前組引流區）",
+          "鼻竇炎最常塞在這裡！也是 FESS 手術核心處理區"
         ],
         [
           "@@上鼻道@@\n(Superior meatus)",
           "上後方；上鼻甲屬篩骨",
           "@@後篩竇@@\n（後內側@@蝶篩隱窩@@接蝶竇）",
-          "位於第 3 層板之後，屬於後組引流系統"
+          "位於第 3 層板之後，屬於後組引流系統（不在 OMC 內）"
         ],
         [
           "@@第 1 層板@@",
           "鉤狀突（Uncinate process）",
           "篩漏斗（ethmoid infundibulum）之前／內壁",
-          "舊老師考點：傳統 FESS 最先切除處理的第一塊骨板"
+          "舊老師考點：傳統 FESS 打開上頜竇與篩漏斗時最先切除的骨板"
         ],
         [
           "@@第 2 層板@@",
@@ -250,8 +295,8 @@ window.ENT_LECTURES["04"] = {
         [
           "@@第 3 層板@@",
           "==中鼻甲基板（Basal lamella）==",
-          "唯一完整分隔前、後篩竇之骨板",
-          "劃分中鼻道（前組）與上鼻道（後組）引流"
+          "唯一完整分隔前、後篩竇之斜走骨板",
+          "劃分中鼻道（前組）與上鼻道（後組）引流分界"
         ],
         [
           "@@第 4／5 層板@@",
@@ -262,497 +307,725 @@ window.ENT_LECTURES["04"] = {
       ],
       "footer": {
         "kind": "mnemonic",
-        "title": "開口速記",
-        "body": "下淚、中前額上頜、上後蝶（下鼻道 = 鼻淚管；中鼻道 = 前篩竇 + 額竇 + 上頜竇；上鼻道 = 後篩竇；蝶篩隱窩 = 蝶竇）。"
+        "title": "鼻道開口速記",
+        "body": "@@下淚、中前額上頜、上後篩、蝶篩隱窩蝶@@（下鼻道＝鼻淚管；中鼻道＝前篩＋額＋上頜竇；上鼻道＝後篩竇；蝶篩隱窩＝蝶竇）。"
       }
     },
     {
       "layout": "figure_study",
-      "title": "六、鼻腔頂部（篩骨）、底部與內視鏡全景",
-      "subtitle": "向上連著大腦、向下接著口腔——門齒管與篩板是最關鍵的上下界",
-      "source_ref": "共筆 p. 6・PPT pp. 19–23, 79",
+      "title": "七、鼻腔頂部（篩骨）、底部（硬顎）與內視鏡全景",
+      "subtitle": "向上隔著薄篩板就是前顱窩大腦，向下則是分隔口腔的硬顎與門齒管",
+      "source_ref": "共筆 p. 5・PPT pp. 19–23, 79",
       "fig_pos": "right",
       "fig_grid": true,
       "figures": [
         {
           "image": "lec_04_fig_8.jpg",
-          "caption": "圖 8：篩骨（Ethmoid bone）分解圖：正中向上凸起為雞冠（crista galli），兩側多孔水平板為篩板（cribriform plate），向下延伸垂直板與兩側篩竇迷路（中／上鼻甲、鉤突、篩泡）。"
+          "caption": "圖 8：篩骨分解圖：雞冠（crista galli）、多孔篩板（cribriform plate）、垂直板與兩側篩竇迷路（中／上鼻甲、鉤突、篩泡）。"
         },
         {
           "image": "lec_04_fig_26.jpg",
-          "caption": "圖 9：鼻腔內視鏡全景標誌——IT 下鼻甲、MT 中鼻甲、ST 上鼻甲、AN 鼻丘氣房（Agger nasi）、SER 蝶篩隱窩、SO 蝶竇開口、PEO 後篩竇開口、ET 耳咽管、TT 咽鼓管圓枕、NP 鼻咽、SP 軟顎。"
+          "caption": "圖 9：內視鏡全景：IT 下鼻甲、MT 中鼻甲、ST 上鼻甲、AN 鼻丘氣房、SER 蝶篩隱窩、SO 蝶竇開口、PEO 後篩竇開口、ET 耳咽管、TT 咽鼓管圓枕、NP 鼻咽、SP 軟顎。"
         }
       ],
       "panel_title": "頂部、底部與內視鏡視野",
       "bullets": [
         {
           "head": "鼻腔頂部（Roof）：篩骨",
-          "body": "由@@篩板（cribriform plate）@@構成，直接與前顱窩大腦相鄰。篩板上有許多小孔讓@@嗅神經（CN I）纖維@@穿入嗅球；正中向上凸起的骨脊為@@雞冠（crista galli）@@，供大腦鐮附著。!!手術或外傷破損恐致腦脊髓液（CSF）鼻漏!!。"
+          "body": "@@篩板（cribriform plate）@@緊鄰前顱窩，多孔讓 @@CN I 纖維@@穿入嗅球；正中@@雞冠（crista galli）@@供大腦鐮附著。!!破損恐致 CSF 鼻漏!!（篩竇空腔同時減輕頭重並產生聲音共鳴）。"
         },
         {
-          "head": "鼻腔底部（Floor）：硬顎（Hard palate）",
-          "body": "由前到後為：@@上頜骨顎突（palatine process of maxilla，占前 2/3）@@ → @@顎骨水平板（horizontal plate of palatine，占後 1/3）@@（再往後接軟顎），正中另有 nasal spine 與 nasal crest 支撐鼻中隔。"
+          "head": "鼻腔底部（Floor）：硬顎",
+          "body": "由前到後為 @@palatine process of maxilla（前 2/3）@@ → @@horizontal plate of palatine（後 1/3）@@ → 軟顎，正中有 nasal spine 與 nasal crest 支撐鼻中隔。"
         },
         {
           "head": "門齒管（Incisive canal／Canal of Stenson）",
-          "body": "位於距離前鼻孔約 @@2 cm@@ 之鼻腔底與鼻中隔交界處，內有 @@nasopalatine nerve@@ 與血管通過，並與 @@greater palatine vessels／nerve@@ 吻合，共同支配硬顎前方感覺（局部麻醉常打在 greater palatine foramen 與 incisive canal）。"
+          "body": "距前鼻孔約 @@2 cm@@ 之鼻底與中隔交界處，內有 @@nasopalatine n./a.@@ 與 @@greater palatine n./a.@@ 吻合。局部麻醉常打在 @@greater palatine foramen@@ 與門齒孔。"
         },
         {
           "head": "內視鏡對應（圖 9）",
-          "body": "往後上方看 @@SER（蝶篩隱窩）@@可見蝶竇開口（SO）；往鼻咽側壁看下鼻甲後方即為 {{prof:Eustachian tube}}（ET）開口。"
+          "body": "後上方 @@SER（蝶篩隱窩）@@內可見蝶竇開口（SO）；下鼻甲後方鼻咽側壁即為 {{prof:Eustachian tube}}（ET）開口。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "七、鼻腔生理功能：呼吸氣流與黏液纖毛清除",
-      "subtitle": "鼻甲把「直線衝刺」變成「緩慢擾流」，再用雙層黏液毯掃除灰塵病菌",
-      "source_ref": "共筆 pp. 6–8・PPT pp. 24–28, 32",
+      "title": "八、鼻腔呼吸生理與氣流力學：層流 vs 擾流",
+      "subtitle": "鼻腔不是越大越通越好——鼻甲把「直線衝刺」變成「緩慢擾流」，才能加溫加濕與聞到氣味",
+      "source_ref": "共筆 pp. 5–6・PPT pp. 24–25",
       "fig_pos": "right",
-      "fig_grid": true,
       "figures": [
         {
           "image": "lec_04_fig_9.jpg",
-          "caption": "圖 10：鼻腔氣流比較：(A) 平靜呼吸之層流（Laminar flow）；(B) 經過內鼻閥或嗅聞（sniffing）後轉為擾流（Turbulent flow），停留時間變長。"
-        },
-        {
-          "image": "lec_04_fig_10.jpg",
-          "caption": "圖 11：黏液纖毛清除系統（Mucociliary transport）：深層較水漾的溶膠層（Sol layer）供纖毛擺動，推進淺層較黏稠的膠狀層（Gel layer）往鼻咽方向排出。"
+          "caption": "圖 10：鼻腔氣流力學：(A) 剛進前庭時的平靜層流（Laminar flow）；(B) 經過內鼻閥「噴嘴效應」或嗅聞（sniffing）後轉為擾流（Turbulent flow），氣體停留時間增加並向上捲入嗅裂。"
         }
       ],
-      "panel_title": "呼吸、過濾殺菌與加溫加濕",
+      "panel_title": "為何空氣需要「被阻擋」與「轉彎」？",
+      "prose": "正常人每分鐘吸入的冷乾空氣必須在瞬間調整至接近體溫與飽和濕度。如果鼻腔只是一根寬敞直管，空氣呼嘯而過反而無法交換熱量與水分，因此鼻腔透過@@內鼻閥（阻力最大最窄處）@@與@@三對鼻甲@@精準塑形氣流：",
       "bullets": [
         {
-          "head": "層流 vs 擾流（Respiration）",
-          "body": "空氣剛進入前庭時呈@@層流（laminar flow）@@；通過窄小的內鼻閥後轉成@@擾流（turbulent flow）@@，流速減慢以利充分@@加溫、加濕@@並把氣味分子帶向上方嗅裂。做 @@sniffing（嗅聞）@@時擾流增強，更能聞到味道。"
+          "head": "層流（Laminar flow）",
+          "body": "空氣剛進入寬度漸縮的鼻前庭時，氣體分子呈一層層平行堆疊、穩定前進，阻力與能量耗損較小。"
         },
         {
-          "head": "空鼻症（Empty nose syndrome）",
-          "body": "!!警訊!!：若鼻科手術過度切除下／中鼻甲或破壞正常黏膜，鼻腔容積過大導致氣流紊亂、無法形成正常阻尼與加溫調節，患者反而主訴@@吸不到氣、乾燥甚至嗅覺下降@@。"
+          "head": "擾流（Turbulent flow）與內鼻閥噴嘴效應",
+          "body": "通過最窄的@@內鼻閥（約占全呼吸道總阻力一半）@@後，截面積突然擴張，流速下降並轉為@@擾流@@。這讓空氣緊貼鼻甲黏膜充分@@加溫、加濕與攔截灰塵@@，同時產生向上分流將氣味分子捲入頂部嗅裂。"
         },
         {
-          "head": "黏液纖毛清除（Mucus blanket）",
-          "body": "呼吸上皮纖毛上覆蓋雙層黏液：\n- @@Gel layer（膠狀層，外層）@@：較黏稠，負責黏附灰塵與病菌（由黏膜下腺體與杯狀細胞分泌）。\n- @@Sol layer（溶膠層，內層）@@：較水漾，讓纖毛得以協同向後擺動並帶動外層 Gel layer（約每 10–15 分鐘更新一輪；可清除 > 5 μm 顆粒）。"
+          "head": "嗅聞（Sniffing）的物理意義",
+          "body": "用力短吸氣（sniffing）會提升流速、提前誘發並強化鼻腔內擾流，把更多揮發分子送到嗅裂，因此比平靜呼吸更能辨別氣味。"
         },
         {
-          "head": "黏膜下血竇與鼻循環（Nasal cycle）",
-          "body": "黏膜下血流極豐富、充滿靜脈血竇（venous sinusoids），會自動充血加溫冷空氣；但接觸過敏原時過度充血腫脹即造成鼻塞。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "八、嗅覺傳導路徑與嗅覺上皮構造",
-      "subtitle": "嗅覺是唯一不必先換元經視丘就能傳入皮質的感官，且上皮基底細胞具再生能力",
-      "source_ref": "共筆 pp. 8, 12, 31・PPT pp. 29–31",
-      "fig_pos": "right",
-      "figures": [
-        {
-          "image": "lec_04_fig_11.jpg",
-          "caption": "圖 12：嗅覺上皮（Olfactory epithelium）構造：嗅覺受體細胞（olfactory receptor cell）、支持細胞（supporting cell）、具備幹細胞再生能力的基底細胞（basal cell）與分泌黏液的鮑氏腺體（Bowman's gland）。"
-        }
-      ],
-      "panel_title": "從嗅裂到嗅球",
-      "bullets": [
-        {
-          "head": "嗅裂（Olfactory cleft）位置與面積",
-          "body": "位於鼻腔頂部、中鼻甲內側，正上方緊鄰@@篩板（cribriform plate）@@。嗅覺上皮總面積約 @@6–8 cm²@@。"
-        },
-        {
-          "head": "訊號傳導步驟",
-          "body": "氣味分子溶解於黏液中 → 與嗅覺受體細胞纖毛上的受體結合（@@G-protein coupled@@ 訊息傳導）→ 沿軸突穿過篩板 → 進入顱底@@嗅球（olfactory bulb）@@與僧帽細胞（mitral cell）換元。"
-        },
-        {
-          "head": "舊老師考點：嗅覺上皮四大構造與再生",
-          "body": "外周嗅覺上皮包含嗅覺神經元本體、支持細胞、基底細胞與 Bowman's gland；僧帽細胞（mitral cell）位於中樞「嗅球」內，不屬外周上皮。基底細胞具幹細胞再生能力，可再生新嗅覺受體神經元。"
-        },
-        {
-          "head": "舊老師考點：鼻後嗅覺（Retronasal olfaction）",
-          "body": "臨床上「食之無味」往往與嗅覺障礙高度相關（食物揮發氣味分子經口腔後方鼻咽進入嗅裂，形成風味感知）。"
+          "head": "!!空鼻症（Empty nose syndrome, ENS）!!",
+          "body": "若鼻部手術過度切除下／中鼻甲或破壞正常黏膜，鼻腔容積異常過大、氣流變成紊亂空轉且失去正常阻尼與冷熱感測。病人雖在影像上「通道超寬」，卻主訴@@反常吸不到氣（矛盾性鼻塞）、極度乾燥結痂甚至嗅覺下降@@。",
+          "exam": true
         }
       ],
       "callout": {
-        "kind": "tip",
-        "title": "共筆勘誤提醒",
-        "body": "原共筆 117 詳解誤拼「Bowan's gland」，正確為 @@Bowman's gland@@；且「一旦喪失嗅覺上皮絕不會再生」說法錯誤——基底細胞具再生嗅覺受體神經元之能力（惟若篩板軸突嚴重斷裂結疤，臨床仍可能永久失嗅）。"
+        "kind": "basic",
+        "title": "零基礎類比：為什麼「通」不等於「舒服」？",
+        "body": "就像用吸管吹氣比張大嘴容易感覺到氣流一樣，鼻黏膜上的冷覺感受器需要@@適度鼻阻力與穩定擾流摩擦@@，大腦才會收到「我正在順暢呼吸」的訊號。這也是現代鼻科手術強調「保守保留鼻甲黏膜」的原因。"
       }
     },
     {
       "layout": "figure_study",
-      "title": "九、鼻腔動脈供應：外頸動脈 vs 內頸動脈系統",
-      "subtitle": "流鼻血的解剖根本——兩大頸動脈系統在鼻中隔前下方大吻合",
-      "source_ref": "共筆 pp. 9–10・PPT pp. 34–38",
+      "title": "九、鼻腔黏膜血竇與鼻循環（Nasal Cycle）調控原理",
+      "subtitle": "其實我們很少「兩邊鼻孔一樣通」——自律神經每 2–4 小時自動交替充血與消腫",
+      "source_ref": "共筆 p. 6・PPT p. 27",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_04_fig_27.jpg",
+          "caption": "圖 11：鼻甲黏膜固有層（lamina propria）動態變化：左側為消腫期（Decongested，交感神經主導、血竇收縮）；右側為充血腫脹期（Engorgement，副交感神經主導、血竇擴張）。"
+        }
+      ],
+      "panel_title": "生理性「輪班休息」機制",
+      "prose": "下鼻甲與鼻中隔前下方的固有層內，藏有大量像海綿一樣的@@靜脈血竇（venous sinusoids，又稱容量血管 capacitance vessels）@@。它們不只是加溫冷空氣的暖氣管，還受自律神經調控產生週期性的@@鼻循環（Nasal cycle）@@：",
+      "bullets": [
+        {
+          "head": "什麼是鼻循環（Nasal cycle）？",
+          "body": "正常人群中，左右兩側鼻甲血竇會約每 @@2–4 小時交替充血與消腫@@（一邊工作吹風、另一邊休息補濕修復）。因為一側變窄時另一側同步變寬，@@雙側合併的總鼻阻力大致保持恆定@@，所以健康人通常不會自覺輪流鼻塞。"
+        },
+        {
+          "head": "自律神經調控對照",
+          "body": "- @@交感神經（Sympathetic）↑@@ → 血竇收縮、黏膜變薄（@@Decongested 消腫期@@）→ 鼻道寬暢、減少分泌。\n- @@副交感神經（Parasympathetic）↑@@ → 血竇擴張充血（@@Engorgement 充血期@@）→ 黏膜增厚、氣流阻力上升、腺體分泌增加。"
+        },
+        {
+          "head": "加溫調節與過敏病理連結",
+          "body": "吸入冷空氣時，靜脈血竇會反射性充血把熱量傳給空氣；但若接觸過敏原或發炎介質，血管擴張滲漏過度即導致@@持續性黏膜肥厚與雙側鼻塞@@。另外，側躺時@@朝下的那一側@@也容易因重力與反射而暫時充血。"
+        },
+        {
+          "head": "臨床常見疑問：為什麼病人會「感覺到」鼻循環？",
+          "body": "合併@@鼻中隔彎曲@@或@@下鼻甲肥厚@@的患者，原本固定一側就較窄；當鼻循環輪到「寬的那一側」充血時，兩邊同時偏窄就會明顯覺得換邊塞住或吸不到氣。"
+        }
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "藥理聯想：鼻噴去充血劑為什麼有效？",
+        "body": "市售去充血噴鼻劑（如 oxymetazoline、α 致效劑）就是模擬交感神經，直接讓靜脈血竇@@收縮消腫@@，所以瞬間超通；但連續用太久會引起受體下調與反彈性充血（藥物性鼻炎 rhinitis medicamentosa）。"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "十、黏液纖毛清除系統（Mucociliary Clearance）：Sol 層 vs Gel 層",
+      "subtitle": "呼吸道的第一道自動輸送帶——下層夠水才揮得動，上層夠黏才黏得住灰塵",
+      "source_ref": "共筆 p. 6・PPT p. 26",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_04_fig_10.jpg",
+          "caption": "圖 12：雙層黏液毯（Mucus blanket）：內層水漾的溶膠層（Sol layer）讓纖毛順暢擺動，外層黏稠的膠狀層（Gel layer）負責捕捉灰塵病菌並被推進至鼻咽。"
+        }
+      ],
+      "panel_title": "結構、擺動動力學與失能後果",
+      "prose": "鼻腔與鼻竇呼吸上皮（假複層纖毛柱狀上皮）表面覆蓋著一層不斷移動的雙層「黏液毯（mucus blanket）」，可攔截 @@> 5 μm@@ 的吸入顆粒與病菌，約每 @@10–15 分鐘@@更新汰換一輪。",
+      "bullets": [
+        {
+          "head": "雙層結構分工（Gel vs Sol layer）",
+          "body": "- @@Gel layer（外層／膠狀層）@@：較黏稠，由@@杯狀細胞（goblet cells）與黏膜下腺體（submucosal glands）@@分泌，負責黏住灰塵、花粉與病原體。\n- @@Sol layer（內層／溶膠層）@@：較水漾（低黏度），包圍在纖毛周圍（與纖毛上皮細胞維持液層環境相關），讓纖毛能在無阻力環境下自由揮動並推動上方 Gel layer。"
+        },
+        {
+          "head": "擺動方向、頻率與檢測",
+          "body": "纖毛採協同「快擊（推 Gel 前進）＋慢回（在 Sol 中復位）」方式，整體向後將黏液送至@@鼻咽部@@吞入胃酸消滅（正常擺動頻率約 @@10–15 Hz@@）。\n- 舊老師考點：臨床可用 @@Saccharin test（糖精試驗）@@測傳送時間，正常約 @@< 20 分鐘@@；此外上頜竇由竇底往上排，額竇則先內上繞行再向外向下排。"
+        },
+        {
+          "head": "!!清除失能的三大臨床意義!!",
+          "body": "1. @@病毒／細菌性鼻竇炎@@：發炎毒素直接癱瘓或破壞纖毛 → 膿液滯留 → 易演變為慢性鼻竇炎。\n2. @@原發性纖毛運動障礙（PCD／Kartagener syndrome）@@：先天纖毛動力蛋白（dynein arm）缺損 → 纖毛不動 → 慢性鼻竇炎、支氣管擴張與內臟逆位（situs inversus）。\n3. @@囊腫性纖維化（CF）@@：氯離子通道異常致 Sol 層脫水、黏液極度黏稠 → 纖毛被壓扁無法掃除，反覆感染。"
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "十一、鼻黏膜免疫學防禦機制（PPT 圖示延伸，今年略過供參考）",
+      "subtitle": "對應趙老師 PPT p.28 免疫路徑圖——建立後續過敏性鼻炎與慢性鼻竇炎息肉的基礎",
+      "source_ref": "PPT p. 28（Nasal Physiology and Pathophysiology of Nasal Disorders 2nd Ed. p.75）",
+      "low_priority": true,
+      "prose": "PPT p.28 放了一張精美的鼻黏膜第 2 型發炎免疫圖（老師課堂未細講，故標記為 low_priority 供完整學習參考）。當過敏原、酵素或病毒突破黏液屏障後，會依序啟動先天防禦與兩波免疫反應：",
+      "bullets": [
+        {
+          "head": "第一線非特異性與分泌免疫",
+          "body": "除了物理性的黏液纖毛屏障，黏液中也含分泌型 IgA（sIgA）、溶菌酶（lysozyme）與乳鐵蛋白（lactoferrin）等抗菌成分，阻止病原附著上皮。",
+          "low_priority": true
+        },
+        {
+          "head": "上皮警訊素（Alarmins）→ ILC2",
+          "body": "上皮細胞受到過敏原或病毒刺激後，會釋放三大警訊素：IL-33、IL-25 與 TSLP，活化固有淋巴細胞 ILC2，進而分泌 IL-5 與 IL-13。",
+          "low_priority": true
+        },
+        {
+          "head": "肥大細胞早發 vs 遲發反應",
+          "body": "- 早發反應（約 10 分鐘）：IgE 交聯誘發肥大細胞去顆粒（釋放組織胺、PGD₂、Cys-LTs），造成打噴嚏、流鼻水與血管滲漏。\n- 遲發反應（6–24 小時）：TNF、IL-5、IL-8 招募白血球與嗜酸性球浸潤，加重黏膜腫脹與鼻塞。",
+          "low_priority": true
+        },
+        {
+          "head": "慢性嗜酸性球發炎（Th2 主導）",
+          "body": "持續暴露下，CCL17／CCL13 招募 Th2 細胞並大量釋放 IL-4、IL-5、IL-13，引起黏液細胞化生（mucus cell metaplasia）與慢性嗜酸性球發炎——這正是過敏性鼻炎與嗜酸性慢性鼻竇炎合併鼻息肉（CRSwNP）的共同主軸。",
+          "low_priority": true
+        }
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "學習銜接提示",
+        "body": "本頁為 PPT 補充圖解（今年未教／略過）。現在先認識 IL-33/TSLP、IL-4/5/13 這些名詞，後面讀到過敏性鼻炎與鼻息肉生物製劑（anti-IL-4Rα、anti-IL-5）時就會豁然開朗！"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "十二、嗅覺解剖與嗅覺上皮細胞層次",
+      "subtitle": "四大外周細胞各有分工——而且基底細胞擁有寶貴的幹細胞再生能力",
+      "source_ref": "共筆 pp. 6, 10, 27–28, 31・PPT pp. 30–31",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_04_fig_11.jpg",
+          "caption": "圖 13：嗅覺上皮（Olfactory epithelium）構造：嗅覺受體神經元（OSN）、支持細胞、具再生能力的基底細胞與分泌漿液的鮑氏腺體（Bowman's gland）。"
+        }
+      ],
+      "panel_title": "嗅裂位置與上皮組成",
+      "prose": "人類的嗅覺區（@@olfactory cleft 嗅裂@@）位在鼻腔最頂部、中鼻甲內側，正上方隔著薄薄的@@篩板（cribriform plate）@@緊鄰顱底嗅球，總面積僅約 @@6–8 cm²@@。",
+      "bullets": [
+        {
+          "head": "四大外周嗅覺黏膜／上皮成分",
+          "body": "1. @@嗅覺感覺神經元（OSN／olfactory receptor neuron）@@：雙極神經元，樹突頂端帶不擺動的嗅覺纖毛偵測氣味；無髓鞘軸突集結成 CN I 穿篩板。\n2. @@支持細胞（Supporting／sustentacular cell）@@：提供結構支撐、代謝保護與離子平衡。\n3. @@基底細胞（Basal cell）@@：具@@幹細胞再生能力@@，能持續分化補充新的 OSN。\n4. @@鮑氏腺體（Bowman's gland）@@：位於固有層、開口上皮表面，分泌漿液以溶解脂溶性氣味分子。"
+        },
+        {
+          "head": "舊老師考點：僧帽細胞（Mitral cell）不在上皮內",
+          "body": "Mitral cell 位於中樞神經系統的「嗅球（olfactory bulb）」內，與穿過篩板的 OSN 軸突形成突觸，不屬於外周嗅覺上皮。"
+        },
+        {
+          "head": "舊老師考點：鼻後嗅覺與嗅覺異常",
+          "body": "臨床主訴「食之無味」往往源於鼻後嗅覺（retronasal olfaction）受損，而非單純味覺問題（食物揮發分子經口腔後方鼻咽上飄至嗅裂形成風味）。一般族群約五分之一有不同程度嗅覺異常，常伴情緒低落；parosmia（嗅覺倒錯）屬質性異常且常併 hyposmia。"
+        }
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "共筆勘誤與再生觀念修正",
+        "body": "原共筆 117 詳解誤拼「Bowan's gland」，正確為 @@Bowman's gland@@。另「嗅覺一旦喪失上皮絕不再生」為錯誤說法——@@基底細胞可再生 OSN@@（惟頭部外傷若造成篩板軸突嚴重斷裂與結疤，仍可能無法恢復）。"
+      }
+    },
+    {
+      "layout": "pathway_steps",
+      "title": "十三、嗅覺 GPCR 訊號傳導路徑：從氣味分子到嗅覺皮質",
+      "subtitle": "化學訊號怎麼變成大腦知道的「咖啡香」？五步拆解完整的 G_olf → cAMP → CNG 通道路徑",
+      "source_ref": "PPT p. 29（Signal transduction in olfactory system）・共筆 p. 6",
+      "prose": "嗅覺受體（olfactory receptor, OR）屬於人類最大的 G 蛋白偶聯受體（GPCR）家族。舊老師補充提及人類約有 1000 多個相關基因（其中約 350–400 個具功能表現）。以下完整串起從分子結合到中樞感知的五個步驟：",
+      "steps": [
+        {
+          "step_label": "步驟 1",
+          "title": "氣味分子溶解與結合（Odorant → GPCR）",
+          "detail": "空氣中的揮發氣味分子隨@@擾流（或 sniffing）@@抵達嗅裂 → 溶解於 Bowman's gland 分泌的黏液層 → 與 OSN 纖毛膜上的特定 @@嗅覺受體（OR，屬 GPCR）@@結合。"
+        },
+        {
+          "step_label": "步驟 2",
+          "title": "活化嗅覺特異 G 蛋白與腺苷酸環化酶（G_olf → AC3 → cAMP）",
+          "detail": "OR 構形改變後活化 @@G_olf（嗅覺專屬刺激型 G 蛋白）@@ → G_olfα 亞基啟動 @@Adenylyl cyclase III（AC3）@@ → 將 ATP 大量轉換成第二傳訊者 @@cAMP（cyclic AMP）@@。"
+        },
+        {
+          "step_label": "步驟 3",
+          "title": "打開環核苷酸門控通道（cAMP → CNG channel → 去極化）",
+          "detail": "上升的 cAMP 直接打開膜上的 @@CNG 陽離子通道（cyclic nucleotide-gated channel）@@ → @@Na⁺ 與 Ca²⁺ 內流@@引發初步去極化；內流的 Ca²⁺ 還會再開啟 @@Cl⁻ 通道@@（嗅覺纖毛內 Cl⁻ 濃度偏高，Cl⁻ 外流進一步放大正電位）→ 完成@@去極化（depolarization）與動作電位@@。"
+        },
+        {
+          "step_label": "步驟 4",
+          "title": "軸突穿篩板進入嗅球（CN I → Mitral cells）",
+          "detail": "動作電位沿 OSN 軸突向上穿過篩骨多孔的@@篩板（cribriform plate）@@，進入顱底@@嗅球（olfactory bulb）@@的嗅小球（glomeruli），與第二級神經元 @@mitral cells（僧帽細胞）@@及 tufted cells 突觸換元。"
+        },
+        {
+          "step_label": "步驟 5",
+          "title": "直達初級嗅覺皮質與邊緣系統",
+          "detail": "嗅球訊息沿嗅束（olfactory tract）送往初級嗅覺皮質（如梨狀皮質 piriform cortex）、杏仁核與海馬迴——嗅覺是@@唯一不必先經視丘（thalamus）中繼轉站即可直達大腦皮質的特殊感官@@，這也解釋了氣味為何常瞬間喚起強烈情緒與記憶。"
+        }
+      ],
+      "footer": {
+        "kind": "mnemonic",
+        "title": "嗅覺傳導五詞秒記",
+        "body": "@@Odorant → GPCR (OR) → G_olf → cAMP → CNG 去極化 → 篩板 → Mitral cell（不先經視丘）@@。"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "十四、鼻腔動脈供應：外頸動脈（ECA）vs 內頸動脈（ICA）雙系統",
+      "subtitle": "流鼻血的解剖根本——兩大高壓動脈系統在表淺黏膜交會吻合",
+      "source_ref": "共筆 pp. 7–8・PPT pp. 34–38",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_04_fig_12.jpg",
-          "caption": "圖 13：鼻腔雙重動脈供應系統：上方源自內頸動脈（ICA）→ 眼動脈（ophthalmic a.）→ 前／後篩動脈；下方源自外頸動脈（ECA）→ 內上頜動脈（蝶顎動脈 SPA、大／小顎動脈）與面動脈分支。"
+          "caption": "圖 14：鼻腔雙重動脈系統：上方為內頸動脈（ICA）→ 眼動脈（ophthalmic a.）→ 前／後篩動脈；下方為外頸動脈（ECA）→ 內上頜動脈（SPA、大／小顎動脈）與面動脈分支。"
         }
       ],
-      "panel_title": "為何鼻子特別容易流血？",
-      "prose": "鼻腔為了加溫加濕空氣，整體血流量大、血管在黏膜表層分布淺，且由內／外頸動脈高壓系統吻合而成，因此乾燥、發炎或血壓升高時極易破裂。",
+      "panel_title": "雙系統供血版圖",
+      "prose": "鼻腔為了加溫加濕空氣，@@血流量極大、血管表淺且具動脈高壓@@，乾燥、發炎或血壓升高時極易破裂。",
       "bullets": [
         {
-          "head": "外頸動脈系統（ECA）— 供應主要與下方",
-          "body": "- @@內上頜動脈（Internal maxillary a.）@@：\n  - ==蝶顎動脈（Sphenopalatine a., SPA）==：經蝶顎孔進入鼻腔，是鼻腔==最主要==供血來源。\n  - 降顎動脈（Descending palatine a.）：分出@@大顎動脈（greater palatine a.）@@經門齒孔回穿鼻中隔前下方，以及小顎動脈供應軟顎。\n- @@面動脈（Facial a.）@@：供應鼻子下半部，分支為@@上唇動脈（superior labial a.）@@、側鼻動脈（lateral nasal a.）、角動脈（angular a.）。"
+          "head": "外頸動脈系統（ECA）— 供應主要與下半部",
+          "body": "- @@內上頜動脈（Internal maxillary a.）@@：\n  - ==蝶顎動脈（SPA）==：經蝶顎孔進鼻腔，是==最主要供血來源==。\n  - 降顎動脈（DPA）：分出@@大顎動脈（greater palatine a.）@@經顎大孔→硬顎→門齒孔回穿鼻中隔前下方，以及小顎動脈供軟顎（DPA 細部走行共筆標灰字參考）。\n- @@面動脈（Facial a.）@@：分出@@上唇動脈（superior labial a.）@@、側鼻動脈、角動脈（!!注意：不含下唇動脈!!）。"
         },
         {
-          "head": "內頸動脈系統（ICA）— 供應頂部與前／後上半部",
-          "body": "經@@眼動脈（Ophthalmic a.）@@分出三支：\n- @@前篩動脈（Anterior ethmoid a.）@@\n- @@後篩動脈（Posterior ethmoid a.）@@\n- @@鼻背動脈（Dorsal nasal a.）@@"
+          "head": "內頸動脈系統（ICA）— 供應頂部與前／後上方",
+          "body": "經@@眼動脈（Ophthalmic a.）@@分出三支：\n- @@前篩動脈（Anterior ethmoid a., AEA）@@\n- @@後篩動脈（Posterior ethmoid a., PEA）@@\n- @@鼻背動脈（Dorsal nasal a.）@@"
         },
         {
-          "head": "!!醫美注射安全警訊：鼻背動脈（Dorsal nasal a.）!!",
-          "body": "鼻背動脈位置表淺偏外側，醫美施打玻尿酸隆鼻若誤入血管造成栓塞，輕則皮膚缺血壞死發黑，重則逆流塞住視網膜中央動脈導致!!失明!!。",
+          "head": "!!醫美安全警訊：鼻背動脈（Dorsal nasal a.）!!",
+          "body": "位置表淺偏外側；隆鼻施打玻尿酸誤入血管致栓塞，輕則鼻背缺血發黑壞死，重則逆流塞住視網膜中央動脈致!!永久失明!!。",
           "exam": true
         },
         {
-          "head": "補充：外頸動脈八分支口訣（僅供參考）",
+          "head": "補充：外頸動脈八分支口訣（今年未教／僅供參考）",
           "body": "上甲舌顏咽，枕耳顳頷全（前：上甲狀腺／舌／顏面；後：枕／後耳；內：升咽；終末：淺顳／上頜動脈）。",
           "low_priority": true
         }
       ],
       "callout": {
         "kind": "warning",
-        "title": "經典考題邏輯：結紮外頸動脈後仍流鼻血？",
-        "body": "一旦排除對側側枝循環，若做完外頸動脈栓塞或結紮後依然大出血，罪魁禍首幾乎一定是來自==內頸動脈系統（眼動脈分支，最常見為前篩動脈）==！"
+        "title": "經典考題邏輯：結紮外頸動脈後仍大出血？",
+        "body": "排除對側側枝循環後，若外頸動脈結紮／栓塞後仍止不住血，罪魁禍首幾乎一定是==內頸動脈系統（眼動脈分支，最常見為前篩動脈 AEA）==！"
       }
     },
     {
       "layout": "figure_study",
-      "title": "十、兩大易出血區：Kiesselbach's vs Woodruff's Plexus",
+      "title": "十五、兩大易出血區：Kiesselbach's vs Woodruff's Plexus",
       "subtitle": "前方鼻血靠「捏鼻翼壓中隔」，後方深處出血最怕倒流嗆吸窒息",
-      "source_ref": "共筆 pp. 10–11・PPT pp. 39–42",
+      "source_ref": "共筆 pp. 8–9・PPT pp. 39–42",
       "fig_pos": "right",
       "fig_grid": true,
       "figures": [
         {
           "image": "lec_04_fig_13.jpg",
-          "caption": "圖 14：鼻中隔前下方之 Kiesselbach's plexus（Little's area），匯集前篩動脈、蝶顎動脈（SPA）、上唇動脈與大顎動脈分支。"
+          "caption": "圖 15：鼻中隔前下方之 Kiesselbach's plexus（Little's area），匯集 AEA、SPA、上唇動脈與大顎動脈分支。"
         },
         {
           "image": "lec_04_fig_14.jpg",
-          "caption": "圖 15：鼻腔側壁與鼻中隔兩大易出血區對照——左為鼻外側壁後下方 Woodruff's plexus（黃區，下鼻甲後端）；右為鼻中隔前下方 Kiesselbach's plexus。"
+          "caption": "圖 16：兩大易出血區對照——左為鼻側壁後下方 Woodruff's plexus（下鼻甲後端）；右為鼻中隔前下方 Kiesselbach's plexus。"
         }
       ],
       "panel_title": "前後出血部位臨床對照",
       "bullets": [
         {
-          "head": "Kiesselbach's plexus（= Little's area）— 第 1 常見",
-          "body": "位於@@鼻中隔前下方@@（兒童與年輕人最常見）。由@@蝶顎動脈（SPA）、前篩動脈（AEA）、上唇動脈、大顎動脈@@等多條血管吻合形成（!!不含下唇動脈!!）。\n- 處置：@@直接捏壓鼻翼（須壓到鼻中隔才有效）@@即可有效加壓止血。",
+          "head": "==Kiesselbach's plexus（Little's area）— 第 1 常見==",
+          "body": "位於@@鼻中隔前下方@@（兒童與年輕人最常見），由 @@SPA、AEA、上唇動脈、大顎動脈@@吻合（!!不含下唇動脈!!）。\n- 止血法：@@直接捏壓鼻翼（須壓到鼻中隔才有效）@@。",
           "exam": true
         },
         {
-          "head": "Woodruff's area／plexus — 第 2 常見",
-          "body": "位於@@鼻腔外側壁後下方@@（下鼻甲後端、接近蝶顎孔 sphenopalatine foramen 處），由 SPA 與 pharyngeal a. 等吻合而成。\n- ==手術風險==：進行@@下鼻甲部分切除術（partial turbinectomy）@@時極易大出血！",
+          "head": "==Woodruff's area／plexus — 第 2 常見==",
+          "body": "位於@@鼻腔外側壁後下方@@（下鼻甲後端、蝶顎孔附近），由 SPA 與 pharyngeal a. 等吻合。\n- 手術風險：行@@下鼻甲部分切除術（partial turbinectomy）@@極易大出血！",
           "exam": true
         },
         {
-          "head": "!!後方大出血之致命風險與處置!!",
-          "body": "Woodruff's area 位處深部後側壁，==無法靠體表按壓止血==，大量鮮血易倒流進咽喉或嗆入氣管。頭頸癌放化療後患者因吞嚥與保護反射受損，極易引發!!窒息致命!!。\n- 頑固性／難以定位之鼻出血：可採內視鏡行 @@sphenopalatine artery（SPA）ligation@@（電燒凝固或止血夾夾斷）。"
+          "head": "!!後方大出血致命風險與進階止血!!",
+          "body": "無法體表按壓止血，鮮血易倒流嗆入氣管；頭頸癌放化療後患者因吞嚥保護反射受損，極易!!窒息致命!!。\n- 頑固或難定位鼻出血：內視鏡行 @@SPA ligation（電燒或止血夾）@@。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "十一、面部危險三角與靜脈引流",
-      "subtitle": "向上引流靜脈「沒有瓣膜」——鼻部感染可逆流直衝海綿竇",
-      "source_ref": "共筆 p. 11・PPT pp. 43, 77",
+      "title": "十六、面部危險三角與無瓣膜靜脈引流",
+      "subtitle": "向上引流的靜脈「沒有瓣膜」——鼻部感染可逆流直衝顱內海綿竇",
+      "source_ref": "共筆 p. 9・PPT pp. 43, 77",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_04_fig_15.jpg",
-          "caption": "圖 16：面部靜脈與眼靜脈交通：(A) 角靜脈（Angular v.）位於鼻側；(B) 經眼眶上下眼靜脈（Superior/Inferior ophthalmic v.）直接匯入顱內海綿竇（Cavernous sinus），缺少靜脈瓣膜。"
+          "caption": "圖 17：面部與眼靜脈交通：(A) 鼻側角靜脈（Angular v.）；(B) 經上／下眼靜脈直接匯入海綿竇（Cavernous sinus），沿途缺少靜脈瓣膜。"
         }
       ],
-      "panel_title": "危險三角（Danger triangle）病理路徑",
-      "prose": "鼻根到兩側嘴角形成的三角形區域稱「面部危險三角」，此處與篩靜脈的引流與一般四肢靜脈最大的不同在於==缺少靜脈瓣膜（valveless）==，血液可雙向逆流。",
+      "panel_title": "危險三角（Danger triangle）逆流路徑",
+      "prose": "從鼻根（nasion）連線到兩側嘴角形成的三角區域，稱為「面部危險三角」。這裡的靜脈與篩靜脈最大的解剖危險，在於@@缺少靜脈瓣膜（valveless）@@，當靜脈壓升高時血液與細菌可雙向逆流入顱內。",
       "bullets": [
         {
-          "head": "逆流感染途徑",
-          "body": "鼻部／鼻竇或面部皮膚感染 → @@角靜脈（Angular v.）→ 上眼靜脈（Superior ophthalmic v.）→ 顱內海綿竇（Cavernous sinus）@@。"
+          "head": "逆流感染完整途徑",
+          "body": "鼻部／鼻竇或面部皮膚感染 → @@角靜脈（Angular v.）與篩靜脈@@ → @@上／下眼靜脈（Ophthalmic v.）@@ → 顱內@@海綿竇（Cavernous sinus）@@。"
         },
         {
-          "head": "嚴重顱內併發症（紅旗警訊）",
-          "body": "!!海綿竇血栓（Cavernous sinus thrombosis）!!、腦膜炎（meningitis）或腦膿瘍（brain abscess）。典型表現包含高燒畏寒、劇烈頭痛／眼後痛，並因海綿竇內腦神經受壓而出現 ==CN III、IV、VI（及 V1/V2）麻痺==。",
+          "head": "!!紅旗併發症：海綿竇血栓（CST）!!",
+          "body": "可造成腦膜炎、腦膿瘍或致命的!!海綿竇血栓（cavernous sinus thrombosis）!!。典型表現：@@高燒畏寒、劇烈頭痛／眼後痛@@，加上竇內腦神經受壓所致的 ==CN III、IV、VI（及 V1／V2）麻痺==。",
           "exam": true
         },
         {
           "head": "臨床衛教（117 共筆補充，僅供參考）",
-          "body": "避免隨意拔鼻毛或擠壓鼻頭痘痘，若懷疑引發蜂窩組織炎或海綿竇感染須立即以抗生素積極治療。",
+          "body": "避免隨意拔鼻毛或擠壓鼻頭痘痘，以免細菌順無瓣膜靜脈逆流入顱；一旦懷疑蜂窩組織炎併神經症狀，須立即給予靜脈注射廣效抗生素。",
           "low_priority": true
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "十二、鼻腔感覺神經支配（CN I、CN V1 與 CN V2）",
-      "subtitle": "鼻科最核心的一般感覺神經是 V2——走「圓孔」，不走眶上裂！",
-      "source_ref": "共筆 p. 12・PPT pp. 44–49",
+      "title": "十七、鼻腔感覺神經支配（CN I、V1、V2）與眶上裂辨析",
+      "subtitle": "鼻科最核心的一般感覺神經是 CN V2——記牢它走「圓孔」，不走眶上裂！",
+      "source_ref": "共筆 p. 10・PPT pp. 44–50",
       "fig_pos": "right",
+      "fig_grid": true,
       "figures": [
         {
           "image": "lec_04_fig_16.jpg",
-          "caption": "圖 17：三叉神經眼支（V1，眶上裂）與上頜支（V2，圓孔 → 翼顎窩 → 眶下裂 → 眶下孔）分布立體解剖。"
+          "caption": "圖 18：三叉神經眼支（V1，經眶上裂）與上頜支（V2，經圓孔→翼顎窩→眶下裂→眶下孔）分布立體示意。"
+        },
+        {
+          "image": "lec_04_fig_28.jpg",
+          "caption": "圖 19：右眼眶尖解剖（Right orbital apex）：眶上裂（SOF）內走 V1（n1, n2, n5）、CN IV（n3）、CN III（n4, n7）、CN VI（n6）與上眼靜脈（v1）；V2（n8）則走在更下方的眶下裂處。"
         }
       ],
       "panel_title": "特殊感覺 vs 一般感覺",
       "bullets": [
         {
-          "head": "嗅神經（CN I）— 特殊嗅覺",
-          "body": "神經纖維穿過篩骨@@篩板（cribriform plate）@@至嗅球，支配鼻腔頂部約 6–8 cm² 嗅覺上皮。"
+          "head": "CN I（嗅神經）",
+          "body": "穿過篩骨@@篩板（cribriform plate）@@至嗅球，主管頂部約 6–8 cm² 嗅覺。"
         },
         {
-          "head": "三叉神經上頜支（CN V2）— 鼻腔主要一般感覺",
-          "body": "與鼻科關係最密切，完整路徑必須連貫記憶：\n1. 三叉神經節（Trigeminal ganglion）\n2. 穿出==圓孔（Foramen rotundum）==（!!不經眶上裂 SOF!!）\n3. 進入@@翼顎窩（Pterygopalatine fossa, PPF）@@\n4. 經@@眶下裂（Inferior orbital fissure）@@進入眼眶底部眶下管\n5. 由@@眶下孔（Infraorbital foramen）@@穿出為眶下神經，支配中面部皮膚感覺",
+          "head": "==CN V2（上頜支）— 鼻腔主要一般感覺==",
+          "body": "完整五步路徑：\n1. 三叉神經節\n2. 穿出==圓孔（Foramen rotundum）==（!!不經 SOF!!）\n3. 進入@@翼顎窩（PPF）@@\n4. 經@@眶下裂@@進入眶下管\n5. 由@@眶下孔@@穿出支配中面部皮膚（內支@@鼻顎神經@@經門齒孔與@@大顎神經@@共管硬顎前方）。",
           "exam": true
         },
         {
-          "head": "硬顎前方雙神經吻合",
-          "body": "V2 分支@@鼻顎神經（Nasopalatine n.）@@伴動脈穿過@@門齒孔（incisive foramen）@@進入口腔，與@@大顎神經（greater palatine n.）@@共同支配硬顎前方。"
-        },
-        {
-          "head": "三叉神經眼支（CN V1）",
-          "body": "經眶上裂（SOF）進入眼眶，支配鼻腔前上半部一般感覺（如前篩神經）。",
+          "head": "CN V1（眼支，共筆灰字僅供參考）",
+          "body": "經眶上裂（SOF）進入眼眶，分支（如前篩神經）支配鼻腔前上半部一般感覺。",
           "low_priority": true
         }
       ],
       "callout": {
         "kind": "warning",
-        "title": "舊老師國考經典陷阱：哪條構造不經眶上裂（SOF）？",
-        "body": "經 SOF：CN III、IV、V1、VI、Superior ophthalmic vein；==CN V2（maxillary n.）走的是圓孔（Foramen rotundum）==！"
+        "title": "舊老師國考辨析：誰「不經過」眶上裂（SOF）？",
+        "body": "經 SOF：CN III、IV、@@V1@@、VI、上眼靜脈；==CN V2 走圓孔（Foramen rotundum）==！（對照圖 19 一目了然）"
       }
     },
     {
       "layout": "figure_study",
-      "title": "十三、自主神經系統與翼管／後鼻神經手術",
-      "subtitle": "交感在頸上神經節換元、副交感在翼顎神經節換元；進入翼顎窩記得「血管在神經前面」",
-      "source_ref": "共筆 pp. 12–14・PPT pp. 50–53",
+      "title": "十八、鼻腔自主神經系統（ANS）：交感 vs 副交感完整路徑",
+      "subtitle": "交感在頸上神經節（SCG）換元、副交感在翼顎神經節（PPG）換元——兩條線匯合成 Vidian nerve",
+      "source_ref": "共筆 pp. 10–11・PPT pp. 51, 53",
       "fig_pos": "right",
-      "fig_grid": true,
       "figures": [
         {
           "image": "lec_04_fig_17.jpg",
-          "caption": "圖 18：鼻腔自主神經傳導路徑：交感（T1–T2 → SCG 換元 → 深岩神經）與副交感（CN VII 上唾液核 → 膝神經節不換元 → 大岩神經）匯合成翼管神經（Vidian nerve），再進入翼顎神經節（PPG）。"
-        },
-        {
-          "image": "lec_04_fig_18.jpg",
-          "caption": "圖 19：翼顎窩內視鏡解剖與手術步驟（Vidian neurectomy／PNN）：須先跨過前方的蝶顎動脈（SPA）血管網，才能暴露並切除後方的神經。"
+          "caption": "圖 20：鼻腔自主神經傳導：副交感（上唾液核→CN VII→大岩神經 GSPN）與交感（胸髓→SCG 換元→深岩神經）匯合成翼管神經（Vidian nerve），再進入翼顎神經節（PPG）。"
         }
       ],
-      "panel_title": "控制血管運動與分泌運動",
+      "panel_title": "控制血管運動（vasomotor）與分泌運動（secretomotor）",
+      "prose": "鼻黏膜血竇要收縮或充血、腺體要不要瘋狂分泌鼻水，全靠交感與副交感神經平衡。兩者在進入鼻腔前，會像兩條電線一樣合併成一條纜線——{{prof:Vidian nerve}}（翼管神經）！但切記兩者@@換神經元（synapse）的位置完全不同@@：",
       "bullets": [
         {
-          "head": "交感神經（Sympathetic）— 收縮消腫",
-          "body": "負責@@血管收縮@@（黏膜消腫、鼻道暢通、分泌減少）。\n- 路徑：T1–T2 節前纖維 → ==頸上神經節（SCG）換元== → 內頸動脈神經叢 → @@深岩神經（Deep petrosal n.）@@ → {{prof:Vidian nerve}} → ==直接穿過 PPG（不換元）==。"
-        },
-        {
-          "head": "副交感神經（Parasympathetic）— 充血與分泌",
-          "body": "負責@@血管擴張與腺體分泌@@（亢進會鼻塞、流鼻水）。\n- 路徑：CN VII 上唾液核 → 穿過膝神經節（不換元）→ @@大岩神經（Greater petrosal n.）@@ → {{prof:Vidian nerve}} → ==在翼顎神經節（PPG）突觸換元==。\n- 同義詞：@@Pterygopalatine ganglion（PPG）= Sphenopalatine ganglion（蝶顎神經節）@@。",
+          "head": "==副交感神經（Parasympathetic）— 充血與分泌==",
+          "body": "亢進會導致@@血管擴張、鼻塞與大量流鼻水@@（也同時支配淚腺分泌）。\n1. 節前纖維源自腦幹@@上唾液核（Superior salivatory nucleus）@@\n2. 伴隨 @@CN VII（顏面神經）@@前行，直接穿過膝神經節（geniculate ganglion，!!不換元!!）\n3. 分出@@大岩淺神經（Greater superficial petrosal nerve, GSPN）@@\n4. 與深岩神經會合形成 {{prof:Vidian nerve}}，穿過翼管（Vidian canal）進入翼顎窩\n5. ==在翼顎神經節（PPG＝蝶顎神經節 SPG）突觸換元==\n6. 節後纖維分別前往@@鼻黏膜腺體與血管@@（另有分支經顴／淚神經往淚腺）",
           "exam": true
         },
         {
-          "head": "Vidian neurectomy vs 後鼻神經切除術（PNN）",
-          "body": "兩者皆用於治療頑固性過敏性／血管運動性鼻炎。\n- 為何切斷兩者仍能止鼻水？因黏膜腺體分泌主要受副交感主導。\n- @@傳統 Vidian neurectomy 缺點@@：主幹被截斷會連帶阻斷支配淚腺的副交感纖維，引發!!嚴重乾眼症!!，故已較少常規使用。\n- @@PNN 優勢@@：在更遠端的後鼻神經切除（此時淚腺分支已先分出），可保留淚腺功能，大幅減少乾眼。\n- ==手術關鍵提醒==：在翼顎窩（PPF）中，!!血管網路比神經網路更前面!!，必須先跨過 SPA 等血管才能看到目標神經，出血風險高！"
+          "head": "交感神經（Sympathetic）— 收縮消腫",
+          "body": "負責@@血管收縮@@，使黏膜消腫、鼻道暢通、分泌減少。\n1. 節前纖維源自胸髓 @@T1–T3@@（共筆寫 T1–T2，教科書常寫 T1–T3）\n2. 上行至 ==頸上神經節（Superior cervical ganglion, SCG）完成換元==\n3. 節後纖維形成內頸動脈神經叢 → 分出@@深岩神經（Deep petrosal nerve）@@\n4. 併入 {{prof:Vidian nerve}} → 進入翼顎窩，==直接穿過 PPG（絕不在此換元）== → 支配鼻黏膜血管收縮"
+        },
+        {
+          "head": "必記同義詞",
+          "body": "@@翼顎神經節（Pterygopalatine ganglion, PPG）= 蝶顎神經節（Sphenopalatine ganglion, SPG）@@，兩者指完全同一個神經節！"
         }
-      ]
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "零基礎口訣：看懂「誰在哪裡換票」",
+        "body": "交感 @@SCG 換完才上車@@（穿過 PPG 不下車）；副交感 @@一路坐到 PPG 才換車@@（在膝神經節不下車）。"
+      }
     },
     {
       "layout": "figure_study",
-      "title": "十四、鼻竇總論與年齡發育進程",
-      "subtitle": "人體共有 4 對（8 個）含氣空腔；出生就有篩竇與上頜竇，額竇最晚完成",
-      "source_ref": "共筆 pp. 15–16・PPT pp. 54–59",
+      "title": "十九、翼顎窩神經手術：Vidian Neurectomy vs 後鼻神經切除術（PNN）",
+      "subtitle": "同樣用來治頑固性流鼻水，為什麼現代更偏好遠端的 PNN？而且手術記得「血管在神經前面」",
+      "source_ref": "共筆 pp. 11–12・PPT p. 52",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_04_fig_18.jpg",
+          "caption": "圖 21：經鼻內視鏡打開鼻外側壁骨板進入翼顎窩（PPF）：必須先跨過前方的蝶顎動脈（SPA）血管叢，才能暴露並切除後方的 Vidian nerve 或後鼻神經（PNN）。"
+        }
+      ],
+      "panel_title": "頑固性過敏性／血管運動性鼻炎的進階手術",
+      "prose": "當藥物控制不住嚴重的流鼻水與黏膜充血（頑固性過敏性鼻炎或血管運動性鼻炎）時，外科醫師會考慮截斷鼻黏膜的自主神經輸入。理解下列三個關鍵問題，就能把翼顎窩手術一次貫通：",
+      "bullets": [
+        {
+          "head": "生理疑問：Vidian nerve 同時含交感＋副交感，切斷為何能止鼻水？",
+          "body": "因為鼻腔黏膜的@@腺體分泌與微血管充血主要由「副交感神經」主導@@。把兩者一起切斷後，副交感作用崩跌的幅度遠大於交感神經，因此整體表現是@@分泌大減、充血改善@@。"
+        },
+        {
+          "head": "傳統 Vidian neurectomy（翼管神經截斷術）的局限",
+          "body": "手術位置在@@近端主幹（PPG 之前或翼管內）@@，會把前往鼻腔與前往@@淚腺@@的副交感纖維一併截斷 → 術後常引發 !!嚴重乾眼症（dry eye）!!，因此目前已較少常規採用。"
+        },
+        {
+          "head": "==後鼻神經切除術（PNN）的決定性優勢==",
+          "body": "改在@@更遠端的後鼻神經（posterior nasal nerves，已離開 PPG）@@進行選擇性截斷。此時走向淚腺的副交感纖維@@已經先分出去了@@，因此既能有效止鼻水與消腫，又能@@保留淚腺功能、大幅減少乾眼副作用@@。",
+          "exam": true
+        },
+        {
+          "head": "!!翼顎窩（PPF）手術安全鐵律!!",
+          "body": "從鼻腔內視鏡往後打開骨板進入 PPF 時，==血管網路（內上頜動脈／SPA）比神經網路更在前方==！醫師必須先辨識、跨過甚至結紮一團血管才能看到目標神經，解剖狹窄且出血風險高，老師提醒須謹慎評估。",
+          "exam": true
+        }
+      ],
+      "callout": {
+        "kind": "warning",
+        "title": "手術前後視野口訣",
+        "body": "進入 PPF 永遠是「@@前血管、後神經@@」（SPA 在前，{{prof:Vidian nerve}}／PNN 在後）；要避免乾眼症就切遠端（PNN），切主幹（Vidian）會傷淚腺！"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "二十、四大鼻竇總論與胚胎發育時序",
+      "subtitle": "人體共有 4 對（8 個）含氣空腔；出生就有篩竇與小型上頜竇，額竇最晚發育完成",
+      "source_ref": "共筆 pp. 13–14・PPT pp. 54–59",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_04_fig_19.jpg",
-          "caption": "圖 20：篩竇、上頜竇與額竇從新生兒（Newborn）到 4、8、12 歲及成人（Adult）的發育擴張過程；新生兒出生即可見篩竇與小型上頜竇。"
+          "caption": "圖 22：篩竇、上頜竇與額竇從新生兒（Newborn）至 4、8、12 歲及成人的氣化擴張過程；新生兒期篩竇最明顯具臨床重要性。"
         }
       ],
-      "panel_title": "胚胎來源與生長順序",
-      "prose": "鼻竇是胚胎時期由鼻腔向面骨（facial bone）向外凹陷氣化形成的含氣空腔，共 @@4 對（8 個）@@：上頜竇、篩竇、額竇、蝶竇；原本凹陷處最後成為鼻竇與鼻腔間的@@自然開口（natural ostium）@@。",
+      "panel_title": "胚胎來源、發育年齡與不對稱",
+      "prose": "副鼻竇（paranasal sinuses）是胚胎期由鼻腔側壁向四周面骨（facial bone）向外凹陷氣化形成的含氣空腔，共有 @@4 對（8 個）@@（上頜、篩、額、蝶竇）。當初向外凹陷的入口，最後就成為鼻竇與鼻腔之間的@@自然開口（natural ostium）@@。",
       "bullets": [
         {
           "head": "四大鼻竇發育時間軸",
-          "body": "- @@上頜竇（Maxillary）@@：胚胎第 10 週開始；出生後 6 個月 X 光可見；約 @@12 歲@@竇底與鼻腔底同高。\n- @@篩竇（Ethmoid）@@：胚胎第 14 週開始；出生後 6 個月 X 光可見；@@舊老師考點：新生兒發育早且具臨床重要性之鼻竇常考「篩竇」@@。\n- @@蝶竇（Sphenoid）@@：約 @@2 歲開始，6 歲左右發育完全@@。\n- @@額竇（Frontal）@@：約 @@3 歲開始，18 歲左右發育完全@@（7 歲 X 光始清楚可見）。"
+          "body": "- @@上頜竇（Maxillary）@@：胚胎第 @@10 週@@開始；出生後 @@6 個月@@ X 光可見；約 @@12 歲@@竇底與鼻腔底同高。\n- @@篩竇（Ethmoid）@@：胚胎第 @@14 週@@開始；出生後 @@6 個月@@ X 光可見；舊老師考點：新生兒發育早且具臨床重要性之鼻竇常考「篩竇」。\n- @@蝶竇（Sphenoid）@@：約 @@2 歲@@開始，@@6 歲@@左右發育完全。\n- @@額竇（Frontal）@@：約 @@3 歲@@開始，@@7 歲@@ X 光始清楚可見，約 @@18 歲@@發育完全。"
         },
         {
           "head": "顯著生長順序口訣",
-          "body": "@@E → M → S → F（I'm self）@@：篩竇 → 上頜竇 → 蝶竇 → 額竇，四種鼻竇皆約在青春期後達到完整大小。"
+          "body": "@@E → M → S → F（I'm self）@@：篩竇 → 上頜竇 → 蝶竇 → 額竇，四組皆約在@@青春期後@@達到完整大小。"
         },
         {
-          "head": "兩側不對稱與發育不全",
-          "body": "兩側鼻竇大小可能不等，甚至單側完全未發育；這種不對稱在@@蝶竇（sphenoid sinus）@@與@@額竇（frontal sinus）@@最常見（約 4% 正常人一側額竇未發育）。"
+          "head": "發育不對稱與單側未發育（Aplasia）",
+          "body": "左右兩側鼻竇大小常不一致，甚至單側完全未發育；這類變異最常發生於@@蝶竇（sphenoid sinus）@@與@@額竇（frontal sinus）@@（約 @@4%@@ 正常人單側額竇未發育）。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "十五、上頜竇（Maxillary Sinus）與 OMC 引流",
-      "subtitle": "自然開口長在「高處」，所以必須靠纖毛逆重力向上掃除",
-      "source_ref": "共筆 pp. 16–17・PPT pp. 60–66",
+      "title": "二十一、上頜竇（Maxillary Sinus）：高位開口、齒源性與兒童牙苞",
+      "subtitle": "開口長在天花板旁——所以必須靠纖毛逆重力向上掃除，也是最常發炎的鼻竇之一",
+      "source_ref": "共筆 p. 14・PPT pp. 60–64",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_04_fig_20.jpg",
-          "caption": "圖 21：上頜竇冠狀切面——左側顯示黏液靠纖毛由竇底往上排出至位於高處的自然開口與 OMC（圈起處）；右側顯示 OMC 阻塞導致膿液（Pus）滯留。下方可見臼齒牙根與竇底緊鄰。"
+          "caption": "圖 23：上頜竇冠狀切面——左側顯示黏液靠纖毛逆重力往上排至高位自然開口與 OMC（圈起處）；右側顯示 OMC 阻塞導致膿液（Pus）滯留，下方可見臼齒牙根緊鄰竇底。"
         }
       ],
-      "panel_title": "為何上頜竇最常發炎？",
+      "panel_title": "解剖弱點與臨床連結",
+      "prose": "上頜竇是四對鼻竇中@@體積最大、最常發生鼻竇炎@@者之一，原因就藏在它的幾何構造與上下鄰居：",
       "bullets": [
         {
-          "head": "解剖弱點：自然開口位於高處",
-          "body": "上頜竇自然開口位置高於竇底，分泌物==無法靠重力排出==，全靠黏膜纖毛逆重力往上運送至 @@Ostiomeatal complex（OMC）@@。感染時纖毛受損，即導致引流不良與慢性化。",
+          "head": "==自然開口位於高處（引流先天不良）==",
+          "body": "上頜竇自然開口位置高於竇底，黏液==無法靠重力自然流下==，必須仰賴黏膜纖毛@@逆重力由竇底向上運送@@至 OMC。一旦感染毒傷纖毛，膿液滯留便容易慢性化。",
           "exam": true
         },
         {
           "head": "齒源性鼻竇炎（Odontogenic sinusitis）",
-          "body": "部分上排臼齒牙根幾乎與上頜竇腔相通，因此牙根尖病變（apical dental disease）可直接向上感染形成齒源性鼻竇炎。"
+          "body": "上頜竇底緊鄰上排臼齒，部分臼齒牙根幾乎與竇腔相通；因此@@牙根尖病變（apical dental disease）@@或植牙／拔牙併發症可直接往上感染，引發單側臭膿性鼻竇炎。"
         },
         {
           "head": "!!兒童上頜竇穿刺／手術禁忌意識!!",
-          "body": "兒童上頜竇空間受 @@牙苞（tooth bud）@@發育限制，進行穿刺或手術時務必注意牙苞位置，以免誤傷!!眼球與牙苞（tooth bud）!!。"
+          "body": "兒童時期恆齒@@牙苞（tooth bud）@@佔據大部分上頜骨體，牙苞以外的微小空間才是上頜竇。若為兒童執行穿刺或手術，務必嚴防誤傷!!眼球與牙苞（tooth bud）!!。",
+          "exam": true
         },
         {
-          "head": "OMC 組成與手術演進",
-          "body": "@@Ostiomeatal complex（OMC）@@以篩漏斗為中心，涵蓋鉤狀突、篩泡、半月裂、中鼻甲、上頜竇自然開口及前篩／額竇引流處（不含蝶篩隱窩！）。\n- 傳統手術：@@Caldwell-Luc procedure@@（經唇齦溝開窗）。\n- 現代標準：@@FESS（Functional Endoscopic Sinus Surgery）@@打通 OMC，恢復自然黏液纖毛引流。"
+          "head": "與下頜竇相關的歷史小提醒",
+          "body": "上頜竇的輔助開口（accessory ostium）有時在內壁可見，但正常纖毛只會朝@@自然開口（natural ostium）@@輸送，因此手術一定要擴大自然開口而非另鑽低處孔洞。"
         }
       ]
     },
     {
+      "layout": "contrast_columns",
+      "title": "二十二、竇口鼻道複合體（OMC）與上頜竇手術演進",
+      "subtitle": "從「另外打洞挖空」進化到「打開自然交通樞紐」，徹底尊重黏液纖毛的生理方向",
+      "source_ref": "共筆 pp. 14–15, 29–30・PPT pp. 60, 65–66",
+      "columns": [
+        {
+          "title": "竇口鼻道複合體（Ostiomeatal Complex, OMC）",
+          "prose": "OMC 並不是單一骨頭，而是以@@篩漏斗（ethmoid infundibulum）@@為中心的功能性引流總樞紐。此區黏膜只要稍有腫脹，前組鼻竇就會連鎖塞車：",
+          "bullets": [
+            {
+              "head": "OMC 核心組成清單",
+              "body": "- @@鉤狀突（Uncinate process）@@（第 1 層板，內前壁）\n- @@篩泡（Ethmoid bulla）@@（第 2 層板，後緣）\n- @@半月裂（Hiatus semilunaris）@@與@@篩漏斗@@\n- @@中鼻甲（Middle turbinate）@@與@@中鼻道@@\n- 上頜竇自然開口、前篩竇與額竇之共同引流出口"
+            },
+            {
+              "head": "!!必避陷阱：不含後組構造!!",
+              "body": "OMC 往後最多只到中鼻甲，==絕對不包含蝶篩隱窩（sphenoethmoidal recess）==與後篩竇／蝶竇開口！",
+              "exam": true
+            }
+          ]
+        },
+        {
+          "title": "手術演進：Caldwell-Luc vs FESS",
+          "prose": "理解自然開口與纖毛方向，就能看懂為什麼現代耳鼻喉科幾乎全面轉向內視鏡微創：",
+          "bullets": [
+            {
+              "head": "傳統：Caldwell-Luc procedure",
+              "body": "掀開上唇由@@唇齦溝（sublabial / canine fossa）@@開窗進入上頜竇前壁清除病灶，並於下鼻道開孔引流。缺點是臉頰腫麻、傷牙根／眶下神經風險較高，且違反自然向上纖毛方向。"
+            },
+            {
+              "head": "現代標準：FESS（功能性內視鏡鼻竇手術）",
+              "body": "經鼻內視鏡切除第 1 層板（鉤狀突）並打開 OMC 與阻塞氣房，==擴大自然開口、保留正常黏膜與纖毛功能==，讓鼻竇恢復生理性自我清除。"
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "kind": "exam",
+        "title": "一句話抓住 FESS 的「Functional（功能性）」",
+        "body": "不是把鼻竇黏膜剝光光，而是精準疏通 @@OMC（前組交通樞紐）@@，把主導權還給@@黏液纖毛系統@@！"
+      }
+    },
+    {
       "layout": "figure_study",
-      "title": "十六、篩竇與額竇引流解剖",
-      "subtitle": "額竇下壁最薄（= 眼眶上壁），Agger nasi cell 是手術尋找額竇的路標",
-      "source_ref": "共筆 pp. 17–18・PPT pp. 67–73",
+      "title": "二十三、篩竇迷路與額竇（Frontal Sinus）引流解剖",
+      "subtitle": "額竇下壁最薄（＝眼眶上壁），Agger nasi cell 是手術尋找額竇最關鍵的路標",
+      "source_ref": "共筆 pp. 15–16・PPT pp. 67–73",
       "fig_pos": "right",
       "fig_grid": true,
       "figures": [
         {
           "image": "lec_04_fig_21.jpg",
-          "caption": "圖 22：矢狀切面呈現四大鼻竇引流路線：額竇（紅）與前篩竇（紫）匯入中鼻道；後篩竇（綠）匯入上鼻道，蝶竇匯入蝶篩隱窩。"
+          "caption": "圖 24：矢狀切面呈現四大鼻竇引流：額竇（紅）、前篩竇（紫）匯入中鼻道；後篩竇（綠）匯入上鼻道；蝶竇匯入蝶篩隱窩。"
         },
         {
           "image": "lec_04_fig_22.jpg",
-          "caption": "圖 23：額竇漏斗（Frontal infundibulum）、額竇隱窩（Frontal recess）與最前端篩竇氣房 Agger nasi cell 之手術解剖關係。"
+          "caption": "圖 25：額竇漏斗（frontal infundibulum）、額竇隱窩（frontal recess）與最前端篩竇氣房 Agger nasi cell 之立體手術關係。"
         }
       ],
-      "panel_title": "篩竇迷路與額竇難點",
+      "panel_title": "前後篩竇與最難開的額竇",
       "bullets": [
         {
-          "head": "篩竇（Ethmoid sinus）：基板分前後",
-          "body": "篩竇迷路以斜走的@@基板（basal lamella，中鼻甲附著處）@@分成兩組：\n- @@前篩細胞（Anterior ethmoid cells）@@ → 引流至@@中鼻道@@。\n- @@後篩細胞（Posterior ethmoid cells）@@ → 引流至@@上鼻道@@。"
+          "head": "篩竇迷路（Ethmoid labyrinth）",
+          "body": "以斜走的@@基板（basal lamella）@@分成：前篩細胞 → @@中鼻道@@；後篩細胞 → @@上鼻道@@。\n- 舊老師考點：Onodi cell（蝶篩氣房）為後篩竇過度氣化延伸至蝶竇「外上方（lateral and superior）」，緊鄰視神經。"
         },
         {
-          "head": "舊老師考點：Onodi cell（蝶篩氣房）",
-          "body": "後篩竇過度氣化延伸至蝶竇的@@外上方（lateral and superior）@@稱 Onodi cell，常貼近視神經，術中須慎防誤傷。"
+          "head": "額竇構造與眼眶感染風險",
+          "body": "由 @@intersinus septum@@ 分隔左右（約 4% 單側未發育）；三角形空腔中==下壁最薄，同時是眼眶上壁==，發炎易波及眼眶。"
         },
         {
-          "head": "額竇（Frontal sinus）：解剖與最薄壁",
-          "body": "位於額骨內，左右由 @@intersinus septum@@ 分隔；約 @@4%@@ 正常人單側未發育。三角形空腔中==下壁最薄==，且同時構成@@眼眶（orbit）上壁@@，額竇感染易波及眼眶。"
-        },
-        {
-          "head": "額竇引流與手術難點",
-          "body": "分泌物靠纖毛在竇腔內@@先沿內側往上繞 → 外側 → 向下經約 1 cm 圓／橢圓形自然開口 → 進入 frontal recess（額竇隱窩）→ 中鼻道@@（和上頜竇皆靠纖毛，但路徑迥異！）。\n- @@Agger nasi cell（鼻丘氣房）@@：位於最前端的篩竇氣房，是 FESS ==尋找額竇的重要解剖標誌==。篩竇氣化愈好，額竇開口越狹窄，因此額竇手術公認是所有副鼻竇手術中最難者。"
+          "head": "額竇獨特纖毛繞行路徑與手術路標",
+          "body": "分泌物靠纖毛@@先沿內側往上繞 → 外側頂部 → 向下經約 1 cm 圓／橢圓形開口 → frontal recess → 中鼻道@@。\n- ==Agger nasi cell（鼻丘氣房）==：最前端的篩竇氣房，是 FESS 尋找額竇的重要路標。篩竇氣化越發達、額竇開口就越窄，故額竇手術公認==最難==。",
+          "exam": true
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "十七、蝶竇（Sphenoid Sinus）氣化分型與周圍危急構造",
-      "subtitle": "蝶竇是經鼻顱底手術的天然走廊，四周緊貼視神經、內頸動脈與海綿竇",
-      "source_ref": "共筆 pp. 18–19・PPT pp. 74–76",
+      "title": "二十四、蝶竇（Sphenoid Sinus）氣化分型與周圍危急構造",
+      "subtitle": "蝶竇是經鼻顱底手術的天然走廊——老師紅字必記三型比例，四周緊貼致命血管與腦神經",
+      "source_ref": "共筆 pp. 16–17・PPT pp. 74–76",
       "fig_pos": "right",
       "fig_grid": true,
       "figures": [
         {
           "image": "lec_04_fig_23.jpg",
-          "caption": "圖 24：蝶竇氣化三型（老師簡報紅字標示比例）：(A) Conchal type 3%、(B) Presellar type 21%、(C) Sellar type 76%（最常見）。"
+          "caption": "圖 26：蝶竇氣化三型（PPT 紅字比例）：(A) Conchal type 3%、(B) Presellar type 21%、(C) Sellar type 76%（最常見）。"
         },
         {
           "image": "lec_04_fig_24.jpg",
-          "caption": "圖 25：蝶竇冠狀解剖鄰近危急構造：正上方為腦下垂體（pituitary）與視交叉（optic chiasm）；兩側為內頸動脈（ICA）與海綿竇（內含 CN III、IV、VI、V1、V2）；外側壁骨溝旁有 V2 圓孔與下方 Vidian nerve。"
+          "caption": "圖 27：蝶竇冠狀解剖鄰居：上方腦下垂體與視交叉；兩側 ICA 與海綿竇（CN III、IV、VI、V1、V2）；外下方 V2 圓孔與 Vidian nerve。"
         }
       ],
       "panel_title": "老師簡報紅字分型與危險鄰居",
       "bullets": [
         {
-          "head": "蝶竇氣化三型（PPT 紅字重點）",
-          "body": "經鼻內視鏡開到蝶鞍（sella）處理腦下垂體時，蝶竇氣化越大越好開（不用磨太多骨頭）：\n- =={{prof:sellar type: 76%}}（最常見）==：氣化超過蝶鞍（sella）。\n- {{prof:presellar type: 21%}}（次之）：氣化未超過蝶鞍。\n- {{prof:conchal type: 3%}}（最少見）：氣化尚未到達蝶鞍。",
+          "head": "==蝶竇氣化三型（PPT 紅字必記）==",
+          "body": "經鼻內視鏡進蝶鞍開腦下垂體時，蝶竇氣化越大越好開（少磨骨頭）：\n- =={{prof:sellar type: 76%}}（最常見）==：超過蝶鞍\n- {{prof:presellar type: 21%}}：未超過蝶鞍\n- {{prof:conchal type: 3%}}：未達蝶鞍",
           "exam": true
         },
         {
-          "head": "開口與中隔",
-          "body": "兩側蝶竇間由 @@intersinus septum@@ 分隔（!!注意有時會偏斜直接黏在內頸動脈壁上!!）；@@自然開口直徑約 8 mm@@，位於中線兩側之蝶篩隱窩（SER）。"
+          "head": "開口與中隔（!防誤傷 ICA!）",
+          "body": "@@自然開口約 8 mm@@（位於蝶篩隱窩 SER 中線兩側）。左右間有 @@intersinus septum@@——!!有時偏斜直接黏在內頸動脈壁上!!，硬掰極危險。"
         },
         {
-          "head": "四大危急鄰近構造（!!手術紅線!!）",
-          "body": "1. @@視神經／視交叉（Optic nerve / chiasm）@@（外上方）\n2. @@內頸動脈（Internal carotid artery, ICA）@@（外側壁——!!考題常偷換成「外頸動脈」!!）\n3. @@海綿竇（Cavernous sinus）@@（內含 CN III、IV、VI、V1、V2）\n4. @@腦下垂體（Pituitary gland）@@（正上方蝶鞍）",
+          "head": "!!四大危急鄰近構造（手術紅線）!!",
+          "body": "1. @@視神經／視交叉（ON）@@（外上方）\n2. @@內頸動脈（ICA）@@（外側壁——!!絕非外頸動脈!!）\n3. @@海綿竇（Cavernous sinus）@@（含 CN III、IV、VI、V1、V2）\n4. @@腦下垂體（Pituitary）@@（正上方蝶鞍）",
           "exam": true
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "十八、蝶竇冠狀 CT 判讀與內視鏡手術（FESS / EEA）",
-      "subtitle": "術前必讀 CT 地圖，配合導航系統安全跨入顱底",
-      "source_ref": "共筆 p. 19・PPT pp. 76, 78, 80",
+      "title": "二十五、蝶竇冠狀 CT 判讀與現代內視鏡手術（FESS / EEA）",
+      "subtitle": "術前像讀航圖一樣認清六大骨性標誌，再配合導航安全跨入顱底",
+      "source_ref": "共筆 p. 17・PPT pp. 76, 78, 80",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_04_fig_25.jpg",
-          "caption": "圖 26：蝶竇冠狀 CT 關鍵手術標誌——ON 視神經、CP 前床突（clinoid process）、ICA 內頸動脈、IOR 視神經頸動脈內隱窩（infraoptic recess）、FR 圓孔（foramen rotundum，V2）、VC 翼管（Vidian canal）。"
+          "caption": "圖 28：蝶竇冠狀 CT 六大必認標誌——ON 視神經、CP 前床突、ICA 內頸動脈、IOR 視神經頸動脈內隱窩、FR 圓孔（V2）、VC 翼管（Vidian nerve）。"
         }
       ],
-      "panel_title": "影像標誌與現代手術應用",
+      "panel_title": "影像標誌辨識與兩大內視鏡術式",
+      "prose": "蝶竇的氣化程度與鄰近血管神經突出度因人而異。進入蝶竇與顱底前，耳鼻喉科與神經外科醫師必先在冠狀 CT 上逐一確認每一條「紅線」：",
       "bullets": [
         {
-          "head": "冠狀 CT 必認六大縮寫（圖 26）",
-          "body": "- @@ON@@：Optic nerve（視神經）\n- @@ICA@@：Internal carotid artery（內頸動脈）\n- @@CP@@：Clinoid process（前床突）\n- @@IOR@@：Infraoptic recess（視神經與內頸動脈間凹窩）\n- @@FR@@：Foramen rotundum（圓孔，走 CN V2）\n- @@VC@@：Vidian canal（翼管，走 Vidian nerve）"
+          "head": "冠狀 CT 六大必認縮寫（圖 28）",
+          "body": "- @@ON@@：Optic nerve（視神經，位於外上方）\n- @@CP@@：Anterior clinoid process（前床突）\n- @@ICA@@：Internal carotid artery（內頸動脈，位於外側壁）\n- @@IOR@@：Infraoptic recess（視神經頸動脈內隱窩，辨識 ON 與 ICA 的關鍵小凹窩）\n- @@FR@@：Foramen rotundum（圓孔，內走 CN V2）\n- @@VC@@：Vidian canal（翼管，內走 {{prof:Vidian nerve}}，位於 FR 內下方）"
+        },
+        {
+          "head": "舊老師考點：骨壁缺損（Dehiscence）警示",
+          "body": "部分人的視神經管或內頸動脈管缺乏完整骨壁保護（舊題曾引述 optic nerve dehiscence 可見於約 4–12%），器械擦撞或過度電燒即可能導致失明或致命大出血。"
         },
         {
           "head": "FESS（Functional Endoscopic Sinus Surgery）",
-          "body": "功能性內視鏡鼻竇手術，目標是清除病灶並打開阻塞的引流通道（如 OMC），保留正常黏膜與纖毛功能。現代手術常搭配 @@Navigation System（導航系統）@@，即時確認器械與眼眶、視神經、內頸動脈之相對距離。"
+          "body": "以內視鏡清除病灶並打開阻塞引流（OMC、額／篩／蝶竇），保留正常黏膜與纖毛。現代常搭配 @@Navigation System（立體定位導航系統）@@即時追蹤器械與眼眶、視神經、ICA 之相對位置。"
         },
         {
           "head": "EEA（Endoscopic Endonasal Approach）",
-          "body": "經鼻內視鏡顱底手術，最經典應用是穿過蝶竇切除@@腦下垂體腫瘤@@，通常由@@耳鼻喉科與神經外科醫師共同合作@@執行。"
+          "body": "經鼻內視鏡顱底手術，最經典應用是穿過蝶竇切除@@腦下垂體腫瘤@@，通常由@@耳鼻喉科與神經外科醫師共同合作@@執行（sellar type 76% 最利於進入）。"
         }
       ]
     },
     {
       "layout": "comparison_table",
-      "title": "十九、四大鼻竇發育、引流與臨床重點總對照",
-      "subtitle": "考前 30 秒掃描四大鼻竇的所有核心參數",
-      "source_ref": "共筆 pp. 15–21・PPT pp. 55–76",
+      "title": "二十六、四大鼻竇發育、引流與手術重點總對照表",
+      "subtitle": "考前 30 秒橫向掃描四大鼻竇的所有核心參數與蝶竇紅字",
+      "source_ref": "共筆 pp. 13–21・PPT pp. 55–76",
       "headers": [
         "鼻竇名稱",
-        "發育與 X 光可見",
-        "自然開口／引流處",
+        "發育時序與 X 光可見",
+        "自然開口／引流去處",
         "最關鍵解剖／手術重點"
       ],
       "rows": [
         [
           "@@上頜竇@@\n(Maxillary)",
           "胚胎第 10 週開始；6 個月 X 光可見；12 歲竇底與鼻底同高",
-          "@@中鼻道@@（OMC）",
-          "開口在高處靠纖毛排；臼齒根致@@齒源性鼻竇炎@@；兒童慎傷@@牙苞與眼球@@"
+          "@@中鼻道@@\n（OMC）",
+          "開口在高處靠纖毛排；臼齒根致@@齒源性鼻竇炎@@；兒童慎傷@@牙苞與眼球@@；Caldwell-Luc → FESS"
         ],
         [
           "@@篩竇@@\n(Ethmoid)",
           "胚胎第 14 週開始；6 個月 X 光可見；@@新生兒臨床最重要@@",
           "前篩 → @@中鼻道@@\n後篩 → @@上鼻道@@",
-          "由@@基板（basal lamella）@@分前後；@@Agger nasi@@ 找額竇；舊考點 Onodi cell 在蝶竇外上"
+          "由@@基板（basal lamella）@@分前後；@@Agger nasi@@ 找額竇；舊考點 Onodi cell 在蝶竇外上方"
         ],
         [
           "@@額竇@@\n(Frontal)",
-          "3 歲開始；7 歲 X 光清楚；18 歲發育完成（4% 單側未發育）",
+          "3 歲開始；7 歲 X 光清楚；18 歲完成（4% 單側未發育）",
           "@@中鼻道@@\n（frontal recess）",
-          "@@下壁最薄 = 眼眶上壁@@；開口約 1 cm；內視鏡手術公認最難"
+          "@@下壁最薄＝眼眶上壁@@；開口約 1 cm；內上→外→下繞行；內視鏡手術公認最難"
         ],
         [
           "@@蝶竇@@\n(Sphenoid)",
           "2 歲開始；6 歲左右發育完全（易左右不對稱）",
           "@@蝶篩隱窩@@\n（上鼻道後內側，約 8 mm）",
-          "氣化：{{prof:sellar type: 76%}}、{{prof:presellar type: 21%}}、{{prof:conchal type: 3%}}；緊鄰 ==ON、ICA、海綿竇、垂體=="
+          "紅字：{{prof:sellar type: 76%}}、{{prof:presellar type: 21%}}、{{prof:conchal type: 3%}}；緊鄰 ==ON、ICA、海綿竇、垂體=="
         ]
       ],
       "footer": {
@@ -764,36 +1037,40 @@ window.ENT_LECTURES["04"] = {
     {
       "layout": "clinical_takeaways",
       "title": "全篇重點整理與速記口訣",
-      "subtitle": "考前五分鐘精準複習：鎖定新老師強調構造、血管神經與四大鼻竇",
-      "source_ref": "綜合共筆 pp. 18–21 整理與修正",
+      "subtitle": "考前五分鐘精準檢核：鎖定外鼻鼻閥、生理力學、血管神經與四大鼻竇紅字",
+      "source_ref": "綜合共筆 pp. 18–21 與趙老師 PPT 81 頁整理修正",
       "take_homes": [
         {
-          "head": "1. 外鼻與鼻閥核心",
-          "body": "@@Nasion@@ = 額骨接鼻骨（骨交界）；@@Rhinion@@ = 鼻骨接 ULC（軟硬骨交界、皮膚最薄）。==內鼻閥（ULC + 鼻中隔 + 下鼻甲頭端，10–15°）==是全鼻腔最窄處，可用 @@Cottle／modified Cottle maneuver@@ 評估塌陷。"
+          "head": "1. 外鼻、鼻閥與骨學核心",
+          "body": "@@Nasion@@ = 額骨＋鼻骨；@@Rhinion@@ = 鼻骨＋ULC（皮膚最薄，屬 Keystone area）。==內鼻閥（ULC＋鼻中隔＋下鼻甲頭端，10–15°）==是全鼻腔最窄處，用 @@Cottle／modified Cottle@@ 檢查。鼻中隔不含鼻骨；==下鼻甲是唯一獨立骨頭==。"
         },
         {
-          "head": "2. 鼻中隔、側壁與鼻道開口",
-          "body": "鼻中隔三構造＝中隔軟骨 + 篩骨垂直板 + 犁骨（不含鼻骨）。==只有下鼻甲是獨立骨頭==。下鼻道接@@鼻淚管@@（後端近 {{prof:Eustachian tube}}）；第 3 層板@@基板@@區分前組（中鼻道）與後組（上鼻道／蝶篩隱窩）。"
+          "head": "2. 鼻道開口與篩竇五層板",
+          "body": "下鼻道接@@鼻淚管@@（後端近 {{prof:Eustachian tube}}）；第 1 層板鉤狀突（FESS 先切）；第 3 層板@@基板@@分前組（中鼻道：額／上頜／前篩）與後組（上鼻道：後篩；蝶篩隱窩：蝶竇）。"
         },
         {
-          "head": "3. 生理功能三大重點",
-          "body": "層流經內鼻閥轉擾流以加溫加濕與嗅聞（過度切鼻甲恐致空鼻症）。黏液分外層 @@Gel@@（黏灰塵病菌）與內層 @@Sol@@（供纖毛擺動）。嗅覺上皮位於嗅裂（CN I 穿篩板），基底細胞具再生能力。"
+          "head": "3. 氣流力學、鼻循環與黏液纖毛",
+          "body": "層流經內鼻閥轉擾流（加溫加濕＋嗅聞；過度切鼻甲恐致空鼻症）。靜脈血竇受自律神經調控呈 @@2–4 小時鼻循環@@。黏液雙層：外 @@Gel@@（杯狀細胞／腺體）＋內 @@Sol@@（供纖毛擺動，每 10–15 分鐘更新），失能見於感染、PCD 與 CF。"
         },
         {
-          "head": "4. 血管系統與危險三角",
-          "body": "外頸動脈（SPA 最主要、大顎、上唇）vs 內頸動脈（眼動脈 → 前／後篩、鼻背動脈小心醫美失明）。第 1 常見出血區 @@Kiesselbach's@@（前中隔，壓鼻翼）；第 2 常見 @@Woodruff's@@（下鼻甲後端，難壓迫防嗆吸）。危險三角靜脈@@無瓣膜@@ → !!海綿竇血栓!!。"
+          "head": "4. 嗅覺上皮與 GPCR 傳導",
+          "body": "嗅裂 6–8 cm² 含 OSN、支持細胞、具再生力的@@基底細胞@@與 @@Bowman's gland@@（Mitral cell 在嗅球！）。傳導：@@Odorant → GPCR → G_olf → cAMP → CNG 去極化 → 篩板 → 嗅球（不先經視丘）@@。"
         },
         {
-          "head": "5. 神經支配與翼顎窩手術",
-          "body": "@@CN V2 走圓孔（不走眶上裂）@@。交感在 @@SCG@@ 換元（穿過 PPG 不換元）；副交感在 @@PPG（=蝶顎神經節）@@ 換元。PNN 較 {{prof:Vidian nerve}} 截斷術少乾眼；翼顎窩內==血管在神經前方==。"
+          "head": "5. 血管系統與危險三角",
+          "body": "ECA（SPA 最主要、大顎、上唇）vs ICA（眼動脈 → 前／後篩、鼻背動脈小心醫美失明）。#1 @@Kiesselbach's@@（前中隔壓鼻翼）vs #2 @@Woodruff's@@（下鼻甲後端，防嗆吸）。危險三角靜脈@@無瓣膜@@ → !!海綿竇血栓（CN III/IV/VI）!!。"
         },
         {
-          "head": "6. 四大鼻竇與蝶竇紅字",
-          "body": "4 對（8 個），生長順序 @@E → M → S → F@@。上頜竇開口在高處靠纖毛排，慎防齒源性與兒童牙苞損傷；額竇下壁最薄（= 眼眶上壁），@@Agger nasi@@ 為手術路標；蝶竇以 {{prof:sellar type: 76%}} 最常見，四周緊貼 ==ON、ICA、海綿竇、腦下垂體==。"
+          "head": "6. 感覺、自主神經與 PNN",
+          "body": "==CN V2 走圓孔（不走眶上裂 SOF）==。交感 T1–T2/T3 → @@SCG 換元@@ → 深岩 → 穿過 PPG 不換元；副交感上唾液核 → CN VII → @@GSPN@@ → {{prof:Vidian nerve}} → @@PPG（=蝶顎神經節）換元@@。PNN 保留淚腺比 Vidian 少乾眼；PPF 內==血管在神經前方==。"
+        },
+        {
+          "head": "7. 四大鼻竇與蝶竇紅字",
+          "body": "4 對（8 個），生長順序 @@E → M → S → F@@。上頜竇高位開口靠纖毛排、防齒源與兒童牙苞傷；OMC 不含蝶篩隱窩；額竇下壁最薄＝眼眶上壁、@@Agger nasi@@ 找額竇；蝶竇 {{prof:sellar type: 76%}}、{{prof:presellar type: 21%}}、{{prof:conchal type: 3%}}，緊貼 ==ON、ICA、海綿竇、垂體==。"
         }
       ],
       "mnemonic_title": "一秒口訣",
-      "mnemonics": "鼻骨接額 Nasion、接軟 Rhinion 皮最薄｜內鼻閥 ULC 最窄 10–15°｜下淚中前額上頜、上後蝶｜鼻竇生長 E→M→S→F（I'm self）｜V2 圓孔不眶上、交感 SCG 副交感 PPG｜蝶竇 Sellar 76% 最常見、鄰 ON/ICA/海綿竇/垂體"
+      "mnemonics": "額接鼻 Nasion、軟接骨 Rhinion 皮最薄｜內鼻閥 ULC 最窄 10–15°｜下淚中前額上頜、上後篩蝶篩隱窩蝶｜Odorant→G_olf→cAMP→CNG 去極化｜V2 圓孔不眶上、交感 SCG 副交感 PPG、PPF 前血管後神經｜鼻竇 E→M→S→F（I'm self）｜蝶竇 Sellar 76% 最常見、鄰 ON/ICA/海綿竇/垂體"
     }
   ],
   "quizzes": [
