@@ -156,6 +156,10 @@ window.ENDO_ABBR = {
       "en": "Anterior View",
       "zh": "前位影像（核醫甲狀腺／副甲狀腺掃描標準視角）"
     },
+    "Anti-VEGF": {
+      "en": "Anti-Vascular Endothelial Growth Factor",
+      "zh": "抗血管內皮生長因子玻璃體內注射（糖尿病黃斑部水腫 DME 與 PDR 一線治療）"
+    },
     "AP": {
       "en": "Accessory Pathway",
       "zh": "房室副傳導路徑（如 WPW 與 Ebstein 異常常見之額外電氣傳導路徑）"
@@ -332,6 +336,10 @@ window.ENDO_ABBR = {
       "en": "Coronary Artery Disease",
       "zh": "冠狀動脈疾病"
     },
+    "CagriSema": {
+      "en": "Cagrilintide + Semaglutide",
+      "zh": "長效 Amylin 類似物併用 Semaglutide 之複方減重與降糖新藥"
+    },
     "CAH": {
       "en": "Congenital Adrenal Hyperplasia",
       "zh": "先天性腎上腺增生（最常見 CYP21A2 / 21-hydroxylase 缺乏）"
@@ -423,6 +431,10 @@ window.ENDO_ABBR = {
     "CKD": {
       "en": "Chronic Kidney Disease",
       "zh": "慢性腎臟病"
+    },
+    "CLA": {
+      "en": "Cutaneous Lichen Amyloidosis",
+      "zh": "皮膚苔癬樣類澱粉沉積（部分 MEN2A / Cys634 患者可見於上背肩胛間搔癢斑塊）"
     },
     "CMV": {
       "en": "Cytomegalovirus",
@@ -584,6 +596,10 @@ window.ENDO_ABBR = {
       "en": "DKA and HHS",
       "zh": "糖尿病酮酸中毒與高滲透壓高血糖狀態"
     },
+    "DKD": {
+      "en": "Diabetic Kidney Disease",
+      "zh": "糖尿病腎臟病（涵蓋蛋白尿型與非蛋白尿型慢性腎病變）"
+    },
     "DM": {
       "en": "Diabetes Mellitus",
       "zh": "糖尿病"
@@ -683,6 +699,10 @@ window.ENDO_ABBR = {
     "ENaC": {
       "en": "Epithelial Sodium Channel",
       "zh": "腎集尿管上皮鈉離子通道（受醛固酮活化而留鈉排鉀）"
+    },
+    "ENSAT": {
+      "en": "European Network for the Study of Adrenal Tumors",
+      "zh": "歐洲腎上腺腫瘤研究網絡（腎上腺皮質癌 ACC 最常用四期分期與預後系統）"
     },
     "ER": {
       "en": "Emergency Room",
@@ -791,6 +811,10 @@ window.ENDO_ABBR = {
     "GAD65": {
       "en": "Glutamic Acid Decarboxylase 65-kDa",
       "zh": "麩胺酸脫羧酶 65 抗體（T1DM 與 LADA 最重要自體抗體指標）"
+    },
+    "GAGs": {
+      "en": "Glycosaminoglycans",
+      "zh": "糖胺聚醣（甲狀腺低下黏液水腫 non-pitting edema 之真皮沉積物）"
     },
     "GAPDH": {
       "en": "Glyceraldehyde-3-Phosphate Dehydrogenase",
@@ -912,6 +936,10 @@ window.ENDO_ABBR = {
       "en": "Genitourinary",
       "zh": "泌尿生殖系統"
     },
+    "HAAF": {
+      "en": "Hypoglycemia-Associated Autonomic Failure",
+      "zh": "低血糖相關自主神經失調（反覆低血糖致警訊閾值下移與不自覺症；嚴格避開低血糖 2–3 週可逆轉）"
+    },
     "HbA1c": {
       "en": "Hemoglobin A1c (Glycated Hemoglobin)",
       "zh": "糖化血色素（≥ 6.5% 診斷糖尿病；5.7%–6.4% 為糖尿病前期）"
@@ -931,6 +959,10 @@ window.ENDO_ABBR = {
     "HDL": {
       "en": "High-Density Lipoprotein",
       "zh": "高密度脂蛋白膽固醇"
+    },
+    "HESX1": {
+      "en": "Homeobox Expressed in ES Cells 1",
+      "zh": "早期腦下垂體與前腦發育轉錄因子（突變致視中隔發育不全與多重垂體激素缺乏）"
     },
     "HF": {
       "en": "Heart Failure",
@@ -1043,6 +1075,10 @@ window.ENDO_ABBR = {
     "IBD": {
       "en": "Inflammatory Bowel Disease",
       "zh": "發炎性腸道疾病（常伴隨乾癬、結節性紅斑與壞疽性膿皮症 PG）"
+    },
+    "ICA": {
+      "en": "Internal Carotid Artery",
+      "zh": "內頸動脈（行經海綿竇內，垂體腫瘤侵犯與經蝶竇手術必避重要構造）"
     },
     "ICU": {
       "en": "Intensive Care Unit",
@@ -1212,6 +1248,10 @@ window.ENDO_ABBR = {
       "en": "Low-Dose Dexamethasone Suppression Test",
       "zh": "低劑量類固醇抑制試驗（庫欣氏症候群第一線篩檢之一）"
     },
+    "LDDST-CRH": {
+      "en": "Low-Dose Dexamethasone Suppression–CRH Test",
+      "zh": "低劑量地塞米松抑制併用 CRH 刺激試驗（鑑別假性庫欣與輕微庫欣氏症候群）"
+    },
     "LDL": {
       "en": "Low-Density Lipoprotein",
       "zh": "低密度脂蛋白"
@@ -1219,6 +1259,10 @@ window.ENDO_ABBR = {
     "LH": {
       "en": "Luteinizing Hormone",
       "zh": "黃體生成素"
+    },
+    "LHRH": {
+      "en": "Luteinizing Hormone-Releasing Hormone (GnRH)",
+      "zh": "黃體生成素釋放激素（即促性腺激素釋放激素 GnRH）"
     },
     "LHV": {
       "en": "Left Hepatic Vein",
@@ -1240,6 +1284,10 @@ window.ENDO_ABBR = {
       "en": "Levothyroxine (Synthetic T4)",
       "zh": "左旋甲狀腺素（甲狀腺功能低下標準補充藥物）"
     },
+    "M918T": {
+      "en": "RET Met918Thr Mutation",
+      "zh": "RET 酪胺酸激酶域突變（MEN3/MEN2B 最經典突變，屬 ATA 最高風險群）"
+    },
     "MACE": {
       "en": "Major Adverse Cardiovascular Events",
       "zh": "重大不良心血管事件"
@@ -1256,9 +1304,17 @@ window.ENDO_ABBR = {
       "en": "Mitogen-Activated Protein Kinase",
       "zh": "絲裂原活化蛋白激酶路徑（紫外線與黑色素瘤核心訊號通路）"
     },
+    "MariTide": {
+      "en": "Maridebart Cafraglutide (AMG133)",
+      "zh": "雙特異性 GLP-1 受體促效劑兼 GIP 受體拮抗抗體（新一代長效減重藥物）"
+    },
     "MAS": {
       "en": "Modified Ashworth Scale (0, 1, 1+, 2, 3, 4)",
       "zh": "改良艾許沃斯痙攣量表（1+ 為 1/2 關節活動度內出現阻力）"
+    },
+    "MAX": {
+      "en": "MYC-Associated Factor X Gene",
+      "zh": "腫瘤抑制基因（生殖細胞系突變致 MEN5 與遺傳性嗜鉻細胞瘤／副神經節瘤）"
     },
     "MC2R": {
       "en": "Melanocortin 2 Receptor",
@@ -1311,6 +1367,10 @@ window.ENDO_ABBR = {
     "MEONs": {
       "en": "Multiple Endocrine and Other Organ Neoplasias",
       "zh": "多發性內分泌與其他器官腫瘤症候群（如 VHL、HPT-JT、NF1、Carney）"
+    },
+    "Met918Thr": {
+      "en": "RET Met918Thr Mutation",
+      "zh": "RET 酪胺酸激酶域突變（造成單體持續活化，見於 MEN3/MEN2B）"
     },
     "MF": {
       "en": "Mycosis Fungoides",
@@ -1464,6 +1524,10 @@ window.ENDO_ABBR = {
       "en": "Neurofibromatosis Type 1",
       "zh": "第一型神經纖維瘤病（Chr 17、咖啡牛奶斑、Lisch 結節）"
     },
+    "NFPA": {
+      "en": "Nonfunctioning Pituitary Adenoma",
+      "zh": "非功能性腦下垂體腺瘤（最常見垂體腺瘤，多為大腺瘤並以視交叉壓迫表現）"
+    },
     "NGSP": {
       "en": "National Glycohemoglobin Standardization Program",
       "zh": "美國糖化血色素標準化計畫"
@@ -1563,6 +1627,10 @@ window.ENDO_ABBR = {
     "PAC": {
       "en": "Premature Atrial Contraction",
       "zh": "心房期外收縮（早發性心房搏動）"
+    },
+    "PAI": {
+      "en": "Primary Adrenal Insufficiency (Addison's Disease)",
+      "zh": "原發性腎上腺皮質功能不全（皮質醇與醛固酮皆低、ACTH 高→皮膚色素沉澱、高血鉀）"
     },
     "PAOD": {
       "en": "Peripheral Arterial Occlusive Disease",
@@ -1724,6 +1792,14 @@ window.ENDO_ABBR = {
       "en": "PowerPoint / Lecture Slides",
       "zh": "課堂投影片（講義出處標示）"
     },
+    "PRA": {
+      "en": "Plasma Renin Activity",
+      "zh": "血漿腎素活性（計算 ARR 篩檢原發性高醛固酮症之關鍵指標）"
+    },
+    "Pre-DM": {
+      "en": "Prediabetes",
+      "zh": "糖尿病前期（IFG、IGT 或 A1C 5.7%–6.4%，具高演變風險）"
+    },
     "PRKAR1A": {
       "en": "Protein Kinase cAMP-Dependent Type I Regulatory Subunit α",
       "zh": "蛋白激酶 A 調節次單元基因（突變致 Carney complex / PPNAD）"
@@ -1735,6 +1811,10 @@ window.ENDO_ABBR = {
     "PROP1": {
       "en": "Prophet of Pit-1",
       "zh": "腦下垂體發育早期轉錄因子（突變致多種前葉激素缺乏，常保留 ACTH）"
+    },
+    "PRP": {
+      "en": "Panretinal Photocoagulation",
+      "zh": "全視網膜雷射光凝術（增殖型糖尿病視網膜病變 PDR 之標準治療）"
     },
     "PSMA": {
       "en": "Prostate-Specific Membrane Antigen",
@@ -1875,6 +1955,10 @@ window.ENDO_ABBR = {
     "RYGB": {
       "en": "Roux-en-Y Gastric Bypass",
       "zh": "繞道式胃繞道減重手術（GLP-1/PYY 上升，減重與控糖效果顯著）"
+    },
+    "SAI": {
+      "en": "Secondary Adrenal Insufficiency",
+      "zh": "次發性腎上腺皮質功能不全（垂體 ACTH 不足；RAAS 完整故醛固酮正常、無色素沉澱）"
     },
     "SBP": {
       "en": "Systolic Blood Pressure",
@@ -2076,6 +2160,14 @@ window.ENDO_ABBR = {
       "en": "Tricyclic Antidepressant",
       "zh": "三環抗憂鬱劑（如 Amitriptyline）"
     },
+    "TCF1": {
+      "en": "Transcription Factor 1 (HNF1A)",
+      "zh": "轉錄因子 1（即 HNF1A，突變致 MODY3）"
+    },
+    "TCF2": {
+      "en": "Transcription Factor 2 (HNF1B)",
+      "zh": "轉錄因子 2（即 HNF1B，突變致 MODY5 / RCAD）"
+    },
     "TCF7L2": {
       "en": "Transcription Factor 7-Like 2",
       "zh": "T2DM 最強常見易感基因之一（影響 Wnt 路徑與 β 細胞功能）"
@@ -2208,6 +2300,10 @@ window.ENDO_ABBR = {
       "en": "Thyroid-Stimulating Hormone Receptor",
       "zh": "TSH 受體（Graves' disease 自體刺激抗體作用標的）"
     },
+    "TSS": {
+      "en": "Transsphenoidal Surgery",
+      "zh": "經蝶竇腦下垂體腫瘤切除術（大多數垂體腺瘤之首選微創手術路徑）"
+    },
     "TZD": {
       "en": "Thiazolidinedione",
       "zh": "噻唑烷二酮類降血糖藥（PPAR-γ 促效劑，改善胰島素阻抗但增體重與心衰風險）"
@@ -2235,6 +2331,10 @@ window.ENDO_ABBR = {
     "UV": {
       "en": "Ultraviolet",
       "zh": "紫外線（波長 100–400 nm）"
+    },
+    "V600E": {
+      "en": "BRAF V600E Mutation",
+      "zh": "BRAF 基因第 600 位胺基酸突變（高度特異指向甲狀腺乳突癌 PTC 惡性）"
     },
     "VAS": {
       "en": "Visual Analog Scale",
@@ -2303,6 +2403,14 @@ window.ENDO_ABBR = {
     "X-ray": {
       "en": "X-Radiation (Roentgen Ray)",
       "zh": "X 光（原子軌域電子交互作用產生之游離輻射）"
+    },
+    "XXY": {
+      "en": "47,XXY Karyotype (Klinefelter Syndrome)",
+      "zh": "克氏症候群染色體核型（男性高身材、四肢修長、睪丸小與原發性性腺低下）"
+    },
+    "Yin-Yang": {
+      "en": "Yin-Yang Sign (Color Doppler)",
+      "zh": "陰陽徵象（彩色都卜勒下囊腔內紅藍旋轉渦流，典型見於動脈瘤與假性動脈瘤）"
     },
     "ZF": {
       "en": "Zona Fasciculata",

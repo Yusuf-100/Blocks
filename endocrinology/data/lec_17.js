@@ -15,397 +15,700 @@ window.ENDO_LECTURES["17"] = {
     {
       "layout": "editorial_lead",
       "title": "課程總覽與零基礎導讀：超音波「物理直覺 × 六大必考 Sign × 彈性影像」",
-      "subtitle": "圖多字少的高度視覺課程——學會用「反射差距」與「都普勒血流」一秒拆解黑白灰階畫面",
+      "subtitle": "圖多字少的高度視覺課程——學會用「聲阻抗反射差距」與「都普勒血流」一秒拆解黑白灰階畫面",
       "source_ref": "PPT p.1–43, 55–57｜共筆 p.2–23",
       "paragraphs": [
-        "超音波（Ultrasound, US）和 X 光最大的思維差異在於@@「空氣在 X 光是黑的，但在超音波上是白的！」@@因為超音波是機械聲波，必須靠介質傳遞；當聲波撞到與軟組織阻抗差距懸殊的「空氣」或「石頭／鈣化」時，幾乎全數被反彈回來，於是在螢幕上呈現耀眼的白色（高回音），後方還可能留下黑色陰影（acoustic shadow）。",
-        "周宜宏醫師本堂課雖然投影片有 80 頁，但==實際授課範圍僅至 PPT p.43 加上主動脈剝離影像（p.55–57）==。只要掌握「Echogenicity 反射直覺 → Doppler 血流判斷 → 六大經典 Sign → 彈性影像硬度」四條主軸，就能快速看懂腹部與急症超音波。"
+        "超音波（Ultrasound, US）和 X 光最大的思維反轉在於@@「空氣在 X 光是黑的，但在超音波上是白的！」@@因為超音波是機械聲波，必須靠介質傳遞；當聲波撞上與軟組織阻抗差距懸殊的「空氣」或「石頭／鈣化」時，幾乎全數被反彈回探頭，因此在螢幕上呈現耀眼的高回音白色，後方還可能拖著黑色陰影（acoustic shadow）。",
+        "周宜宏醫師本堂課雖然投影片有 80 頁，但==實際授課範圍僅至 PPT p.43 加上主動脈剝離影像（p.55–57）==。只要掌握「物理反射直覺 → Doppler 血流判斷 → 六大經典 Sign → 彈性影像硬度」四條主軸，就能看懂腹部與急診超音波的核心邏輯。"
       ],
       "bullets": [
         {
-          "head": "六大老師親口認證考點",
-          "body": "1. {{prof:Yin-Yang sign}}（動脈瘤／假性動脈瘤）\n2. {{prof:Playboy sign}} 與 {{prof:Mickey Mouse sign}}\n3. {{prof:Echogenicity}}（亮／暗與空氣為何白）\n4. {{prof:Bull's eye pattern}}（肝轉移）\n5. {{prof:Segmental obstruction}}（楔形缺血區）\n6. {{prof:硬度與橫波速度}}（越硬越快、越可能惡性）。",
+          "head": "六大老師親口認證必考點",
+          "body": "1. {{prof:Yin-Yang sign}}（動脈瘤／假性動脈瘤）\n2. {{prof:Playboy sign}} 與 {{prof:Mickey Mouse sign}}\n3. {{prof:Echogenicity}}（亮／暗排行與空氣顯白原理）\n4. {{prof:Bull's eye pattern}}（肝轉移）\n5. {{prof:Segmental obstruction}}（楔形無血流區）\n6. {{prof:硬度與橫波速度}}（越硬越快、越可能惡性）。",
           "exam": true
         },
         {
-          "head": "看到黑圓圈先打 Doppler！",
-          "body": "臨床遇到疑似囊腫（cyst）的無回音病灶（尤其在腎門或脾臟旁），@@絕對不要直接拿針戳@@！第一步永遠先開 Color Doppler 確認裡面有沒有血流（動脈瘤一戳就大出血）。",
+          "head": "最高安全守則：黑圓圈先打 Doppler！",
+          "body": "臨床遇到疑似囊腫（cyst）的無回音圓形病灶（尤其在腎門或脾門附近），@@絕對不要直接拿針抽吸！@@第一動作永遠先開 Color Doppler 確認裡面有沒有血流，以免把動脈瘤戳破釀成致命大出血。",
           "exam": true
-        },
-        {
-          "head": "正常管徑數字速記",
-          "body": "總膽管（CBD）：正常 @@< 7 mm@@、臨界 7–11 mm、擴張 > 11 mm；主胰管（MPD）：正常 @@< 3 mm@@。"
         },
         {
           "head": "波長計算（117 實戰）",
-          "body": "軟組織音速 1540 m/s，5 MHz 探頭波長 λ ＝ 1540 ÷ (5×10^6) ＝ {{past:0.31 mm}}（頻率越高解析度越好，但穿透深度越淺）。"
-        }
-      ],
-      "exam_focus": "周醫師下課前親自劃定的六大考點與 117 重複高頻方向：\n1. =={{prof:陰陽 sign（Yin-Yang sign）}}==：一紅（向探頭）一藍（離探頭）在腔內迴轉 → 動脈瘤／假性動脈瘤。\n2. =={{prof:Playboy / Mickey Mouse}}==：Playboy（IVC＋左中右肝靜脈）；Mickey Mouse（門靜脈＋CBD＋肝動脈）。\n3. =={{prof:Echogenicity}}==：亮（石頭、鈣化、空氣、脂肪）；暗（液體、囊腫、血管內血液、管腔液體、acoustic shadow）；空氣強反射原理。\n4. =={{prof:Bull's eye（target）pattern}}==：外黑腫瘤＋內白凝固性壞死 → {{past:Metastatic disease}}（肝轉移）。\n5. =={{prof:Segmental obstruction}}==：Power Doppler 上楔形（wedge）無血流區（「我可能考肚子」）。\n6. =={{prof:彈性影像與硬度}}==：Strain ratio > 1 較硬、ARFI 橫波越快代表組織越硬、惡性風險越高。\n7. ==主動脈剝離（Aortic dissection）==：一條血管出現兩個腔（intimal flap）可能考影像辨識。",
-      "skip_scope": "以下內容老師明確說不考或今年未上到（已標灰供參考）：\n1. Spiculation（3D 乳癌周邊纖維化）。\n2. 腎臟微細血管分支解剖順序（renal → segmental → interlobar → arcuate → interlobular，要知道但明確不考）。\n3. Stanford A/B 主動脈剝離分型細節。\n4. PPT p.44–80（除 p.55–57 主動脈剝離外）：CEUS 微氣泡顯影劑、FNH、腸套疊、胃腫瘤（Leiomyosarcoma、IFP）、波速公式細部推導等。\n5. 舊考古中今年未教的題型：血管脂肪瘤（AML）、氣腫性腎盂腎炎假影、肝膿瘍產氣菌、comet tail 細部鑑別。",
-      "study_route": "先看 p.3 掌握物理基礎、成像模式（A/B/M/Doppler）與波長計算 → p.4–6 必背 Yin-Yang sign、主動脈剝離與 Segmental obstruction → p.7 了解超音波演進與兩大急診胸部影像 → p.8–9 攻克 Playboy/Mickey Mouse sign、CBD 管徑與 Echogenicity 空氣顯白原理 → p.10–12 用實圖記憶肝臟四大病灶（Bull's eye 轉移/囊腫/血管瘤/HCC） → p.13 看胰臟與腎臟病灶陷阱 → p.14–15 掌握彈性影像（越硬橫波越快） → p.16 僅存查不考範圍 → 最後用 p.17 檢核表收尾。"
-    },
-    {
-      "layout": "contrast_columns",
-      "title": "超音波物理基礎、成像模式與波長計算（117 必考基本功）",
-      "subtitle": "需要介質傳遞的機械波（> 20 kHz）；解析度取決於 focus 處最窄的聲束寬度",
-      "source_ref": "PPT p.3–6, 66, 72｜共筆 p.3, 19",
-      "columns": [
-        {
-          "title": "核心物理特性與波長計算",
-          "bullets": [
-            {
-              "head": "聲波特性與頻率",
-              "body": "超音波為機械聲波，@@需要介質才能傳遞@@（真空無法傳遞）。醫學診斷使用 > 20,000 Hz（20 kHz），腹部多為 @@MHz 等級@@（例如 3.5–5 MHz 凸陣探頭）。"
-            },
-            {
-              "head": "聲束寬度（Beam Width）與解析度",
-              "body": "聲束並非細雷射，而是呈現@@「寬 → 窄 → 寬」@@，最窄處即為焦點（focus）。聲束越窄，橫向解析度越高（原則上以 focus 比較解析力）。"
-            },
-            {
-              "head": "波長公式（V ＝ f × λ）",
-              "body": "軟組織平均音速 V ≈ @@1540 m/s@@。若使用 5 MHz 探頭，波長 λ ＝ 1540 ÷ (5 × 10^6) ≈ {{past:0.31 mm}}。",
-              "exam": true
-            },
-            {
-              "head": "超音波的雙重優勢",
-              "body": "可同時評估@@型態解剖（Anatomy-Morphology）@@與@@血流生理（Physiology-Function）@@，且無游離輻射、可即時床邊掃描。"
-            }
-          ]
+          "body": "軟組織平均音速 c ＝ 1540 m/s，5 MHz 探頭波長 λ ＝ c ÷ f ＝ {{past:0.31 mm}}（頻率越高解析度越好，但穿透深度越淺）。"
         },
         {
-          "title": "四大成像模式（A → B → M → Color Doppler）",
-          "bullets": [
-            {
-              "head": "A-mode（Amplitude Mode，一維）",
-              "body": "1950–60 年代早期技術；振幅（amplitude）越高代表反射訊號越強。"
-            },
-            {
-              "head": "B-mode（Brightness Mode，二維）",
-              "body": "1970 年代黑白雙階 → 1980–90 年代@@灰階（gray scale）即時成像@@，是目前腹部超音波最主要的基礎影像。"
-            },
-            {
-              "head": "M-mode（Motion Mode，動態曲線）",
-              "body": "從 B-mode 中選定@@單一聲束方向@@並結合時間軸展開，常用於心臟科看瓣膜開合與 @@IVC 隨呼吸塌陷度@@（IVC 不太動代表回流受阻，如休克或心衰竭）。",
-              "exam": true
-            },
-            {
-              "head": "Color Doppler（彩色都普勒）",
-              "body": "將血流方向與速度以顏色疊加於 B-mode 上：==紅色＝流向探頭==，@@藍色＝流離探頭@@（口訣：BART — Blue Away, Red Towards）。"
-            }
-          ]
+          "head": "兩大正常管徑數字速記",
+          "body": "總膽管（CBD）採 7–11 法則：正常 @@< 7 mm@@、臨界 7–11 mm、擴張 > 11 mm；主胰管（MPD）：正常 @@< 3 mm@@。"
+        }
+      ],
+      "exam_focus": "周醫師下課前親自劃定的六大考點與 117 重複高頻方向：\n1. =={{prof:陰陽 sign（Yin-Yang sign）}}==：一紅（向探頭）一藍（離探頭）在腔內旋轉 → 動脈瘤／假性動脈瘤。\n2. =={{prof:Playboy / Mickey Mouse}}==：Playboy（IVC＋LHV/MHV/RHV）；Mickey Mouse（Portal vein＋CBD＋Hepatic artery）。\n3. =={{prof:Echogenicity}}==：亮（石頭、鈣化、空氣、脂肪）；暗（液體、囊腫、血管內血液、管腔液體、acoustic shadow）；軟組織—空氣 99.9% 強反射原理。\n4. =={{prof:Bull's eye（target）pattern}}==：外黑腫瘤＋內白凝固性壞死 → {{past:Metastatic disease}}（肝轉移）。\n5. =={{prof:Segmental obstruction}}==：Power Doppler 上楔形（wedge）無血流區（「我可能考肚子」）。\n6. =={{prof:彈性影像與硬度}}==：Strain ratio > 1 較硬、ARFI 橫波越快代表組織越硬、惡性／肝硬化風險越高。\n7. ==主動脈剝離（Aortic dissection）==：一條血管兩個腔（intimal flap）影像辨識（PPT p.55–57）。",
+      "skip_scope": "以下範圍老師明示不考或今年未上到（保留灰字結構化存查，方便完整學習但考前可放心跳過）：\n1. Spiculation（3D 乳癌周邊纖維化）。\n2. 腎臟微細血管分支解剖順序（renal → segmental → interlobar → arcuate → interlobular，要知道但不考）。\n3. Stanford A/B 主動脈剝離分型細節。\n4. PPT p.44–80（除 p.55–57 主動脈剝離外）：CEUS 微氣泡顯影劑、FNH、腸套疊、闌尾炎、胃腫瘤（Leiomyosarcoma、IFP）、睪丸扭轉、OHSS 與波速公式細部推導等。",
+      "study_route": "p.1–2 總覽導讀 → p.3–6 聲波物理、反射係數、四大模式與五大假影 → p.7–9 Yin-Yang、主動脈剝離與 Segmental obstruction → p.10–11 科技演進與急診胸部超音波 → p.12–13 Playboy/Mickey Mouse/CBD 與 Echogenicity 亮暗表 → p.14–16 肝臟病灶（Bull's eye/血管瘤/囊腫/HCC/膿瘍）→ p.17–18 胰臟與腎門動脈瘤陷阱 → p.19–20 彈性影像（Strain 與 ARFI/VTQ）→ p.21–23 未授課與不考範圍灰字存查 → p.24 考前最後檢核表。"
+    },
+    {
+      "layout": "pathway_steps",
+      "title": "超音波聲波物理基礎：波長計算（117 必考）、解析度權衡與聲束焦點",
+      "subtitle": "需要介質傳遞的機械波（> 20 kHz）；波長越短解析度越細，但穿透深度也越淺",
+      "source_ref": "PPT p.3, 66, 72｜共筆 p.3, 19",
+      "steps": [
+        {
+          "title": "Step 1｜機械聲波與頻率範圍",
+          "detail": "超音波是@@需要介質才能傳遞的機械波@@（與電磁波／X 光不同，真空中完全無法傳遞；在月球發聲地球絕對聽不到）。醫學診斷使用 > 20,000 Hz（20 kHz），臨床常見 @@MHz 等級@@：腹部深層用 3.5–5 MHz（凸陣探頭）、甲狀腺與乳房等淺層用 7.5–15 MHz（線性探頭）。"
+        },
+        {
+          "title": "Step 2｜波動公式與 5 MHz 波長演算（117 實戰必會）",
+          "detail": "公式：@@V ＝ f × λ@@（即 @@λ ＝ c ÷ f@@）。軟組織平均音速 c ≈ @@1540 m/s@@。\n- 例題（5 MHz 探頭）：λ ＝ 1540 m/s ÷ (5 × 10^6 Hz) ＝ 1.54 × 10^6 mm/s ÷ (5 × 10^6 /s) ＝ {{past:0.31 mm}}。\n- 意義：波長決定了軸向解析度的極限；頻率越高 → 波長越短 → @@解析度越高，但組織衰減快、穿透深度越淺@@。"
+        },
+        {
+          "title": "Step 3｜Huygens 原理、聲束寬度與焦點（Focus）",
+          "detail": "真實探頭發出的聲束不是細如雷射的直線，而是受 Huygens 原理干擾呈現@@「寬 → 窄 → 寬」@@，旁邊還有微弱的副瓣能量（side lobe，容易造成假影）。中間最窄處稱為@@焦點（focus）@@；比較不同探頭的橫向解析力，原則上就是比較 focus 處聲束有多細！"
+        }
+      ],
+      "footer": {
+        "kind": "tip",
+        "title": "零基礎筆記：看病人肚子 vs 看脖子該選幾 MHz？",
+        "body": "胖病人深層肝腎 → 選@@低頻（3.5 MHz 凸陣 curved）@@，犧牲一點細緻度換取深層穿透力；瘦病人甲狀腺／淋巴結／血管 → 選@@高頻（10–12 MHz 線性 linear）@@，看得超清楚但只照得到表淺幾公分！"
+      }
+    },
+    {
+      "layout": "comparison_table",
+      "title": "聲阻抗（Acoustic Impedance）與反射係數：為何空氣在超音波上是「白」的？",
+      "subtitle": "阻抗差越大，反射越強烈——軟組織碰上空氣，高達 99.9% 的聲波通通被彈回來！",
+      "source_ref": "PPT p.27, 73｜共筆 p.12, 20–21",
+      "headers": [
+        "組織界面組合",
+        "聲阻抗差距（|Z1 − Z2|）",
+        "能量反射比例（R）",
+        "超音波成像表現與臨床直覺"
+      ],
+      "rows": [
+        [
+          "@@軟組織 ↔ 空氣（Air / Gas）@@",
+          "極端懸殊（軟組織高、空氣極低）",
+          "==約 99.9%==",
+          "極亮白色（hyperechoic）＋後方髒亂陰影（dirty shadow）；@@所以掃描要抹傳導膠（gel）把空氣擠掉！@@"
+        ],
+        [
+          "@@軟組織 ↔ 骨頭／結石（Bone / Stone）@@",
+          "非常大（骨與結石密度極高）",
+          "非常高（大部分反射＋吸收）",
+          "亮白色表面 ＋ 後方漆黑乾淨陰影（clean acoustic shadow）"
+        ],
+        [
+          "@@脂肪 ↔ 水分／實質（Fat ↔ Tissue）@@",
+          "中等偏大（油與水性質不同）",
+          "明顯偏高",
+          "呈現偏亮高回音（如脂肪肝、含脂肪腫瘤、腎竇 renal sinus）"
+        ],
+        [
+          "@@肝臟 ↔ 腎臟／血液（Soft Tissue）@@",
+          "微小差異",
+          "僅約 1–5% 或更低",
+          "絕大部分聲波穿透繼續往深層成像，才能看到柔和的灰階紋理"
+        ]
+      ],
+      "footer": {
+        "kind": "tip",
+        "title": "公式直覺：Z ＝ ρ × c；R ＝ ((Z1 − Z2) / (Z1 + Z2))²",
+        "body": "老師雖說不考死背公式推導，但這個平方項解釋了一切考試陷阱：只要題目選項出現@@「某軟組織或脂肪＋空氣（Air）」@@，反射係數必然最大！因此空氣在 X 光是黑的，在超音波卻是耀眼的白色。"
+      }
+    },
+    {
+      "layout": "comparison_table",
+      "title": "四大超音波成像模式演進：A-mode、B-mode、M-mode 與 Doppler 家族",
+      "subtitle": "從 1950 年代一維波形走到即時灰階＋彩色血流生理——同時掌握型態（Anatomy）與功能（Physiology）",
+      "source_ref": "PPT p.4–6, 8–9｜共筆 p.3, 5, 19",
+      "headers": [
+        "模式名稱",
+        "維度與年代",
+        "影像呈現原理",
+        "臨床代表應用與考點"
+      ],
+      "rows": [
+        [
+          "@@A-mode@@\n(Amplitude)",
+          "一維（1950–60）",
+          "以波峰高度（振幅）表示反射強度",
+          "歷史最早模式，現偶用於眼科眼球軸長測量"
+        ],
+        [
+          "@@B-mode@@\n(Brightness)",
+          "二維即時灰階\n（1970 黑白 → 1980–90 灰階）",
+          "以點亮度（灰階）對應反射強弱，即時呈現切面解剖",
+          "腹部、甲狀腺與一般診斷最核心的基礎影像"
+        ],
+        [
+          "@@M-mode@@\n(Motion)",
+          "單一聲束 × 時間軸",
+          "從 B-mode 鎖定一條聲束，記錄沿線構造隨時間移動的軌跡",
+          "心臟科測瓣膜開合運動與 @@IVC 隨呼吸塌陷度@@（IVC 不太動＝靜脈回流受阻，如休克／心衰竭）"
+        ],
+        [
+          "@@Color Doppler@@",
+          "二維疊加彩色血流\n（定性）",
+          "依血流方向與平均速度著色：==紅＝向探頭、藍＝離探頭==",
+          "偵測 {{prof:Yin-Yang sign}}、血管通暢度、腫瘤內部血流"
+        ],
+        [
+          "@@Power Doppler@@",
+          "二維能量分布\n（高敏感、無方向）",
+          "僅偵測有無移動訊號的總能量，對微細低速血流極靈敏",
+          "捕捉 {{prof:Segmental obstruction}} 楔形無血流區（缺血）"
+        ],
+        [
+          "@@Spectral Doppler@@",
+          "頻譜波形圖\n（定量）",
+          "橫軸時間、縱軸流速，可精算速度與阻力指數（RI）",
+          "評估血管狹窄程度、門靜脈流速與動脈波形"
+        ]
+      ],
+      "footer": {
+        "kind": "tip",
+        "title": "零基礎筆記：117 考古 M-mode 實戰認圖",
+        "body": "如果一張考題圖片「上方小視窗是 2D 灰階定位，下方大視窗是水平時間軸展開的波浪曲線（常附心電圖線）」，那就是 @@M-mode（Motion mode）@@，用來描繪二尖瓣或心壁運動軌跡！"
+      }
+    },
+    {
+      "layout": "criteria_checklist",
+      "title": "超音波五大經典物理假影（Artifacts）：別把假影誤當腫瘤，反而要善用它找病灶！",
+      "subtitle": "有些假影是診斷好幫手（看到黑影找到結石、看到變亮確認囊腫），有些則會偽裝病灶",
+      "source_ref": "PPT p.27, 73｜共筆 p.11–12, 20–21, 32, 37",
+      "bullets": [
+        {
+          "head": "1. Posterior Acoustic Shadow（後方回音陰影）",
+          "body": "聲波撞到@@結石、骨骼或強烈鈣化@@幾乎全數反射或吸收，後方完全沒有聲波穿透而呈一片漆黑（clean shadow）。這是確診@@膽結石與腎結石（常 > 3 mm）@@的黃金證據！若為腸氣造成則呈雜亂灰暗的 dirty shadow。",
+          "exam": true
+        },
+        {
+          "head": "2. Posterior Acoustic Enhancement（後方回音增強）",
+          "body": "聲波穿過@@單純囊腫、膽囊或膀胱內液體@@時幾乎不衰減，抵達深層組織時能量反而比旁邊實質高，使後方呈現明顯變亮（bright）。這是判斷「裡面是水」的強證據（117 題庫提示：它是亮假影而非真實 dark 結構！）。",
+          "exam": true
+        },
+        {
+          "head": "3. Reverberation Artifact（多重反射假影）",
+          "body": "聲波在兩個平行且強反射的界面（如探頭與腸氣／膀胱前壁）之間來回彈跳，在螢幕上製造出多條等距離漸弱的平行亮線。"
+        },
+        {
+          "head": "4. Comet-Tail Artifact（彗尾假影）",
+          "body": "屬於特殊緊密排列的多重反射，在強反射物後方拖出一條逐漸變細、閃亮的尾巴。常見於@@子宮內金屬避孕器（IUD）@@、膽囊肌腺瘤病（膽固醇結晶）或組織內小氣泡。"
+        },
+        {
+          "head": "5. Mirror Image Artifact（鏡像假影）",
+          "body": "弧形的@@橫膈膜（diaphragm）@@宛如一面大鏡子，若肝臟表面有一顆血管瘤或病灶，聲波反彈後可能在橫膈膜上方肺區「照出一個一模一樣的假病灶」，切勿誤判成肺腫瘤！"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "必考徵象①：Yin-Yang Sign（陰陽徵象）與主動脈剝離",
-      "subtitle": "囊狀無回音病灶打上 Color Doppler 紅藍打轉＝動脈瘤／假性動脈瘤；一條血管變兩個腔＝剝離！",
-      "source_ref": "PPT p.5, 7, 55–57｜共筆 p.4, 18",
-      "fig_grid": true,
+      "title": "必考徵象 ①：Doppler 平移物理（BART）與 Yin-Yang Sign（陰陽徵象）",
+      "subtitle": "囊狀黑球打上 Color Doppler 出現紅藍太極迴轉 → 動脈瘤／假性動脈瘤，千萬別戳！",
+      "source_ref": "PPT p.5, 8–9｜共筆 p.4–5",
+      "fig_pos": "right",
       "figures": [
         {
           "image": "lec_17_yinyang_sign.jpg",
-          "caption": "Yin-Yang sign（陰陽徵象）：左圖為太極示意；右圖為彩色都普勒實例，可見紅色（流向探頭）與藍色（流離探頭）血流在圓形囊腔內旋轉對流，診斷為動脈瘤（aneurysm）或假性動脈瘤（pseudoaneurysm）。"
+          "caption": "Yin-Yang sign（陰陽徵象）：左圖為太極示意；右圖為胰臟旁假性動脈瘤的彩色都普勒實例，可見紅色（流向探頭）與藍色（流離探頭）血液在封閉囊腔內旋轉對流。"
+        }
+      ],
+      "panel_title": "Doppler 平移直覺、BART 與混疊（Aliasing）",
+      "bullets": [
+        {
+          "head": "Christian Doppler 雙星啟發與頻率變化",
+          "body": "反射體（紅血球）@@靠近探頭 → 頻率↑、波長↓@@（超音波顯示紅色）；@@遠離探頭 → 頻率↓、波長↑@@（顯示藍色）。記憶口訣：@@BART — Blue Away, Red Toward@@（注意：顏色代表方向，不是動脈或靜脈！）。"
         },
         {
+          "head": "{{prof:Yin-Yang sign}} 判讀公式",
+          "body": "當血液從破口衝入囊腔內打轉，一半朝探頭飛來（紅）、一半轉身離去（藍），形成宛如太極的紅藍交界 → 高度確診為@@動脈瘤（aneurysm）或假性動脈瘤（pseudoaneurysm）@@（例如胰臟炎後假性動脈瘤偽裝成 pseudocyst）。",
+          "exam": true
+        },
+        {
+          "head": "混疊現象（Aliasing）概念補充",
+          "body": "若血流速度過快、超過脈衝重複頻率（PRF）取樣極限（Nyquist limit），Color Doppler 上會突然從亮紅直接跳成亮藍（或出現花花綠綠的 mosaic 亂色），這是高流速湍流（如狹窄或 AVF）的重要線索！"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "急症必認影像：頸動脈與腹主動脈剝離（Aortic Dissection，PPT p.55–57）",
+      "subtitle": "周醫師特別把 p.55–57 拉進考試範圍——記牢畫面：「一條血管被撕裂的內膜分成兩個腔！」",
+      "source_ref": "PPT p.7, 55–57｜共筆 p.4, 18",
+      "fig_grid": true,
+      "figures": [
+        {
           "image": "lec_17_dissection_stroke.jpg",
-          "caption": "主動脈剝離合併缺血性腦中風（Aortic dissection with ischemic stroke）：左側頸動脈超音波（Rt CCA）可見一條血管被撕裂的內膜分成真腔與假腔（紅／黃藍兩色）；右圖為 CT 證實主動脈剝離與腦中風病灶。"
+          "caption": "主動脈剝離併發缺血性腦中風（Aortic dissection with ischemic stroke）：右側總頸動脈（Rt CCA）超音波顯示一條血管被內膜分成兩個腔（紅／藍兩色）；右圖 CT 證實主動脈剝離並導致右側腦中風。"
         },
         {
           "image": "lec_17_aortic_dissection_cor.jpg",
-          "caption": "腹主動脈冠狀切面剝離（PPT p.57，老師特別補充可能考）：灰階可見主動脈腔內飄動的內膜瓣（intimal flap）；彩色都普勒顯示雙腔血流方向與速度差異。"
+          "caption": "腹主動脈冠狀切面剝離（M/76 背痛併大腿上方痛，PPT p.57）：灰階清楚可見飄動的內膜瓣（intimal flap）；彩色都普勒顯示真假雙腔血流差異。"
         }
       ],
-      "panel_title": "急症辨識與考試提醒",
+      "panel_title": "急診警覺與考點界線",
       "bullets": [
         {
-          "head": "{{prof:Yin-Yang sign}} 判讀公式",
-          "body": "紅的流向探頭、藍的流離探頭，兩色交界呈旋轉對流狀（如太極陰陽）→ 代表@@血液在封閉囊腔內打轉@@，診斷為@@動脈瘤或假性動脈瘤@@（例如胰臟炎後假性動脈瘤 vs 假性囊腫）。",
+          "head": "超音波典型徵象",
+          "body": "無論發生在頸動脈或腹主動脈，只要看見@@原本單一的血管管腔中間多出一條飄動的細線（intimal flap）@@，將管腔隔成真腔（true lumen）與假腔（false lumen），且 Color Doppler 呈現不同方向或流速 → 強烈診斷主動脈／動脈剝離！",
           "exam": true
         },
         {
-          "head": "主動脈剝離（Aortic Dissection）",
-          "body": "典型畫面是@@「一條血管出現兩個腔」@@（true lumen 與 false lumen，中間隔著 intimal flap）。臨床高風險警示：40 歲胸痛急診若 EKG 與 X 光正常，仍須考慮超音波或 CT 排除主動脈剝離（註：@@Stanford 分型老師明說不考@@）。"
+          "head": "臨床醫療糾紛紅旗",
+          "body": "40 歲中年人胸痛／背痛赴急診，即使 EKG 與胸部 X 光看似正常，仍不可掉以輕心，必須考慮超音波或 CT 排除主動脈剝離（曾發生誤放回家當晚猝死之憾事）。"
         },
         {
-          "head": "灰字補充（舊內容）",
-          "body": "PPT p.5 右側曾舉例胚胎無血流＝死胎（Fetal demise），今年未列為考點。",
+          "head": "明確不考：Stanford 分型（灰字參考）",
+          "body": "Stanford Type A（侵犯升主動脈，需緊急開刀）；Type B（僅限降主動脈）。周醫師明確表示 Stanford 分型不考。",
           "low_priority": true
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "必考徵象②：Doppler 原理與 Segmental Obstruction（楔形缺血）",
-      "subtitle": "老師原話：「這個可以考，我可能考肚子！」——認出血管斷流造成的楔形（wedge）缺口",
-      "source_ref": "PPT p.8–10｜共筆 p.5–6",
+      "title": "必考徵象 ②：Segmental Obstruction（楔形缺血）與膀胱乳突瘤案例",
+      "subtitle": "老師原話：「這個可以考，我可能考肚子！」——腎、脾、肝栓塞都可能呈現楔形無血流缺口",
+      "source_ref": "PPT p.10｜共筆 p.5–6",
+      "fig_pos": "right",
       "figures": [
         {
           "image": "lec_17_segmental_infarct.jpg",
-          "caption": "腎臟節段動脈阻塞（6 歲男童 septic emboli）：右上 Color Doppler 與下方 Power Doppler 均顯示腎臟皮質本應整齊輻射到邊緣的血流出現一塊明顯「楔形缺口」（白箭號所指），代表一條 segmental artery 被阻塞！"
+          "caption": "腎臟節段動脈阻塞（6 歲男童 septic emboli）：右上 Color Doppler 與下方 Power Doppler 顯示腎皮質原本均勻輻射至邊緣的血管網，突然缺了一大塊「三角形／楔形（wedge-shaped）無血流暗區」（白箭號）。"
         }
       ],
-      "panel_title": "都普勒平移與臨床應用",
+      "panel_title": "楔形缺血機轉與門診口述實戰",
       "bullets": [
         {
-          "head": "Doppler Effect 與平移規則",
-          "body": "反射物體（紅血球）@@靠近探頭 → 頻率↑、波長↓@@（藍移概念／超音波顯示紅色）；@@遠離探頭 → 頻率↓、波長↑@@。頻率差（Doppler shift）與血流速率成正比。"
-        },
-        {
-          "head": "{{prof:Segmental obstruction}}（楔形缺血區）",
-          "body": "Power Doppler 正常時血管會一路均勻延伸到器官邊緣；若某條節段動脈栓塞（如 septic emboli 或外傷 subintimal hematoma），其供應區就會在超音波上呈現一塊@@「三角形／楔形（wedge-shaped）無血流暗區」@@。",
+          "head": "{{prof:Segmental obstruction}}（肝／脾／腎梗塞）",
+          "body": "器官邊緣呈終端動脈輻射狀供應；一旦某條節段動脈被血栓（septic emboli）或外傷（dissection / subintimal hematoma）堵死，它負責的區域就會在 Power Doppler 上形成一塊@@頂端朝內、底邊朝外的楔形（wedge-shaped）無血流缺口@@。",
           "exam": true
         },
         {
-          "head": "膀胱腫瘤 vs 結石＋輸尿管噴流（口述案例）",
-          "body": "血尿病人膀胱內看到一團東西：@@叫他側睡不動（黏壁）＋Doppler 有內部血流 → 腫瘤（乳突瘤）@@，不是結石（會滾且無血流）。另見一道彩流自輸尿管口噴出，稱為 @@ureteral jet@@，代表輸尿管尚通暢未被堵死。"
+          "head": "膀胱腫瘤 vs 結石＋Ureteral Jet（老師口述經典）",
+          "body": "跑步後血尿病患，膀胱內掃到一團凸起物：@@請他側睡翻身，不會滾動（黏壁）＋ Color Doppler 有內部血管 → 腫瘤（乳突瘤）@@，不是結石（會滾動且無血流、後方有 shadow）。若見到輸尿管口噴出一道彩流，稱為 @@ureteral jet@@，代表輸尿管仍通暢未被塞死。"
         },
         {
-          "head": "腎血管分支順序與都普勒公式（不考，僅供參）",
-          "body": "renal a. → segmental a. → interlobar a. → arcuate a. → interlobular a.（老師說不考但應知道）。Color＝定性、Spectral＝定量波形、Power＝看微小血管分布。公式 fd = 2f₀·v·cosθ/c（今年未考公式推導）。",
+          "head": "不考項目：腎血管細部分支與都普勒公式（灰字）",
+          "body": "腎動脈分支順序（renal → segmental → interlobar → arcuate → interlobular a.）要知道概念但老師明確說不考；都普勒頻移公式 fd ＝ 2f₀·v·cosθ/c 今年未考推導。",
           "low_priority": true
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "超音波演進與兩大急診胸部影像（心包膜積液 vs 大葉性肺炎）",
-      "subtitle": "3D/4D、可攜式探頭與 AI 應用；正常肺部含空氣看不到，「看得到肺實質」代表積水實質化！",
-      "source_ref": "PPT p.11–20｜共筆 p.7–9",
-      "fig_grid": true,
-      "figures": [
-        {
-          "image": "lec_17_pericardial_effusion.jpg",
-          "caption": "心包膜積液（Pericardial effusion）：30 歲男性喘，CXR 見明顯心影擴大；超音波下心臟顯得縮小，外圍包繞一圈黑色無回音液體（留意可能是心包積血，急性壓迫時會先壓扁心房導致 IVC/SVC 回流受阻）。"
-        },
-        {
-          "image": "lec_17_lobar_pneumonia.jpg",
-          "caption": "大葉性肺炎（Lobar pneumonia）：正常含氣的肺會完全反射超音波而看不到；一旦肺泡積水發炎實質化（consolidation），超音波便能穿入成像（可見類肝臟紋理與支氣管內亮點氣體 air bronchogram）。"
-        }
-      ],
-      "panel_title": "技術新趨勢與急症重點",
-      "bullets": [
-        {
-          "head": "3D/4D 與可攜式超音波",
-          "body": "4D ＝ real-time 3D（自動掃描 → acquisition → reconstruction → rendering），可立體呈現在膽囊內沉澱的結石與擴張的膽管。手持無線探頭（僅約 0.7 磅接 iPad/手機）在 COVID-19 隔離病房與偏鄉發揮極大價值。"
-        },
-        {
-          "head": "兩大胸部超音波直覺",
-          "body": "- @@心包膜積液@@：黑圈包住心臟；早期先壓扁心房 → 心輸出量下降，注意心包積血（dissection 或腫瘤）。\n- @@大葉性肺炎@@：看得到肺實質＝肺泡被液體填滿（consolidation），省去重複輻射暴露。"
-        },
-        {
-          "head": "明確不考：Spiculation 與壓電材料細節",
-          "body": "3D 乳癌邊緣呈刺蝟狀（spiculation，周邊 desmoplastic reaction，95% 惡性）老師明示不考；新型壓電材料細節亦不考。",
-          "low_priority": true
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "必考徵象③：腹部影像解剖（Playboy Sign × Mickey Mouse Sign × CBD 7–11）",
-      "subtitle": "周醫師下課還特別再講一次 Mickey Mouse——上腹部橫掃必認兩大經典地標！",
-      "source_ref": "PPT p.21–25｜共筆 p.10–11",
-      "fig_grid": true,
-      "figures": [
-        {
-          "image": "lec_17_playboy_sign.jpg",
-          "caption": "Playboy sign（上腹部橫掃肝靜脈匯流處）：中央黑色的下腔靜脈（IVC）是「兔子臉」，向左中右輻射出去的左、中、右三條肝靜脈（LHV、MHV、RHV）是「兔子耳朵」；實質肝臟呈現均勻灰白。"
-        },
-        {
-          "image": "lec_17_mickey_mouse_cbd.jpg",
-          "caption": "Mickey Mouse sign 與 CBD 判讀（肝門橫切面）：下方最大黑圈為門靜脈（Portal vein＝臉）；上方兩隻小耳朵，右側（影像左側）為總膽管（CBD），左側（影像右側）為肝動脈（Hepatic artery）。下方兩圖顯示 CBD 擴張（> 11 mm）合併結石。"
-        }
-      ],
-      "panel_title": "探頭方向、兩大 Sign 與管徑標準",
-      "bullets": [
-        {
-          "head": "探頭基本方向（Orientation）",
-          "body": "橫切（Transverse）：螢幕左邊＝病人右側。縱切（Sagittal）：螢幕左邊＝病人頭部。常用探頭含 linear（淺層高頻）、curved（腹部中低頻）、endovaginal/endocavity。"
-        },
-        {
-          "head": "{{prof:Playboy sign}}（肝靜脈匯流）",
-          "body": "- 臉：@@IVC（下腔靜脈）@@\n- 耳朵：@@LHV（左）、MHV（中）、RHV（右）三條肝靜脈@@（中肝靜脈分隔左葉段 4 與右葉段 8）。",
-          "exam": true
-        },
-        {
-          "head": "{{prof:Mickey Mouse sign}}（肝門三合體）",
-          "body": "- 臉（最大）：@@門靜脈（Portal vein）@@\n- 右耳（病人右側，通常略粗）：@@總膽管（CBD）@@\n- 左耳（病人左側，切高一點）：@@肝動脈（Hepatic artery）@@（切低一點則為 gastroduodenal a.）。",
-          "exam": true
-        },
-        {
-          "head": "總膽管（CBD）直徑標準：7–11 法則",
-          "body": "- 正常：@@< 7 mm@@\n- 臨界（Borderline）：@@7–11 mm@@\n- 擴張（Enlarged）：@@> 11 mm@@（高度懷疑阻塞，如總膽管結石）"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "必考概念④：Echogenicity（回音強弱）與空氣強反射原理",
-      "subtitle": "考題高頻陷阱：空氣密度極低、石頭密度極高，兩者與軟組織差距都超大 → 通通呈現刺眼白色！",
-      "source_ref": "PPT p.27, 73｜共筆 p.12, 20–21",
-      "figures": [
-        {
-          "image": "lec_17_echogenicity_chart.jpg",
-          "caption": "Echogenicity 經典對照（PPT p.27）：左側為「非常亮（Very bright / Hyperechoic）」，下排示範空氣、石頭與含脂肪（油）腫瘤；右側為「非常暗（Very dark / Anechoic）」，示範血管、多房囊腫與膀胱／液體。"
-        }
-      ],
-      "panel_title": "亮暗分類表與兩大後方假影",
-      "bullets": [
-        {
-          "head": "{{prof:非常亮（Hyperechoic）}}四大類",
-          "body": "1. @@石頭（stone）@@（如膽結石、腎結石）\n2. @@鈣化（calcification）@@\n3. @@空氣（gas, air）@@（{{past:117 必考例外}}）\n4. @@脂肪（fat）與含脂肪腫瘤@@（油與水聲阻抗不同亦強反射；肝臟瀰漫性脂肪肝亦顯亮）",
-          "exam": true
-        },
-        {
-          "head": "{{prof:非常暗（Very dark / Anechoic）}}五大類",
-          "body": "1. 液體（fluid）、囊腫（cyst）\n2. 血管內的血液（blood in vessels，紅血球太小超音波看不到）\n3. 管腔內液體（fluid in ducts，如膽管、膀胱）\n4. 心腔內血液（cardiac chambers）\n5. @@回音陰影（acoustic shadows，物理假影）@@"
-        },
-        {
-          "head": "為何空氣在超音波上是白的？（反射係數直覺）",
-          "body": "反射強弱取決於兩個介質之間的@@聲阻抗差距（acoustic impedance mismatch）@@。軟組織與空氣聲阻抗差距極大，@@高達 99.9% 的超音波直接反彈回探頭@@，因此在螢幕上非常亮（跟 X 光相反！）。"
-        },
-        {
-          "head": "後方兩大相反現象：Shadow vs Enhancement",
-          "body": "- @@Acoustic shadow（後方黑影）@@：石頭／骨頭擋住音波，後方一片漆黑（如膽結石）。\n- @@Acoustic enhancement（後方增強／變亮）@@：超音波穿過水分（單純囊腫）幾乎不衰減，使後方組織比旁邊更亮！"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "必考徵象⑤：肝臟四大局灶性病灶（Bull's Eye 轉移 × 囊腫 × 血管瘤 × HCC）",
-      "subtitle": "看到「黑圈套白靶心」秒選肝轉移；看到「小顆白亮界線清」秒選血管瘤！",
-      "source_ref": "PPT p.28–31｜共筆 p.12–14",
-      "fig_grid": true,
-      "figures": [
-        {
-          "image": "lec_17_bullseye_mets.jpg",
-          "caption": "肝轉移（Metastases）：右圖呈現極具代表性的 Bull's eye（target）pattern——外圈黑色低回音為腫瘤細胞，中央白色為凝固性壞死（coagulation necrosis，若進一步液化又會變黑）；左圖顯示部分轉移亦可呈高回音。"
-        },
-        {
-          "image": "lec_17_hemangioma.jpg",
-          "caption": "肝血管瘤（Hemangioma）：左圖為典型小顆高回音、邊界清楚病灶（因內部無數微小血管竇壁提供大量反射界面）；右圖示較大血管瘤略呈低回音，打對比劑後呈「周邊結節狀顯影 → 逐漸向中心填滿」（centripetal fill-in）。"
-        },
-        {
-          "image": "lec_17_cystic_lesions.jpg",
-          "caption": "囊狀病灶鑑別：左圖為 Simple cyst（無回音、薄壁、後方 enhancement）；右圖囊腫內出現分隔（septum），須高度懷疑囊狀腫瘤（本例為 biliary cystadenoma，影像難以完全區分良惡性）。"
-        },
-        {
-          "image": "lec_17_hcc.jpg",
-          "caption": "肝細胞癌（HCC，PPT p.28 課堂略過）：除 fibrolamellar 外幾乎皆背景為慢性肝發炎；傳統超音波表現多變（低/高/混雜回音），高風險族群以 US LI-RADS 篩檢分級。"
-        }
-      ],
-      "panel_title": "四大病灶一秒鑑別重點",
-      "bullets": [
-        {
-          "head": "{{prof:Bull's eye / Target}}（肝轉移，最常見惡性肝病灶）",
-          "body": "經典徵象為 {{past:Bull's eye（target）pattern}}：外圈低回音腫瘤＋中央較高回音的@@凝固性壞死（coagulation necrosis）@@。多數轉移偏低回音（肺、乳、胰腺癌、淋巴瘤），少數可呈高回音（大腸直腸、RCC、甲狀腺癌、黑色素瘤）。",
-          "exam": true
-        },
-        {
-          "head": "Hemangioma（血管瘤，盛行率 > 10%）",
-          "body": "常見良性問題：@@「血管裡是黑的血，為什麼血管瘤卻是白的？」@@因為內部充滿大量微小血管腔（小洞洞），每層壁都在反射超音波！特徵為高回音、邊界清楚、Color Doppler 內部血流少；打顯影劑呈@@周邊結節狀顯影並向中心填滿@@。"
-        },
-        {
-          "head": "Simple Cyst vs Complex Cyst（有分隔要小心）",
-          "body": "單純囊腫薄壁無回音、後方有 @@enhancement@@；一旦出現@@厚壁、分隔（septum）或鈣化@@，須懷疑 cystadenoma/cystadenocarcinoma、囊狀轉移或膿瘍（近期手術外傷則考量 biloma）。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "胰臟與腎臟重點病灶：慢性胰臟炎與腎門動脈瘤陷阱",
-      "subtitle": "胰管 > 3 mm 要查阻塞或發炎；腎門附近「像 cyst 的黑球」千萬先開 Doppler！",
-      "source_ref": "PPT p.32, 35–38｜共筆 p.14–15",
-      "fig_grid": true,
-      "figures": [
-        {
-          "image": "lec_17_pancreatic_duct.jpg",
-          "caption": "主胰管（MPD）擴張比較：左圖為正常主胰管（黃箭號，管徑 < 3 mm，後方緊鄰脾靜脈）；右圖為慢性胰臟炎，主胰管明顯擴張（黃箭號），且胰臟實質散在多顆亮白色鈣化／結石（白箭號）。"
-        },
-        {
-          "image": "lec_17_renal_aneurysm.jpg",
-          "caption": "腎門血管病灶陷阱（F/41 高血壓，投影片標示 AVF，老師口述腎動脈瘤）：左上灰階看似單純腎囊腫（cyst），一旦開啟 Color Doppler 立刻出現大量高速混亂血流，若貿然細針抽吸將引發致命大出血！"
-        }
-      ],
-      "panel_title": "判讀要訣與臨床鐵律",
-      "bullets": [
-        {
-          "head": "胰臟解剖與慢性胰臟炎",
-          "body": "正常主胰管（main pancreatic duct）@@< 3 mm@@，正後方即為脾靜脈（匯入門靜脈，供應肝臟約 70% 血流）。看到@@胰管擴張＋實質點狀白色鈣化／結石@@ → 典型慢性胰臟炎（若僅擴張亦須排除腫瘤阻塞）。"
-        },
-        {
-          "head": "腎門囊狀病灶的最高安全守則",
-          "body": "任何靠近腎門或脾門的無回音圓形病灶，@@第一動作永遠先打 Color Doppler@@ 確認有無血流（{{prof:Yin-Yang sign}} 或高速湍流），確認不是動脈瘤／AVF 後才評估是否抽吸。"
-        },
-        {
-          "head": "多囊性腎（PPT p.37，今年課堂跳過）",
-          "body": "雙側腎臟布滿大小不等的囊腫（見考古 Q5 圖像）。",
-          "low_priority": true
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "必考概念⑥：彈性影像（Elastography）——用「硬度」抓出惡性腫瘤與肝硬化",
-      "subtitle": "不只看亮暗，更測量組織硬度：Strain ratio > 1 較硬、ARFI 橫波傳越快越硬、越可能惡性！",
-      "source_ref": "PPT p.39–43｜共筆 p.15–17",
-      "fig_grid": true,
-      "figures": [
-        {
-          "image": "lec_17_strain_diagram.jpg",
-          "caption": "Static（Strain）elastography 原理：探頭下壓時，軟的腫塊變形大（A >> B），硬的腫塊變形小（A ≈ B）；計算應變比值 Strain ratio ＝ 周圍正常組織變形 / 病灶變形，因此 Strain ratio > 1 代表硬、< 1 代表軟。"
-        },
-        {
-          "image": "lec_17_prostate_malignant.jpg",
-          "caption": "攝護腺癌實例（PI-RADS 5，Gleason 4+3）：經直腸超音波彈性影像測得可疑病灶 T1 與參考區 R 的 Strain ratio ＝ 1.77（> 1，明顯較硬），證實為惡性腫瘤。"
-        },
-        {
-          "image": "lec_17_arfi_principle.jpg",
-          "caption": "ARFI（Acoustic Radiation Force Imaging）原理：由探頭發射高強度聚焦「推動脈衝（push pulse）」在組織內產生輻射力，激發如水波漣漪般向側邊傳播的「橫波（shear wave）」，再以偵測脈衝測量橫波速度。"
-        },
-        {
-          "image": "lec_17_vtq_liver.jpg",
-          "caption": "VTQ（Virtual Touch Tissue Quantification）肝纖維化分級：比較三例肝臟橫波速度（Vs）——左 1.29 m/s、中 0.87 m/s、右 3.74 m/s（速度飆快 → 肝臟非常硬 → 肝硬化！）。"
-        }
-      ],
-      "panel_title": "兩大彈性技術比較與記憶口訣",
-      "bullets": [
-        {
-          "head": "Strain Elastography（靜態應變法）",
-          "body": "透過輕壓比較變形程度：@@Strain ratio > 1 → 硬（hard，惡性風險高）@@；@@Strain ratio < 1 → 軟（soft，良性機會高）@@。例如課堂攝護腺兩例：PI-RADS 5（ratio ＝ 1.77，惡性）vs PI-RADS 3（ratio ＝ 0.51，良性）。"
-        },
-        {
-          "head": "{{prof:ARFI 與橫波（Shear Wave）速度}}",
-          "body": "推動脈衝產生橫波往兩側擴散，@@組織越硬 → 橫波傳遞速度越快@@（就像聲音在固體牆壁比在空氣傳得快！）。臨床廣泛用於@@肝纖維化／肝硬化非侵入分級@@（VTQ）以及肝／腎／乳／攝護腺腫瘤良惡性輔助判斷。",
-          "exam": true
-        },
-        {
-          "head": "US-Guided Attenuation Parameter（UGAP）",
-          "body": "除了硬度外，新型超音波亦可利用衰減參數定量肝臟脂肪含量（脂肪肝評估）。"
         }
       ]
     },
     {
       "layout": "criteria_checklist",
-      "title": "未授課與不考範圍存查（PPT p.44–80 摘要，不含主動脈剝離）",
-      "subtitle": "周醫師課堂僅教到 p.43 加上主動脈剝離（p.55–57），本頁全數標灰，考前可放心跳過",
-      "source_ref": "PPT p.44–54, 58–80｜共筆 p.17–18",
+      "title": "超音波科技演進：3D/4D、手持可攜式、新型探頭與 AI 輔助判讀",
+      "subtitle": "從龐大笨重推車縮小到 0.7 磅接手機——COVID-19 隔離病房與偏鄉醫療的超級利器",
+      "source_ref": "PPT p.11–18｜共筆 p.7–8",
+      "bullets": [
+        {
+          "head": "3D 與 4D（Real-Time 3D）體積成像",
+          "body": "探頭自動體積掃描（automatic volume sweep）經過 @@acquisition → reconstruction → rendering@@ 三步重建出立體影像；4D 即是「即時動態的 3D」。腹部應用可見沉在膽囊底部的多顆結石，或擴張的肝內膽管立體走向。"
+        },
+        {
+          "head": "傳統大型推車 vs 手持可攜式（Portable / Handheld US）",
+          "body": "由 William D. Richard 與 David Zar 率先設計小型低功耗探頭接智慧手機；現在僅約 @@0.7 磅的無線探頭接 iPad/手機@@即可完成床邊診斷，在 COVID-19 隔離病房（大幅減少搬運與消毒）與醫療資源缺乏地區價值極高（類似可攜式洗腎機概念）。"
+        },
+        {
+          "head": "新型探頭與 AI 自動化應用",
+          "body": "新趨勢包含更寬頻陣列（wider broadband）、超高頻探頭（~20 MHz）、超音波顯微鏡與主動矩陣探頭（matrix array probes）。AI 則能一鍵自動最佳化參數，並依標準化 @@lexicon（描述詞彙）@@提供良惡性機率參考（如 90% 惡性）。"
+        },
+        {
+          "head": "【診斷必備六要素】（PPT p.18）",
+          "body": "儀器設定、標準描述詞彙（lexicon）、解剖變異、空間／對比解析度限制、假影辨識（遮蔽病灶 vs 偽裝病灶），以及對常見病理特徵的充分熟悉。"
+        },
+        {
+          "head": "明確不考：Spiculation 與新型壓電材料細節（灰字）",
+          "body": "3D 乳癌邊緣呈刺蝟狀（spiculation，周邊 desmoplastic reaction 纖維化，95% 惡性）與新型壓電材料三大物理指標（低聲阻抗、高機電耦合係數等），老師皆明示不考。",
+          "low_priority": true
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "急診胸部超音波精華：心包膜積液 vs 肋膜積水 vs 大葉性肺炎",
+      "subtitle": "正常肺部充滿空氣看不到；「一旦超音波看得到肺實質」，代表肺泡被發炎積水填滿了！",
+      "source_ref": "PPT p.19–20｜共筆 p.9",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_17_pericardial_effusion.jpg",
+          "caption": "心包膜積液（M/30 喘）：CXR 見心影明顯擴大；超音波見心臟縮小、外圍包繞一圈黑色無回音液體。若為急性積血（主動脈剝離或腫瘤），高壓會先壓扁心房導致 IVC/SVC 回流受阻。"
+        },
+        {
+          "image": "lec_17_lobar_pneumonia.jpg",
+          "caption": "大葉性肺炎（M/8 咳嗽發燒）：正常含氣肺泡會反射所有聲波；一旦發炎實質化（consolidation），超音波便能穿透顯示「像肝臟一樣的紋理（lung hepatization）」，內部亮條為支氣管內空氣（air bronchogram）。"
+        }
+      ],
+      "panel_title": "急診三大胸部積液與實質化辨識",
+      "bullets": [
+        {
+          "head": "心包膜積液（Pericardial Effusion）",
+          "body": "黑色液體環繞在心臟外圍（心包膜腔內）；急性大量積液或心包積血時，最先被壓扁的是壓力較低的@@心房（atrium）@@，導致 IVC/SVC 回流受阻與心輸出量驟降（心包填塞 tamponade）。"
+        },
+        {
+          "head": "與肋膜積水（Pleural Effusion）的定位區別",
+          "body": "零基礎區分技巧：在胸骨旁長軸切面上，@@心包膜積液位於降主動脈（descending aorta）前方@@；而左側@@肋膜積水則位於降主動脈後方@@，且範圍常更廣泛。"
+        },
+        {
+          "head": "大葉性肺炎（Lobar Pneumonia）",
+          "body": "因為肺泡內空氣被滲出液取代（consolidation），聲波順利穿透肺葉，形成類肝臟灰階實質（lung hepatization），並可見支氣管腔內隨呼吸移動的高回音氣泡（@@dynamic air bronchogram@@）——床邊診斷免去重複 X 光輻射！"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "必考徵象 ③：腹部解剖雙霸（Playboy × Mickey Mouse）與 CBD 7–11 法則",
+      "subtitle": "周醫師下課前特別再次叮嚀 Mickey Mouse——上腹部橫掃必認兩大經典地標與管徑標準！",
+      "source_ref": "PPT p.21–25｜共筆 p.10–11, 21",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_17_playboy_sign.jpg",
+          "caption": "Playboy sign（上腹部肝靜脈匯流處橫掃）：中央黑色下腔靜脈（IVC）是「兔子臉」，輻射出去的左、中、右三條肝靜脈（LHV、MHV、RHV）是「兔子耳朵」；實質肝臟呈均勻灰白。"
+        },
+        {
+          "image": "lec_17_mickey_mouse_cbd.jpg",
+          "caption": "Mickey Mouse sign 與 CBD 判讀（肝門橫切面）：最大黑圈門靜脈（PV）是「臉」；兩隻小耳朵分別是總膽管（CBD，病人右側／螢幕左）與肝動脈（HA，病人左側／螢幕右）。下兩圖示 CBD 擴張 > 11 mm 合併結石。"
+        }
+      ],
+      "panel_title": "掃描基本功、雙重 Sign 與總膽管標準",
+      "bullets": [
+        {
+          "head": "探頭方向與操作基本功（Orientation & Knobology）",
+          "body": "橫切（Transverse）：螢幕左邊＝病人右側；縱切（Sagittal）：螢幕左邊＝病人頭部。熟悉按鍵（Freeze、Store、Measure、Focus、SD、CD、PD）與探頭選擇（linear 淺層／curved 腹部／endovaginal）。"
+        },
+        {
+          "head": "{{prof:Playboy sign}}（肝靜脈匯流）",
+          "body": "- 臉：@@IVC（下腔靜脈）@@\n- 耳朵：@@LHV（左）、MHV（中）、RHV（右）三條肝靜脈@@（MHV 恰好分隔肝左葉 segment 4 與右葉 segment 8；考古曾考箭號指中間耳朵＝中肝靜脈！）。",
+          "exam": true
+        },
+        {
+          "head": "{{prof:Mickey Mouse sign}}（肝門三合體）",
+          "body": "- 臉（最大黑圈）：@@門靜脈（Portal vein）@@\n- 右耳（病人右側，螢幕左，略粗）：@@總膽管（CBD）@@\n- 左耳（病人左側，螢幕右）：@@肝動脈（Hepatic artery）@@（切高一點是 proper HA，切低一點是 GDA）。",
+          "exam": true
+        },
+        {
+          "head": "CBD 7–11 管徑法則",
+          "body": "- 正常（Normal）：@@< 7 mm@@\n- 臨界（Borderline）：@@7–11 mm@@\n- 擴張（Enlarged）：@@> 11 mm@@（高度懷疑阻塞，往下常可掃出帶 shadow 的亮白總膽管結石！）"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "必考概念 ④：Echogenicity 完整亮暗排名階梯與實例總表",
+      "subtitle": "記住兩組極端：石頭、鈣化、空氣、脂肪「非常亮」；純液體、血管內血、後方黑影「非常暗」！",
+      "source_ref": "PPT p.27, 73｜共筆 p.12, 20–21",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_17_echogenicity_chart.jpg",
+          "caption": "Echogenicity 經典對照（PPT p.27）：左側為「非常亮（Very bright / Hyperechoic）」，下排示範空氣、石頭與含油（脂肪）腫瘤；右側為「非常暗（Very dark / Anechoic）」，示範血管、多房囊腫與膀胱液體。"
+        }
+      ],
+      "panel_title": "由最亮到最暗：四階級完整排序",
+      "bullets": [
+        {
+          "head": "1. {{prof:Hyperechoic（高回音／非常亮白）}}",
+          "body": "四大必背：@@石頭（stone）@@、@@鈣化（calcification）@@、@@空氣（gas / air）@@、@@脂肪（fat）與含油腫瘤@@。另如肝臟瀰漫性脂肪肝（fatty liver）、正常腎竇（renal sinus，含脂肪纖維）亦呈明顯高回音。",
+          "exam": true
+        },
+        {
+          "head": "2. Isoechoic（等回音／中灰）",
+          "body": "回音強度與參考正常器官（如鄰近正常肝實質或腎皮質）幾乎相同，邊界有時不易分辨（如部分攝護腺癌或小型 HCC）。"
+        },
+        {
+          "head": "3. Hypoechoic（低回音／深灰）",
+          "body": "比周圍實質暗，但仍帶有內部微弱回音（非完全純黑）。實例：@@正常腎錐體（renal pyramid，含小管液體）@@、多數實體惡性腫瘤（肝轉移外圈、淋巴瘤）。"
+        },
+        {
+          "head": "4. {{prof:Anechoic（無回音／非常暗黑）}}",
+          "body": "五大必背：@@液體（fluid）與單純囊腫（cyst）@@、@@血管內的血液@@（紅血球太小超音波看不到）、@@管腔內液體（膽管、膀胱）@@、@@心腔內血液@@，以及假影類的@@回音陰影（acoustic shadows）@@。"
+        }
+      ],
+      "callout": {
+        "kind": "tip",
+        "title": "117 考古雙陷阱提醒",
+        "body": "① 問哪一項「不是」very bright？選 @@Renal pyramid（腎錐體）@@（它含水量高、呈低回音三角形）。\n② 問「空氣」為何非常亮？答案是@@聲阻抗差距極大，99.9% 強反射@@！"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "肝臟局灶性病灶 ①：Bull's Eye / Target Pattern（肝轉移，必考！）",
+      "subtitle": "肝臟最常見的惡性病灶——看到「黑圈套白靶心」，秒選 Metastatic disease！",
+      "source_ref": "PPT p.29｜共筆 p.13–14, 21",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_17_bullseye_mets.jpg",
+          "caption": "肝轉移（Metastases）：右圖為極具代表性的 Bull's eye（target）pattern——外圈黑色低回音為活腫瘤細胞，中央偏白亮為凝固性壞死（coagulation necrosis，蛋白變性顯白；若進一步液化又會再變黑）；左圖示部分轉移亦可呈高回音。"
+        }
+      ],
+      "panel_title": "經典靶心徵象與原發來源回音傾向",
+      "bullets": [
+        {
+          "head": "{{prof:Bull's eye / Target}} 病理機轉",
+          "body": "肝臟是全身惡性腫瘤最愛轉移的器官之一。當轉移瘤快速長大、中心缺血發生@@凝固性壞死（coagulation necrosis）@@時，蛋白質變性導致中心反射變強（顯白），周圍活躍增殖的腫瘤環仍呈低回音（顯黑），形成宛如射箭靶心的 {{past:Bull's eye（target）pattern}}！（註：若中心進一步液化壞死則會再次轉黑）。",
+          "exam": true
+        },
+        {
+          "head": "低回音 vs 高回音肝轉移常見原發癌症",
+          "body": "- @@多數呈低回音（Hypoechoic）@@：肺癌、乳癌、胰臟腺癌、淋巴瘤（lymphoma）。\n- @@少數呈高回音（Hyperechoic）@@：大腸直腸癌（CRC）、腎細胞癌（RCC）、甲狀腺癌、黑色素瘤（melanoma）、部分乳癌。\n- 另外@@囊狀（cystic）與鈣化（calcified）轉移@@也不少見（如大腸黏液癌）。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "肝臟局灶性病灶 ②：血管瘤（Hemangioma）與囊狀病灶（Simple vs Complex Cyst）",
+      "subtitle": "考官最愛問：「血管裡是黑的血，為什麼血管瘤卻長得白白亮亮？」",
+      "source_ref": "PPT p.30–31｜共筆 p.13–14, 22",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_17_hemangioma.jpg",
+          "caption": "肝血管瘤（Hemangioma）：左圖為典型小顆高回音、邊界清楚病灶；右圖示較大血管瘤略呈低回音，打對比劑後呈「周邊結節狀顯影 → 逐漸向中心填滿」（centripetal fill-in）。"
+        },
+        {
+          "image": "lec_17_cystic_lesions.jpg",
+          "caption": "囊狀病灶鑑別：左圖為 Simple cyst（無回音、薄壁、後方 enhancement）；右圖內部出現分隔（septum），須高度懷疑囊狀腫瘤（本例為 biliary cystadenoma）。"
+        }
+      ],
+      "panel_title": "兩大常見良性病灶與惡性警訊",
+      "bullets": [
+        {
+          "head": "血管瘤（Hemangioma，盛行率 > 10%）",
+          "body": "極常見的良性先天血管畸形。為何「血是黑的、血管瘤卻是白的」？因為內部充滿無數微小血管竇（像海綿裡有上千個小洞洞），@@每一層管壁都會反射超音波@@，累積起來就顯得非常白亮！典型表現為@@小顆高回音、界線清楚、Color Doppler 內部血流少@@（大型血管瘤則可能變低回音，打顯影劑呈周邊結節狀向中心填滿）。"
+        },
+        {
+          "head": "單純囊腫 vs 複雜囊腫（有分隔或鈣化就要小心！）",
+          "body": "- @@Simple cyst@@：薄壁、純無回音黑圈、無分隔、後方明顯 @@enhancement@@。\n- @@Complex cyst 紅旗徵象@@：出現@@厚壁、不平整、分隔（septum）或壁鈣化@@ → 必須鑑別 biliary cystadenoma / cystadenocarcinoma（大型多房影像難分良惡）、cystic HCC、cystic metastases、肝膿瘍（發燒白血球高）或近期手術外傷後的 biloma。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "肝臟局灶性病灶 ③：HCC（肝細胞癌）、肝膿瘍與 FNH 完整鑑別表",
+      "subtitle": "把 PPT 提到的肝臟六大病灶放在一起比一次，以後臨床輪轉絕不會迷路！",
+      "source_ref": "PPT p.28–31, 45–47｜共筆 p.12–14, 17",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_17_hcc.jpg",
+          "caption": "肝細胞癌（HCC，PPT p.28 課堂略過）：除 fibrolamellar 亞型外，幾乎皆發生於慢性肝炎／肝硬化背景；灰階回音變化極大，高風險族群需定期以超音波搭配 US LI-RADS 篩檢。"
+        }
+      ],
+      "panel_title": "肝臟六大常見局灶性病灶特徵一覽",
+      "bullets": [
+        {
+          "head": "HCC（肝細胞癌，PPT p.28 課堂略過）",
+          "body": "幾乎皆伴隨慢性肝發炎／肝硬化背景（例外：年輕人的 fibrolamellar subtype）。傳統超音波表現多變（低/高/不均質、可能見 peripheral halo 或 mosaic 鑲嵌樣），高風險族群以 @@US LI-RADS@@ 進行標準化篩檢分級。",
+          "low_priority": true
+        },
+        {
+          "head": "肝膿瘍（Liver Abscess）",
+          "body": "臨床搭配@@高燒、右上腹痛、白血球上升@@；超音波常見邊界不規則的複雜囊性病灶、內部漂浮碎屑（debris）；若為產氣菌（如 Klebsiella / Clostridium perfringens）則可能出現強回音氣體與假影。"
+        },
+        {
+          "head": "FNH（局灶性結節增生，PPT p.45–46 不考）",
+          "body": "良性肝細胞增生，常帶有中央纖維疤痕；CEUS 對比劑顯示@@豐富且均勻的動脈期顯影@@（不易與惡性混淆）。",
+          "low_priority": true
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "胰臟超音波精華：主胰管（MPD < 3 mm）、脾靜脈定位與慢性胰臟炎",
+      "subtitle": "找胰臟的第一個秘密地標不是胰臟本身，而是它正後方像逗號一樣的「脾靜脈」！",
+      "source_ref": "PPT p.32, 38｜共筆 p.14–15",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_17_pancreatic_duct.jpg",
+          "caption": "主胰管（MPD）擴張比較：左圖為正常主胰管（黃箭號，< 3 mm，後方緊貼脾靜脈）；右圖為慢性胰臟炎，主胰管明顯擴張（黃箭號），且胰臟實質散在多顆亮白色鈣化／結石（白箭號）。"
+        }
+      ],
+      "panel_title": "掃描解剖與常見病變辨識",
+      "bullets": [
+        {
+          "head": "胰臟與門靜脈系統解剖",
+          "body": "正常主胰管（main pancreatic duct, MPD）管徑應 @@< 3 mm@@。胰臟頸體部正後方緊貼@@脾靜脈（splenic vein）@@，它會與腸繫膜上靜脈（SMV）匯流形成門靜脈（portal vein），供應肝臟高達 @@70%@@ 的血流（其餘 30% 來自肝動脈）。"
+        },
+        {
+          "head": "慢性胰臟炎（Chronic Pancreatitis）",
+          "body": "典型影像二聯徵：@@主胰管擴張（> 3 mm，如本例達約 1 cm）＋ 胰臟實質多發高回音鈣化／結石@@。若僅見主胰管擴張而無鈣化，務必進一步排除胰頭腫瘤阻塞！"
+        },
+        {
+          "head": "偽囊腫（Pseudocyst） vs 假性動脈瘤（陷阱！）",
+          "body": "急性或慢性胰臟炎後常見胰周無回音液體積聚（pseudocyst）；然而發炎酵素可能侵蝕鄰近動脈形成假性動脈瘤。在進行任何引流抽吸前，務必打 Color Doppler 確認有無 {{prof:Yin-Yang sign}}！"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "腎臟超音波與腎門動脈瘤最高安全陷阱（永遠先開 Color Doppler！）",
+      "subtitle": "把「腎門附近像 cyst 的黑球」直接拿針去戳，是臨床最致命的災難之一！",
+      "source_ref": "PPT p.26, 33–37｜共筆 p.11, 15, 22",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_17_renal_aneurysm.jpg",
+          "caption": "腎門血管病灶陷阱（F/41 高血壓，投影片標示 AVF，老師口述腎動脈瘤）：左上灰階看似單純無回音腎囊腫（cyst），一旦開啟 Color Doppler 立刻出現大量高速混亂血流，冒然穿刺將引發致命大出血！"
+        }
+      ],
+      "panel_title": "腎臟三大正常／異常對照與安全守則",
+      "bullets": [
+        {
+          "head": "正常腎錐體 vs 囊腫 vs 結石 vs 水腎",
+          "body": "- @@腎錐體（Renal pyramid）@@：正常三角形低回音構造（含腎小管液體），切勿誤判成多發囊腫。\n- @@腎結石（Stone）@@：高回音亮點 ＋ 後方 acoustic shadow（> 3 mm 易見）。\n- @@水腎（Hydronephrosis）@@：腎竇（原本白色脂肪區）被黑色無回音尿液撐開且彼此連通。"
+        },
+        {
+          "head": "最高安全鐵律：懷疑 Cyst → 先打 Doppler！",
+          "body": "任何靠近腎門（renal hilum）或脾門（splenic hilum）的無回音圓形病灶，在考慮抽吸或切開前，@@第一個動作永遠是打開 Color Doppler@@ 排除動脈瘤、假性動脈瘤（{{prof:Yin-Yang sign}}）或動靜脈瘻管（AVF）！",
+          "exam": true
+        },
+        {
+          "head": "多囊性腎（Polycystic Kidney，PPT p.37 課堂跳過）",
+          "body": "嬰兒或成人雙側腎臟布滿大小不等的囊腫（見考古 Q5），嚴重腎衰者現代可藉由腎移植延長壽命。",
+          "low_priority": true
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "必考概念 ⑥（上）：Strain Elastography 靜態應變彈性影像",
+      "subtitle": "超音波不只看「亮與暗」，還能幫器官「摸硬度」——越硬越可能是惡性腫瘤！",
+      "source_ref": "PPT p.39–41｜共筆 p.15–16",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_17_strain_diagram.jpg",
+          "caption": "Static（Strain）elastography 原理：探頭輕壓時，軟的組織變形大（A >> B），硬的腫瘤幾乎不變形（A ≈ B）。應變比值 Strain ratio ＝ 周圍參考組織變形 ÷ 病灶變形，因此 Strain ratio > 1 代表硬、< 1 代表軟。"
+        },
+        {
+          "image": "lec_17_prostate_malignant.jpg",
+          "caption": "攝護腺癌實例（PI-RADS 5，Gleason 4+3）：經直腸超音波彈性影像測得可疑病灶 T1 與參考區 R 的 Strain ratio ＝ 1.77（> 1，明顯較硬），切片證實為惡性腫瘤！"
+        }
+      ],
+      "panel_title": "定性彈性原理與攝護腺對照案例",
+      "bullets": [
+        {
+          "head": "Strain Ratio（應變比值）記憶法則",
+          "body": "用手輕壓病人時，比較「正常組織變形量」與「病灶變形量」的比值：\n- @@Strain ratio > 1 → 硬（Hard）@@ → 惡性腫瘤風險高！\n- @@Strain ratio < 1 → 軟（Soft）@@ → 良性病變機會高！\n（此原則適用於肝、脾、腎、攝護腺與乳房的局灶性腫瘤。）",
+          "exam": true
+        },
+        {
+          "head": "課堂兩例攝護腺對照（PI-RADS 5 vs 3）",
+          "body": "- 惡性例（M62，LT PZ，PI-RADS 5）：灰階等回音但血流高，Strain ratio ＝ @@1.77@@ → TRUS 切片證實 Gleason 4+3 攝護腺癌。\n- 良性例（RT PZ，PI-RADS 3）：影像軟，Strain ratio ＝ @@0.51@@ → 切片證實良性。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "必考概念 ⑥（下）：ARFI／VTQ 橫波彈性影像（定量 m/s）與脂肪肝定量",
+      "subtitle": "零壓迫、給一道「推動脈衝」激發橫波漣漪——橫波跑越快，代表組織越硬、肝硬化越嚴重！",
+      "source_ref": "PPT p.42–43｜共筆 p.16–17",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_17_arfi_principle.jpg",
+          "caption": "ARFI（Acoustic Radiation Force Imaging）原理：探頭發射短暫、高強度聚焦「推動脈衝（push pulse）」在 ROI 產生輻射力，激發向兩側擴散的「橫波（shear wave）」，再以偵測脈衝測量橫波速度。"
+        },
+        {
+          "image": "lec_17_vtq_liver.jpg",
+          "caption": "VTQ（Virtual Touch Tissue Quantification）肝纖維化分級實例：三例肝臟橫波速度（Vs）依序為左 1.29 m/s、中 0.87 m/s、右 3.74 m/s（速度飆快 → 肝臟極硬 → 肝硬化！）。"
+        }
+      ],
+      "panel_title": "定性 Strain vs 定量 Shear-Wave（ARFI / VTQ）比較",
+      "bullets": [
+        {
+          "head": "{{prof:橫波（Shear Wave）速度核心物理}}",
+          "body": "如同聲音在堅固的固體牆壁或骨頭傳得比在空氣快，@@組織硬度（stiffness）越高 → 橫波傳遞速度（m/s）越快@@！這項量化數值克服了 Strain 法依賴操作者手壓輕重的缺點，能客觀進行@@肝纖維化與肝硬化非侵入分級@@。",
+          "exam": true
+        },
+        {
+          "head": "VTQ 三個實戰速度讀數",
+          "body": "0.87 m/s（軟／正常）→ 1.29 m/s（輕度偏硬／纖維化可能）→ @@3.74 m/s（極快／極硬 → 高度肝硬化 Cirrhosis！）@@。"
+        },
+        {
+          "head": "US-Guided Attenuation Parameter（UGAP）",
+          "body": "除了測「硬度」看纖維化，新型超音波還能利用聲波衰減參數定量肝臟「含油量」（非侵入評估脂肪肝嚴重度）。"
+        }
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "【未授課存查｜灰字】PPT p.44–54：CEUS 微氣泡顯影劑、FNH 與腸胃道超音波",
+      "subtitle": "周醫師課堂未教到此段（僅教至 p.43 ＋主動脈剝離 p.55–57），本表標灰供完整架構參考，不考！",
+      "source_ref": "PPT p.44–54｜共筆 p.17–18",
       "low_priority": true,
-      "items": [
+      "headers": [
+        "未授課主題",
+        "核心概念與代表影像表現",
+        "備考建議"
+      ],
+      "rows": [
+        [
+          "CEUS 微氣泡顯影劑\n（PPT p.44）",
+          "含惰性氣體（perfluorocarbons）微氣泡，直徑 < 7 µm（小於紅血球），能安全通過肺微血管又足以強反射聲波；無腎毒性",
+          "今年未教，灰字存查"
+        ],
+        [
+          "FNH vs HCC 顯影\n（PPT p.45–47）",
+          "FNH 呈豐富且均勻顯影（良性）；HCC 具動態快顯快洗（wash-in/wash-out）特徵",
+          "今年未教，灰字存查"
+        ],
+        [
+          "腸胃道超音波\n（PPT p.49–54）",
+          "含腸道空氣干擾、憩室、闌尾炎、腸套疊（target／一圈套一圈）、喝水撐胃排除假性胃腫瘤、Leiomyosarcoma 與 IFP（發炎性纖維息肉）",
+          "今年未教，灰字存查"
+        ]
+      ]
+    },
+    {
+      "layout": "criteria_checklist",
+      "title": "【未授課存查｜灰字】PPT p.58–80：課後附錄案例與急症延伸",
+      "subtitle": "本頁整理投影片附錄的豐富病例；唯獨「空氣–軟組織 99.9% 反射」觀念仍屬核心考點！",
+      "source_ref": "PPT p.58–80｜共筆 p.18",
+      "low_priority": true,
+      "bullets": [
         {
-          "head": "CEUS 微氣泡對比劑與 FNH／HCC（PPT p.44–47）",
-          "body": "含惰性氣體微氣泡（< 7 µm，可通過肺微血管），可用於鑑別 FNH（均勻豐富顯影）與 HCC 動態顯影表現。今年未教。",
+          "head": "脾臟／骨骼血管瘤與淋巴瘤（PPT p.62–63, 67–70）",
+          "body": "脾臟小顆高回音血管瘤（原理同肝血管瘤）；脾臟淋巴瘤與 T/B-LBL 相關案例。",
           "low_priority": true
         },
         {
-          "head": "腸胃道超音波（PPT p.49–54）",
-          "body": "含腸道空氣干擾、闌尾炎、腸套疊（target/一圈套一圈）、喝水撐胃排除假腫瘤、Leiomyosarcoma 與 IFP。今年未教。",
+          "head": "甲狀腺無回音結節與微細顆粒回音（PPT p.64–65, 71）",
+          "body": "示範細胞排列密度與微粒直徑（50–3000 µm）如何改變超音波灰階表現。",
           "low_priority": true
         },
         {
-          "head": "課後附錄案例（PPT p.60–80）",
-          "body": "脾臟／骨骼血管瘤、甲狀腺無回音結節、脾臟淋巴瘤、音速／聲阻抗公式細部例題、睪丸扭轉與卵巢過度刺激症候群（OHSS）。今年未教（但「空氣–軟組織反射率 99.9%」的直覺仍屬必考！）。",
+          "head": "睪丸扭轉（Testicular Torsion）與 OHSS（PPT p.79–80）",
+          "body": "Color Doppler 證實右側睪丸扭轉完全喪失血流（對比左側正常血流）；經陰道超音波診斷卵巢過度刺激症候群（OHSS：巨大多囊卵巢＋大量腹水）。",
+          "low_priority": true
+        },
+        {
+          "head": "音速與反射係數公式例題（PPT p.66, 72–73）",
+          "body": "細部公式推導不考，但「λ ＝ 1540 ÷ f（5 MHz ≈ 0.31 mm）」與「軟組織—空氣反射 99.9%」仍屬高頻核心觀念！",
+          "low_priority": true
+        }
+      ]
+    },
+    {
+      "layout": "criteria_checklist",
+      "title": "【不考項目速查｜灰字】Spiculation、腎血管分支細節與 Stanford 分型",
+      "subtitle": "整理老師口頭明確點名「不考」的三個概念，讓你讀書安心把火力集中在六大必考點",
+      "source_ref": "共筆 p.2, 4, 6–7",
+      "low_priority": true,
+      "bullets": [
+        {
+          "head": "Spiculation（3D 乳癌周邊纖維化）",
+          "body": "腫瘤邊緣呈刺蝟狀放射突起，源自周邊 desmoplastic reaction，約 95% 指向惡性（老師明示不考）。",
+          "low_priority": true
+        },
+        {
+          "head": "腎臟血管細部分支解剖順序",
+          "body": "renal a. → segmental a. → interlobar a. → arcuate a. → interlobular a.（未來臨床要知道，但老師明示不考排序細節）。",
+          "low_priority": true
+        },
+        {
+          "head": "Stanford A / B 主動脈剝離分型",
+          "body": "Type A 侵犯升主動脈；Type B 未侵犯升主動脈（本堂僅需認出「一條血管兩個腔」的剝離超音波圖，不考分型細節）。",
           "low_priority": true
         }
       ]
@@ -418,31 +721,31 @@ window.ENDO_LECTURES["17"] = {
       "take_homes": [
         {
           "head": "1. Yin-Yang sign（陰陽徵象）",
-          "body": "Color Doppler 紅（向探頭）藍（離探頭）在囊腔內打轉 → 動脈瘤／假性動脈瘤。看到腎門／脾門黑圈一律先打 Doppler！"
+          "body": "Color Doppler 紅（向探頭）藍（離探頭）在囊腔內迴轉 → 動脈瘤／假性動脈瘤。看到腎門／脾門無回音黑圈一律先開 Doppler！"
         },
         {
           "head": "2. Playboy 與 Mickey Mouse sign",
-          "body": "Playboy：IVC（臉）＋LHV/MHV/RHV（三耳）。Mickey Mouse：Portal vein（臉）＋CBD（右耳）＋Hepatic artery（左耳）。"
+          "body": "Playboy：IVC（臉）＋ LHV/MHV/RHV（三耳）。Mickey Mouse：Portal vein（臉）＋ CBD（右耳）＋ Hepatic artery（左耳）。"
         },
         {
-          "head": "3. Echogenicity（亮 vs 暗）",
-          "body": "亮＝石頭、鈣化、空氣、脂肪（空氣與軟組織聲阻抗差超大，99.9% 反射顯白）；暗＝液體、囊腫、血管內血液、acoustic shadow。"
+          "head": "3. Echogenicity 與空氣顯白",
+          "body": "亮＝石頭、鈣化、空氣、脂肪（空氣與軟組織聲阻抗差距極大，99.9% 強反射顯白）；暗＝液體、囊腫、血管內血、acoustic shadow。"
         },
         {
           "head": "4. Bull's eye / Target pattern",
-          "body": "肝臟外黑（腫瘤）內白（coagulation necrosis）→ 最典型肝轉移（Metastatic disease）。"
+          "body": "肝臟外黑（活腫瘤）內白（coagulation necrosis）→ 最典型肝轉移（Metastatic disease）。"
         },
         {
           "head": "5. Segmental obstruction",
-          "body": "Power Doppler 器官邊緣出現「楔形（wedge）無血流缺口」→ 節段動脈栓塞／缺血。"
+          "body": "Power Doppler 器官邊緣出現「楔形（wedge）無血流缺口」→ 節段動脈栓塞／缺血（「我可能考肚子」）。"
         },
         {
           "head": "6. 彈性影像硬度與橫波速度",
-          "body": "Strain ratio > 1 較硬；ARFI 推動脈衝激發橫波，越硬橫波傳越快、惡性與肝硬化風險越高。"
+          "body": "Strain ratio > 1 較硬；ARFI／VTQ 激發橫波，組織越硬橫波傳遞越快（m/s ↑）、惡性與肝硬化風險越高。"
         }
       ],
       "mnemonic_title": "周師超音波看圖秒殺口訣",
-      "mnemonics": "- 色彩口訣：@@BART — Blue Away, Red Towards@@；紅藍打轉＝@@Yin-Yang 動脈瘤@@\n- 亮暗反直覺：==X 光黑空氣，超音波白空氣==（99.9% 強反射！）\n- 兩大正常管徑：@@CBD ＜ 7 mm（7–11 臨界，＞ 11 擴張）、MPD ＜ 3 mm@@\n- 肝臟兩圖形：@@黑圈白心（Bull's eye）＝轉移@@；@@小顆亮球沒血流＝血管瘤@@\n- 彈性鐵律：@@越硬（ratio ＞ 1）→ 橫波越快（Vs ↑）→ 越惡性／越纖維化@@\n- 波長公式：@@λ ＝ 1540 ÷ f@@（5 MHz ≈ 0.31 mm）"
+      "mnemonics": "- 色彩口訣：@@BART — Blue Away, Red Toward@@；紅藍打轉＝@@Yin-Yang 動脈瘤@@\n- 亮暗反直覺：==X 光黑空氣，超音波白空氣==（99.9% 強反射！）\n- 兩大正常管徑：@@CBD ＜ 7 mm（7–11 臨界，＞ 11 擴張）、MPD ＜ 3 mm@@\n- 肝臟兩圖形：@@黑圈白心（Bull's eye）＝轉移@@；@@小顆亮球沒血流＝血管瘤@@\n- 彈性鐵律：@@越硬（ratio ＞ 1）→ 橫波越快（Vs ↑）→ 越惡性／越肝硬化@@\n- 波長公式：@@λ ＝ 1540 ÷ f@@（5 MHz ≈ 0.31 mm）"
     }
   ],
   "quizzes": [

@@ -15,16 +15,16 @@ window.ENDO_LECTURES["14"] = {
     {
       "layout": "editorial_lead",
       "title": "課程總覽與 118 魔法三題：用「四大荷爾蒙 × 三大器官」看懂所有鈣磷異常",
-      "subtitle": "所有題目都建立在「腸吸收、骨釋放、腎留鈣排磷」的簡單邏輯上，搭配魔法三題鎖定滿分",
+      "subtitle": "所有題目都建立在「腸吸收、骨釋放、腎留鈣排磷」的簡單邏輯上，搭配 118 魔法三題鎖定滿分",
       "source_ref": "PPT p.1–50｜共筆 p.1–25",
       "paragraphs": [
-        "血鈣恆定看似繁複，其實只要抓住一條核心法則：@@「只有腎臟讓鈣與磷不同步！」@@ 小腸吸收與骨骼分解都是鈣磷一起進出，唯獨腎臟在 @@PTH@@ 調控下「留鈣排磷」，因此整體而言 PTH 的淨作用是@@血鈣上升、血磷下降@@。",
-        "李奕德教授上課邏輯清晰且直指重點。今年除了掌握高低血鈣的分類與處置外，務必將教授明示的 ==118 魔法三題==（PTH 高時尿鈣尿磷變化、副甲狀腺手術八大條件、PPHP 血鈣正常）與共筆黃色螢光筆重點背到反射動作。114–115 級題目為@@其他老師（舊老師）@@所出，僅列於考古區供觀念演練。"
+        "血鈣恆定看似千頭萬緒，其實只要先抓住一條核心法則：@@「只有腎臟讓鈣與磷不同步！」@@ 小腸吸收與骨骼重塑都是鈣與磷一起進出，唯獨腎臟在 @@PTH@@ 調控下執行「留鈣排磷」，因此整體而言 PTH 的淨作用是@@血鈣上升、血磷下降@@。",
+        "李奕德教授於 108–113 與 116–118 授課（@@114–115 級為舊老師命題，已明確標註「舊老師」僅供參考@@）。今年最大優勢是 ==118 級直接獲得「魔法三題」明示==：① {{prof:PTH 高時尿鈣與尿磷皆高}}、② {{prof:副甲狀腺開刀八個條件}}（含年輕 < 50 歲與想開就開）、③ {{prof:PPHP 血鈣正常}}。本講義將每一種荷爾蒙、每一類高低血鈣病因、手術與追蹤指引、Harrison's Table 353-6 與急慢性處置各自獨立成頁，徹底打通零基礎理解。"
       ],
       "bullets": [
         {
           "head": "魔法考點 #1｜尿鈣與尿磷",
-          "body": "{{prof:PTH 高時尿鈣與尿磷皆高}}：雖然 PTH 會促進遠端腎小管回收鈣，但血鈣飆高使過濾負荷大增，整體尿鈣仍上升（易結石）；同時抑制近端腎小管磷再吸收，尿磷也上升。",
+          "body": "{{prof:PTH 高時尿鈣與尿磷皆高}}：雖然 PTH 促進遠端腎小管回收鈣，但血鈣飆高使過濾負荷大增，整體尿鈣仍上升（易腎結石）；同時抑制近端腎小管磷再吸收，尿磷也上升。",
           "exam": true
         },
         {
@@ -34,22 +34,22 @@ window.ENDO_LECTURES["14"] = {
         },
         {
           "head": "魔法考點 #3｜PPHP 正常",
-          "body": "{{prof:PPHP}}（Pseudo-pseudohypoparathyroidism） 只有 AHO 外觀特徵，無 PTH resistance，因此{{prof:血鈣正常}}、血磷正常、i-PTH 正常。",
+          "body": "{{prof:PPHP}}（Pseudo-pseudohypoparathyroidism）只有 {{prof:AHO}} 外觀特徵，無 PTH resistance，因此{{prof:血鈣正常}}、血磷正常、i-PTH 正常。",
           "exam": true
         },
         {
-          "head": "三大高頻數字陷阱",
-          "body": "{{prof:PTH 半衰期 2 分鐘}}（術中每 5 分鐘抽血）；校正公式 {{past:Ca + 0.8 × (4 - Alb)}}；慢性低血鈣目標補到 @@8.5–9.2 mg/dL@@（非上限）。"
+          "head": "三大高頻數字錨點",
+          "body": "{{prof:PTH 半衰期 2 分鐘}}（術中每 5 分鐘抽血）；校正公式 {{past:Ca + 0.8 × (4 - Alb)}}；慢性低血鈣目標補到 @@8.5–9.2 mg/dL@@（非正常上限 10.5）。"
         }
       ],
-      "exam_focus": "李奕德教授本堂課四大命題核心（含 118 魔法三題）：\n1. ==四大鈣磷荷爾蒙==：PTH（淨結果鈣↑磷↓，半衰期 2 分鐘，{{prof:1α-hydroxylase}}）、Vitamin D（驗 {{past:25(OH)D}} 非活性態，鈣↑磷↑）、Calcitonin（臨床影響極小）、FGF23（骨細胞分泌，強排磷與抑制 PTH／1α-hydroxylase）。\n2. ==高血鈣鑑別與治療==：先看 i-PTH 分 PTH-dependent（Adenoma 80%、MEN1/2、FBHH、Lithium）vs PTH-independent（Solid tumor PTHrP、Lymphoma、TB、Milk-alkali、{{past:Thiazide}}）。治療先 NS hydration，禁忌用 Thiazide；Calcitonin 速效、Bisphosphonate 慢效（3–5 天達谷底）、Glucocorticoid 用於 lymphoma／肉芽腫／Vit D 中毒。\n3. ==副甲狀腺手術適應症==：118 必背八條件（特別注意 {{prof:年輕患者 < 50 歲}}、高尿鈣切點與追蹤條件不含年紀）及術後低血鈣鑑別（@@Hungry bone syndrome 低鈣低磷@@ vs 低副甲亢 低鈣高磷）。\n4. ==低血鈣診斷與 AHO==：神經肌肉興奮（{{past:Chvostek's sign}}、{{past:Trousseau's sign}}、QT 延長）；鑑別 PHP vs PPHP；校正血鈣公式 0.8；急性胰臟炎皂化反應。",
-      "skip_scope": "以下內容屬於補充或老師快速帶過，了解概念即可：\n1. 細胞內外鈣磷 mM 濃度細節（共筆 p.3 灰字表格）。\n2. 一階國考練習題 4 題（共筆 p.8，供行有餘力者補充 FGF23 與 CKD-MBD 觀念）。\n3. 鎂離子與鈣離子對 PTH 調控異同（高鎂與高鈣皆抑 PTH；低鎂不會刺激 PTH 反而抑制 PTH）。\n4. 114–115 級為其他老師命題（如 age < 70、高鎂低血鈣舊題陷阱），已明確標註「（舊老師）」，勿與李教授考風混淆。",
-      "study_route": "先讀 p.3 掌握四大荷爾蒙與三大器官鈣磷鐵律 → p.4 比較 PTH／Calcitonin／Vit D／FGF23 → p.5 認識 FGF23 排磷與回饋細節 → p.6 總覽高血鈣症狀與 PTH 分類 → p.7 熟記 Primary HPT、MEN1/MEN2 與 FBHH 鑑別 → p.8 比較 PTH-independent 各病因與高血鈣四階段治療 → p.9 掌握低血鈣徵象（Chvostek's / Trousseau's）與術後鑑別 → p.10 看懂 AHO 外觀與 PPHP → p.11 讀懂 Harrison's PHP/PPHP 經典表 → p.12 演練校正血鈣公式與急慢性低血鈣治療 → p.13–14 用兩頁「118 魔法必考題特訓」直擊三大明示考點 → 最後 p.15 臨床總結搭配 49 題考古題驗收。"
+      "exam_focus": "李奕德教授本堂課四大命題核心（含 118 魔法三題；歷屆標記僅取自 108–113、116–117）：\n1. {{prof:四大鈣磷荷爾蒙}}：PTH（淨結果鈣↑磷↓，半衰期 2 分鐘，{{prof:1α-hydroxylase}}）、Vitamin D（驗 {{past:25(OH)D}} 非活性態，鈣↑磷↑）、Calcitonin（臨床影響極小）、FGF23（骨細胞分泌，強排磷與抑制 PTH／1α-hydroxylase）。\n2. ==高血鈣鑑別與治療==：先看 i-PTH 分 PTH-dependent（Adenoma 80%、MEN1/2、FBHH、Lithium）vs PTH-independent（Solid tumor PTHrP、Lymphoma、TB、Milk-alkali、{{past:Thiazide}}）。治療先 NS hydration，禁忌用 Thiazide；Calcitonin 速效、Bisphosphonate 慢效（3–5 天達谷底）、Glucocorticoid 用於 lymphoma／肉芽腫／Vit D 中毒。\n3. ==副甲狀腺手術適應症==：118 必背八條件（特別注意 {{prof:年輕患者 < 50 歲}}、高尿鈣切點與追蹤條件不含年紀）及術後低血鈣鑑別（@@Hungry bone syndrome 低鈣低磷@@ vs 低副甲亢 低鈣高磷）。\n4. ==低血鈣診斷與 AHO==：神經肌肉興奮（{{past:Chvostek's sign}}、{{past:Trousseau's sign}}、QT 延長）；鑑別 PHP vs PPHP；校正血鈣公式 0.8；急性胰臟炎皂化反應。",
+      "skip_scope": "以下內容屬於補充或老師快速帶過，了解概念即可：\n1. 細胞內外鈣磷 mM 濃度細節（共筆 p.3 灰字表格）。\n2. 一階國考練習題 4 題（共筆 p.8，供行有餘力者補充 FGF23 與 CKD-MBD 觀念）。\n3. 鎂離子對 PTH 調控異同（老師簡短補充，但仍有助理解低鎂為何導致低血鈣）。\n4. 114–115 級為其他老師命題（標註「舊老師考點」），勿與李教授考風混淆。",
+      "study_route": "先讀 p.3 血鈣分佈與三大器官鐵律 → p.4–9 逐一拆解 PTH、PTHrP、Calcitonin、Vitamin D、FGF23 與四大荷爾蒙總表 → p.10–11 掌握高血鈣症狀與 i-PTH 分類決策樹 → p.12–16 深入 PHPT 手術、八大適應症與不開刀追蹤、MEN1/2、FBHH、PTH-independent 全光譜與階梯式急救 → p.17–22 掌握低血鈣徵象、術後鑑別、AHO 與 Harrison's 表、Vit D 缺乏阻抗與校正公式、急慢性處置 → p.23–24 衝刺兩頁 118 魔法必考題特訓 → 最後 p.25 臨床總結搭配 49 題考古題驗收。"
     },
     {
       "layout": "figure_study",
-      "title": "血鈣平衡大架構：三大器官與鈣磷同步／不同步鐵律",
-      "subtitle": "小腸與骨頭皆讓鈣磷同步進出，唯獨腎臟是「留鈣排磷」的調節樞紐",
+      "title": "血鈣與血磷體內分佈、三大來源與「只在腎臟不同步」鐵律",
+      "subtitle": "細胞外鈣濃度比細胞內高 1000 倍以上；小腸與骨頭讓鈣磷同步進出，唯獨腎臟是「留鈣排磷」樞紐",
       "source_ref": "PPT p.2–3｜共筆 p.3–4",
       "fig_grid": true,
       "figures": [
@@ -62,262 +62,589 @@ window.ENDO_LECTURES["14"] = {
           "caption": "圖 2：細胞外液鈣離子（ECF Ca²⁺）負回饋調控副甲狀腺、腎臟 1,25(OH)₂D 活化、腸道吸收與骨重塑之整合迴路。"
         }
       ],
+      "prose": "體內的鈣離子（Ca²⁺）不只是造骨材料，更是神經傳導、肌肉收縮、凝血與心肌電位的開關。因此細胞外液血鈣必須嚴格鎖在 @@8.5–10.5 mg/dL@@，且細胞內鈣濃度低到比細胞外少 @@1000 倍以上@@，靠巨大濃度差來當作細胞訊號。",
       "bullets": [
         {
-          "head": "三大血鈣來源",
-          "body": "1. @@小腸吸收@@（PTH 透過活化 Vit D 間接促進）→ 鈣磷同步吸收（Ca↑、P↑）。\n2. @@骨骼儲存與釋放@@（PTH、Vit D、Calcitonin 作用）→ {{prof:鈣磷同步合成或釋放}}（Ca↑、P↑）。\n3. @@腎臟排出與再吸收@@（PTH 主導）→ 唯一不同步處，@@留鈣排磷（Ca↑、P↓）@@。"
-        },
-        {
-          "head": "總體結論",
-          "body": "人體的血鈣調節核心是@@「留鈣排磷」@@，因此腎臟是決定血磷走向的關鍵器官。"
-        },
-        {
-          "head": "鈣離子分佈（補充）",
-          "body": "血鈣約有一半為具生理活性的 @@free form（ionized Ca）@@，另一半與白蛋白（albumin）結合；細胞外鈣濃度比細胞內高出 1000 倍以上。",
+          "head": "血鈣三種存在形式（補充概念）",
+          "body": "- @@約 50% 游離鈣（free / ionized Ca）@@：唯一真正具有生理活性的形式。\n- @@約 40% 與白蛋白（albumin）結合@@：沒有活性，只是暫存載體（低白蛋白時總鈣假性偏低，見 p.21 校正公式）。\n- @@約 10% 與陰離子（檸檬酸、磷酸、碳酸氫根）形成錯合物@@。",
           "low_priority": true
+        },
+        {
+          "head": "三大血鈣來源與鈣磷關係",
+          "body": "1. @@小腸吸收（進入體內）@@：PTH 活化 Vit D 間接促進 → 鈣磷一起吸收（Ca↑、P↑）。\n2. @@骨骼儲存與釋放（體內平衡）@@：PTH、Vit D、Calcitonin 作用 → {{prof:鈣磷同步合成或釋放}}（Ca↑、P↑）。\n3. @@腎臟排出與再吸收（排出體外）@@：PTH 主導 → 唯一不同步處，@@留鈣排磷（Ca↑、P↓）@@。"
+        },
+        {
+          "head": "總體結論與 mM 參考值",
+          "body": "人體調控核心是@@「留鈣排磷」@@，因此腎臟是決定血磷走向的關鍵器官。（灰字參考：胞外總鈣 2.5 mM / 游離 1.2 mM / 磷 1 mM；胞內鈣僅 1×10⁻⁷ M / 磷 1 mM。）"
         }
-      ]
-    },
-    {
-      "layout": "comparison_table",
-      "title": "四大鈣磷調節荷爾蒙完整比較表（PTH / Calcitonin / Vit D / FGF23）",
-      "subtitle": "一張表掌握來源、半衰期、各器官效應、血鈣血磷淨變化與臨床用途",
-      "source_ref": "PPT p.4–13｜共筆 p.4–7, 20–21",
-      "headers": [
-        "項目",
-        "PTH（副甲狀腺素）",
-        "Calcitonin（抑鈣素）",
-        "Vitamin D（維生素 D）",
-        "FGF23"
       ],
-      "rows": [
-        [
-          "來源／合成路徑",
-          "副甲狀腺；84 a.a. 單鏈胜肽（Pre-pro-PTH 115 a.a.）；活性在 @@N-terminal (1–34)@@",
-          "甲狀腺 @@parafollicular C cell@@；32 a.a.",
-          "D2 植物／D3 動物與皮膚 UV → 肝臟 25-hydroxylase → @@25(OH)D@@ → 腎臟 {{prof:1α-hydroxylase}} → @@1,25(OH)2D@@",
-          "骨骼 @@osteocyte（骨細胞）@@；血磷或 1,25(OH)2D 過多時分泌"
-        ],
-        [
-          "調控與半衰期",
-          "CaSR、Vit D、{{past:FGF23}} 皆抑制 PTH；=={{prof:半衰期只有 2 分鐘}}==（70% 肝、20% 腎代謝）",
-          "高血鈣刺激分泌；有副甲狀腺時作用極小",
-          "85% 結合 DBP、15% Albumin；@@25(OH)D 半衰期 2–3 週@@（驗庫存）、1,25(OH)2D 數小時",
-          "調節磷平衡的新興關鍵因子（亦抑制 PTH 合成與分泌）"
-        ],
-        [
-          "淨效應（血鈣／血磷）",
-          "@@Ca↑、P↓@@（但腎功能正常時尿鈣、尿磷皆↑）",
-          "@@Ca↓、P↓@@",
-          "@@Ca↑、P↑@@",
-          "@@Ca↓、P↓@@（強力排磷）"
-        ],
-        [
-          "小腸",
-          "間接藉 1,25(OH)2D 促 Ca、P 吸收",
-          "—",
-          "主戰場：直接促 Ca、P、Mg 吸收",
-          "間接（壓低 1,25(OH)2D）使吸收↓"
-        ],
-        [
-          "骨骼",
-          "接 @@osteoblast@@ 的 PTH/PTHrP 受體 → RANKL → 活化 osteoclast（釋放 Ca、P）",
-          "抑制 osteoclast（減少 Ca、P 釋放）",
-          "促骨吸收與成骨礦化；缺乏致孩童 @@Rickets@@／成人 @@Osteomalacia@@",
-          "由骨細胞合成釋出"
-        ],
-        [
-          "腎臟",
-          "遠端回收 Ca、Mg；近端抑制 P 再吸收（促排磷）、促 HCO₃⁻ 流失；活化 1α-hydroxylase",
-          "增加 Ca 與 Na 排出、抑制 P 再吸收",
-          "輕度增加 Ca、P 再吸收",
-          "抑制 @@NaPi-2a/2c@@（排磷↑）與抑制 1α-hydroxylase"
-        ],
-        [
-          "臨床必考重點",
-          "術中每 5 分鐘測 i-PTH 下降確認成功；{{past:PTHrP}} 接 PTH-1 受體但不被 i-PTH 測到",
-          "{{past:全甲狀腺切除不致高血鈣、MTC 不致低血鈣}}；MTC 腫瘤標記、急症降鈣、Paget's disease",
-          "測缺乏必驗 {{past:25(OH)D}}；過多量可由 25(OH)D > 100 確診（日曬過度不會中毒，因轉成 lumisterol）",
-          "CKD 時上升並抑制 1α-hydroxylase 加重低血鈣與次發性副甲亢"
-        ]
-      ],
-      "footer": {
-        "kind": "tip",
-        "title": "PTH-1 vs PTH-2 受體與 PTHrP 陷阱",
-        "body": "- @@PTH-1 receptor@@：PTH 與 {{past:PTHrP}} 皆可結合（親和力相同）。\n- @@PTH-2 receptor@@：只有 PTH 可結合。\n- {{past:PTHrP}} 由實體腫瘤（如肺癌）分泌，造成高血鈣、低血磷，但結構不同，抽血 {{past:i-PTH 會偏低}}（被高血鈣負回饋抑制）！"
+      "callout": {
+        "kind": "basic",
+        "title": "零基礎筆記：以後看到鈣磷題先問「骨頭還是腎臟？」",
+        "body": "只要發生在「小腸」或「骨頭」（如吃進 Vit D、餓很久的骨頭狂吸收 Hungry bone），鈣和磷永遠@@同方向@@移動；只有發生在「腎臟」受到 PTH 調控時，才會出現@@鈣上升、磷下降@@（或低下時鈣下降、磷上升）的反向變化！"
       }
     },
     {
       "layout": "narrative_figure",
-      "title": "FGF23 排磷路徑與鎂／磷對 PTH 的回饋細節",
-      "subtitle": "FGF23 與 PTH 都降血磷，但 FGF23 抑制 1α-hydroxylase（降血鈣），PTH 則活化 1α-hydroxylase（升血鈣）",
-      "source_ref": "PPT p.4, 13｜共筆 p.5, 7",
-      "image": "lec_14_fig_3.jpg",
-      "caption": "圖 3：骨細胞分泌之 FGF23 雙管齊下：於腎臟抑制 NaPi-2a/2c 促進尿磷排出，並抑制 1α-hydroxylase 減少 Calcitriol 生成與小腸磷吸收。",
+      "title": "PTH 結構、CaSR 負回饋與 Mg²⁺ 雙重調控效應",
+      "subtitle": "活性端在 N-terminal (1–34)；完整態 i-PTH 半衰期僅 2 分鐘，術中每 5 分鐘抽血即可判斷手術成功！",
+      "source_ref": "PPT p.4｜共筆 p.4–5",
+      "prose": "副甲狀腺素（Parathyroid hormone, PTH）是人體調控血鈣最核心的總指揮。了解它的@@裁切結構、極短半衰期與三重負回饋煞車@@，就能秒解所有檢驗與開刀題。",
       "bullets": [
         {
-          "head": "誰會抑制 PTH 分泌？（112 考古）",
-          "body": "- @@高血鈣（via CaSR，G-protein coupled receptor）@@。\n- @@Vitamin D（via 副甲狀腺核受體）@@。\n- @@FGF23@@（直接抑制 PTH 合成與分泌）。\n- 陷阱：單純「血磷（Phosphate）」過高@@比較不會直接抑制 PTH@@（反而因結合血鈣或降 Vit D 間接刺激 PTH）！"
+          "head": "合成與活性結構",
+          "body": "副甲狀腺細胞先合成前驅物 @@pre-pro-PTH（115 a.a.，含 25-6-84 序列）@@ → 經內質網與高基氏體裁切為 @@PTH (1–84)（84 a.a. 單鏈胜肽）@@ 釋入血液 → 再被肝腎分解為具完整生理活性的 @@N-terminal PTH (1–34)@@ 與功能未知的 C-terminal 片段。\n臨床檢驗一律測 intact-PTH（@@i-PTH@@），最能代表即時活性。"
         },
         {
-          "head": "鎂離子 vs 鈣離子對 PTH 調控（補充）",
-          "body": "- 高血鎂與高血鈣一樣會@@抑制 PTH@@。\n- 低血鈣會刺激 PTH，但@@低血鎂不會刺激 PTH（甚至抑制 PTH 分泌與反應）@@，故嚴重低血鎂會導致低血鈣。",
+          "head": "極短半衰期：2 分鐘！（老師說必考）",
+          "body": "=={{prof:PTH 半衰期只有 2 分鐘}}==（約 @@70% 由肝臟、20% 由腎臟@@代謝）；反之 C-terminal 片段幾乎 100% 由腎臟清除且半衰期較長（CKD 患者易累積）。因此副甲狀腺腺瘤切除術中，@@每 5 分鐘抽一次 i-PTH@@ 若明顯驟降，即確認腫瘤已成功切除！",
+          "exam": true
+        },
+        {
+          "head": "三重負回饋抑制機制（112 考古）",
+          "body": "1. @@血鈣升高@@：結合副甲狀腺表面的 @@CaSR（calcium-sensing receptor，GPCR）@@，立即抑制 PTH 分泌。\n2. @@Vitamin D（1,25(OH)₂D）@@：結合副甲狀腺細胞核受體，抑制 PTH 基因轉錄。\n3. @@{{past:FGF23}}@@：直接抑制 PTH 合成與分泌（國考與老師強調必記）。\n@@陷阱：單純「血磷升高」不會直接抑制 PTH@@，反而會結合血鈣並刺激 FGF23／壓低 Vit D 而間接促進 PTH 分泌。"
+        },
+        {
+          "head": "鎂離子（Mg²⁺）對 PTH 的雙重效應（進階關鍵）",
+          "body": "- 高血鎂與高血鈣相似，會活化 CaSR 而@@抑制 PTH 分泌@@。\n- @@輕度低血鎂@@可輕微刺激 PTH，但@@嚴重低血鎂@@反而會@@抑制 PTH 釋放並降低目標器官對 PTH 的反應@@，導致難以矯正的低血鈣（補鈣前務必同時補鎂！）。",
           "low_priority": true
         }
-      ]
-    },
-    {
-      "layout": "contrast_columns",
-      "title": "高血鈣（Hypercalcemia > 10.5 mg/dL）：臨床表現與 PTH 分類",
-      "subtitle": "口訣把握「抑制神經肌肉」—— 看到沒力想睡就對了；分類第一刀永遠先抽 i-PTH！",
-      "source_ref": "PPT p.14–17｜共筆 p.9–10",
-      "columns": [
-        {
-          "title": "臨床表現（神經肌肉抑制）",
-          "bullets": [
-            {
-              "head": "神經／眼／肌肉",
-              "body": "- CNS：嗜睡（{{past:Lethargy}}）、遲鈍、昏迷。\n- 眼：帶狀角膜病變（band keratopathy）。\n- 神經肌肉：虛弱無力、近端肌病變（==不是肌肉抽筋 tetany／Chvostek's sign，那是低血鈣！==）。"
-            },
-            {
-              "head": "腸胃／心血管",
-              "body": "- GI：便秘（{{past:Constipation}}）、噁心。\n- CV：負變時（@@bradycardia、短 QT@@）但正變力（心肌收縮力↑）。"
-            },
-            {
-              "head": "泌尿／全身",
-              "body": "- GU：多尿（polyuria）、{{past:腎結石（renal stone）}}。\n- 全身：高氯血酸中毒（hyperchloremic acidosis）、全身鈣化。"
-            },
-            {
-              "head": "速記口訣",
-              "body": "「酸中毒想睡沒力．結石多尿便秘噁心．Brady 短 QT．但有心臟收縮力」。"
-            }
-          ]
-        },
-        {
-          "title": "診斷第一刀：抽血看 i-PTH",
-          "bullets": [
-            {
-              "head": "PTH-dependent（i-PTH ↑ 或未被抑制正常）",
-              "body": "1. @@Primary hyperparathyroidism@@（Adenoma 80%、Hyperplasia 15% [MEN1/2]、Carcinoma 極少、Ectopic、Exogenous）→ 多半開刀根治。\n2. @@Variant forms（像 PTH 造成但先別開刀！）@@：{{past:FBHH}}、Lithium 治療、CKD 三發性副甲亢（Tertiary HPT）。",
-              "exam": true
-            },
-            {
-              "head": "PTH-independent（i-PTH ↓）",
-              "body": "因下游血鈣升高而負回饋壓抑正常副甲狀腺：\n- 惡性腫瘤（Solid tumor PTHrP、{{past:Lymphoma}}、Multiple myeloma）。\n- 肉芽腫疾病（TB、Sarcoidosis）。\n- 內分泌（Thyrotoxicosis）、長期臥床（Immobilization）、VIPoma。\n- 藥物（{{past:Thiazide}}、Vit D/A 過量）、急性腎衰、Milk-alkali syndrome。"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "layout": "comparison_table",
-      "title": "PTH-dependent 高血鈣鑑別：Adenoma、MEN1/2 與 FBHH",
-      "subtitle": "重點區分「會結石要開刀的原發性副甲亢」與「良性低尿鈣免開刀的 FBHH」",
-      "source_ref": "PPT p.19–30｜共筆 p.10–13, 22",
-      "headers": [
-        "疾病",
-        "比例／基因與特徵",
-        "典型表現與實驗室變化",
-        "處置重點"
       ],
-      "rows": [
-        [
-          "Parathyroid adenoma",
-          "佔原發性副甲亢 @@80%@@；常為單顆（多在下副甲狀腺）",
-          "Ca↑、i-PTH↑、P↓、尿鈣↑（易腎結石 < 20%）；骨頭可見 subperiosteal resorption、指骨透亮、顱骨椒鹽狀（salt-and-pepper）",
-          "切除腺瘤（治癒率 @@95%@@）；術前 99mTc + SPECT 定位、術中每 5 分鐘測 i-PTH"
-        ],
-        [
-          "MEN1（Wermer's）",
-          "佔 Hyperplasia（15%）代表之一；@@11q13 MENIN gene@@",
-          "必記 {{past:3P}}：@@Parathyroid hyperplasia (90%)@@、Pancreatic tumor（30–70%，含 insulinoma / gastrinoma [Z-E]）、Pituitary adenoma（15–50%）",
-          "全切 4 顆並將 1/2 顆植入前臂（復發率 20%）；==無 pheochromocytoma！=="
-        ],
-        [
-          "MEN2A / 2B（Sipple's）",
-          "@@Chr 10 RET gene@@ 突變",
-          "- 2A：Thyroid medullary carcinoma (90%)、Pheochromocytoma (50%)、{{past:Parathyroid hyperplasia}} (10–25%)\n- 2B：MTC (90%)、Pheo (50%)、Mucosal neuroma (40–50%)",
-          "RET 突變可預防性切甲狀腺；==術前必排除 pheochromocytoma 防高血壓危症=="
-        ],
-        [
-          "{{past:FBHH}}（家族性良性低尿鈣高血鈣）",
-          "AD 遺傳；副甲狀腺與腎臟 @@CaSR 失去功能@@（對鈣不敏感）",
-          "終身無症狀輕度高血鈣（@@10.5–12 mg/dL@@，少有 > 14 急症）、PTH 未抑制、P↓、==低尿鈣（< 50 mg/24hr，Cca/Ccr < 0.01）==",
-          "==通常不需開刀！==（唯父母皆帶基因之新生兒若雙重突變重度高血鈣才出生後開刀）"
-        ],
-        [
-          "Lithium therapy",
-          "鋰鹽調高副甲狀腺分泌 PTH 之 set-point",
-          "表現類似 FBHH pattern（高血鈣、PTH 高、低尿鈣）",
-          "先停藥觀察；若 Ca > 11.5 mg/dL 懷疑潛在副甲亢再考慮手術"
-        ]
-      ],
-      "footer": {
-        "kind": "warning",
-        "title": "Primary HPT vs FBHH：一秒分辨靠「尿鈣」與「血鈣高低」",
-        "body": "- Primary HPT：Ca 常 > 11.5、高尿鈣 → 容易{{past:腎結石}} → 評估開刀。\n- FBHH：Ca 多在 10.5–12（良性）、低尿鈣（< 50 mg/24hr、Cca/Ccr < 0.01）→ 不開刀（切了也沒用，因受器異常）。"
+      "callout": {
+        "kind": "basic",
+        "title": "零基礎筆記：CaSR 像恆溫空調的感測器",
+        "body": "血鈣一升到偏高（冷氣夠冷），CaSR 就按下「關機鍵」不讓副甲狀腺放 PTH。若 CaSR 基因壞掉（後面講到的 FBHH），感測器變成近視眼，以為血鈣還不夠高，就會一直不關機，造成輕度高血鈣！"
       }
     },
     {
       "layout": "comparison_table",
-      "title": "PTH-independent 高血鈣（i-PTH↓）病因與四階段治療",
-      "subtitle": "重點區分「鈣↑磷↓（PTHrP／VIPoma）」vs「鈣↑磷↑（Lymphoma／肉芽腫／Vit D）」",
-      "source_ref": "PPT p.31–38｜共筆 p.13–15",
+      "title": "PTH 三大標靶器官生物效應與 PTHrP／受體鑑別",
+      "subtitle": "PTH 必須先拜託 Osteoblast 才能活化 Osteoclast；腫瘤 PTHrP 接同一受體但不被 i-PTH 測到",
+      "source_ref": "PPT p.5–6｜共筆 p.4–5",
       "headers": [
-        "分類／疾病",
-        "機轉重點",
-        "鈣／磷變化",
-        "關鍵治療／藥物"
+        "標靶器官／受體",
+        "局部鈣磷淨變化",
+        "詳細分子與生理機轉",
+        "臨床與考古關鍵陷阱"
       ],
       "rows": [
         [
-          "Solid tumor（如肺癌）",
-          "分泌 {{past:PTHrP}} 作用於 PTH-1 receptor（血檢 i-PTH↓）",
-          "Ca↑、P↓（尿鈣↑）",
-          "治療原發腫瘤 + Bisphosphonates（主力）"
+          "骨骼（Bone）\n（直接作用）",
+          "鈣↑、磷↑\n（同步釋放）",
+          "PTH 結合 @@osteoblast（成骨細胞）@@表面的 PTH/PTHrP 受體 → 增加 @@RANKL@@ 表現（壓低 OPG）→ 與蝕骨前驅細胞的 RANK 結合 → 活化 @@osteoclast@@ 進行骨吸收",
+          "==陷阱：PTH 不是直接結合在 osteoclast 上！== 必須透過 osteoblast 間接轉傳（113-47 必考）"
         ],
         [
-          "{{past:Lymphoma}} / Leukemia",
-          "活化 @@1α-hydroxylase@@ → 1,25(OH)₂D ↑ → 腸吸收↑",
-          "Ca↑、P↑",
-          "=={{past:Glucocorticoid}}==（抑制 1α-hydroxylase）+ Bisphosphonates"
+          "腎臟（Kidney）\n（直接作用）",
+          "鈣↑、磷↓\n（唯一不同步！）",
+          "- 遠端腎小管（DCT）：促進 @@Ca²⁺（與 Mg²⁺）再吸收@@\n- 近端腎小管（PCT）：抑制 @@NaPi-2a/2c@@ 促排磷、促 @@HCO₃⁻ 流失@@（致高氯酸中毒）、活化 {{prof:1α-hydroxylase}}",
+          "雖然 DCT 回收鈣，但原發性副甲亢時因血鈣過高、過濾鈣量大增，整體@@尿鈣與尿磷仍然皆高@@！"
         ],
         [
-          "Multiple myeloma",
-          "分泌 osteolytic factors（TNF、IL-1、IL-6）破壞骨頭",
-          "Ca↑、P↑",
-          "Bisphosphonates + Glucocorticoid"
+          "小腸（Gut）\n（間接作用）",
+          "鈣↑、磷↑\n（同步吸收）",
+          "PTH 本身不直接作用於腸道，而是藉腎臟活化生成的 @@1,25(OH)₂D@@ 增加小腸黏膜吸收鈣與磷",
+          "腎衰竭患者缺乏 1α-hydroxylase → 無法產生 1,25(OH)₂D → 腸道吸收鈣崩潰"
         ],
         [
-          "肉芽腫疾病（TB、Sarcoidosis）",
-          "IFN-γ 活化且失去負回饋 → 1α-hydroxylase ↑ → 1,25(OH)₂D ↑",
-          "Ca↑、P↑",
-          "治療潛在疾病 + Glucocorticoid"
+          "@@PTH-1 receptor@@ vs @@PTH-2 receptor@@",
+          "受體專一性鑑別",
+          "- @@PTH-1 receptor@@：PTH 與 {{past:PTHrP}} 皆可結合（親和力相同）。\n- @@PTH-2 receptor@@：僅 PTH 可結合。",
+          "正常生理下 PTHrP 調控乳腺、皮膚與毛囊發育"
         ],
         [
-          "藥物（Thiazide、Vit D/A）",
-          "{{past:Thiazide}} 促遠端腎小管鈣再吸收；Vit D > 100 ng/mL 中毒；Vit A 促骨吸收",
-          "Vit D：Ca↑、P↑",
-          "停藥；Vit D/A 中毒可用 Glucocorticoid"
-        ],
-        [
-          "其他（甲亢、臥床、VIPoma、ARF、Milk-alkali）",
-          "甲亢高骨轉換；VIP 接 PTH/PTHrP 受體；ARF 尿鈣排不出；Milk-alkali 同時吃鈣與鹼（@@不促骨吸收@@）",
-          "Milk-alkali：高鈣＋@@代謝性鹼中毒@@＋腎損傷",
-          "治療潛在病因、停止攝入鈣與鹼性胃藥"
+          "{{past:PTHrP}}（實體腫瘤分泌）",
+          "血鈣↑、血磷↓\n（抽血 i-PTH ↓！）",
+          "由上皮／間質惡性腫瘤（如鱗狀細胞肺癌）大量分泌，模擬 PTH 作用於 PTH-1 receptor",
+          "==結構與 PTH 不同，常規 i-PTH 檢驗測不到！== 故臨床呈現「高鈣、低磷、i-PTH 被負回饋壓低」"
         ]
       ],
       "footer": {
         "kind": "tip",
-        "title": "高血鈣急症四階段治療（背熟起效時間與禁忌！）",
-        "body": "1. @@Hydration（首選第一步！）@@：靜脈大量輸注 Normal saline（同時補 K⁺、Mg²⁺），務必先補水；==絕對不可使用 Thiazide 利尿劑（會留鈣惡化！）==，必要時於補水充足後才用 loop diuretic。\n2. @@Calcitonin（速效）@@：2–8 U/kg IM Q12H，24 小時內降鈣（但短期易失效）。\n3. @@Bisphosphonates（長效）@@：Pamidronate 60–90 mg IV 或 Zoledronate 4 mg；==無法在 8–24 小時內立即達最大藥效==，約 3–5 天達血鈣最低點，維持約 1 個月。\n4. @@Glucocorticoid@@：抑制 1α-hydroxylase，適合 multiple myeloma、lymphoma、sarcoidosis、Vit A/D 中毒。"
+        "title": "PTH 與 PTHrP 秒分辨技巧",
+        "body": "看到病人「高血鈣 ＋ 低血磷」，第一步立刻看 i-PTH：若 @@i-PTH 偏高或未被抑制正常@@ → 副甲狀腺本身問題；若 @@i-PTH 偏低@@ → 高度懷疑實體腫瘤分泌 {{past:PTHrP}} 在冒充 PTH！"
       }
     },
     {
+      "layout": "contrast_columns",
+      "title": "Calcitonin（抑鈣素）：結構、微弱生理角色與臨床用途",
+      "subtitle": "來自甲狀腺 C 細胞的 32 a.a. 胜肽；在有副甲狀腺的人體內影響極小，切甲狀腺不會變高血鈣！",
+      "source_ref": "PPT p.7–9｜共筆 p.5",
+      "columns": [
+        {
+          "title": "結構、分泌與生物效應",
+          "bullets": [
+            {
+              "head": "來源與結構",
+              "body": "由甲狀腺濾泡旁 C 細胞（@@parafollicular C cell@@，屬神經內分泌細胞，僅佔甲狀腺質量 0.1%）分泌之 @@32 a.a. 胜肽@@。"
+            },
+            {
+              "head": "刺激與淨效應（Ca↓、P↓）",
+              "body": "高血鈣刺激分泌；整體作用為降血鈣與降血磷：\n- @@骨骼@@：直接抑制 osteoclast 介導的骨吸收。\n- @@腎臟@@：增加尿鈣與尿鈉排出（natriuresis），抑制磷再吸收。"
+            },
+            {
+              "head": "生理重要性極小（高頻必考！）",
+              "body": "只要副甲狀腺存在，calcitonin 對日常血鈣調節幾乎沒有決定性影響。兩大經典臨床實證：\n- {{past:全甲狀腺切除不致高血鈣}}（缺 calcitonin 也沒事）。\n- @@甲狀腺髓質癌（MTC）@@分泌爆量 calcitonin，病人仍@@不會發生低血鈣@@。",
+              "exam": true
+            }
+          ]
+        },
+        {
+          "title": "三大臨床應用價值",
+          "bullets": [
+            {
+              "head": "1. MTC 腫瘤標記（Tumor marker）",
+              "body": "甲狀腺髓質癌（medullary thyroid carcinoma）源於 C 細胞；理論上根除甲狀腺與腫瘤後血中不應再測到 calcitonin，若數值再度上升即高度懷疑@@殘餘病灶或轉移復發@@。"
+            },
+            {
+              "head": "2. 急性高血鈣危症（速效降鈣）",
+              "body": "透過抑制 osteoclast 在 @@24 小時內@@快速降低血鈣（2–8 U/kg IM Q12H），常作為等待 bisphosphonate 起效前的過渡救援藥，但短期易出現受體脫敏（tachyphylaxis）。"
+            },
+            {
+              "head": "3. Paget's disease（骨質過度翻轉）",
+              "body": "用於治療 osteoclast 過度活化與骨骼異常重塑之 Paget's disease；@@目前不建議常規用於慢性骨質疏鬆症治療@@。"
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "零基礎筆記：別把「甲狀腺全切除後低血鈣」誤怪給 Calcitonin",
+        "body": "甲狀腺切除術後如果發生低血鈣，是因為不小心切傷或影響了黏在甲狀腺背面的@@副甲狀腺（PTH 下降）@@，跟 calcitonin 一點關係也沒有！而且沒有 calcitonin 本身並不會讓血鈣飆高。"
+      }
+    },
+    {
+      "layout": "pathway_steps",
+      "title": "Vitamin D 合成路徑、DBP 結合蛋白與生物效應",
+      "subtitle": "記憶鐵律：驗缺乏看「庫存態 25(OH)D」（半衰期 2–3 週），腎臟 1α-hydroxylase 是活化關鍵！",
+      "source_ref": "PPT p.10–12｜共筆 p.6",
+      "prose": "維生素 D 本質上是類固醇荷爾蒙家族，分為植物來源 @@D2（ergocalciferol）@@ 與動物／皮膚來源 @@D3（cholecalciferol）@@，必須經過「皮膚 → 肝臟 → 腎臟」兩次羥化才會變成真正具活性的荷爾蒙。",
+      "steps": [
+        {
+          "step_label": "Step 1｜皮膚",
+          "title": "UVB 照射將 7-dehydrocholesterol 轉為 Vitamin D3",
+          "detail": "表皮細胞在日曬數小時內合成 Vit D3（飲食亦提供大部分來源）。@@長時間曝曬不會造成維生素 D 中毒@@，因為過多前驅物會自動轉化為無活性的 @@lumisterol@@（只有口服過量才會中毒！）。"
+        },
+        {
+          "step_label": "Step 2｜肝臟",
+          "title": "25-hydroxylase → 25(OH)D（Calcifediol）",
+          "detail": "血中主要循環與儲存形式，半衰期約 @@2–3 週@@。因此臨床懷疑維生素 D 缺乏或過量（> 100 ng/mL）時，一律檢測 {{past:25(OH)D}}！"
+        },
+        {
+          "step_label": "Step 3｜腎臟",
+          "title": "{{prof:1α-hydroxylase}} → 1,25(OH)₂D（Calcitriol）",
+          "detail": "具完整生物活性的最終形式（半衰期僅@@數小時@@），主要由腎臟近端腎小管（受 PTH 刺激）製造；此外@@巨噬細胞（macrophage，肉芽腫疾病失控源頭！）與角質細胞（keratinocytes）@@也能合成。活性足夠時腎臟會改轉成無活性的 24,25(OH)₂D。"
+        },
+        {
+          "step_label": "結合蛋白",
+          "title": "DBP（85%）與 Albumin（15%）攜帶運輸",
+          "detail": "脂溶性需靠蛋白載運：DBP 濃度為 Vit D 代謝物 50 倍（@@肝病／腎病症候群下降；懷孕／雌激素使用上升@@），對 25(OH)D 親和力是 1,25(OH)₂D 的 30 倍。游離態（free form）極少：25(OH)D 僅 0.03%、1,25(OH)₂D 僅 0.4%。"
+        },
+        {
+          "step_label": "生理效應",
+          "title": "整體淨結果：血鈣↑、血磷↑",
+          "detail": "- @@小腸（主戰場）@@：直接大幅促進鈣、磷、鎂吸收。\n- @@骨骼@@：促進 osteoclast 骨吸收與 osteoblast 骨礦化（缺乏致孩童 @@Rickets 佝僂症@@、成人 @@Osteomalacia 軟骨症@@）。\n- @@腎臟（較弱）@@：輕度增加鈣、磷再吸收。"
+        }
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "零基礎筆記：為什麼腎衰竭病人會骨頭軟掉又低血鈣？",
+        "body": "因為皮膚和肝臟雖然能做出 25(OH)D，但最後一哩路「1α-hydroxylase」主要住在腎臟！慢性腎病壞掉後，沒辦法產生活性的 1,25(OH)₂D，腸子不吸收鈣 → 低血鈣 → 刺激副甲狀腺瘋狂加班 → 次發性副甲亢。"
+      }
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "FGF23（纖維母細胞生長因子 23）：強力排磷關鍵因子",
+      "subtitle": "FGF23 與 PTH 都降血磷，但 FGF23 抑制 1α-hydroxylase（降血鈣），PTH 則活化它（升血鈣）",
+      "source_ref": "PPT p.13｜共筆 p.7–8",
+      "image": "lec_14_fig_3.jpg",
+      "caption": "圖 3：骨細胞（osteocyte）分泌之 FGF23 雙管齊下：於腎臟抑制 NaPi-2a/2c 促進尿磷排出，並抑制 1α-hydroxylase 減少 Calcitriol 生成與小腸磷吸收。",
+      "prose": "當血磷或活性維生素 D（1,25(OH)₂D）過高時，住在骨頭裡面的 @@骨細胞（osteocyte）@@ 會分泌 FGF23。教授特別提醒「這是國考愛考、非常強力的排磷因子」，其整體淨結果是@@血磷↓、血鈣↓@@。",
+      "bullets": [
+        {
+          "head": "三大核心作用機轉",
+          "body": "1. @@腎臟強力排磷@@：抑制近端腎小管鈉依賴型磷共同轉運體（@@NaPi-2a 與 NaPi-2c@@），讓尿磷大量排出。\n2. @@壓低活性維生素 D@@：直接抑制腎臟 {{prof:1α-hydroxylase}}，減少 1,25(OH)₂D 生成，進而@@間接減少小腸吸收鈣與磷@@。\n3. @@負回饋抑制 PTH@@：直接抑制副甲狀腺合成與分泌 PTH。"
+        },
+        {
+          "head": "臨床與國考連結（CKD-MBD / TIO / XLH）",
+          "body": "- @@慢性腎病（CKD）@@：GFR 下降使血磷升高，刺激 FGF23 飆升；過高 FGF23 會壓低活性 Vit D 並與死亡率正相關。\n- @@腫瘤誘發骨軟化症（TIO）與 X 染色體低磷佝僂症（XLH）@@：均因 FGF23 過度分泌導致頑固性低血磷與骨軟化（補充概念）。",
+          "low_priority": true
+        }
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "零基礎筆記：PTH vs FGF23 兩秒對比",
+        "body": "兩個都會「抑制 NaPi 讓腎臟排磷」，但對 1α-hydroxylase 完全相反：@@PTH 踩油門（活化 1α-OHase → 升血鈣）@@；@@FGF23 踩煞車（抑制 1α-OHase → 降血鈣、降 Vit D、降 PTH）@@。"
+      }
+    },
+    {
+      "layout": "comparison_table",
+      "title": "四大鈣磷調節荷爾蒙完整比較表（一頁複習）",
+      "subtitle": "把 PTH、Calcitonin、Vitamin D 與 FGF23 的來源、半衰期、腸骨腎與淨效應一次收斂",
+      "source_ref": "PPT p.4–13｜共筆 p.4–7, 20–21",
+      "headers": [
+        "項目",
+        "PTH",
+        "Calcitonin",
+        "Vitamin D",
+        "FGF23"
+      ],
+      "rows": [
+        [
+          "來源／結構",
+          "副甲狀腺；84 a.a.（活性在 N 端 1–34）",
+          "甲狀腺 C cell；32 a.a.",
+          "皮膚／飲食 → 肝 25(OH)D → 腎 1,25(OH)₂D",
+          "骨細胞（osteocyte）"
+        ],
+        [
+          "半衰期／調控",
+          "==2 分鐘==；受 CaSR、Vit D、FGF23 抑制",
+          "高血鈣刺激；生理影響極微弱",
+          "25(OH)D：@@2–3 週@@；1,25(OH)₂D：數小時",
+          "高血磷與高 1,25(OH)₂D 刺激分泌"
+        ],
+        [
+          "淨效應（血）",
+          "@@Ca↑、P↓@@（尿鈣尿磷皆↑）",
+          "@@Ca↓、P↓@@",
+          "@@Ca↑、P↑@@",
+          "@@Ca↓、P↓@@"
+        ],
+        [
+          "小腸作用",
+          "間接（藉 Vit D）促 Ca、P 吸收",
+          "—",
+          "直接主戰場：促 Ca、P、Mg 吸收",
+          "間接（壓低 Vit D）降 Ca、P 吸收"
+        ],
+        [
+          "骨骼作用",
+          "經 osteoblast → RANKL 促骨吸收（Ca↑P↑）",
+          "抑制 osteoclast（Ca↓P↓）",
+          "促骨吸收＋成骨礦化",
+          "由骨細胞合成釋出"
+        ],
+        [
+          "腎臟作用",
+          "DCT 收 Ca/Mg；PCT 排 P/HCO₃⁻、活化 1α-OHase",
+          "促尿鈣與尿鈉排出、排磷",
+          "輕度增 Ca、P 再吸收",
+          "抑 NaPi-2a/2c 排 P、抑 1α-OHase"
+        ],
+        [
+          "核心考點",
+          "術中 5 min 測 i-PTH；PTHrP 不被測到",
+          "MTC 腫瘤標記；切甲狀腺不致高鈣",
+          "缺乏必驗 {{past:25(OH)D}}；Rickets / Osteomalacia",
+          "抑 PTH、抑 1α-OHase、強力排磷"
+        ]
+      ]
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "高血鈣（Hypercalcemia > 10.5 mg/dL）：機轉與全系統症狀",
+      "subtitle": "總原則是「入多出少」，臨床表現把握「抑制神經肌肉」——看到沒力、想睡、便秘就對了！",
+      "source_ref": "PPT p.14–15｜共筆 p.9",
+      "columns": [
+        {
+          "title": "三大致病大原則（入多出少）",
+          "bullets": [
+            {
+              "head": "1. 小腸吸收增加（Enteral uptake↑）",
+              "body": "例如 Vitamin D 中毒、肉芽腫疾病（TB / sarcoidosis）、lymphoma 活化 1α-hydroxylase，或 Milk-alkali syndrome 同時吃大量鈣與鹼。"
+            },
+            {
+              "head": "2. 骨骼釋放增加（Bone resorption↑）",
+              "body": "例如原發性副甲狀腺亢進、惡性腫瘤分泌 PTHrP 或骨溶解因子（multiple myeloma）、甲狀腺亢進、長期臥床、Vit A 過多。"
+            },
+            {
+              "head": "3. 腎臟排出減少（Renal excretion↓）",
+              "body": "例如 {{past:Thiazide}} 利尿劑增加遠端腎小管鈣回收、FBHH（腎臟 CaSR 失能導致低尿鈣）、急性腎衰竭（尿鈣排不出）。"
+            }
+          ]
+        },
+        {
+          "title": "全系統臨床表現（神經肌肉抑制）",
+          "bullets": [
+            {
+              "head": "CNS／眼部／神經肌肉",
+              "body": "- CNS：嗜睡（{{past:Lethargy}}）、遲鈍（stupor）、昏迷（coma）。\n- 眼：@@帶狀角膜病變（band keratopathy）@@（角膜鈣質沉積）。\n- NM：虛弱無力、近端肌病變（==不是抽筋 tetany／Chvostek's sign，那是低血鈣！==）。"
+            },
+            {
+              "head": "腸胃（GI）／心血管（CV）",
+              "body": "- GI：@@便秘（{{past:Constipation}}）@@（腸道平滑肌鬆弛不動）、噁心。\n- CV：負變時（@@bradycardia、短 QT@@）但正變力（@@心肌收縮力↑@@，心跳慢時維持心輸出量）。"
+            },
+            {
+              "head": "泌尿（GU）／全身代謝",
+              "body": "- GU：多尿（polyuria，鈣干擾腎臟濃縮功能）、@@{{past:腎結石（renal stone）}}@@。\n- 全身：@@高氯血酸中毒（hyperchloremic acidosis）@@、全身組織鈣化。"
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "零基礎筆記：高血鈣速記順口溜",
+        "body": "「@@酸中毒想睡沒力．結石多尿便秘噁心．Brady 短 QT．但有心臟收縮力@@」。（記住：高鈣抑制神經肌肉所以沒力；低鈣興奮神經肌肉所以抽筋！）"
+      }
+    },
+    {
+      "layout": "pathway_steps",
+      "title": "高血鈣診斷第一刀：抽 i-PTH 分 PTH-dependent vs independent",
+      "subtitle": "永遠先確定是「真高血鈣」，接著只要一管 i-PTH 就能把所有病因切得乾乾淨淨！",
+      "source_ref": "PPT p.16–17｜共筆 p.9–10",
+      "prose": "面對一位血鈣 > 10.5 mg/dL 的病患，診斷流程並不複雜，依序執行下列四步即可快速定位：",
+      "steps": [
+        {
+          "step_label": "Step 1",
+          "title": "先確認是否為「真高血鈣」（校正白蛋白）",
+          "detail": "套用公式 {{past:Ca + 0.8 × (4 - albumin)}}，排除脫水／血液濃縮或高蛋白血症導致的假性升高；必要時直接抽測游離鈣（ionized Ca）。"
+        },
+        {
+          "step_label": "Step 2",
+          "title": "抽血檢驗 intact-PTH（i-PTH）——最關鍵分水嶺！",
+          "detail": "正常情況下高血鈣會負回饋把 i-PTH 壓到極低。\n- @@若 i-PTH 升高或「未被抑制落在正常值」@@ → 屬於 @@PTH-dependent 高血鈣@@（問題在副甲狀腺本身！）。\n- @@若 i-PTH 被壓低（suppressed）@@ → 屬於 @@PTH-independent 高血鈣@@（副甲狀腺很正常，兇手在外面！）。"
+        },
+        {
+          "step_label": "Step 3A",
+          "title": "PTH-dependent 下一步：測 24 小時尿鈣與 CCCR 排除變異型",
+          "detail": "- @@高尿鈣@@ → 原發性副甲亢（Adenoma 80%、Hyperplasia 15%、Carcinoma 極罕見、Ectopic、Exogenous）→ 評估手術條件。\n- @@低尿鈣（< 50 mg/24h、Cca/Ccr < 0.01）@@ → 務必先排除 {{past:FBHH}} 與 Lithium 治療（兩者皆為@@免開刀的變異型！@@）及 CKD 三發性副甲亢。"
+        },
+        {
+          "step_label": "Step 3B",
+          "title": "PTH-independent 下一步：看血磷與查腫瘤／Vit D／藥物",
+          "detail": "- @@高鈣、低磷@@ → 實體腫瘤分泌 {{past:PTHrP}} 或 VIPoma。\n- @@高鈣、高磷@@ → Lymphoma／肉芽腫疾病（TB、Sarcoidosis）、Multiple myeloma、Vit D/A 中毒、甲亢、臥床或 Milk-alkali syndrome（併代謝性鹼中毒）。"
+        }
+      ],
+      "footer": {
+        "kind": "exam",
+        "title": "113 考古必殺陷阱：高鈣但 i-PTH「正常」算哪一類？",
+        "body": "血鈣都已經高過 10.5 mg/dL 了，正常副甲狀腺早就應該被負回饋「壓扁到接近 0」。如果這時 i-PTH 還停在正常範圍，代表它@@沒有被正常抑制（inappropriately normal）@@，一樣歸類在 ==PTH-dependent==！"
+      }
+    },
+    {
+      "layout": "comparison_table",
+      "title": "PTH-dependent 高血鈣：PHPT 三大病因與手術治療策略",
+      "subtitle": "Adenoma 佔 80%（切除治癒率 95%）；術前 99mTc+SPECT 定位、術中每 5 分鐘測 i-PTH",
+      "source_ref": "PPT p.18–19, 22–23｜共筆 p.10–11",
+      "headers": [
+        "病因與比例",
+        "病理與典型表現",
+        "骨骼／腎臟併發症",
+        "首選處置與成功率"
+      ],
+      "rows": [
+        [
+          "Parathyroid adenoma\n（@@約 80%@@，最常見）",
+          "單顆腺瘤自主分泌 PTH（多位於下副甲狀腺）；偶發性（sporadic）無家族史；60 歲以上年發生率 0.2%、盛行率 ≥ 1%",
+          "Ca↑、i-PTH↑、P↓、尿鈣↑（@@腎結石 < 20%@@）；骨頭：@@subperiosteal resorption@@、指骨通透性增加、顱骨椒鹽狀（@@salt-and-pepper skull@@）、骨鬆",
+          "切除單顆腺瘤，治癒率 @@95%@@、幾乎不復發；術前 99mTc + SPECT 定位、術中@@每 5 分鐘抽 i-PTH@@ 確認驟降"
+        ],
+        [
+          "Parathyroid hyperplasia\n（@@約 15%@@）",
+          "四顆副甲狀腺同時增生腫大，高度提示家族遺傳（如 MEN1、MEN2A 或家族性孤立性副甲亢）",
+          "同上，另需警覺 MEN 合併症（如 MEN1 的 Z-E syndrome 胃潰瘍、MEN2 的 pheochromocytoma 高血壓）",
+          "++切除 3.5 顆或全切 4 顆並將 1/2 顆植入前臂++（復發率約 20%，種前臂方便未來再處理，避免脖子神經血管風險）"
+        ],
+        [
+          "Parathyroid carcinoma\n（極少見）",
+          "惡性腫瘤，常伴隨極度偏高的 PTH（PTH↑↑↑）與嚴重高血鈣",
+          "明顯骨病變、腎結石與全身症狀，觸診偶可摸到頸部硬塊",
+          "完整手術切除（en bloc resection）；必要時內科降鈣控制"
+        ],
+        [
+          "內科治療（無法開刀者）",
+          "無理想根治藥物",
+          "停經後婦女若不適合開刀",
+          "Estrogen replacement 僅具微弱降鈣（約降 1 mg/dL）與減緩骨鬆效果"
+        ]
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "零基礎筆記：為什麼增生症要把半顆副甲狀腺種到「前臂」？",
+        "body": "如果 4 顆全切光，病人會變成終身重度低血鈣；但全留著又會高血鈣。把半顆種在手腕／前臂肌肉裡，萬一將來又增生復發，醫師只要局部麻醉切一小段手臂就好，不必在滿是疤痕、喉返神經與頸動脈的脖子裡二次開刀！"
+      }
+    },
+    {
+      "layout": "criteria_checklist",
+      "title": "無症狀副甲狀腺亢進：手術八大適應症與追蹤指引（PPT p.24–26）",
+      "subtitle": "118 魔法考點 #2！教授提醒「年輕但想開的就要開！」— 牢記八個條件與不開刀追蹤不含年紀",
+      "source_ref": "PPT p.24–26｜共筆 p.11–12, 23｜Bilezikian 2014 & 2022",
+      "criteria_meta": "有症狀者（腎結石、脆弱性骨折、明顯高血鈣症狀）一律建議手術。若為無症狀原發性副甲亢，符合下列任一條件即建議執行副甲狀腺切除術（{{prof:副甲狀腺開刀八個條件}}）：",
+      "bullets": [
+        {
+          "head": "血鈣過高或危症史（2 項）",
+          "body": "1. 血清鈣高於正常上限（10.5 mg/dL）@@> 1 mg/dL@@，即 @@Ca > 11.5 mg/dL@@。\n2. 曾有危及生命之高血鈣危症（life-threatening hypercalcemia）病史。",
+          "exam": true
+        },
+        {
+          "head": "腎臟功能受損與結石（2 項）",
+          "body": "3. @@Ccr（或 eGFR）< 60 mL/min@@（註：追蹤期間若年下降 > 3 mL/min 亦須轉手術）。\n4. 影像學確認存在@@腎結石（nephrolithiasis）@@。"
+        },
+        {
+          "head": "24 小時高尿鈣（1 項，注意新舊版切點）",
+          "body": "5. 2022 新版：@@男性 > 300 mg/day、女性 > 250 mg/day@@（2014 舊版：> 400 mg/day）。\n==陷阱：低尿鈣（< 50 mg/day，懷疑 FBHH）或「尿白蛋白 > 400 mg」皆非手術適應症！=="
+        },
+        {
+          "head": "骨骼密度下降與骨折（2 項）",
+          "body": "6. DXA 骨密度 @@T-score < -2.5@@（須位於腰椎、髖部或遠端 1/3 橈骨）。\n7. X 光或 VFA 確認@@脊椎骨折（vertebral fracture）@@或非創傷性骨折。"
+        },
+        {
+          "head": "病人年齡與意願（118 魔法關鍵！）",
+          "body": "8. {{prof:年輕患者 < 50 歲}}（長期追蹤併發症風險高）或 {{prof:同意手術患者}}（patient asks for operation）。",
+          "exam": true
+        },
+        {
+          "head": "不開刀者的每年追蹤指引（PPT p.26，2022）",
+          "body": "未符合條件且選擇觀察者，須@@每年追蹤血鈣、Ccr、腎結石與 DXA（或每 2–3 年測 24h 尿鈣）、有無非創傷性骨折@@；@@注意：追蹤指標不包含年紀！@@ 若追蹤途中超過任一門檻仍應改行手術。"
+        }
+      ],
+      "trap": {
+        "kind": "exam",
+        "title": "116-49 & 118 魔法題秒殺檢查",
+        "body": "題目問「以下何者不是開刀適應症？」— 看到「尿鈣 < 50 mg/day（FBHH）」或「尿白蛋白 > 400 mg/day」立刻選出；問「< 50 歲無症狀該不該開？」— ==一定要開！=="
+      }
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "遺傳與變異型副甲亢：MEN1 / MEN2、HPT-JT 與 FBHH",
+      "subtitle": "MEN 必記基因與腫瘤組合（術前必排 Pheo）；FBHH 是 CaSR 失能低尿鈣，千萬不能開刀！",
+      "source_ref": "PPT p.20–21, 27–30｜共筆 p.10–13, 22",
+      "columns": [
+        {
+          "title": "遺傳性副甲亢症候群",
+          "bullets": [
+            {
+              "head": "MEN1（Wermer's syndrome）— 11q13 MENIN",
+              "body": "必記 {{past:3P}}：\n- @@Parathyroid hyperplasia（90%）@@。\n- @@Pancreatic tumor（30–70%）@@：選項常寫 insulinoma、gastrinoma（Z-E syndrome）。\n- @@Pituitary adenoma（15–50%）@@。\n==陷阱：MEN1 沒有 pheochromocytoma！==",
+              "exam": true
+            },
+            {
+              "head": "MEN2（Sipple's syndrome）— Chr 10 RET",
+              "body": "- @@MEN2A@@：MTC（90%）、Pheochromocytoma（50%）、{{past:Parathyroid hyperplasia}}（10–25%）。\n- @@MEN2B@@：MTC（90%）、Pheochromocytoma（50%）、Mucosal neuroma（40–50%）。\n==RET 突變可預防性切甲狀腺；麻醉開刀前必排除 pheochromocytoma 防高血壓危症！=="
+            },
+            {
+              "head": "HPT-JT 症候群（CDC73 基因，補充）",
+              "body": "Hyperparathyroidism-jaw tumor syndrome（CDC73/HRPT2 突變），表現為副甲亢（@@副甲狀腺癌風險顯著上升@@）、上下顎骨化纖維瘤、腎臟囊腫／腫瘤與子宮腫瘤。",
+              "low_priority": true
+            }
+          ]
+        },
+        {
+          "title": "變異型高血鈣（千萬別急著開刀！）",
+          "bullets": [
+            {
+              "head": "{{past:FBHH}}（家族性良性低尿鈣高血鈣）",
+              "body": "- 體染色體顯性（AD）遺傳，臍帶血即可測得；副甲狀腺與腎臟 @@CaSR 失去功能突變@@。\n- 終身無症狀輕度高血鈣（@@10.5–12 mg/dL@@，極少 > 14 急症）＋低血磷＋i-PTH 未抑制。\n- 關鍵診斷：==低尿鈣（< 50 mg/24hr）、CCCR（Cca/Ccr）< 0.01==。\n- 處置：==絕對不需手術！==（切了也沒用，因受器壞了；唯一例外為父母皆帶基因之新生兒雙重突變重度高鈣危症才須出生後開刀）。",
+              "exam": true
+            },
+            {
+              "head": "Lithium therapy（鋰鹽治療）",
+              "body": "精神科用藥鋰鹽會調高副甲狀腺分泌 PTH 之 set-point，表現為類似 @@FBHH pattern@@（高血鈣、PTH 高、低尿鈣）。\n- 處置：先停藥觀察；若 Ca > 11.5 mg/dL 懷疑潛在真正副甲亢，才考慮手術切除。"
+            },
+            {
+              "head": "Tertiary HPT（三發性副甲亢）",
+              "body": "長期 CKD 繼發之次發性副甲亢，久而久之腺體變成自主增生不受負回饋控制，轉為高血鈣＋極高 PTH。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "PTH-independent 高血鈣（i-PTH↓）完整光譜",
+      "subtitle": "重點區分「鈣↑磷↓（PTHrP／VIPoma）」vs「鈣↑磷↑（Lymphoma／肉芽腫／Vit D）」與「鹼中毒」",
+      "source_ref": "PPT p.31–37｜共筆 p.13–14, 23",
+      "headers": [
+        "分類與代表疾病",
+        "核心機轉",
+        "血鈣／血磷／特殊指標",
+        "針對性治療重點"
+      ],
+      "rows": [
+        [
+          "Solid tumor（如肺癌）",
+          "腫瘤分泌 {{past:PTHrP}} 結合 PTH-1 受體（或局部骨轉移破壞）",
+          "@@Ca↑、P↓@@（i-PTH↓，不被測到）",
+          "治療原發腫瘤＋Bisphosphonates（主力）"
+        ],
+        [
+          "{{past:Lymphoma}} / Leukemia",
+          "腫瘤細胞異常活化 @@1α-hydroxylase@@ → 1,25(OH)₂D ↑ → 腸吸收↑",
+          "@@Ca↑、P↑@@（1,25(OH)₂D↑）",
+          "=={{past:Glucocorticoid}}==（抑制 1α-hydroxylase）＋ Bisphosphonates"
+        ],
+        [
+          "Multiple myeloma（骨髓瘤）",
+          "分泌 osteolytic factors（TNF、IL-1、IL-6）直接溶解骨頭",
+          "@@Ca↑、P↑@@",
+          "Bisphosphonates ＋ Glucocorticoid"
+        ],
+        [
+          "肉芽腫疾病（TB、Sarcoidosis）",
+          "巨噬細胞受 IFN-γ 刺激且失去負回饋 → @@1α-hydroxylase ↑@@",
+          "@@Ca↑、P↑@@（1,25(OH)₂D↑）",
+          "治療潛在疾病＋Glucocorticoid 壓制 1α-OHase"
+        ],
+        [
+          "藥物：{{past:Thiazide}} / Vit D / Vit A",
+          "- Thiazide：增遠端腎小管鈣回收（加劇副甲亢）\n- Vit D 中毒：腸吸收大增（@@25(OH)D > 100 ng/mL@@）\n- Vit A 中毒：促骨吸收",
+          "Vit D 中毒：Ca↑、P↑（日曬不會中毒！）",
+          "停藥；Vit D/A 中毒可用 Glucocorticoid"
+        ],
+        [
+          "內分泌／臥床／急性腎衰",
+          "- 甲亢（Thyrotoxicosis）：高骨轉換分解大於合成\n- 臥床（Immobilization）：廢用性骨吸收\n- VIPoma：VIP 刺激 PTH/PTHrP 受體\n- 急性腎衰（ARF）：尿鈣排不出",
+          "VIPoma：Ca↑、P↓；甲亢：Ca↑、P↑",
+          "治療潛在疾病；恢復活動；支持治療"
+        ],
+        [
+          "Milk-alkali syndrome",
+          "同時大量攝取鈣與鹼（早期胃藥、檳榔石灰）使腸吸收大增；@@不促骨吸收！@@",
+          "高鈣＋@@代謝性鹼中毒@@＋腎鈣化／腎損傷",
+          "停止攝入鈣與鹼性物質＋輸液支持"
+        ]
+      ]
+    },
+    {
+      "layout": "pathway_steps",
+      "title": "高血鈣急症階梯式處置（精準起效時間與禁忌！）",
+      "subtitle": "第一步永遠是補生理食鹽水（禁 Thiazide！）；Calcitonin 速效救場、Bisphosphonate 慢效主力",
+      "source_ref": "PPT p.38｜共筆 p.14–15",
+      "prose": "面對中重度或有症狀的高血鈣（尤其是惡性腫瘤高血鈣危症），治療必須兼顧「立刻穩定生命」與「長期壓住蝕骨作用」：",
+      "steps": [
+        {
+          "step_label": "第 1 步｜首選立即",
+          "title": "大量靜脈補水（Normal saline hydration）",
+          "detail": "補充 0.9% N/S 矯正脫水並產生尿量，讓鈉離子把鈣一起帶出腎臟，同時注意補充 @@K⁺ 與 Mg²⁺@@。==絕對禁忌：不可使用 Thiazide 利尿劑（會留鈣惡化！）==；僅在補水充足且有體液過負荷風險時，才考慮使用 loop diuretic（furosemide）。"
+        },
+        {
+          "step_label": "第 2 步｜速效（< 24h）",
+          "title": "Calcitonin（2–8 U/kg IM Q12H）",
+          "detail": "直接抑制 osteoclast，@@數小時至 24 小時內即可降鈣@@，適合預期單靠 hydration 效果不夠好時搶先降鈣。缺點是降幅有限且使用 2–3 天後易因受體下調失效（tachyphylaxis）。"
+        },
+        {
+          "step_label": "第 3 步｜長效主力",
+          "title": "Bisphosphonates（或腎差者考慮 Denosumab）",
+          "detail": "靜脈注射 @@Pamidronate 60–90 mg（輸注 2 hr）@@ 或 @@Zoledronate 4 mg@@。==陷阱：無法在 8–24 小時內達最大藥效！== 約 24 小時後才更明顯，@@第 3–5 天達血鈣最低點@@，藥效可維持約 1 個月。嚴重腎衰竭者可改考慮 Denosumab（RANKL 單株抗體，補充概念）。"
+        },
+        {
+          "step_label": "第 4 步｜病因導向",
+          "title": "Glucocorticoids（抑制 1α-hydroxylase）",
+          "detail": "專門壓制巨噬細胞／腫瘤的 1α-hydroxylase 與發炎性蝕骨作用，適用於 @@multiple myeloma、lymphoma、sarcoidosis、TB 相關高鈣與 Vit A／D 中毒@@。"
+        },
+        {
+          "step_label": "第 5 步｜最後防線",
+          "title": "血液透析（Dialysis，危症備案）",
+          "detail": "若合併重度腎衰竭／心衰竭無法大量補水，且其他藥物來不及見效之危及生命高血鈣，改採低鈣透析液緊急移除血鈣。"
+        }
+      ]
+    },
+    {
       "layout": "figure_study",
-      "title": "低血鈣（Hypocalcemia）：神經肌肉興奮徵象與成因架構",
-      "subtitle": "症狀與高血鈣完全相反！最危急為喉部痙攣（laryngeal spasm）與 QT 延長",
-      "source_ref": "PPT p.40–42｜共筆 p.16–17",
+      "title": "低血鈣（Hypocalcemia）：神經肌肉興奮徵象與成因總樹",
+      "subtitle": "症狀與高血鈣完全相反！最危急為喉部痙攣（laryngeal spasm）窒息與 QT 延長心律不整",
+      "source_ref": "PPT p.40–41｜共筆 p.16",
       "fig_grid": true,
       "figures": [
         {
@@ -326,28 +653,65 @@ window.ENDO_LECTURES["14"] = {
         },
         {
           "image": "lec_14_fig_5.jpg",
-          "caption": "圖 5：Trousseau's sign — 血壓計袖帶充氣至收縮壓 + 20–30 mmHg，出現腕部屈曲、掌指屈曲、遠端指間伸展（鷹爪貌）為陽性（+），敏感度較 Chvostek's sign 高。"
+          "caption": "圖 5：Trousseau's sign — 血壓計袖帶充氣至收縮壓 + 20–30 mmHg，出現腕部與掌指屈曲、指間伸展（鷹爪貌）為陽性（+），敏感度較 Chvostek's sign 高。"
         }
       ],
+      "prose": "細胞外鈣離子下降時，細胞膜鈉離子通道變得更容易打開，導致全身神經肌肉呈現@@過度興奮狀態（hyperexcitability）@@。因此所有臨床症狀幾乎都與高血鈣呈 180 度鏡像相反！",
       "bullets": [
         {
           "head": "核心臨床表現",
-          "body": "- CNS：癲癇（seizure）。\n- 神經肌肉興奮：抽筋（tetany，若併發@@喉部痙攣可致命@@）、{{past:Chvostek's sign}}、{{past:Trousseau's sign}}。\n- CV：@@QT 延長（prolonged QT）@@。"
+          "body": "- CNS：癲癇（seizure）。\n- 神經肌肉興奮：抽筋／手足搐搦（tetany，表現類似低血鎂與代謝性鹼中毒；==若併發喉部痙攣 laryngeal spasm 可窒息致命！==）、{{past:Chvostek's sign}}、{{past:Trousseau's sign}}（較敏感）。\n- CV：@@QT 延長（prolonged QT）@@。"
         },
         {
-          "head": "PTH 功能異常兩大支",
-          "body": "- @@Hypoparathyroidism（PTH 過低）@@：先天無發育、手術、放療、浸潤、金屬沉積、低血鎂、自體免疫（如 {{past:APS type 1}}：慢性黏膜皮膚念珠菌、副甲亢低下、腎上腺不全）。→ @@低鈣、高磷@@。\n- @@PTH resistance（PTH 正常或高）@@：Gαs 受體訊息異常，即 Pseudohypoparathyroidism（見下頁）。"
-        },
-        {
-          "head": "必考鑑別：術後低血鈣（117 考古）",
-          "body": "副甲狀腺腺瘤切除 24 小時內發生低血鈣，不一定是副甲狀腺低下：\n- @@副甲狀腺低下（Hypoparathyroidism）@@：留鈣排磷消失 → ==低血鈣、高血磷==。\n- @@Hungry bone syndrome（飢餓骨症候群）@@：原本被掏空的骨頭瘋狂同時吸回鈣與磷 → ==低血鈣、低血磷==。"
+          "head": "三大低血鈣成因主幹",
+          "body": "維持血鈣全靠 PTH 與 1,25(OH)₂D，故低血鈣只有三大來源：\n1. @@PTH 功能異常@@（Hypoparathyroidism 或 PTH resistance）。\n2. @@Vitamin D 功能異常@@（1,25(OH)₂D 缺乏或阻抗）。\n3. @@急性鈣沉積 / 假性低血鈣@@（胰臟炎、TLS、橫紋肌溶解、低白蛋白）。"
         }
       ]
     },
     {
+      "layout": "contrast_columns",
+      "title": "PTH 功能異常低血鈣：Hypoparathyroidism vs Hungry Bone",
+      "subtitle": "副甲狀腺腺瘤切除 24 小時內低血鈣，看「血磷」一秒分辨副甲亢低下 vs 飢餓骨症候群！",
+      "source_ref": "PPT p.42｜共筆 p.16–17, 25",
+      "columns": [
+        {
+          "title": "Hypoparathyroidism（PTH 過低）",
+          "bullets": [
+            {
+              "head": "七大病因清單",
+              "body": "1. @@手術切除@@（甲狀腺／副甲狀腺／頭頸部手術，臨床最常見）。\n2. 先天發育不全（agenesis，如 @@DiGeorge syndrome 22q11.2 缺失@@，補充概念）。\n3. 放射線治療後（post-radiation）。\n4. 自體免疫／特發性（如 {{past:APS type 1}}：慢性黏膜皮膚念珠菌＋副甲狀腺低下＋腎上腺不全）。\n5. 淋巴浸潤（infiltration）、重金屬沉積（鐵／銅）、嚴重@@低血鎂@@（抑制 PTH 分泌與反應）。"
+            },
+            {
+              "head": "典型生化表現",
+              "body": "因失去腎臟「留鈣排磷」作用 → ==低血鈣、高血磷==、低 i-PTH。"
+            }
+          ]
+        },
+        {
+          "title": "術後 24 小時鑑別：Hungry Bone Syndrome",
+          "bullets": [
+            {
+              "head": "為什麼骨頭會「餓」？",
+              "body": "原本長期副甲狀腺亢進把骨頭裡的鈣磷掏空；一旦手術切除腺瘤、PTH 驟降，骨頭會啟動瘋狂再礦化（remineralization），把血液裡的鈣和磷@@同時吸回骨頭@@！"
+            },
+            {
+              "head": "一秒鑑別表格（117 考古必考！）",
+              "body": "- @@副甲狀腺低下（Hypoparathyroidism）@@：==低血鈣 ＋ 高血磷==。\n- @@Hungry bone syndrome（飢餓骨症候群）@@：==低血鈣 ＋ 低血磷==（因為造骨鈣磷同步吸收！）。",
+              "exam": true
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "零基礎筆記：再驗證一次「鈣磷鐵律」",
+        "body": "手術後 PTH 歸零＝腎臟無法排磷（血磷↑）→ 副甲狀腺低下（低鈣高磷）；手術後骨頭狂吸原料造骨（鈣磷一起被吸走）→ Hungry bone（低鈣低磷）。完全不用硬背，想器官就會對！"
+      }
+    },
+    {
       "layout": "figure_study",
-      "title": "AHO 外觀與 PHP vs Pseudo-pseudohypoparathyroidism 鑑別",
-      "subtitle": "118 魔法考點 #3：Pseudo-pseudohypoparathyroidism 只有骨異常外觀，血鈣與 i-PTH 完全正常！",
+      "title": "AHO 外觀與 PHP vs Pseudo-pseudohypoparathyroidism",
+      "subtitle": "118 魔法考點 #3：PPHP 只有 AHO 骨異常外觀，血鈣、血磷與 i-PTH 全部正常！",
       "source_ref": "PPT p.43｜共筆 p.17",
       "fig_grid": true,
       "figures": [
@@ -357,73 +721,122 @@ window.ENDO_LECTURES["14"] = {
         },
         {
           "image": "lec_14_fig_7.jpg",
-          "caption": "圖 7：AHO 臨床表現：矮小、圓臉、肥胖、短指／掌骨縮短及 X 光異常（與 PTH resistance 基因相鄰常共現）。"
+          "caption": "圖 7：AHO 臨床表現：矮小、圓臉、肥胖、短指／掌骨縮短及皮下鈣化（與 PTH resistance 基因相鄰常共現）。"
         }
       ],
+      "prose": "當副甲狀腺分泌正常甚至過量，但腎臟與骨骼的 @@Gαs 蛋白受體訊號（GNAS）@@壞掉導致細胞聽不到 PTH 的指令時，稱為 @@Pseudohypoparathyroidism（PHP，假性副甲狀腺低下）@@。",
       "bullets": [
         {
-          "head": "Pseudohypoparathyroidism（PHP）",
-          "body": "Gαs 蛋白異常導致 @@PTH resistance@@：表現為@@低血鈣、高血磷、i-PTH 升高或正常@@（陷阱常寫測不到 PTH！），且常伴隨 {{prof:AHO}} 外觀（矮小、圓臉、肥胖、第四掌骨短、皮下鈣化）。"
+          "head": "PHP（PTH resistance）",
+          "body": "有 PTH 阻抗 → ==低血鈣、高血磷、i-PTH 升高或正常==（陷阱常寫測不到 PTH！），且 PHP-Ia 常合併 {{prof:AHO}} 外觀（矮小、圓臉、肥胖、第四／五掌骨縮短、皮下鈣化）。"
         },
         {
-          "head": "{{prof:PPHP}}（Pseudo-pseudohypoparathyroidism）",
-          "body": "只有 {{prof:AHO 外觀特徵}}，但無 PTH resistance：=={{prof:血鈣正常}}、血磷正常、i-PTH 正常==！"
+          "head": "{{prof:PPHP}}（假假性副甲狀腺低下）",
+          "body": "因基因印記（父系 vs 母系遺傳 GNAS 突變，補充概念）：若突變來自父系，僅出現 {{prof:AHO 外觀特徵}} 而腎臟保留正常 PTH 敏感度 → =={{prof:血鈣正常}}、血磷正常、i-PTH 正常==！",
+          "exam": true
         }
       ]
     },
     {
       "layout": "narrative_figure",
-      "title": "Harrison's 經典表格：PHP-Ia / Ib / II 與 PPHP 完整分類",
-      "subtitle": "用 Harrison's TABLE 353-6 一次釐清尿中 cAMP、血清 PTH、Gsα 缺陷與 AHO 外觀差異",
+      "title": "Harrison's Table 353-6 詳解：PHP-Ia / Ib / II 與 PPHP",
+      "subtitle": "用經典表格一次釐清尿中 cAMP、血清 PTH、Gsα 缺陷、多重荷爾蒙阻抗與 AHO 外觀差異",
       "source_ref": "PPT p.43｜Harrison's 18th ed. TABLE 353-6",
       "image": "lec_14_fig_8.jpg",
-      "caption": "圖 8：Pseudohypoparathyroidism（PHP）各亞型與 PPHP 比較表（注意 PPHP 的低血鈣/高血磷欄位為 No、PTH 為 Normal，但 AHO 為 Yes）。",
+      "caption": "圖 8：Pseudohypoparathyroidism（PHP）各亞型與 PPHP 比較表（注意 PPHP 的低血鈣／高血磷欄位為 No、PTH 為 Normal，但 AHO 與 Gsα 缺陷為 Yes）。",
+      "prose": "給定外源性 PTH 後測量尿液中 @@cAMP（第二信使）@@ 的反應，就能把 PHP 細分成受體耦聯缺陷（Ia / Ib）與更下游缺陷（II）：",
       "bullets": [
         {
-          "head": "速讀表格關鍵欄位",
-          "body": "- @@PHP-Ia@@：低鈣高磷（Yes）、尿 cAMP 下降、PTH ↑、Gsα 缺乏（Yes）、AHO（Yes）、多重荷爾蒙阻抗（Yes）。\n- @@PHP-Ib@@：低鈣高磷（Yes）、尿 cAMP 下降、PTH ↑、無 AHO 外觀。\n- @@PHP-II@@：低鈣高磷（Yes）、尿 cAMP 正常、PTH ↑、無 AHO 外觀。\n- @@PPHP@@：==無低鈣高磷（No）、尿 cAMP 正常、PTH 正常==、Gsα 缺陷（Yes）、==有 AHO 外觀（Yes）==。"
+          "head": "PHP-Ia（母系遺傳 GNAS 突變）",
+          "body": "低鈣高磷（Yes）、尿 cAMP 反應下降（↓）、PTH ↑、Gsα 缺乏（Yes）、@@AHO 外觀（Yes）@@、多重荷爾蒙阻抗（Yes，常伴甲狀腺／性腺阻抗）。"
+        },
+        {
+          "head": "PHP-Ib（甲基化調控異常）",
+          "body": "低鈣高磷（Yes）、尿 cAMP 反應下降（↓）、PTH ↑、Gsα 缺乏（No）、@@無 AHO 外觀（No）@@。"
+        },
+        {
+          "head": "PHP-II（cAMP 下游訊息障礙）",
+          "body": "低鈣高磷（Yes）、@@尿 cAMP 反應正常@@（但尿磷排不出）、PTH ↑、無 AHO 外觀。"
+        },
+        {
+          "head": "{{prof:PPHP}}（父系遺傳 GNAS 突變）",
+          "body": "==無低鈣高磷（No）、尿 cAMP 正常、PTH 正常==、Gsα 缺陷（Yes）、@@有 AHO 外觀（Yes）@@。"
         }
       ]
     },
     {
       "layout": "contrast_columns",
-      "title": "Vitamin D 異常、校正血鈣公式、急性鈣沉積與低血鈣治療",
-      "subtitle": "驗缺 Vit D 必看 25(OH)D；校正係數永遠是 0.8（別被 0.5、1、2 騙！）；慢性低血鈣維持 8.5–9.2 mg/dL",
-      "source_ref": "PPT p.44–48｜共筆 p.17–18",
+      "title": "Vitamin D 缺乏與阻抗、校正血鈣公式與急性鈣沉積",
+      "subtitle": "驗缺乏必看 25(OH)D；校正係數永遠是 0.8（別被 0.5、1、2 騙！）；急性胰臟炎皂化消耗血鈣",
+      "source_ref": "PPT p.44–46｜共筆 p.17–18",
       "columns": [
         {
-          "title": "Vitamin D 缺乏與阻抗、低白蛋白與鈣沉積",
+          "title": "Vitamin D 缺乏與阻抗（VDDR I / II）",
           "bullets": [
             {
               "head": "Vitamin D 缺乏（攝取／吸收／日照不足）",
-              "body": "低血鈣、低血磷、@@低 {{past:25(OH)D}}@@、高 PTH；==1,25(OH)₂D 可能正常==（因高 PTH 活化 1α-hydroxylase 代償），故不可用 1,25(OH)₂D 排除缺乏。補充 25(OH)D + 鈣。"
+              "body": "低血鈣、低血磷、@@低 {{past:25(OH)D}}@@、高 PTH；==1,25(OH)₂D 可能正常==（因高 PTH 刺激 1α-hydroxylase 代償，故不可用來排除缺乏！）。\n- 治療：補充 Vit D 25,000–100,000 U/d（優先選 25(OH)D）＋鈣 2000–3000 mg/d。"
             },
             {
-              "head": "Vitamin D 阻抗（AR 遺傳）",
-              "body": "- @@Type I（1α-hydroxylase 突變）@@：正常 25(OH)D、缺 1,25(OH)₂D → 直接補 1,25(OH)₂D。\n- @@Type II（VDR 突變）@@：常併禿髮（alopecia）→ 高劑量 1,25(OH)₂D + 鈣 + 磷。"
+              "head": "VDDR Type I（1α-hydroxylase 突變，AR）",
+              "body": "又稱 pseudo-vitamin D deficiency：正常 25(OH)D 但缺乏 1,25(OH)₂D → ++直接補活性 1,25(OH)₂D++。"
             },
             {
-              "head": "低白蛋白校正公式（必考！）",
-              "body": "Corrected Ca ＝ {{past:Ca + 0.8 × (4 - albumin)}}\n（例：總鈣 7、Alb 2 → 校正鈣 ＝ 7 + 0.8 × 2 ＝ 8.6，屬假性低血鈣，無需補鈣！）",
-              "exam": true
-            },
-            {
-              "head": "急性鈣沉積（Acute Ca deposition）",
-              "body": "- 急性高磷（陰離子螯合鈣）：@@{{past:橫紋肌溶解（rhabdomyolysis）}}@@、@@{{past:腫瘤溶解（tumor lysis）}}@@。\n- {{past:急性胰臟炎}}：游離脂肪酸與鈣形成@@皂化反應（saponification）@@。\n- 大量輸血：抗凝劑檸檬酸／肝素結合鈣。"
+              "head": "VDDR Type II（VDR 受體突變，AR）",
+              "body": "對 1,25(OH)₂D 阻抗（常為部分阻抗），典型特徵為合併@@禿髮（alopecia）@@ → ++高劑量 1,25(OH)₂D＋鈣＋磷++。"
             }
           ]
         },
         {
-          "title": "急慢性低血鈣治療策略",
+          "title": "低白蛋白校正公式與急性鈣沉積",
           "bullets": [
             {
-              "head": "急性低血鈣（危及生命之抽搐／喉痙攣）",
-              "body": "- 靜脈注射鈣離子 @@400–1000 mg / 24 hr@@（先快速推 200 mg，餘下緩慢輸注）。\n- @@保護呼吸道（protect airway）@@，防喉部痙攣窒息。\n- 穩定後轉口服鈣（每日需求約 2000 mg），必要時加用 Vit D。"
+              "head": "低白蛋白校正公式（必考！）",
+              "body": "Corrected Ca ＝ {{past:Ca + 0.8 × (4 - albumin)}}\n（例：總鈣 7、Alb 2 → 校正鈣 ＝ 7 + 0.8 × 2 ＝ @@8.6 mg/dL@@，屬假性低血鈣，只需處理低白蛋白，不必急著補鈣！）\n==陷阱選項常寫係數 0.5 或 2！==",
+              "exam": true
             },
             {
-              "head": "慢性低血鈣（維持目標是陷阱！）",
-              "body": "- 血鈣維持在==比正常值略低（8.5–9.2 mg/dL）==，而非補到正常上限 10.5 mg/dL！\n- 原因：避免治療過度（overshooting）導致高尿鈣、@@腎結石、白內障（cataract）@@。\n- 方法：口服鈣約 2000 mg/day + Vit D3（Calcifediol 或 Calcitriol）。",
+              "head": "急性鈣沉積（Acute Ca deposition）",
+              "body": "- 急性高磷（陰離子螯合鈣）：@@{{past:橫紋肌溶解（rhabdomyolysis）}}@@、@@{{past:腫瘤溶解（tumor lysis）}}@@。\n- {{past:急性胰臟炎}}：釋放大量游離脂肪酸與鈣形成@@皂化反應（saponification）@@。\n- 大量輸血（少見）：抗凝劑檸檬酸（citrate）或肝素螯合鈣離子。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "急慢性低血鈣處置與李教授 PPT Summary（p.49）",
+      "subtitle": "急性先 IV 補鈣＋保護呼吸道防喉痙攣；慢性目標補到「略低端 8.5–9.2 mg/dL」防結石與白內障！",
+      "source_ref": "PPT p.47–49｜共筆 p.18–19",
+      "columns": [
+        {
+          "title": "急性 vs 慢性低血鈣治療",
+          "bullets": [
+            {
+              "head": "急性低血鈣（抽搐／tetany／喉部痙攣危症）",
+              "body": "- ++靜脈注射鈣離子（如 IV calcium gluconate）400–1000 mg / 24 hr++（先快速推注 200 mg 緩解症狀，其餘一天內緩慢滴注）。\n- @@保護呼吸道（protect airway）@@，嚴防喉痙攣窒息。\n- 穩定後轉口服鈣（每日總需求約 2000 mg），並預備加入 Vitamin D 治療。"
+            },
+            {
+              "head": "慢性低血鈣（維持目標是高頻陷阱！）",
+              "body": "- 目標血鈣維持在==比正常值略低（8.5–9.2 mg/dL）==，而非補到正常上限 10.5 mg/dL！\n- 原因：避免治療過度（overshooting）導致高尿鈣、@@腎結石與白內障（cataract）@@。\n- 處方：口服鈣約 2000 mg/day ＋ Vit D3（Calcifediol [25(OH)D] 或 Calcitriol [1,25(OH)₂D]）。",
               "exam": true
+            }
+          ]
+        },
+        {
+          "title": "李教授投影片 Summary（PPT p.49）",
+          "bullets": [
+            {
+              "head": "Summary #1",
+              "body": "@@PTH@@ 是人體調控鈣離子最重要且最核心的荷爾蒙。"
+            },
+            {
+              "head": "Summary #2",
+              "body": "面對@@高血鈣@@時，@@i-PTH 濃度@@是啟動鑑別診斷最重要的第一刀。"
+            },
+            {
+              "head": "Summary #3",
+              "body": "面對@@低血鈣@@時，@@症狀與徵象（Chvostek's / Trousseau's / 喉痙攣）@@的即時辨識與處置攸關生命安全。"
             }
           ]
         }
@@ -435,7 +848,7 @@ window.ENDO_LECTURES["14"] = {
       "subtitle": "教授 118 級當堂明示必考兩大觀念，考試看到關鍵字一秒鎖定答案！",
       "source_ref": "共筆 p.2, 19–20｜118 魔法三題 #1 & #3",
       "year": "118 魔法必考題 #1 & #3",
-      "stem": "教授明示兩道觀念題：① 當 {{prof:PTH 高時尿鈣與尿磷皆高}} 還是低？ ② {{prof:PPHP}}（Pseudo-pseudohypoparathyroidism） 患者的血鈣數值為何？",
+      "stem": "教授明示兩道觀念題：① 當 {{prof:PTH 高時尿鈣與尿磷皆高}} 還是低？ ② {{prof:PPHP}}（Pseudo-pseudohypoparathyroidism）患者的血鈣數值為何？",
       "points": [
         {
           "head": "魔法題 #1：PTH 高（腎功能正常）→ 尿鈣 ↑、尿磷 ↑",
@@ -515,24 +928,7 @@ window.ENDO_LECTURES["14"] = {
         }
       ],
       "mnemonic_title": "四大秒殺口訣",
-      "mnemonics": [
-        {
-          "code": "高鈣：抑制沒力",
-          "desc": "酸中毒想睡沒力、結石多尿便秘噁心、Brady 短 QT、正變力。"
-        },
-        {
-          "code": "低鈣：興奮抽筋",
-          "desc": "Seizure、Tetany（小心喉痙攣）、Chvostek's、Trousseau's（更敏感）、QT 延長。"
-        },
-        {
-          "code": "MEN1 = 3P，MEN2 = MTC+Pheo",
-          "desc": "MEN1（11q13 MENIN）：副甲狀腺、胰臟、垂體（無 Pheo）；MEN2（Chr 10 RET）：MTC、Pheo（2A 併副甲亢；2B 併黏膜神經瘤）。"
-        },
-        {
-          "code": "0.8 校正 / 2 分半衰 / 8.5–9.2",
-          "desc": "低白蛋白係數 0.8；i-PTH 半衰期 2 分鐘；慢性低鈣目標補至略低端 8.5–9.2 mg/dL。"
-        }
-      ]
+      "mnemonics": "1. @@高鈣抑制沒力@@：酸中毒想睡沒力、結石多尿便秘噁心、Brady 短 QT、正變力。\n2. @@低鈣興奮抽筋@@：Seizure、Tetany（小心喉痙攣）、Chvostek's、Trousseau's（更敏感）、QT 延長。\n3. @@MEN1 = 3P，MEN2 = MTC+Pheo@@：MEN1（11q13 MENIN）無 Pheo；MEN2（Chr 10 RET）2A 併副甲亢、2B 併黏膜神經瘤。\n4. @@0.8 校正／2 分半衰／8.5–9.2 目標@@：低白蛋白係數 0.8；i-PTH 半衰期 2 分鐘；慢性低鈣補至略低端 8.5–9.2 mg/dL。"
     }
   ],
   "quizzes": [

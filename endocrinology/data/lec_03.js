@@ -18,403 +18,788 @@ window.ENDO_LECTURES["03"] = {
       "subtitle": "吳崇暉醫師明言不死背藥名，只要看懂每個藥「關哪個通道、抑哪個酵素、排哪裡的糖」就能全通",
       "source_ref": "PPT p.1–48｜共筆 p.1–20",
       "paragraphs": [
-        "第二型糖尿病治療的首要步驟永遠是@@飲食與運動控制@@；控糖仍未達標才啟動藥物。本單元將降血糖藥物依作用機轉分成四大支柱：@@促胰島素分泌劑（KATP 通道）@@、@@胰島素增敏劑（AMPK / PPAR-γ）@@、@@阻斷腸道或腎臟糖份吸收（AGI / SGLT2i）@@，以及 @@Incretin 與胰島素類似物@@。",
-        "今年為吳崇暉醫師全新投影片，與舊老師架構差異甚大。歷屆 35 題考古題（107–117）皆為舊老師所出，裡面常直接考商品名/學名（如 Starlix、Novorapid、Empagliflozin）或已下架藥物；練習時請著重@@辨認藥類字尾與對應機轉@@，切勿對舊題生疏而焦慮。"
+        "第二型糖尿病治療的第一步永遠是@@飲食與運動控制@@；生活型態仍無法達標才啟動藥物。本單元將所有降血糖藥物依生理機轉分成四大支柱：@@促胰島素分泌劑（關閉 KATP 通道）@@、@@胰島素增敏劑（活化 AMPK / 結合 PPAR-γ）@@、@@阻斷腸道或腎臟糖份吸收（AGI / SGLT2i）@@，以及@@腸泌素（Incretin）與胰島素類似物@@。",
+        "今年（118 級）由吳崇暉醫師接手並使用全新投影片，老師明示「藥名不是重點，盡量不考，核心在於理解降血糖機轉」。歷屆 35 題考古題（107–117）皆為舊老師命題，題幹常直接出現商品名或已下架藥物；練習時請以@@辨認藥類字尾與對應機轉@@為主，切勿對陌生藥名感到焦慮。"
       ],
       "bullets": [
         {
           "head": "用藥鐵律：同機轉不併用",
-          "body": "SU＋Glinide（都關 KATP）或 GLP-1 RA＋DPP-4i（都走 incretin）原則上不併用；低血糖主力是 {{prof:SU}}、Glinide 與胰島素。"
+          "body": "SU＋Glinide（都關 KATP）或 GLP-1 RA＋DPP-4i（都走 incretin 軸）原則上不併用；主要低血糖風險來自 {{prof:SU}}、Glinide 與胰島素。"
         },
         {
-          "head": "三大關鍵禁忌切點",
-          "body": "Metformin：{{prof:eGFR < 30 禁用}}（防乳酸中毒）；TZD：{{prof:CHF 禁用}}（水分滯留水腫）；SU/Glinide：肝腎不全小心嚴重低血糖。"
+          "head": "三大關鍵臨床禁忌切點",
+          "body": "Metformin：{{prof:eGFR < 30 禁用}}（防乳酸中毒）；TZD：{{prof:CHF 禁用}}（水分滯留水腫）；SU／Glinide：肝腎功能不全慎防嚴重低血糖。"
         },
         {
-          "head": "心腎保護與最強減重",
-          "body": "有 ASCVD、心衰竭或腎臟病優先選 {{prof:SGLT2i}} 與 {{prof:GLP-1 RA}}；減重最強為 @@Semaglutide 與 Tirzepatide（雙促效）@@。"
+          "head": "現代心腎保護與最強減重",
+          "body": "合併 ASCVD、心衰竭或 CKD 優先選 {{prof:SGLT2i}} 與 {{prof:GLP-1 RA}}；減重效果最強為 @@Semaglutide 與 Tirzepatide（雙促效）@@。"
         },
         {
-          "head": "腎臟葡萄糖再吸收數字",
-          "body": "腎臟每天過濾並再吸收約 180 g 葡萄糖：近曲小管 S1/S2 的 {{prof:SGLT2 佔 90%}}，S3 的 {{prof:SGLT1 佔 10%}}。"
+          "head": "腎臟再吸收黃金比例",
+          "body": "腎臟每日過濾並再吸收約 180 g 葡萄糖：近曲小管 S1/S2 的 {{prof:SGLT2 佔 90%}}，S3 的 {{prof:SGLT1 佔 10%}}。"
         }
       ],
-      "exam_focus": "吳崇暉醫師今年強調與重複講解的核心區塊：\n1. ==SU vs Glinides==：結合 {{prof:KATP 通道（SUR1）}} 關閉→去極化→Ca2+ 流入→釋放胰島素；區分 SU（onset 慢、長效）vs Glinides（fast-on/fast-off，主降飯後）；副作用 {{prof:低血糖與體重增加}}。\n2. ==Metformin vs TZD vs AGI==：Metformin 活化 AMPK 抑肝糖新生（{{prof:eGFR < 30 禁忌}}）；TZD 結合核受體 {{prof:PPAR-γ}}（{{prof:CHF 禁忌}}）；AGI 抑刷狀緣酵素延緩吸收（脹氣、無低血糖）。\n3. ==Incretin 軸與新分子==：口服 vs 靜脈葡萄糖實驗；GLP-1 多器官作用（抑胃排空、降食慾、護心腎）；@@Tirzepatide（雙 GIP/GLP-1 促效）@@、MariTide（GLP-1 促效＋GIP 拮抗）、CagriSema（Amylin＋GLP-1）。\n4. ==SGLT2i 與臨床選藥==：{{prof:SGLT2 90% vs SGLT1 10%}}；insulin-independent 排糖（~70 g/day）；{{prof:心腎器官保護}}與降糖/減重強弱排序。",
-      "skip_scope": "以下內容老師今年跳過、未教或僅口頭帶過 5 分鐘：\n1. Bile acid sequestrants 與 Dopamine-2 agonists（投影片列舉但今年未教）。\n2. DPP-4 抑制劑各別藥名（-gliptin 字尾與胰臟炎/血管性水腫等細部副作用今年未強調）。\n3. Insulin 與 Insulin Analogues（老師僅講 5 分鐘，掌握「長效模擬基礎 vs 速效模擬餐後」與改良目的即可）。\n4. 舊老師常考的非藥物運動細節、DM 緩解定義、COVID-19 重症糖尿病用藥與起始 HbA1c > 1.5% 雙藥原則，今年均未教。",
-      "study_route": "先讀 p.3–4 掌握全藥物機轉分類與同機轉不併用原則 → p.5–6 吃透 SU vs Glinides（KATP 通道圖＋fast-on/fast-off） → p.7 掌握 Metformin 與 TZD 機轉及禁忌 → p.8 看懂 AGI 與舊口服藥降糖幅度 → p.9–10 攻克 Incretin 實驗、GLP-1 多器官效果與 Tirzepatide/MariTide/CagriSema → p.11–12 掌握腎臟 SGLT2/SGLT1、SGLT2i 機轉與 ADA/EASD 決策樹 → p.13 讀懂胰島素與類似物曲線 → 最後用 p.14 檢核表搭配 35 題舊老師考古題驗收。"
+      "exam_focus": "吳崇暉醫師今年著墨最深且反覆強調的核心：\n1. ==SU vs Glinides==：結合 {{prof:KATP 通道（SUR1）}} 關閉 → 去極化 → Ca²⁺ 流入 → 釋放胰島素；區分 SU（onset 慢、長效）vs Glinides（fast-on/fast-off，降飯後）；副作用低血糖與體重增加。\n2. ==Metformin vs TZD vs AGI==：Metformin 活化 AMPK 抑肝糖新生（{{prof:eGFR < 30 禁用}}）；TZD 結合核受體 {{prof:PPAR-γ}}（{{prof:CHF 禁用}}）；AGI 抑刷狀緣酵素延緩吸收（脹氣、無低血糖）。\n3. ==Incretin 軸與新分子==：口服 vs 靜脈葡萄糖實驗；GLP-1 多器官作用（抑胃排空、降食慾、護心腎）；@@Tirzepatide（雙 GIP/GLP-1 促效）@@、MariTide（GLP-1 促效＋GIP 拮抗）、CagriSema（Amylin＋GLP-1）。\n4. ==SGLT2i 與臨床選藥==：{{prof:SGLT2 90% vs SGLT1 10%}}；insulin-independent 排糖（~70 g/day）；{{prof:心腎器官保護}}及降糖／減重強弱排序。",
+      "skip_scope": "以下內容老師今年未教、跳過或僅快速帶過：\n1. Bile acid sequestrants 與 Dopamine-2 agonists（投影片列舉但未教）。\n2. DPP-4 抑制劑個別藥名（-gliptin 字尾與胰臟炎／血管性水腫等細項今年未細講）。\n3. Insulin 與 Insulin Analogues（課堂僅講約 5 分鐘，掌握「長效基礎 vs 速效餐後」與改良目的即可）。\n4. 舊老師常考的 DM 緩解定義、COVID-19 重症用藥、A1C > 目標 1.5% 雙藥原則與運動細則，今年未教。",
+      "study_route": "先讀 p.3–4 掌握全藥物機轉總表 → p.5–11 吃透傳統口服藥（KATP、SU、Glinides、Metformin、TZD、AGI 與降糖幅度比較） → p.12–16 深入腸泌素軸（實驗、DPP-4i、GLP-1 RA、分子演化與 Tirzepatide/MariTide/CagriSema） → p.17–20 掌握腎元 SGLT2/SGLT1、SGLT2i 機轉／副作用與 ADA/EASD 選藥決策樹 → p.21–22 讀懂生理胰島素分泌與類似物藥效曲線 → p.23 速查未教藥類字尾（灰字） → 最後用 p.24 檢核表搭配 35 題舊老師考古題驗收。"
     },
     {
       "layout": "comparison_table",
       "title": "降血糖藥物全景總覽：五大舊口服 × 新口服 × 針劑分類",
-      "subtitle": "吳師核心原則：同作用機轉藥物不併用！用字尾快速對照機轉、低血糖風險與體重影響",
-      "source_ref": "PPT p.2–4, 22｜共筆 p.3, 15, 19–20",
+      "subtitle": "吳師核心用藥鐵律：作用機轉相同的藥物原則上不併用！用字尾快速對照機轉、低血糖風險與體重",
+      "source_ref": "PPT p.2–4｜共筆 p.3, 19–20",
       "headers": [
         "藥物類別（常見字尾）",
         "主要作用機轉",
-        "低血糖風險",
-        "體重與器官保護"
+        "單用低血糖風險",
+        "體重變化與器官保護"
       ],
       "rows": [
         [
-          "Sulfonylureas（@@SU@@）\n（Gli-/Gly- …ide）",
-          "關 β 細胞 KATP 通道（SUR1）促分泌；@@onset 慢、長效@@",
-          "==高（破壞葡萄糖依賴）==",
+          "@@Sulfonylureas（SU）@@\n（Gli-/Gly- …ide）",
+          "關閉 β 細胞 KATP 通道（SUR1）促分泌；onset 慢、長效（12–24h）",
+          "==高==\n（破壞葡萄糖依賴）",
           "體重@@增加@@；無心腎保護"
         ],
         [
-          "Meglitinides（@@Glinides@@）\n（-glinide）",
-          "同關 KATP 通道；@@onset 快、短效@@（降飯後血糖）",
+          "@@Meglitinides（Glinides）@@\n（-glinide）",
+          "同關 KATP 通道；onset 快、短效（2–6h，主降飯後）",
           "中–低（較 SU 輕）",
-          "體重@@微增@@；無心腎保護"
+          "體重微增；無心腎保護"
         ],
         [
-          "Biguanide\n（@@Metformin@@）",
-          "活化 AMPK、@@抑肝臟糖質新生@@、促肌肉利用葡萄糖",
-          "極低（單用不致低血糖）",
+          "@@Biguanide@@\n（Metformin）",
+          "活化 AMPK、抑肝臟糖質新生、微增周邊葡萄糖利用",
+          "極低（單用不致）",
           "中性～微減重；第一線基礎藥"
         ],
         [
-          "Thiazolidinediones（@@TZD@@）\n（-glitazone）",
-          "結合核受體 @@PPAR-γ@@ 降胰島素阻抗",
-          "極低（併用 SU/胰島素須減量）",
-          "體重@@增加（水腫/CHF 禁忌）@@"
+          "@@Thiazolidinediones（TZD）@@\n（-glitazone）",
+          "結合核受體 PPAR-γ，降低脂肪／周邊胰島素阻抗",
+          "極低（併 SU/胰島素須減量）",
+          "體重@@增加（水腫／CHF 禁忌）@@"
         ],
         [
-          "α-glucosidase 抑制劑\n（@@AGI@@：Acarbose）",
+          "@@α-glucosidase 抑制劑@@\n（AGI：Acarbose/Miglitol）",
           "抑小腸微絨毛膜酵素，延緩寡糖→單糖吸收",
-          "極低（單用不致低血糖）",
-          "中性；@@常致脹氣@@、降糖偏弱"
+          "極低（單用不致）",
+          "中性；常致脹氣、降糖偏弱"
         ],
         [
-          "DPP-4 抑制劑\n（-gliptin）",
-          "抑 DPP-4 酵素，間接提高內生性 GLP-1/GIP",
+          "@@DPP-4 抑制劑@@\n（-gliptin）",
+          "抑 DPP-4 酵素，延長內生性 GLP-1 / GIP 活性",
           "極低（葡萄糖依賴）",
-          "中性；降糖偏弱（A1C ↓0.5–1%）"
+          "中性；降糖偏弱（A1C ↓ 0.5–1%）"
         ],
         [
-          "SGLT2 抑制劑\n（-gliflozin）",
-          "抑近曲小管 S1/S2 @@SGLT2@@，尿排糖（~70 g/day）",
+          "@@SGLT2 抑制劑@@\n（-gliflozin）",
+          "抑近曲小管 S1/S2 SGLT2，尿排糖約 70 g/day",
           "極低（insulin-independent）",
-          "輕中度減重＋==心腎保護=="
+          "輕中度減重＋{{prof:心腎保護}}"
         ],
         [
-          "GLP-1 RA / 雙促效\n（-tide）",
-          "活化 GLP-1R（或雙活 GIP/GLP-1R）促分泌、抑升糖素、慢胃排空",
+          "@@GLP-1 RA / 雙促效@@\n（-tide）",
+          "活化 GLP-1R（或 GIP/GLP-1R），促分泌、抑升糖素、慢胃排空",
           "極低（葡萄糖依賴）",
-          "==減重最強==＋==心腎保護=="
+          "{{prof:減重最強}}＋{{prof:心腎保護}}"
         ],
         [
-          "Insulin / 類似物",
-          "直接補充基礎（長效）或餐後（速效）胰島素",
+          "@@Insulin / 類似物@@\n（針劑）",
+          "直接補充基礎（長效）或餐時（速效）胰島素",
           "==最高==",
-          "體重@@增加最明顯@@；降 A1C 最強"
+          "體重增加最明顯；降 A1C 無上限最強"
         ]
       ],
       "footer": {
         "kind": "tip",
-        "title": "未列入今年講解之分類（僅供參考）",
-        "body": "投影片 p.2–3 亦列有 @@Bile acid sequestrants@@ 與 @@Dopamine-2 agonists@@，老師今年未講解；另外 @@Amylin agonists@@ 則於 CagriSema 組合劑章節帶到。"
+        "title": "「同機轉不併用」兩大經典考點組合",
+        "body": "1. @@SU＋Glinide@@（例如 Glyburide＋Repaglinide）：兩者皆關閉 KATP 通道，併用只會疊加低血糖風險。\n2. @@GLP-1 RA＋DPP-4i@@（例如 Liraglutide＋Vildagliptin）：兩者皆作用於 incretin 路徑，臨床不建議併用。"
       }
     },
     {
       "layout": "figure_study",
-      "title": "促胰島素分泌劑機轉：ATP 敏感鉀通道（KATP / SUR1）",
-      "subtitle": "為何 SU 會引起低血糖？因為它繞過葡萄糖濃度感應，直接把 KATP 通道強行鎖上！",
-      "source_ref": "PPT p.6–10｜共筆 p.4–5, 19",
+      "title": "促胰島素分泌劑共同機轉：KATP 通道（SUR1 / Kir6.2）",
+      "subtitle": "空腹通道打開（過極化不分泌）；飯後 ATP 或 SU 關閉通道 → 去極化 → Ca²⁺ 流入 → 胞吐釋放",
+      "source_ref": "PPT p.7–9｜共筆 p.4–5",
       "fig_grid": true,
       "figures": [
         {
           "image": "lec_03_fig_1.jpg",
-          "caption": "空腹（Fasting）生理狀態：無葡萄糖進入 β 細胞 → 細胞內 ATP 低 → KATP 通道維持開啟、K+ 流出 → 膜電位過極化 → 電位閘控 Ca2+ 通道關閉 → 胰島素囊泡不釋出。"
+          "caption": "空腹（Fasting）生理狀態：無葡萄糖進入 β 細胞 → 細胞內 ATP 低 → ATP 敏感鉀通道（KATP）維持開啟、K+ 流出 → 膜電位過極化 → 電位閘控 Ca2+ 通道關閉 → 胰島素囊泡不釋出。"
         },
         {
           "image": "lec_03_fig_2.jpg",
-          "caption": "Sulfonylureas 藥理機轉：藥物直接結合 KATP 通道上的 SUR1 次單元並關閉之 → K+ 累積去極化 → 電位閘控 Ca2+ 通道開啟、Ca2+ 流入 → 觸發胰島素囊泡胞吐釋出。"
+          "caption": "Sulfonylureas 藥理機轉：藥物繞過葡萄糖與 ATP，直接結合 KATP 通道上的 SUR1 次單元並強制關閉之 → K+ 累積去極化 → 電位閘控 Ca2+ 通道開啟、Ca2+ 大量流入 → 觸發胰島素囊泡胞吐釋放。"
         }
       ],
-      "panel_title": "一步步看懂「葡萄糖依賴 vs 強制分泌」",
-      "prose": "正常生理飯後分泌步驟：葡萄糖經 GLUT-2 進 β 細胞 → 產生 ATP → ATP 關 KATP → 去極化 → Ca2+ 進 → 胰島素出。這稱為 @@glucose-dependent insulin secretion@@。",
+      "panel_title": "讀懂 β 細胞分泌開關：生理 vs 藥物介入",
+      "prose": "正常 β 細胞膜上有一組由 @@SUR1（受體調節次單元）@@ 與 @@Kir6.2（離子孔洞次單元）@@ 組成的 {{prof:KATP 通道}}。它就像一道「血糖感應閘門」：",
       "bullets": [
         {
-          "head": "SU 為何容易造成低血糖？",
-          "body": "即使病人血糖已經偏低、ATP 濃度下降，SU 仍死死結合 {{prof:KATP 通道（SUR1）}} 強制關閉通道，使 β 細胞持續釋放胰島素——==破壞原本的葡萄糖依賴煞車機制==！"
+          "head": "飯後生理正常流程（glucose-dependent）",
+          "body": "葡萄糖經 @@GLUT-2@@ 進入 β 細胞 → 經糖解與粒線體代謝產生 @@ATP ↑@@ → ATP 結合並關閉 KATP 通道 → 鉀離子出不去導致膜電位@@去極化（depolarization）@@ → @@電位閘控 Ca²⁺ 通道開啟@@ → 鈣離子流入 → 觸發胰島素囊泡胞吐釋出。血糖低時 ATP 下降、通道重開，分泌自動煞車！"
         },
         {
-          "head": "SU 類三大副作用與禁忌",
-          "body": "- 副作用：{{prof:低血糖（hypoglycemia）}}、@@體重增加@@、高胰島素血症（hyperinsulinemia）。\n- 禁忌症：@@肝臟或腎臟疾病@@（易蓄積造成嚴重且持久之低血糖）。"
-        },
-        {
-          "head": "Glinides（非磺醯脲類）機轉異同",
-          "body": "化學結構與 SU 不同，但作用標的完全相同（同樣結合關閉 KATP 通道促進胰島素釋放）。!!兩者機轉相同，嚴禁併用！!!"
+          "head": "SU 與 Glinides 的藥理介入",
+          "body": "這兩類藥物直接結合 @@SUR1@@ 強制關閉 KATP 通道，@@即使血糖已經很低，通道仍關著、胰島素仍繼續分泌@@——這正是它們破壞「葡萄糖依賴性」、容易造成低血糖的根本原因！"
         }
-      ]
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "零基礎筆記｜跨堂串聯第一堂的 Neonatal DM！",
+        "body": "還記得第一堂學的 @@KCNJ11（Kir6.2）與 ABCC8（SUR1）@@ 突變嗎？那兩個基因正好就是這個通道的兩個次單元！突變讓通道鎖在開啟狀態，改用 SU 藥物就能繞過 ATP 缺陷直接把它關上，讓嬰兒停打胰島素！"
+      }
+    },
+    {
+      "layout": "comparison_table",
+      "title": "Sulfonylureas（SU）完整藥理檔案",
+      "subtitle": "降糖效果強、價格低廉，主要降空腹血糖；但低血糖、體重增加與肝腎不全風險須高度警戒",
+      "source_ref": "PPT p.5–6｜共筆 p.4–5, 19",
+      "headers": [
+        "項目",
+        "詳細內容與代表數據（PPT p.5–6）",
+        "臨床安全與考試提醒"
+      ],
+      "rows": [
+        [
+          "常見代表藥物\n（Gli-/Gly- …ide）",
+          "- @@Glimepiride@@：1–8 mg/day，持續約 @@24 小時@@\n- @@Glipizide@@：5–40 mg/day，12–18 小時（ER 24h）\n- @@Glyburide（Glibenclamide）@@：1.25–20 mg/day，12–24 小時（micronized 0.75–12 mg）",
+          "老師強調不需死背各藥劑量，重點在認出字首字尾（Gli-/Gly-，-ide）與長效特性"
+        ],
+        [
+          "作用特點",
+          "Onset 較慢、作用時間長（12–24h），主要降低@@空腹血糖（FBG）@@與整體全天候血糖",
+          "降 A1C 約 @@1.0–2.0%@@、FBG 降 40–60 mg/dL；無心血管或腎臟保護作用"
+        ],
+        [
+          "主要副作用",
+          "1. {{prof:低血糖（hypoglycemia）}}（最大風險！）\n2. @@體重增加（weight gain）@@\n3. 高胰島素血症（hyperinsulinemia）",
+          "低血糖常持續較久（因半衰期長且活性代謝物堆積，尤其老人與誤餐者）"
+        ],
+        [
+          "禁忌症／慎用",
+          "{{prof:肝臟疾病與腎臟疾病}}",
+          "肝腎不全會大幅減慢藥物與活性代謝物清除，極易誘發反覆致命性低血糖"
+        ]
+      ],
+      "footer": {
+        "kind": "tip",
+        "title": "為何 LADA 病人不能只靠 SU？",
+        "body": "SU 會強迫 β 細胞不管血糖高低持續分泌胰島素，在 T2DM 晚期或 LADA（1.5 型）會加速原本就脆弱的 β 細胞耗竭，故不建議當作 LADA 單一主力治療。"
+      }
     },
     {
       "layout": "figure_study",
-      "title": "SU vs Glinides 藥物動力學對比：長效整天 vs 快來快去",
-      "subtitle": "吳師反覆提醒的重點：看懂「Fast-on & Fast-off」就知道病人何時該用 SU、何時選 Glinides！",
-      "source_ref": "PPT p.5, 10–11｜共筆 p.4–6, 19",
-      "fig_pos": "right",
+      "title": "Glinides（Meglitinides）vs SU 藥物動力學大對比",
+      "subtitle": "結構不同但同樣關 KATP 通道；Fast-on & Fast-off 完美貼合三餐飯後尖峰、減少兩餐間低血糖",
+      "source_ref": "PPT p.5, 10–11｜共筆 p.5–6, 19",
+      "fig_pos": "left",
       "figures": [
         {
           "image": "lec_03_fig_3.jpg",
-          "caption": "Nateglinide（Starlix，黃線）vs Glyburide（SU，紅線）與健康人（灰底）胰島素曲線比較（Diabetes Care 2001）：Glinide 上升極快、回落迅速，完美貼合三餐飯後尖峰；SU 則緩慢上升並持續高檔長達 12–24 小時。"
+          "caption": "Nateglinide（Starlix，黃線）vs Glyburide（SU，紅線）與健康人（灰底）胰島素曲線比較（Diabetes Care 2001）：Glinide 在 1 小時內快速衝高並於 3–4 小時迅速歸零；SU 則上升緩慢卻持續維持高胰島素濃度長達 12 小時以上。"
         }
       ],
-      "panel_title": "兩類促分泌劑關鍵比較與臨床選用",
-      "prose": "雖然兩類藥物機轉相同，但在動力學上的@@起效速度（onset）與作用時間（duration）@@截然不同，直接決定適用對象與低血糖風險高低。",
+      "panel_title": "Fast-on & Fast-off 的臨床選藥邏輯",
+      "prose": "吳崇暉醫師在課堂反覆強調比較這兩者的 @@Onset（起效時間）與 Duration（持續時間）@@——這就是臨床「整天血糖高 vs 只有飯後血糖高」的精準分工：",
       "bullets": [
         {
-          "head": "Sulfonylureas（長效代表：Glimepiride / Glipizide / Glyburide）",
-          "body": "- @@Onset 較慢、Duration 長（12–24 小時）@@。\n- 主要適合@@整天（包含空腹）血糖都偏高@@的患者。\n- 副作用較重：低血糖風險與持續時間高於 Glinides，體重增加明顯。"
+          "head": "Glinides（Non-sulfonylureas，字尾 -glinide）",
+          "body": "- @@Repaglinide@@（0.5–16 mg/day，持續 @@2–6 小時@@）\n- @@Nateglinide@@（180–360 mg/day，持續 @@2–4 小時@@）\n- 化學結構與 SU 不同，但同樣結合 KATP 通道促分泌；因@@起效極快、代謝極快（fast-on / fast-off）@@，通常於@@隨餐前服用@@，沒吃飯就不吃藥（Skip the meal, skip the dose）。"
         },
         {
-          "head": "Glinides（短效代表：Repaglinide / Nateglinide）",
-          "body": "- @@Fast-on & Fast-off（onset 極快、duration 僅 2–6 小時）@@。\n- 適合@@飯後血糖偏高@@、飲食不規律者（餐前即服，沒吃飯就不吃藥）。\n- 仍有低血糖風險，但嚴重度與發生率@@低於 SU@@；禁忌同為肝腎疾病。"
+          "head": "臨床選藥黃金對比",
+          "body": "- @@整天（尤其空腹）血糖都偏高@@ → 選長效 @@Sulfonylureas@@。\n- @@只有飯後血糖衝高@@（作息或用餐時間不固定者） → 選短效 @@Glinides@@。"
         },
         {
-          "head": "機轉記憶提醒",
-          "body": "老師強調不必死背各藥毫克劑量；考場上看到 {{prof:快來快去降飯後}} 就想到 Glinides，看到 {{prof:長效整天易低血糖}} 就想到 SU。"
+          "head": "副作用與禁忌症",
+          "body": "仍有可能發生@@低血糖@@（只是較 SU 輕微且短暫），亦可能微幅增加體重；禁忌／慎用同樣為@@肝腎疾病@@（注意：Repaglinide 主要經肝臟代謝，輕中度腎功能不佳相對較 SU 安全，但考題一般通則兩者皆留意肝腎不全）。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "胰島素增敏劑：Metformin（雙胍類）與 TZD（PPAR-γ）",
-      "subtitle": "牢記兩大安全底線：Metformin eGFR < 30 禁用防乳酸中毒；TZD CHF 禁用防水分滯留！",
-      "source_ref": "PPT p.12–17｜共筆 p.7, 19",
+      "title": "Biguanides（Metformin）：T2DM 第一線基礎用藥",
+      "subtitle": "活化 AMPK 抑制肝臟糖質新生、單用不致低血糖且微減重；eGFR < 30 嚴格禁用防乳酸中毒！",
+      "source_ref": "PPT p.12–15｜共筆 p.7, 19",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_03_fig_4.jpg",
-          "caption": "Metformin（MTF）主要作用部位示意（Pickup & Williams 1997）：核心為減少肝臟內生性葡萄糖輸出（抑制糖質新生與肝糖分解），並稍微增加骨骼肌對葡萄糖的攝取利用。"
+          "caption": "Metformin（MTF）主要作用部位示意（Pickup & Williams 1997）：核心作用於肝臟減少內生性葡萄糖輸出（主要抑制糖質新生 gluconeogenesis），同時稍微增加周邊骨骼肌對葡萄糖的攝取利用。"
         }
       ],
-      "panel_title": "兩大 Insulin Sensitizer 機轉、副作用與禁忌",
-      "prose": "增敏劑本身@@不直接刺激胰島素分泌@@，故單獨使用極少造成低血糖；但若與胰島素或 SU 併用，因身體變敏感而須留意調降後兩者劑量。",
+      "panel_title": "作用機轉、優點、副作用與禁忌總整",
+      "prose": "Metformin 是全球與台灣 T2DM 最經典的@@第一線基礎口服藥@@（500–2550 mg/day，最大 850 mg tid，作用 6–12h，經@@腎臟原型排出@@），不刺激胰島素分泌故屬「胰島素增敏劑」。",
       "bullets": [
         {
-          "head": "Biguanide（Metformin）：活化 AMPK、抑肝糖新生",
-          "body": "- 機轉：活化 @@AMP-dependent protein kinase（AMPK）@@ → @@減少肝臟內生性葡萄糖輸出（糖質新生）@@＋稍微增加周邊骨骼肌利用葡萄糖。\n- 優勢：降空腹血糖與胰島素、輕微減重（指引列體重中性）、無低血糖風險。\n- 副作用：腸胃道不適（噁心、腹瀉，約 15–20%）、影響維生素 B12 吸收（少見貧血），以及罕見但致命的@@乳酸中毒（lactic acidosis）@@。\n- !!禁忌症!!：{{prof:eGFR < 30}}（30–45 須減量小心）、X 光含碘顯影劑檢查、嚴重虛弱/感染、酸血症、心衰竭（CHF）、嚴重肝病。"
+          "head": "藥理機轉三大重點",
+          "body": "1. 活化 @@AMPK（AMP-dependent protein kinase）@@。\n2. 主要@@減少肝臟內生性葡萄糖輸出（特別是糖質新生 gluconeogenesis）@@，降低空腹血糖與胰島素濃度。\n3. 稍微增加周邊組織（骨骼肌）對葡萄糖的利用。"
         },
         {
-          "head": "Thiazolidinediones（TZD：Rosiglitazone / Pioglitazone）",
-          "body": "- 機轉：與細胞核受體 {{prof:PPAR-γ}} 結合 → 降低胰島素阻抗（主要在脂肪細胞，經 GLUT4 等路徑）、促進周邊葡萄糖利用。血脂微升 LDL/HDL，降 TG 10–15%。\n- 副作用：@@增加血漿體積（水分滯留）@@ → 周邊水腫、體重增加、心衰竭惡化、黃斑部水腫（視力下降）、@@骨折風險上升@@。\n- !!禁忌症!!：{{prof:鬱血性心衰竭（CHF）}}與肝病。"
+          "head": "臨床優勢（為何成為基石？）",
+          "body": "單用@@不會引起低血糖@@、體重呈@@中性～輕微減重@@、價格低廉且可改善血脂（PPT p.13 列出）。"
+        },
+        {
+          "head": "常見與罕見副作用",
+          "body": "- 腸胃道症狀（@@噁心、腹瀉@@，約 15–20% 患者發生，隨餐服用或改緩釋劑型可緩解）。\n- 長期使用會干擾@@維生素 B12 吸收@@（但很少直接導致貧血，必要時監測補充）。\n- 罕見但致命：@@乳酸中毒（lactic acidosis）@@（主要發生於嚴重腎功能不全或組織缺氧者）。"
+        },
+        {
+          "head": "必背禁忌症清單（PPT p.15）",
+          "body": "- {{prof:eGFR < 30 mL/min 嚴格禁用}}（@@eGFR 30–45 須謹慎減量@@）。\n- @@X 光含碘顯影劑檢查@@（暫停避免顯影劑腎病引發藥物蓄積）、嚴重虛弱／重症感染、酸血症、@@心衰竭（CHF）與肝臟疾病@@。"
         }
       ]
     },
     {
+      "layout": "contrast_columns",
+      "title": "Thiazolidinediones（TZD）：PPAR-γ 核受體增敏劑",
+      "subtitle": "改善脂肪與周邊胰島素阻抗、降低 TG 10–15%；最大禁忌是鬱血性心衰竭（CHF）與水分滯留！",
+      "source_ref": "PPT p.12, 16–17｜共筆 p.7, 19",
+      "columns": [
+        {
+          "title": "機轉、代表藥物與代謝優勢",
+          "bullets": [
+            {
+              "head": "代表藥物（字尾 -glitazone）",
+              "body": "- @@Pioglitazone@@（15–45 mg/day，24h，肝臟代謝）\n- @@Rosiglitazone@@（2–8 mg/day，12–24h，肝臟代謝）\n註：因屬核受體基因轉錄調控，作用與消退可延長達數週！"
+            },
+            {
+              "head": "核受體 PPAR-γ 機轉",
+              "body": "結合細胞核內的 @@PPAR-γ（peroxisome proliferator-activated receptor-γ）@@（主要在脂肪細胞），促進脂肪細胞分化與健康皮下脂肪儲存（減少異位脂肪），上調 GLUT4 表現，@@大幅降低胰島素阻抗、增加周邊葡萄糖利用@@。"
+            },
+            {
+              "head": "低血糖與併用原則",
+              "body": "單用不致低血糖；但因它會讓體內胰島素變得很敏感，若併用 @@SU 或胰島素必須調降其劑量@@，以免發生低血糖。"
+            },
+            {
+              "head": "血脂影響（PPT p.16 原數據）",
+              "body": "使 @@三酸甘油酯（TG）下降 10–15%@@，LDL 與 HDL 皆略微上升。"
+            }
+          ]
+        },
+        {
+          "title": "副作用與絕對禁忌症",
+          "bullets": [
+            {
+              "head": "水分滯留與血漿容量增加（核心風險！）",
+              "body": "促進腎小管鈉水再吸收造成輕度血漿容量上升，臨床表現為@@周邊水腫、體重明顯增加，以及誘發或惡化心衰竭（CHF）@@。"
+            },
+            {
+              "head": "其他重要副作用",
+              "body": "- @@骨折風險增加@@（PPAR-γ 促使間葉幹細胞偏向脂肪細胞而非造骨細胞，尤其停經後女性）。\n- @@黃斑部水腫（macular edema）@@（造成視力模糊下降）。\n- 補充備註：過去曾討論 Pioglitazone 與膀胱癌風險之關聯。"
+            },
+            {
+              "head": "絕對禁忌症（必記！）",
+              "body": "- {{prof:鬱血性心衰竭（CHF）}}（與胰島素併用時水腫與心衰風險更加倍！）。\n- @@肝臟疾病@@（須監測肝功能）。"
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "零基礎筆記｜為何 TZD 要「好幾個禮拜」才看得到最大效果？",
+        "body": "與直接開關細胞膜通道（幾分鐘起效）的 SU 不同，TZD 是鑽進細胞核結合 PPAR-γ、重新改變基因轉錄與蛋白質合成的藥物，所以起效慢、但停藥後效果也維持數週。"
+      }
+    },
+    {
       "layout": "figure_study",
-      "title": "降低葡萄糖吸收：α-glucosidase 抑制劑（AGI）與舊藥降糖比較",
-      "subtitle": "延緩寡糖分解使吸收位置後移至迴腸；無低血糖風險但「脹氣（flatulence）」最出名",
-      "source_ref": "PPT p.18–22｜共筆 p.8–9, 19",
-      "fig_pos": "right",
+      "title": "α-Glucosidase 抑制劑（AGI）：延緩小腸碳水化合物吸收",
+      "subtitle": "阻斷刷狀緣酵素讓「糖往後排」；脹氣極常見，萬一併用造成低血糖只能餵「葡萄糖（非蔗糖）！」",
+      "source_ref": "PPT p.18–21｜共筆 p.8, 19",
+      "fig_pos": "left",
       "figures": [
         {
           "image": "lec_03_fig_5.jpg",
-          "caption": "Acarbose（α-glucosidase 抑制劑）延緩碳水化合物吸收示意：未用藥時糖分在十二指腸與空腸快速大量吸收；用藥後前段吸收降低，部分代償後移至迴腸，整體曲線變得平緩且總吸收減少。"
+          "caption": "Acarbose（AGI）作用前後小腸吸收位置變化：未用藥時糖分在十二指腸與空腸快速湧入血液（飯後血糖劇升）；用藥後前段吸收被阻斷，部分糖分後移至迴腸吸收，整體飯後血糖尖峰變得平緩且總吸收減少。"
         }
       ],
-      "panel_title": "AGI 作用特點與各類口服藥降糖幅度對照",
-      "prose": "醣類在小腸須經微絨毛膜上的 {{prof:α-glucosidase}} 分解為單糖才能吸收；Acarbose 與 Miglitol（幾乎不被吸收至全身）直接抑制此酵素。",
+      "panel_title": "刷狀緣機轉、脹氣來源與低血糖急救鐵律",
+      "prose": "飲食中的澱粉與雙糖進入小腸後，必須靠小腸上皮細胞微絨毛膜（刷狀緣 brush border）上的 @@α-glucosidase 酵素@@ 切割成單糖（葡萄糖）才能被吸收。AGI（@@Acarbose 50–300 mg/d、Miglitol 50–150 mg/d@@，幾乎不被腸道吸收）就是這把剪刀的競爭性抑制劑。",
       "bullets": [
         {
-          "head": "AGI（Acarbose / Miglitol）三大考點",
-          "body": "- 藥效：降低十二指腸/空腸吸收（代償微增迴腸吸收），專降@@飯後血糖@@，@@單用無低血糖風險@@（亦可略延長內生性 GLP-1 反應，簡報有提但今年未強調）。\n- 副作用：@@脹氣（GI flatulence）@@（未消化糖分被腸菌發酵產氣）、少見肝功能受損。\n- 禁忌：肝腎疾病、孕婦及 < 18 歲不建議。"
+          "head": "藥效與特色",
+          "body": "降低十二指腸與空腸吸收（部分代償移至迴腸），整體@@主要降低飯後血糖@@；PPT 亦補充其可讓未吸收糖分刺激遠端 L 細胞而@@延長內生性 GLP-1 作用@@。單用@@無低血糖風險@@。"
         },
         {
-          "head": "舊口服降糖藥降 HbA1c 幅度總覽（PPT p.22）",
-          "body": "- @@較強（A1C ↓ 1.0–2.0%）@@：SU（FBG ↓ 40–60）、Glinides（↓ 30–50）、Metformin（↓ 30–50）。\n- @@中強（↓ 0.5–1.4%）@@：TZD（FBG ↓ 25–55）。\n- @@較弱（↓ 0.5–1.0%）@@：DPP-4 抑制劑（↓ 30–40，0.5–1.0%）、AGI（↓ 20–30，0.5–0.8%）。"
+          "head": "最常見副作用：腸胃脹氣（GI flatulence）",
+          "body": "未被分解吸收的寡糖／雙糖一路掉進大腸，變成腸道細菌的盛宴，發酵產氣導致@@明顯脹氣、放屁或腹瀉@@；偶見肝功能指數升高。"
+        },
+        {
+          "head": "禁忌症",
+          "body": "肝腎疾病、發炎性腸病／腸阻塞等；不建議用於孕婦或 < 18 歲族群（老師補充此部分詳情臨床再學）。"
         }
-      ]
+      ],
+      "callout": {
+        "kind": "exam",
+        "title": "臨床急救陷阱：AGI 併用其他藥發生低血糖怎麼救？",
+        "body": "因為 α-glucosidase 已被鎖死，餵病人吃「蔗糖（一般砂糖／糖果）」或澱粉根本來不及消化吸收！必須直接給予@@純葡萄糖（glucose / dextrose，如葡萄糖錠或靜脈注射）@@才能救命。"
+      }
+    },
+    {
+      "layout": "comparison_table",
+      "title": "舊口服藥與 DPP-4i 降血糖幅度總比較（PPT p.22）",
+      "subtitle": "Adapted from Harrison's 17e — SU、Glinides、Metformin 降幅最強；AGI 與 DPP-4i 相對溫和",
+      "source_ref": "PPT p.22｜共筆 p.8–9",
+      "headers": [
+        "藥物類別",
+        "空腹血糖（FBG）下降",
+        "HbA1c 下降幅度",
+        "定位與臨床印象"
+      ],
+      "rows": [
+        [
+          "@@Sulfonylureas（SU）@@",
+          "40–60 mg/dL",
+          "@@1.0–2.0%@@",
+          "傳統口服最強力之一，但低血糖與增重風險高"
+        ],
+        [
+          "@@Glinides@@\n（Repaglinide / Nateglinide）",
+          "30–50 mg/dL",
+          "@@1.0–2.0%@@",
+          "主降飯後尖峰，低血糖較 SU 輕"
+        ],
+        [
+          "@@Metformin@@\n（Biguanide）",
+          "30–50 mg/dL",
+          "@@1.0–2.0%@@",
+          "第一線基石，無低血糖、微減重"
+        ],
+        [
+          "@@TZD@@\n（Rosiglitazone / Pioglitazone）",
+          "25–55 mg/dL",
+          "0.5–1.4%",
+          "穩定降阻抗，小心水腫／CHF／骨折"
+        ],
+        [
+          "@@DPP-4 抑制劑@@",
+          "30–40 mg/dL",
+          "0.5–1.0%",
+          "溫和、體重中性、副作用最少（老人好幫手）"
+        ],
+        [
+          "@@α-Glucosidase 抑制劑（AGI）@@",
+          "20–30 mg/dL",
+          "0.5–0.8%",
+          "最溫和，專攻飯後血糖，常見脹氣"
+        ]
+      ],
+      "footer": {
+        "kind": "tip",
+        "title": "如果算上針劑與 SGLT2i，整體降 HbA1c 排名怎麼看？",
+        "body": "強效組：@@Insulin（理論無上限，最高！）@@、GLP-1 RA／雙促效 Tirzepatide → 中強效組：SGLT2i、SU、Metformin、TZD → 溫和弱效組：DPP-4i、AGI。"
+      }
     },
     {
       "layout": "figure_study",
-      "title": "Incretin 效應與 GLP-1 RA / DPP-4 抑制劑作用機轉",
-      "subtitle": "同樣血糖曲線，口服卻分泌更多胰島素！葡萄糖依賴特性使這類藥物極少引起低血糖",
-      "source_ref": "PPT p.23–27｜共筆 p.10–11, 19–20",
-      "fig_grid": true,
+      "title": "腸泌素效應（Incretin Effect）經典實驗證明",
+      "subtitle": "同樣的血糖曲線下，口服葡萄糖激發的胰島素遠勝靜脈輸注；但在 T2DM 患者中此效應大幅衰退！",
+      "source_ref": "PPT p.24–25｜共筆 p.10",
+      "fig_pos": "right",
       "figures": [
         {
           "image": "lec_03_fig_6.jpg",
-          "caption": "經典 Incretin Effect 實驗（Nauck 1986）：讓健康受試者分別口服 50 g 葡萄糖與靜脈輸注至相同血漿葡萄糖曲線，結果口服組的胰島素分泌量遠高於靜脈組，此差距即稱為 incretin effect（T2DM 患者明顯減弱）。"
-        },
-        {
-          "image": "lec_03_fig_7.jpg",
-          "caption": "Incretin 軸治療機轉圖：進食後腸道分泌活性 GLP-1/GIP，促進 β 細胞分泌胰島素並抑制 α 細胞分泌升糖素（兩者皆具葡萄糖依賴性）；DPP-4 酵素會迅速切除其 N 端 2 個胺基酸使其失活。"
+          "caption": "經典 Nauck 1986 實驗：健康受試者分別接受 50 g 口服葡萄糖與等血糖（isoglycaemic）靜脈輸注，兩組的血漿葡萄糖曲線幾乎完全重疊；但下方胰島素分泌曲線口服組遠高於靜脈組，這段差值即稱為 Incretin effect。"
         }
       ],
-      "panel_title": "兩大 Incretin 用藥路徑比較",
-      "prose": "小腸在進食後分泌兩大腸泌素：@@GLP-1（glucagon-like peptide-1）@@與 @@GIP（glucose-dependent insulinotropic polypeptide）@@，但很快就被 @@DPP-4（DPP-IV）酵素@@分解失活。",
+      "panel_title": "為什麼「吃進肚子」比「直接打點滴」更能逼出胰島素？",
+      "prose": "這個「腦洞大開的神奇實驗」（Nauck et al., Diabetologia 1986）直接奠定了整個現代 GLP-1 瘦瘦針與 DPP-4 抑制劑的藥理基礎：",
       "bullets": [
         {
-          "head": "GLP-1 Receptor Agonist（GLP-1 RA）",
-          "body": "直接給予抵抗 DPP-4 降解的 GLP-1 促效劑（外源性、超生理濃度），具有@@強效降糖、顯著減重與心腎保護@@優勢。注意：單獨使用極少造成低血糖。"
+          "head": "實驗設計關鍵",
+          "body": "控制兩組的@@血漿葡萄糖濃度曲線完全一樣（isoglycaemic）@@——一組口服 50 g 糖水、一組用電腦調整靜脈點滴輸注葡萄糖。如果胰臟只看血糖，兩組胰島素應該一樣高；但實際上@@口服組分泌量大得多@@！"
         },
         {
-          "head": "DPP-4 Inhibitor（-gliptin）",
-          "body": "抑制分解酵素 DPP-4，間接延長內生性 GLP-1/GIP 活性。屬@@體重中性、極低低血糖、降糖偏弱（A1C ↓ 0.5–1.0%）@@。（註：今年吳師未特別講 DPP-4i 藥名與罕見副作用如胰臟炎/血管性水腫，舊考題有提及。）",
-          "old_exam": true
+          "head": "兩大腸泌素主角",
+          "body": "食物經過腸胃道時會刺激腸黏膜釋出兩大勝肽激素：\n- @@GLP-1（glucagon-like peptide-1）@@（遠端 L 細胞）。\n- @@GIP（glucose-dependent insulinotropic polypeptide）@@（近端 K 細胞）。"
         },
         {
-          "head": "併用禁忌提醒",
-          "body": "!!GLP-1 RA 與 DPP-4i 作用於同一軸線，原則上不可併用！!!"
+          "head": "T2DM 患者的缺損（PPT p.25）",
+          "body": "把同一個實驗搬到第二型糖尿病患者身上，口服組與靜脈組之間的胰島素差距（incretin effect）明顯縮小甚至消失——這就是為何我們要給外源性 GLP-1 RA 或阻止內生性分解！"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "GLP-1 多器官作用與新世代腸泌素分子（雙促效／雙特異）",
-      "subtitle": "為何 GLP-1 RA 既是控糖王又是減重神藥？並看懂 Tirzepatide、MariTide 與 CagriSema 的差異",
-      "source_ref": "PPT p.28–35｜共筆 p.11–13, 19",
-      "fig_grid": true,
+      "title": "DPP-4 生理降解與 DPP-4 抑制劑（-gliptin）",
+      "subtitle": "天然 GLP-1/GIP 在體內瞬間被 DPP-4 剪掉失活；抑制劑採葡萄糖依賴性、體重中性且低血糖風險極低",
+      "source_ref": "PPT p.26–27｜共筆 p.10–11, 20",
+      "fig_pos": "left",
+      "figures": [
+        {
+          "image": "lec_03_fig_7.jpg",
+          "caption": "Incretin 軸治療機轉圖：進食後腸道釋出活性 GLP-1（7–36）與 GIP，以葡萄糖依賴性促進 β 細胞分泌胰島素、抑制 α 細胞分泌升糖素；循環中的 DPP-4 酵素會迅速切掉其 N 端 2 個胺基酸，使其變成無活性的 GLP-1（9–36）amide。"
+        }
+      ],
+      "panel_title": "天然降解攔截策略：DPP-4i（口服，-gliptin）",
+      "prose": "人體自己分泌的 GLP-1 半衰期只有短短約 2 分鐘，立刻就會被血管與組織中的 @@DPP-4（dipeptidyl peptidase-4）酵素@@切掉 N 端 2 個胺基酸而失活。",
+      "bullets": [
+        {
+          "head": "DPP-4 抑制劑機轉與特性",
+          "body": "口服抑制 DPP-4 酵素，@@間接延長並提高內生性活性 GLP-1 與 GIP 濃度@@，進而：\n- @@葡萄糖依賴性地@@促進 β 細胞分泌胰島素（血糖正常時不硬催，極少低血糖）。\n- @@葡萄糖依賴性地@@抑制 α 細胞分泌升糖素（降低肝臟葡萄糖生成）。"
+        },
+        {
+          "head": "臨床定位：溫和、體重中性、高耐受性",
+          "body": "降 HbA1c 約 0.5–1.0%，@@對體重中性（不增不減）@@，極少腸胃道不適；非常適合年長虛弱、怕低血糖的 T2DM 患者。"
+        },
+        {
+          "head": "考題常見安全性備註（吳師未細講，供對照舊題）",
+          "body": "文獻與舊考古題常提到少見風險如@@急性胰臟炎、血管性水腫（angioedema）@@，以及部分藥物（如 Saxagliptin）與心衰住院警示；此外絕不可與 GLP-1 RA 併用。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "GLP-1 受體促效劑（GLP-1 RA）多器官作用全景",
+      "subtitle": "不只控糖！同時抑飽食中樞減重、慢胃排空、降肝臟脂肪並保護心腎；留意噁心與胰臟炎／MTC 禁忌",
+      "source_ref": "PPT p.28｜共筆 p.11, 19",
+      "fig_pos": "right",
       "figures": [
         {
           "image": "lec_03_fig_8.jpg",
-          "caption": "GLP-1 對腸胃道、心臟與中樞神經系統的多效應：減緩胃排空與胃酸分泌、作用於下視丘增加飽足感減少進食（但也易引起噁心）、保護心臟功能與減少肝臟脂肪堆積。"
-        },
-        {
-          "image": "lec_03_fig_9.jpg",
-          "caption": "Maridebart cafraglutide（MariTide / AMG133）結構示意（Nature Metabolism 2024）：由 1 個拮抗 GIP 受體的單株抗體接上 2 個 GLP-1 peptide analogues，實現「GLP-1 促效＋GIP 拮抗」長效減重。"
+          "caption": "GLP-1 多器官作用圖解：涵蓋中樞神經（增飽足感、減食慾，但亦可能致噁心）、腸胃道（減緩胃排空與胃酸分泌）、胰臟（促胰島素、抑升糖素）、肝臟（增敏、防脂肪肝）、心臟與腎臟保護。"
         }
       ],
-      "panel_title": "GLP-1 效應與新世代藥物設計亮點",
-      "prose": "吳師提醒：早期 Exendin-4 類似物（源自毒蜥蜴唾液）與多數舊人源 GLP-1 類似物在台灣已下架，目前臨床主流為每週一針的 @@Semaglutide@@ 與新世代複合分子。",
+      "panel_title": "從頭到腳九大效應（瘦瘦針為何席捲全球？）",
+      "prose": "與 DPP-4i 只能微幅拉高內生濃度不同，直接施打（或特殊口服劑型）抗降解的 @@GLP-1 受體促效劑（GLP-1 RA，字尾 -tide）@@ 能達到藥理等級濃度，展現強大的多器官效益：",
       "bullets": [
         {
-          "head": "GLP-1 全身主要作用（不含降血壓主軸）",
-          "body": "- 胰臟：促胰島素分泌、抑升糖素分泌（降血糖）。\n- 腦部：活化飽食中樞降食慾（但也因此易造成@@噁心、腸胃不適@@）；動物實驗見學習記憶與神經保護。\n- 腸胃與肝臟：{{prof:延緩胃排空}}、提升肝臟胰島素敏感度、預防脂肪肝。\n- 器官保護：@@保護心臟與腎臟@@。"
+          "head": "胰臟與肝臟（控糖核心）",
+          "body": "葡萄糖依賴性促進 β 細胞分泌胰島素、抑制 α 細胞分泌升糖素 → 強效降血糖（極低低血糖風險）；同時提高肝臟胰島素敏感性並@@減少肝臟脂肪堆積（改善脂肪肝 MASH）@@。"
         },
         {
-          "head": "三大新世代分子結構機轉比較（今年新內容！）",
-          "body": "- @@Tirzepatide（猛健樂）@@：{{prof:GIP/GLP-1 雙受體促效}}（39 aa＋C20 脂肪酸鏈，半衰期 ~5 天、週一針），==降糖與減重效果最強==。\n- @@MariTide（AMG133）@@：結合 @@GLP-1R 促效＋GIPR 拮抗@@（抗 GIPR 抗體接 2 個 GLP-1 類似物）。\n- @@CagriSema@@：固定劑量複方，結合 @@Cagrilintide（長效 Amylin 類似物，抑食慾）@@＋@@Semaglutide（GLP-1 RA）@@產生協同減重控糖。"
+          "head": "大腦與腸胃道（減重核心＋副作用來源）",
+          "body": "- 進入腦部下視丘作用於飽食中樞 → @@顯著增加飽足感、抑制食慾減重@@。\n- @@減緩胃排空與胃酸分泌@@ → 飯後血糖更平穩、更容易飽。\n- 代價：最常見副作用為@@噁心、嘔吐、腹瀉或飽脹感@@（隨劑量漸進通常會耐受）。"
+        },
+        {
+          "head": "心臟、腎臟與神經",
+          "body": "大型臨床試驗已證實具明確{{prof:心血管與腎臟保護作用}}；動物實驗中亦觀察到神經保護與增進學習記憶功能（臨床尚待證實）。"
+        },
+        {
+          "head": "重要安全性警示與禁忌（臨床補充）",
+          "body": "須留意@@急性胰臟炎風險@@、膽囊疾病，以及動物實驗發現之甲狀腺 C 細胞腫瘤風險——個人或家族有@@甲狀腺髓質癌（MTC）或 MEN2 症候群者禁忌使用@@。"
+        }
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "GLP-1 RA 分子結構演化：Exendin-4 類 vs Human GLP-1 類",
+      "subtitle": "從毒蜥蜴唾液（約 50% 同源性）演化至人類 GLP-1 類似物（97% 同源性），Semaglutide 為目前主流週針",
+      "source_ref": "PPT p.29–32｜共筆 p.11–12",
+      "headers": [
+        "子分類與同源度",
+        "代表藥物（註記台灣市場現況）",
+        "設計亮點與 SUSTAIN 療效摘要"
+      ],
+      "rows": [
+        [
+          "@@Exendin-4 類似物@@\n與人類 GLP-1 約 50–53% 同源",
+          "- Exenatide（53%，共筆註記已下架）\n- Lixisenatide（50%，共筆註記已下架）",
+          "最早分離自美洲希拉毒蜥蜴（Gila monster）唾液；抗 DPP-4 降解能力強，但免疫原性較高"
+        ],
+        [
+          "@@Human GLP-1 類似物@@\n與人類 GLP-1 約 97% 同源",
+          "- Liraglutide（共筆註記台灣停售／下架）\n- Albiglutide（已下架）\n- Dulaglutide（共筆註記已下架）\n- {{prof:Semaglutide}}（現行主力，每週一針）",
+          "高度擬真人類結構大幅減少抗體反應，並加上脂肪酸側鏈結合白蛋白以拉長半衰期至每週一次"
+        ],
+        [
+          "@@Semaglutide 療效@@\n（SUSTAIN 1–10 總覽）",
+          "0.5 mg 與 1.0 mg 週針 vs 安慰劑、Sitagliptin、Exenatide ER、Dulaglutide、Liraglutide、IGlar",
+          "跨多項 RCT 穩定降低 @@HbA1c 約 1.2–1.8%@@、體重下降約 @@3.5–6.5 kg@@，全面優於對照組（p < 0.0001）"
+        ]
+      ],
+      "footer": {
+        "kind": "tip",
+        "title": "吳老師再次提醒：別陷在藥名與下架年份裡！",
+        "body": "本表僅協助你串聯為何共筆標記許多舊藥已下架，以及舊考古題裡偶爾出現 Liraglutide / Dulaglutide 時知道它們都屬於「GLP-1 RA（-tide 字尾）」，考試核心永遠在作用機轉與器官保護！"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "次世代腸泌素新分子：Tirzepatide、MariTide 與 CagriSema",
+      "subtitle": "從單一 GLP-1 邁向「雙重受體促效」、「GLP-1 促效＋GIP 拮抗」與「Amylin＋GLP-1」協同減重",
+      "source_ref": "PPT p.33–35｜共筆 p.12–13, 19–20",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_03_fig_9.jpg",
+          "caption": "Maridebart cafraglutide（MariTide / AMG133）結構示意（Nat Metab 2024）：由 1 個拮抗 GIP 受體的單株抗體接上 2 條 GLP-1 peptide analogues，達成「GLP-1 促效＋GIP 拮抗」的長效減重組合。"
+        },
+        {
+          "image": "lec_03_fig_16.jpg",
+          "caption": "CagriSema 固定劑量複方示意：左側為長效型 Amylin 類似物 Cagrilintide（紫色，字尾 -lintide），右側為 GLP-1 RA Semaglutide（藍綠色），透過雙路徑協同抑制進食並控糖。"
+        }
+      ],
+      "panel_title": "三大新世代分子機轉對比（吳師重點新投影片！）",
+      "prose": "單靠 GLP-1 效果已十分驚人，新一代藥廠進一步把其他代謝荷爾蒙也整合進同一針裡，創造出更強的減重與控糖效益：",
+      "bullets": [
+        {
+          "head": "1. Tirzepatide（猛健樂／Mounjaro）",
+          "body": "@@Dual GIP / GLP-1 Receptor Agonist（雙促效劑）@@！以天然 GIP 序列改造而成的 @@39 個胺基酸線性胜肽@@，加上 @@C20 脂肪酸二酸側鏈@@（結合白蛋白），平均半衰期約 @@5 天（116.7 小時）@@，每週一針。為目前臨床減重與控糖最強之一（陷阱：它同時活化 GIP 與 GLP-1，不是只有 GLP-1！）。"
+        },
+        {
+          "head": "2. Maridebart cafraglutide（MariTide / AMG133）",
+          "body": "長效雙特異分子，結合 @@GLP-1 受體促效（agonism）＋ GIP 受體拮抗（antagonism）@@！構造為 1 株對抗 GIP-R 的單株抗體，掛載 2 條相同的 GLP-1 胜肽類似物（與 Tirzepatide 的「雙促效」剛好相反，超值得對照記憶！）。"
+        },
+        {
+          "head": "3. CagriSema（固定劑量複方）",
+          "body": "結合 @@Cagrilintide（-lintide，長效型 Amylin 類似物）@@ 與 @@Semaglutide（GLP-1 RA）@@。Cagrilintide 可結合 calcitonin 受體與三種 amylin 受體，強烈抑制進食；併用 GLP-1 RA 在肥胖與 T2DM 上產生顯著協同減重與控糖效應。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "葡萄糖恆定與腎元葡萄糖再吸收：SGLT2（90%）vs SGLT1（10%）",
-      "subtitle": "吳師上課講了兩遍的超核心考點：腎臟每天過濾 180 g，T2DM 時腎閾值與 SGLT2 表現反上升！",
-      "source_ref": "PPT p.36–39｜共筆 p.14, 20",
+      "title": "葡萄糖恆定與腎元再吸收：SGLT2（90%）vs SGLT1（10%）",
+      "subtitle": "吳老師課堂講了兩遍的超核心數字！血糖不只外源性，內生性每天也產出 70 g；S1/S2 段佔九成",
+      "source_ref": "PPT p.37–39｜共筆 p.14, 20",
       "fig_grid": true,
       "figures": [
         {
           "image": "lec_03_fig_10.jpg",
-          "caption": "正常人體葡萄糖恆定：外源性飲食攝取約 180 g/天＋內生性製造（糖質新生/肝糖分解）約 70 g/天＝總輸入 250 g（與大腦 125 g＋全身 125 g 利用平衡）；腎臟每天過濾約 180 g 並近乎 100% 再吸收。"
+          "caption": "正常人體每日葡萄糖恆定平衡圖：外源性飲食攝取約 180 g/天＋內生性製造（肝腎糖質新生與肝糖分解）約 70 g/天＝總輸入 250 g/天（剛好等於大腦消耗 125 g＋全身其餘細胞消耗 125 g）。腎臟每天過濾約 180 g 葡萄糖並幾乎 100% 再吸收回血。"
         },
         {
           "image": "lec_03_fig_11.jpg",
-          "caption": "正常腎元近曲小管葡萄糖再吸收分配：SGLT2 位於 S1/S2 段負責約 90% 再吸收（基底外側經 GLUT-2 運回血液）；SGLT1 位於較遠端 S3 段負責剩餘約 10%。"
+          "caption": "正常腎元近曲小管葡萄糖再吸收分配圖：近曲小管前段（S1 / S2 segment）的 SGLT2 負責約 90% 的葡萄糖再吸收（再經基底外側膜 GLUT-2 運回血液）；較後段（S3 segment）的 SGLT1 負責剩餘約 10%。"
         }
       ],
-      "panel_title": "生理數字與 T2DM 的腎臟適應失調",
-      "prose": "正常人血中葡萄糖不僅來自飲食（外源性 180 g/d），還包括肝臟/腎臟內生性製造（70 g/d）；當血糖超過腎閾值（約 180 mg/dL）才會出現尿糖。",
+      "panel_title": "記熟兩組數字，秒懂 SGLT2i 的排糖威力",
+      "prose": "許多人以為血糖全靠吃進去，其實老師特別提醒@@「葡萄糖不只有外源性！」@@——正常人一天也有 70 g 內生性製造（T2DM 患者更高達 ~100 g/day，且腎臟過濾飆升到 ~270 g/day！）。",
       "bullets": [
         {
-          "head": "必記腎臟近曲小管分工（老師重複兩遍！）",
-          "body": "- {{prof:S1、S2 段（SGLT2）}}：負責 ==~90%== 葡萄糖再吸收；管腔側經 SGLT2 進細胞，血液側經 @@GLUT-2@@ 送回血循。\n- {{prof:S3 段（SGLT1）}}：負責 ==~10%== 葡萄糖再吸收。"
+          "head": "正常每日收支平衡（250 g = 250 g）",
+          "body": "- 輸入：飲食 @@180 g/day@@ ＋ 內生性製造（糖質新生＋肝糖分解）@@70 g/day@@。\n- 利用：大腦 @@125 g/day@@ ＋ 其餘全身細胞 @@125 g/day@@。\n- 腎臟角色：每天過濾約 @@180 g/day@@，當血糖未超過腎糖閾值（約 180 mg/dL）時，幾乎全數再吸收不漏糖到尿中。"
         },
         {
-          "head": "T2DM 患者腎臟發生什麼事？",
-          "body": "在 T2DM 狀態下，總輸入增至 > 280 g/d（內生糖質新生增至 ~100 g/d），腎臟過濾升至 ~270 g/d，且近曲小管 @@SGLT2 表現代償性增加@@，導致更多葡萄糖被再吸收回體內、加重高血糖——正好成為 SGLT2i 的精準靶點！"
+          "head": "近曲小管兩段轉運蛋白（必背比例！）",
+          "body": "- {{prof:S1 / S2 段 → SGLT2（佔 90%）}}：高容量、低親和力，從管腔把葡萄糖與 Na⁺ 共轉運進小管細胞，再由基底外側 @@GLUT-2@@ 送回血液。\n- {{prof:S3 段 → SGLT1（佔 10%）}}：低容量、高親和力，負責最後撿漏（SGLT1 亦大量存在於小腸黏膜）。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "SGLT2 抑制劑機轉與 ADA/EASD 臨床選藥決策樹",
-      "subtitle": "不依賴胰島素就能從尿液排掉 ~70 g/天（280 kcal）！心腎病患優先選 SGLT2i 或 GLP-1 RA",
-      "source_ref": "PPT p.40–42｜共筆 p.14–16, 20",
-      "fig_grid": true,
+      "title": "SGLT2 抑制劑（-gliflozin）藥理機轉與心腎保護",
+      "subtitle": "非胰島素依賴排糖 ~70 g/day（280 kcal/day）；降壓、輕中度減重並具強大心衰與腎臟保護實證！",
+      "source_ref": "PPT p.40–41｜共筆 p.14–15, 20",
+      "fig_pos": "left",
       "figures": [
         {
           "image": "lec_03_fig_12.jpg",
-          "caption": "SGLT2 抑制劑作用機轉圖：選擇性阻斷近曲小管 SGLT2 通道，以非胰島素依賴（insulin-independent）方式抑制再吸收，將約 70 g/天（相當於 280 kcal/天）多餘葡萄糖排出尿液。"
-        },
-        {
-          "image": "lec_03_fig_13.jpg",
-          "caption": "ADA/EASD 現代 T2DM 選藥邏輯圖：左翼以「心血管與腎臟風險降低」為目標（ASCVD、HF、CKD 優先 SGLT2i 與 GLP-1 RA）；右翼以「減重與降糖強度」為目標（減重最強 Semaglutide / Tirzepatide）。"
+          "caption": "SGLT2 抑制劑作用機轉圖：選擇性阻斷腎元近曲小管 SGLT2 通道，讓大量葡萄糖無法再吸收而直接隨尿液排出（每天約 70 g，相當於熱量赤字 280 kcal/day），全程完全不依賴體內胰島素分泌。"
         }
       ],
-      "panel_title": "SGLT2i 特色與臨床四大選藥情境",
-      "prose": "SGLT2i（-gliflozin 字尾）作用地點在@@腎臟近曲小管@@（!!不在小腸!!），因不刺激胰島素分泌，單用幾乎不造成低血糖。",
+      "panel_title": "為何 SGLT2i 被稱為糖尿病治療的「世紀神藥」？",
+      "prose": "SGLT2 抑制劑（字尾 @@-gliflozin@@，例如 Dapagliflozin、Empagliflozin、Canagliflozin）直接塞住近曲小管 SGLT2 通道，把身體多餘的糖從尿液排掉。",
       "bullets": [
         {
-          "head": "SGLT2i 核心優勢與常見注意事項",
-          "body": "- @@Insulin-independent@@ 降糖：不受內生胰島素濃度影響，可與各類藥物併用。\n- 多重好處：輕中度減重、@@降低血壓@@，且具明確{{prof:心臟與腎臟器官保護作用}}（註：初用時 eGFR 可能先微降後趨穩，並非「永遠不降」）。\n- 常見副作用：因尿糖高而增加@@泌尿道/生殖道感染風險@@（舊考題亦提酮酸中毒警示）。"
+          "head": "非胰島素依賴（Insulin-independent）",
+          "body": "作用與 β 細胞剩下多少功能、胰島素濃度高低完全無關！因此無論糖尿病早期或晚期皆有效，且單用@@幾乎不會造成低血糖@@。"
         },
         {
-          "head": "臨床選藥優先排序（吳師口述整理）",
-          "body": "1. @@合併 ASCVD、心衰竭（HF）或慢性腎臟病（CKD）@@：優先使用 {{prof:SGLT2i}} 與 {{prof:GLP-1 RA}}。\n2. @@肥胖/減重需求@@：首選 @@GLP-1 RA（Semaglutide）與 Tirzepatide@@（SGLT2i 次之；Metformin 中性微減重）。\n3. @@依降糖強度排序@@：最強為 GLP-1 RA / Tirzepatide 與胰島素 → 中強為 SGLT2i / SU / Metformin / TZD → 偏弱為 DPP-4i / AGI。"
+          "head": "多重額外代謝獲益（Scheen 2020 統合分析）",
+          "body": "- 降 HbA1c：約 @@0.5–0.8%@@（併用其他藥物時皆具額外降幅）。\n- 輕中度減重：約 @@1.5–2.6 kg@@（每日流失 ~280 kcal 尿糖）。\n- 降收縮壓：約 @@2.5–5.9 mmHg@@（輕度滲透性利尿與排鈉效應）。"
+        },
+        {
+          "head": "突破性的器官保護（Heart & Kidney）",
+          "body": "大型臨床試驗證實 SGLT2i 顯著降低@@心血管死亡、心衰竭住院（HF）與慢性腎臟病（CKD）惡化@@！其腎保護核心包含恢復管球回饋（TGF），@@適度降低 DM 患者早期過度過濾（hyperfiltration）的偏高 GFR@@——所以剛吃時 eGFR 會先微降（hemodynamic dip，屬正常保護現象，而非「一直維持不降」或腎壞掉！）。"
+        }
+      ]
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "SGLT2i 副作用與安全警訊：泌尿生殖感染與 Euglycemic DKA",
+      "subtitle": "尿中糖分變多是細菌黴菌溫床；急性重症脫水與手術前務必暫停，防正常血糖型酮酸中毒！",
+      "source_ref": "PPT p.40–42 延伸｜共筆 p.14–15, 29",
+      "columns": [
+        {
+          "title": "常見與物理性副作用",
+          "bullets": [
+            {
+              "head": "生殖器黴菌與泌尿道感染（最常見）",
+              "body": "大量葡萄糖隨尿液排出，使會陰與泌尿道變成真菌（如白色念珠菌）與細菌繁殖的溫床，特別容易發生@@生殖器黴菌感染（genital mycotic infection）@@與泌尿道感染（UTI）。衛教：多喝水、勿憋尿、加強局部清潔。"
+            },
+            {
+              "head": "體液容積減少與低血壓",
+              "body": "滲透性利尿作用加上排鈉，在高齡、併用利尿劑或急性嘔吐腹瀉患者中，可能造成@@脫水、姿態性低血壓與頭暈@@。"
+            },
+            {
+              "head": "起始 eGFR 微幅下降（非腎衰竭！）",
+              "body": "用藥初期常見 eGFR 暫時微降約 3–5 mL/min，這是入球小動脈收縮減輕腎絲球壓力的正常保護反應，長期反而大幅延緩腎功能惡化。"
+            }
+          ]
+        },
+        {
+          "title": "罕見但致命警訊：正常血糖型 DKA",
+          "bullets": [
+            {
+              "head": "什麼是 Euglycemic DKA？",
+              "body": "SGLT2i 把過多的血糖排到尿裡，讓病人即使體內胰島素相對不足、升糖素飆高並開始大量燃燒脂肪產酮時，@@血糖數值看起來卻「正常或只有略高（常 < 250 mg/dL）」@@，極易延誤診斷！"
+            },
+            {
+              "head": "高風險誘發情境（Sick-day rules）",
+              "body": "嚴重急性感染（如重症肺炎／住院）、脫水、長時間禁食、重大手術前後、極低碳水化合物／生酮飲食，或@@誤用於 T1DM 患者@@。"
+            },
+            {
+              "head": "臨床處置原則",
+              "body": "遭遇重大手術（通常術前 3–4 天）或急性重症脫水住院時，應@@暫停 SGLT2i@@ 並視需要改用胰島素；只要病人出現噁心、腹痛、喘（Kussmaul 呼吸），即使血糖不高也要立刻驗@@血酮／靜脈血氣體（VBG）@@！"
+            }
+          ]
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "胰島素與胰島素類似物：長效基礎 vs 速效餐後曲線",
-      "subtitle": "改良人體胰島素的兩大目標：讓中效 NPH「更長更平無高峰」，讓短效 RI「更快起效更快退」",
-      "source_ref": "PPT p.43–48｜共筆 p.17–18, 20",
+      "title": "ADA / EASD 現代 T2DM 臨床選藥決策樹",
+      "subtitle": "擺脫「只降血糖」思維！優先依「心腎共病」與「體重／降糖／成本／低血糖風險」個別化選藥",
+      "source_ref": "PPT p.42｜共筆 p.15–16, 20",
+      "fig_pos": "top",
+      "figures": [
+        {
+          "image": "lec_03_fig_13.jpg",
+          "caption": "現代 ADA / EASD T2DM 藥物治療決策架構圖：左側鎖定「降低心腎風險」（ASCVD、心衰竭 HF、慢性腎病 CKD 優先啟動具實證保護的 GLP-1 RA 或 SGLT2i）；右側鎖定「血糖達標與體重管理」（減重最強為 Semaglutide 與 Tirzepatide）。"
+        }
+      ],
+      "panel_title": "臨床四大優先選藥口訣（無論 A1C 多少皆先護器官！）",
+      "prose": "吳老師強調生活型態（飲食與運動）永遠是第一步，接著依病患最迫切的風險選擇藥物：",
+      "bullets": [
+        {
+          "head": "1. 心血管疾病（ASCVD）、心衰竭（HF）或慢性腎病（CKD）",
+          "body": "優先選用 {{prof:SGLT2i}} 或 {{prof:GLP-1 RA}}（皆具器官保護實證；特別是 HF 與伴蛋白尿 CKD 首推 SGLT2i，高 ASCVD／中風風險兩者皆優且 GLP-1 RA 具額外優勢）。"
+        },
+        {
+          "head": "2. 肥胖、有強烈體重控制需求",
+          "body": "減重排名：@@Tirzepatide（雙促效）與 Semaglutide（GLP-1 RA）最強@@ → SGLT2i 輕中度減重 → Metformin 輕微減重（指引歸中性） → DPP-4i / AGI 中性 → !!避開增重的 SU、TZD 與 Insulin（若非必要）!!。"
+        },
+        {
+          "head": "3. 依降糖強度分三梯隊",
+          "body": "- 強效：@@GLP-1 RA（與雙促效）／ Insulin@@\n- 中強效：@@SGLT2i、SU、Metformin、TZD@@\n- 弱效：@@DPP-4i、AGI@@"
+        },
+        {
+          "head": "4. 考量低血糖風險與經濟成本",
+          "body": "年長或獨居極怕低血糖者，避開 SU 與不必要之胰島素；資源有限或需最經濟方案者，首選 Metformin、SU 或 TZD（但仍須避開個別禁忌症）。"
+        }
+      ]
+    },
+    {
+      "layout": "pathway_steps",
+      "title": "正常生理胰島素分泌與基礎—餐時（Basal-Bolus）治療策略",
+      "subtitle": "吳師僅講約 5 分鐘：掌握「長效補基礎、速效壓三餐」的模擬生理核心邏輯即可",
+      "source_ref": "PPT p.44–46｜共筆 p.17, 20",
+      "prose": "正常人 24 小時內的胰島素曲線由「全天候低檔平穩的基礎分泌」加上「一日三餐急起急落的餐後尖峰」組成。外源性胰島素治療的核心，就是用不同藥動曲線的針劑把它「拼湊模擬出來」：",
+      "steps": [
+        {
+          "step_label": "適應症",
+          "title": "哪些病人需要外源性胰島素？",
+          "detail": "@@第一型糖尿病（必須終身使用）@@、嚴重或口服藥失敗的第二型糖尿病、@@胰臟全切除術後@@（完全無法製造內生胰島素）；此外，急性重症住院或肝腎衰竭患者亦常優先選用胰島素（可控性最高）。"
+        },
+        {
+          "step_label": "基礎組",
+          "title": "長效基礎胰島素（Basal insulin analogs）",
+          "detail": "目標：@@模擬 24 小時生理性基礎胰島素分泌@@，壓制空腹與兩餐間肝糖輸出。理想特性為吸收與作用速率@@慢且穩定、無明顯作用高峰（peakless）、持續約 24 小時以上@@（注意：基礎胰島素對「餐後血糖尖峰」控制不佳！）。"
+        },
+        {
+          "step_label": "餐時組",
+          "title": "速效餐時胰島素（Rapid-acting analogs）",
+          "detail": "目標：@@於用餐時給藥，模擬餐後胰島素急升尖峰@@，專攻控制飯後血糖。因作用結束得快，食物消化完畢時藥效已退，故能大幅@@降低晚期低血糖（late hypoglycemia）風險@@。"
+        }
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "零基礎筆記｜為何要費盡心思研發「胰島素類似物（Analogs）」？",
+        "body": "因為最早的@@人體胰島素（Human insulin）@@都有明顯缺點：中效 NPH 撐不到 24 小時且有個討厭的高峰容易半夜低血糖；短效 Regular insulin 起效慢又尾巴拖太長容易餐後晚期低血糖。科學家微調胺基酸序列做出「類似物」，目的就是讓@@長效更長更平、速效更快更乾淨@@！"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "胰島素與類似物藥效曲線：長效基礎 vs 速效餐時",
+      "subtitle": "NPH 與 Regular 是人體胰島素；Glargine U300 / Degludec 最平坦，Aspart / Lispro / Glulisine 最貼合三餐",
+      "source_ref": "PPT p.47–48｜共筆 p.18, 20",
       "fig_grid": true,
       "figures": [
         {
           "image": "lec_03_fig_14.jpg",
-          "caption": "長效/基礎胰島素藥效曲線（Nat Rev Endocrinol 2017）：NPH（紅線）具明顯高峰且僅撐 12–16h；Glargine U100/Detemir（~20–24h）；Glargine U300（~32h）與 Degludec（~42h）曲線最平坦穩定。"
+          "caption": "長效／基礎胰島素藥效曲線（Nat Rev Endocrinol 2017）：NPH（紅線，人體胰島素）具明顯高峰且僅撐約 12–16h；Glargine U100 / Detemir 維持約 20–24h；次世代超長效 Glargine U300（~32h）與 Degludec（~42h）曲線最平坦無峰。"
         },
         {
           "image": "lec_03_fig_15.jpg",
-          "caption": "速效/餐時胰島素藥動曲線（Nat Rev Endocrinol 2017）：Regular human insulin（紅線）起效慢、尾拖長；Rapid-acting analogs（Aspart/Lispro/Glulisine）快上快下，更貼合餐後血糖且減少晚期低血糖。"
+          "caption": "速效／餐時胰島素藥動曲線（Nat Rev Endocrinol 2017）：Regular insulin（紅線，人體胰島素）起效較慢且作用尾巴拖長；Rapid-acting analogs（Aspart、Lispro、Glulisine）起效極快、回落迅速，降低晚期低血糖。"
         }
       ],
-      "panel_title": "生理分泌模擬與類似物改良目的",
-      "prose": "吳師此段僅簡述 5 分鐘：適應症涵蓋 @@T1DM、嚴重 T2DM、胰臟全切除@@（以及肝腎衰竭/急重症等無法用口服藥者）。",
+      "panel_title": "兩大分類速記（區分 Human vs Analog）",
+      "prose": "看懂這兩張曲線圖，就能瞬間回答所有關於作用時間長短與低血糖風險的比較題：",
       "bullets": [
         {
-          "head": "人體胰島素（Human insulin）vs 類似物（Analogues）",
-          "body": "- @@人體胰島素（2 種）@@：@@NPH insulin@@（中效，有明顯高峰、撐不夠 24h）與 @@Regular insulin（RI）@@（短效，起效慢易拖尾）。\n- @@長效基礎類似物（Basal analogs）@@：Glargine U100/U300、Detemir、@@Degludec U100/U200（最長 ~42h）@@；目標為緩慢穩定、無高峰、維持 24h 基礎分泌。\n- @@速效餐時類似物（Rapid-acting analogs）@@：Aspart（Novorapid）、Lispro、Glulisine；餐時施打、控制飯後血糖、@@降低 late hypoglycemia（晚期低血糖）風險@@。"
+          "head": "中效／長效／超長效家族",
+          "body": "- 人體胰島素（中效）：@@NPH insulin@@（明顯高峰、撐不夠久）。\n- 早期長效類似物：@@Insulin glargine U100@@、@@Insulin detemir@@（偶見未穩定覆蓋完整 24h）。\n- 新世代超長效類似物：@@Insulin glargine U300@@、@@Insulin degludec（U100 / U200）@@（24h 內極致平坦穩定，半衰期更長）。"
         },
         {
-          "head": "臨床常見特色與舊考題提醒",
-          "body": "胰島素是所有藥物中@@降 HbA1c 幅度最大（幾乎無上限）@@，但也是@@最容易導致低血糖與體重增加@@的藥物；基礎胰島素（basal）對餐後血糖控制較差。"
+          "head": "短效／速效家族",
+          "body": "- 人體胰島素（短效）：@@Regular insulin（RI）@@（須餐前 30 分鐘施打、尾拖較長）。\n- 速效類似物（Rapid-acting analogs）：@@Insulin aspart（如 NovoRapid）@@、@@Insulin lispro@@、@@Insulin glulisine@@（隨餐打、快上快下）。"
         }
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "low_priority": true,
+      "title": "【課堂未教／舊題字尾速查補充】罕用藥類與藥名辨識表",
+      "subtitle": "吳老師今年未細講或僅列於總覽，整理供刷舊老師 35 題考古題時快速辨認字尾用",
+      "source_ref": "PPT p.2–3｜共筆 p.2–3, 21–31",
+      "headers": [
+        "補充藥類／字尾",
+        "機轉簡述",
+        "今年授課狀態"
+      ],
+      "rows": [
+        [
+          "Bile acid sequestrants\n（例：Colesevelam）",
+          "腸道結合膽酸，間接略降肝臟葡萄糖與 LDL",
+          "僅列於 PPT p.2，今年未教"
+        ],
+        [
+          "Dopamine-2 agonists\n（例：Bromocriptine）",
+          "中樞 D2 受體調節交感張力與晨間胰島素阻抗",
+          "僅列於 PPT p.2，今年未教"
+        ],
+        [
+          "舊考古題常見字尾辨識",
+          "-glinide（Glinide）、-glitazone（TZD）、-gliptin（DPP-4i）、-gliflozin（SGLT2i）、-tide（GLP-1 RA／Amylin）",
+          "老師明示盡量不考藥名，但寫舊題必備辨識工具"
+        ]
       ]
     },
     {
       "layout": "clinical_takeaways",
       "title": "考前檢核表與高頻記憶錨點：糖尿病藥物機轉必勝總結",
-      "subtitle": "考前 5 分鐘速刷：確認每類藥物靶點、禁忌切點、心腎保護與胰島素改良邏輯",
-      "source_ref": "PPT p.1–48｜共筆 p.19–20",
+      "subtitle": "牢記四大機轉支柱、三大禁忌切點、心腎雙王與新世代腸泌素分子",
+      "source_ref": "全單元總整｜PPT p.1–48｜共筆 p.1–20",
       "take_homes": [
         {
-          "head": "促分泌雙雄（KATP 通道）",
-          "body": "SU 與 Glinides 皆關閉 β 細胞 KATP 通道（SUR1）促分泌（不可併用）；SU 慢而長效（整天高血糖，低血糖風險高），Glinides fast-on/fast-off（專降飯後）。",
-          "exam": true
+          "head": "促分泌劑（SU vs Glinides）",
+          "body": "皆關 KATP 通道（SUR1）促 Ca²⁺ 流入胞吐，破壞葡萄糖依賴 → 低血糖＋增重，肝腎病禁忌。SU 慢長降空腹；Glinides fast-on/fast-off 降飯後。不可併用！"
         },
         {
-          "head": "兩大禁忌切點必背",
-          "body": "Metformin（活化 AMPK 抑肝糖新生）eGFR < 30 禁用防乳酸中毒；TZD（核受體 PPAR-γ）致水分滯留，CHF 禁用。",
-          "exam": true
+          "head": "增敏劑（Metformin vs TZD）",
+          "body": "Metformin 活化 AMPK 抑肝糖新生（第一線、微減重、GI 症狀、B12↓、eGFR < 30 禁用防乳酸中毒）；TZD 結合 PPAR-γ（增重、水腫、骨折、黃斑部水腫、CHF 禁用）。"
         },
         {
-          "head": "Incretin 軸與新分子",
-          "body": "GLP-1 RA 抑胃排空、降食慾、減重護心腎（不與 DPP-4i 併用）。Tirzepatide＝雙 GIP/GLP-1 促效（減重最強）；MariTide＝GLP-1 促效＋GIP 拮抗；CagriSema＝Amylin＋GLP-1。",
-          "exam": true
+          "head": "AGI（Acarbose / Miglitol）",
+          "body": "抑小腸刷狀緣 α-glucosidase 延緩吸收，主降飯後、無低血糖、最常見脹氣；萬一併藥低血糖只能餵純葡萄糖（不可餵蔗糖！）。"
         },
         {
-          "head": "SGLT2 比例與器官保護",
-          "body": "近曲小管 S1/S2（SGLT2）再吸收 90%、S3（SGLT1）佔 10%。SGLT2i 屬 insulin-independent 排糖（~70 g/d），與 GLP-1 RA 並列 ASCVD/HF/CKD 優先用藥。",
-          "exam": true
+          "head": "Incretin 軸與新世代分子",
+          "body": "口服 > 靜脈＝incretin effect；DPP-4i 溫和體重中性；GLP-1 RA 多器官保護且減重強。Tirzepatide＝GIP+GLP-1 雙促效；MariTide＝GLP-1 促效＋GIP 拮抗；CagriSema＝Amylin＋GLP-1。"
         },
         {
-          "head": "AGI 與低血糖/體重分類",
-          "body": "AGI 抑小腸酵素降飯後血糖、最常見副作用為脹氣。容易低血糖/增重者為「胰島素、SU、Glinides（及 TZD 增重）」；其餘多為極低低血糖風險。"
+          "head": "SGLT2i 比例與安全警訊",
+          "body": "近曲小管 S1/S2 的 SGLT2 佔 90%、S3 的 SGLT1 佔 10%；insulin-independent 排糖 70 g/day，強大心腎保護。留意生殖泌尿感染、脫水與正常血糖型 DKA（重症手術暫停）。"
         },
         {
-          "head": "胰島素兩大改良方向",
-          "body": "NPH → 長效類似物（無高峰更穩定，Degludec 最長 ~42h）；RI → 速效類似物（Aspart/Lispro/Glulisine，降晚期低血糖）。降 A1C 最強但最易增重。"
+          "head": "胰島素類似物核心邏輯",
+          "body": "NPH 與 RI 為人體胰島素；長效（Glargine U300 / Degludec）補基礎平穩無峰，速效（Aspart / Lispro / Glulisine）壓餐後防晚期低血糖，降 A1C 能力最強。"
         }
       ],
-      "mnemonic_title": "高頻記憶口訣與數字錨點",
-      "mnemonics": "- ==兩大絕對禁忌==：「雙胍怕爛腎（eGFR < 30），TZD 怕心衰（CHF）」\n- ==腎臟再吸收==：「SGLT2 在 S1/S2 佔 90%；SGLT1 在 S3 佔 10%」（每日過濾 180 g、用藥尿排 70 g ≈ 280 kcal）\n- ==會增重三巨頭==：「胰島素、SU（Glinide 微增）、TZD（水腫）」\n- ==護心腎雙雄==：「ASCVD、HF、CKD → 優先 SGLT2i 或 GLP-1 RA」\n- ==字尾速認（舊題救命）==：「-glinide 快促、-glitazone PPAR-γ、-gliptin DPP-4i、-gliflozin SGLT2i、-tide GLP-1 RA」"
+      "mnemonic_title": "高頻記憶錨點與口訣",
+      "mnemonics": "- @@四大支柱口訣@@：「關鉀催分泌（SU/Glinide）、增敏肝與脂（Met/TZD）、堵糖腸與腎（AGI/SGLT2i）、腸泌補胰針（GLP-1/DPP-4i/Insulin）」。\n- @@兩組不併用@@：「SU＋Glinide（同關 KATP）；GLP-1＋DPP-4i（同走腸泌素）」。\n- @@三大禁忌切點@@：「Metformin 怕腎（eGFR < 30）；TZD 怕心（CHF）；SU 怕低血糖與肝腎」。\n- @@腎元 90 / 10@@：「S1/S2 靠 SGLT2 撈 90%，S3 靠 SGLT1 撿 10%」。\n- @@三大新分子@@：「Tirzepatide 雙促效；MariTide 一促（GLP-1）一拮（GIP）；CagriSema 配 Amylin」。\n- @@字尾一眼看穿@@：「-glinide 促飯後｜-glitazone 敏 PPAR-γ｜-gliptin 護腸泌｜-gliflozin 排尿糖｜-tide 瘦瘦針」。"
     }
   ],
   "quizzes": [

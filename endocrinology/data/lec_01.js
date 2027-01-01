@@ -15,466 +15,976 @@ window.ENDO_LECTURES["01"] = {
     {
       "layout": "editorial_lead",
       "title": "課程總覽與零基礎導讀：糖尿病診斷 × 四大病生理軸線",
-      "subtitle": "從「慢性高血糖」與診斷等號出發，串聯 T1DM、LADA、T2DM 到單基因 MODY 的核心機轉",
+      "subtitle": "從「慢性高血糖」與診斷等號出發，串聯 T1DM、LADA、T2DM 到單基因 Neonatal DM 與 MODY 的完整致病地圖",
       "source_ref": "PPT p.1–48｜共筆 p.62–90",
       "paragraphs": [
-        "糖尿病（Diabetes mellitus, DM）是一群以@@慢性高血糖症（chronic hyperglycemia）@@為特徵的代謝疾病；此處的「慢性」代表一旦確診多半不可完全逆轉。解題時先掌握@@診斷標準（注意等號「≥」與重複確認規則）@@，再區分「免疫攻擊 β 細胞」與「胰島素阻抗＋分泌代償失敗」兩大軸線。",
-        "本單元為胡啟民醫師 118 級新授課內容，歷屆考題（108–117）皆屬於舊老師命題，僅供理解概念與練習判讀，@@不可單靠背舊考古題答案@@；特別留意今年簡報依據 @@ADA 2026 標準@@ 更新，並新增 T1DM 幹細胞與基因編輯胰島移植（屬研究階段補充）。"
+        "糖尿病（Diabetes mellitus, DM）是一群以@@慢性高血糖症（chronic hyperglycemia）@@為核心特徵的代謝疾病；此處的「慢性」代表一旦確診多半不可完全逆轉。對零基礎同學而言，掌握本單元的秘訣是先建立@@診斷標準（留意等號「≥」與重複確認規則）@@，再把各種糖尿病分成兩大主軸：一是「免疫系統誤攻 β 細胞」，二是「胰島素阻抗加上 β 細胞代償失敗」。",
+        "本單元為胡啟民醫師 118 級新接手授課內容，老師明示「選項中沒教到的不要選」，偏好簡潔的臨床情境判斷題。歷屆 24 題考古題皆為舊老師命題，僅供理解概念與練習判讀；今年簡報已更新至 @@ADA 2026 診斷標準@@，並補充 T1DM 幹細胞分化與基因編輯胰島移植（屬研究階段新知）。"
       ],
       "bullets": [
         {
-          "head": "診斷標準與等號細節",
-          "body": "{{prof:FPG ≥ 126}}、{{prof:2-h PG ≥ 200}}、{{prof:A1C ≥ 6.5%}}（符合兩項不同測試或兩次同種測試），或典型症狀＋隨機血糖 ≥ 200；記熟 {{prof:GDM 不看 A1C}}。"
+          "head": "診斷與篩檢標準",
+          "body": "{{prof:FPG ≥ 126}}、{{prof:2-h PG ≥ 200}}、{{prof:A1C ≥ 6.5%}}（符合兩項不同測試或兩次同種測試），或典型症狀合併隨機血糖 ≥ 200；妊娠糖尿病牢記 {{prof:GDM 不看 A1C}}。"
         },
         {
-          "head": "T1DM（T 細胞疾病）",
-          "body": "區分 @@Insulitis@@、CD4/CD8 T 細胞路徑、Treg 與 ER stress 去分化；四大抗體為 @@GAD65、IAA、IA-2、ZnT8@@，測不到抗體仍可能是 T1DM。"
+          "head": "T1DM（慢性 T 細胞疾病）",
+          "body": "區分 @@Insulitis（胰島炎）@@、CD4+ 與 CD8+ 胞毒型 T 細胞路徑、Treg 調節與 ER stress 去分化；四大自體抗體為 @@GAD65、IAA、IA-2、ZnT8@@，測不到抗體仍可能是 T1DM。"
         },
         {
-          "head": "T2DM 與 Incretin 效應",
-          "body": "核心公式 @@SI × AIRg = DI@@（雙曲線左下移動即發病）；阻抗最顯著處在@@骨骼肌@@；口服葡萄糖比靜脈多出的胰島素稱 @@incretin effect@@。"
+          "head": "LADA（1.5 型）與 T2DM",
+          "body": "LADA 確診 6 個月內不需胰島素且無 DKA，避免單用 SU 加速 β 細胞耗竭；T2DM 核心公式為 @@SI × AIRg = DI@@，最顯著阻抗部位在@@骨骼肌@@，搭配 @@DeFronzo 八重奏@@ 與 @@Incretin effect@@。"
         },
         {
-          "head": "LADA 與 MODY",
-          "body": "LADA（1.5 型）6 個月內不需胰島素且無 DKA，!!避免單用 SU 加速 β 細胞耗竭!!；MODY 記熟 @@GCK（MODY2 不用藥）@@、@@HNF1A（MODY3）@@ 與 @@HNF1B（MODY5 腎囊腫）@@。"
+          "head": "單基因 DM（Neonatal & MODY）",
+          "body": "新生兒糖尿病必記 @@KCNJ11、ABCC8@@（KATP 通道突變，可用 SU 治療）；MODY 掌握 @@MODY2（GCK 不用藥）@@、@@MODY3（HNF1A 最常見）@@、@@MODY5（HNF1B 腎囊腫需胰島素）@@ 與 @@MODY9（較嚴重）@@。"
         }
       ],
-      "exam_focus": "胡啟民醫師今年著墨最深且適合出情境題的四大核心：\n1. ==診斷與篩檢==：{{prof:DM 四項標準與確認原則}}（隔夜空腹 8 小時、75g OGTT、NGSP/DCCT 認證）、preDM（IFG/IGT/A1C 5.7–6.4%）、{{prof:GDM one-step vs two-step}} 與高血壓/高血脂/PCOS 等風險因子。\n2. ==T1DM 病生理與分期==：T 細胞媒介（CD4/CD8/Treg）、@@Insulitis@@、四大自體抗體（GAD65 最常測、IAA 最敏感）、Stage 1–3 分期與 {{prof:Teplizumab}} 延緩發病概念。\n3. ==T2DM 與雙曲線==：@@AIRg × Si = DI@@、兩階段進展模型、骨骼肌為主要阻抗部位、FPG ≥ 126 時 AIRg/first phase 消失、@@incretin effect（GLP-1 / GIP）@@。\n4. ==LADA 與單基因 DM==：LADA 臨床定義與免疫差異；Neonatal DM 兩大基因 {{prof:KCNJ11、ABCC8}}；MODY 各型對應基因與是否需要胰島素。",
-      "skip_scope": "以下內容老師今年跳過、快速飆過或明示僅供參考：\n1. 美國 ADA T2DM 風險自評測驗細節（共筆 p.65 灰字，今年未提）。\n2. 舊版 T1DM 免疫療法細項（幹細胞分化 Zimislecel 與基因編輯 O 型遺體胰島移植，今年僅提尚在研究階段）。\n3. 舊老師常考的長篇英文實驗圖表題（如 Joslin Medalist、GAD65 rFab 競爭分析、hyperinsulinemic clamp），老師明言今年不會考長文閱讀，理解結論即可。\n4. 線粒體糖尿病（Mitochondrial DM / A3243G）今年未教。",
-      "study_route": "先讀 p.3 掌握 DM/preDM 診斷與等號 → p.4 看 ADA 2026 原表與 T2DM 成人/兒童危險因子 → p.5 熟記六大分類與 GDM 標準 → p.6–8 完整打通 T1DM 病理、流行病學/抗體預測與 Stage 1–3 分期 → p.9 釐清 LADA（1.5 型）與 T1DM/T2DM 差異 → p.10–12 吃透 T2DM 自然病程、SI × AIRg = DI 雙曲線、骨骼肌阻抗與 Incretin effect → p.13 速記 Neonatal DM 與 MODY 基因/治療 → 最後用 p.14 檢核表搭配 24 題舊老師考古題練觀念。"
+      "exam_focus": "胡啟民醫師今年著墨最深且適合出情境題的四大核心：\n1. ==診斷與篩檢==：{{prof:DM 四項標準與確認規則}}（隔夜空腹 8 小時、75 g OGTT、NGSP/DCCT 認證）、Pre-DM（IFG/IGT/A1C 5.7–6.4%）、{{prof:GDM one-step vs two-step}} 及高血壓／高血脂／PCOS 等風險因子。\n2. ==T1DM 病生理與分期==：T 細胞媒介機轉（CD4+/CD8+/Treg）、@@Insulitis@@、四大自體抗體（GAD65 最常測、IAA 早期敏感但易受外源胰島素干擾）、Stage 1–3 分期與 {{prof:Teplizumab}} 延緩發病概念。\n3. ==T2DM 與雙曲線==：@@AIRg × SI = DI@@、兩階段進展模型、骨骼肌為主要阻抗部位、FPG ≥ 126 時 AIRg 消失、@@incretin effect（GLP-1 / GIP）@@ 與八重奏。\n4. ==LADA 與單基因 DM==：LADA 臨床定義與治療選擇；Neonatal DM 基因 {{prof:KCNJ11、ABCC8}}；MODY 各型對應基因、臨床特徵與是否需胰島素。",
+      "skip_scope": "以下內容老師今年未細講、快速帶過或明示屬補充性質：\n1. 美國 ADA T2DM 風險自評 7 項測驗表（共筆 p.65 灰字，今年未提）。\n2. 舊版 T1DM 免疫療法細項與今年新增的幹細胞分化 Zimislecel、基因編輯 O 型遺體胰島移植（屬研究階段補充，獨立標記於 p.16）。\n3. 舊老師常考的長篇英文實驗圖表題（Joslin Medalist、GAD65 rFab 競爭分析、hyperinsulinemic clamp），今年不會考長文閱讀。\n4. 粒線體糖尿病（MIDD / A3243G）今年課堂未教。",
+      "study_route": "先讀 p.3–7 打通診斷標準、ADA 2026 原表、兒童篩檢、WHO 六大分類與 GDM → p.8–17 依序掌握 T1DM 病理、T-cell immunoblot、致病圖、HLA/環境、四大抗體、Stage 1–3 分期與免疫治療（p.17 為研究階段補充灰字） → p.18–19 區辨 LADA 定義與 SU vs 胰島素 → p.20–24 深入 T2DM 自然病程、八重奏、雙曲線模型、骨骼肌阻抗與 Incretin effect → p.25–27 熟讀其他特定型、新生兒 DM 與 MODY 1–14 總表 → 最後用 p.28 檢核表搭配 24 題舊老師考古題檢驗。"
     },
     {
       "layout": "comparison_table",
       "title": "糖尿病定義、三大高血糖指標與 DM / Pre-DM 診斷標準",
-      "subtitle": "所有標準皆以「視網膜病變等小血管併發症風險顯著上升」的閾值訂定；注意等號「≥」與確認原則",
+      "subtitle": "所有診斷閾值皆以「視網膜病變等小血管併發症風險顯著上升」為依據；特別留意等號「≥」與兩次確認原則",
       "source_ref": "PPT p.3–4｜共筆 p.63–64, 85",
       "headers": [
         "指標項目",
         "正常範圍",
         "Pre-DM（符合任一項即確診）",
-        "DM（1–3 需兩項達標或重複確認）"
+        "DM 確診標準（前 3 項需雙重確認）"
       ],
       "rows": [
         [
-          "空腹血糖（@@FPG@@）",
-          "< 100 mg/dL",
-          "100–125 mg/dL（5.6–6.9 mmol/L）\n稱為 @@IFG@@（空腹血糖異常）",
-          "==≥ 126 mg/dL（7.0 mmol/L）==\n須隔夜空腹 8 小時（不可白天餓 8 小時）"
+          "空腹血糖（@@FPG@@）\nbasal hyperglycemia",
+          "< 100 mg/dL\n(< 5.6 mmol/L)",
+          "100–125 mg/dL\n(5.6–6.9 mmol/L)\n稱為 @@IFG@@（空腹血糖異常）",
+          "{{prof:≥ 126 mg/dL}}（7.0 mmol/L）\n須隔夜空腹至少 8 小時（晝夜節律影響，不可白天餓 8 小時替代）"
         ],
         [
-          "口服耐糖 2 小時血糖（@@2-h PG@@）",
-          "< 140 mg/dL",
-          "140–199 mg/dL（7.8–11.0 mmol/L）\n稱為 @@IGT@@（葡萄糖耐受不良）",
-          "==≥ 200 mg/dL（11.1 mmol/L）==\n75 g 無水葡萄糖溶於水，2 小時後抽血"
+          "口服耐糖 2 小時血糖（@@2-h PG@@）\npostprandial hyperglycemia",
+          "< 140 mg/dL\n(< 7.8 mmol/L)",
+          "140–199 mg/dL\n(7.8–11.0 mmol/L)\n稱為 @@IGT@@（葡萄糖耐受不良）",
+          "{{prof:≥ 200 mg/dL}}（11.1 mmol/L）\n3–4 分鐘內喝完 75 g 無水葡萄糖溶水，2 小時後抽血"
         ],
         [
-          "糖化血色素（@@HbA1c@@）",
-          "< 5.7%",
-          "5.7–6.4%（39–47 mmol/mol）",
-          "==≥ 6.5%（48 mmol/mol）==\n須經 DCCT / NGSP 認證實驗室檢測"
+          "糖化血色素（@@HbA1c@@）\n近約 100 天血糖積分",
+          "< 5.7%\n(< 39 mmol/mol)",
+          "5.7–6.4%\n(39–47 mmol/mol)",
+          "{{prof:≥ 6.5%}}（48 mmol/mol）\n須經 DCCT / NGSP 認證方法與實驗室檢測"
         ],
         [
-          "隨機血糖（@@RPG@@）",
+          "隨機血糖（@@RPG@@）\n不限定進食時間",
           "—",
-          "—（不用於 preDM）",
-          "==≥ 200 mg/dL 且有典型症狀==\n多吃、多喝、多尿、體重減輕；兩者同時符合即確診"
+          "—\n（不用於診斷 Pre-DM）",
+          "{{prof:≥ 200 mg/dL 合併典型症狀}}\n多吃、多喝、多尿、不明體重減輕；兩者同時符合一次即可確診"
         ]
       ],
       "footer": {
-        "kind": "exam",
-        "title": "臨床判讀關鍵與高血糖三大成分",
-        "body": "- {{prof:確認規則}}：第 1–3 項中，若無明顯高血糖危象，需在@@同一次抽血兩項不同測試皆達標@@，或@@不同時間點同一測試兩次皆達標@@，才能確診 DM。\n- @@HbA1c 限制@@：反映近約 100 天內平均血糖（積分概念），會受@@貧血、輸血、血紅素變異（hemoglobinopathy）@@影響，不可單靠它排除異常。\n- @@高血糖連續體@@：由 basal hyperglycemia（空腹）、postprandial hyperglycemia（飯後）與 glucose excursion fluctuation（血糖波動，以 CGM 連續監測，「像淹大水退去後仍傷組織」）共同構成。"
+        "kind": "basic",
+        "title": "零基礎筆記｜確認規則、HbA1c 限制與「血糖波動」概念",
+        "body": "- @@雙重確認規則@@：無明顯高血糖危象或典型症狀時，第 1–3 項需「同一次抽血兩項不同測試皆達標」或「不同時間點同一測試兩次皆達標」才可確診 DM（只有單一次異常者須重測確認）。\n- @@HbA1c 的生理意義與限制@@：葡萄糖與血紅素結合形成糖化作用，反映近約 100 天平均血糖（老師比喻為「積分」概念）。若病人有貧血、近期輸血、大量失血或血紅素變異（hemoglobinopathy），HbA1c 可能失真，須改採血糖值判讀。\n- @@高血糖連續體與血糖波動（glucose excursion fluctuation）@@：除了空腹與飯後血糖，連續血糖監測儀（CGM）可偵測血糖大幅震盪；老師形容「像淹大水一樣，水退了仍已對血管與組織造成傷害」。"
       }
     },
     {
       "layout": "figure_study",
-      "title": "ADA 2026 診斷原表與第二型糖尿病（T2DM）危險因子",
-      "subtitle": "成人 35 歲起普遍篩檢；高血壓與高血脂是最常見共病與早期警訊，兒童看百分位而非固定 BMI",
-      "source_ref": "PPT p.4–6｜共筆 p.64–65, 85–86",
-      "fig_pos": "right",
+      "title": "ADA 2026 診斷原表與成人 T2DM 危險因子",
+      "subtitle": "所有成人 35 歲起應開始篩檢；高血壓與高血脂是發病前最常見的兩大共病與早期警訊",
+      "source_ref": "PPT p.4–5｜共筆 p.64–65, 85–86",
+      "fig_pos": "left",
       "figures": [
         {
           "image": "lec_01_fig_1.jpg",
-          "caption": "ADA Standards of Care 2026 Table 2.1 與 Table 2.2：並列非孕婦糖尿病（DM）與糖尿病前期（Pre-DM）診斷切點、單位換算與實驗室認證備註。"
+          "caption": "ADA Standards of Care 2026 Table 2.1 與 Table 2.2：並列非孕婦糖尿病（DM）與糖尿病前期（Pre-DM）診斷切點、單位換算（mg/dL 與 mmol/L）及實驗室認證備註。"
         }
       ],
-      "panel_title": "誰需要主動篩檢 T2DM？",
-      "prose": "DM 早期常無症狀，針對高風險族群主動篩檢至關重要；注意老師強調「@@成人亞裔 BMI ≥ 23 即屬過重@@」，且高血壓（≥ 130/80 mmHg）為 70% 糖尿病患者的來源。",
+      "panel_title": "成人 T2DM 主動篩檢條件與關鍵危險因子",
+      "prose": "T2DM 早期往往完全沒有症狀，等出現多尿口渴時通常已經進展多年，因此主動篩檢高風險族群至關重要。特別注意亞裔族群在較低 BMI 就會產生明顯內臟脂肪與胰島素阻抗，因此切點比歐美更嚴格。",
       "bullets": [
         {
-          "head": "成人高風險因子（合併肥胖 BMI ≥ 25，亞裔 ≥ 23）",
-          "body": "- 一等親有 DM 或高風險種族（亞裔、非裔、拉丁裔）\n- 心血管疾病、@@高血壓（≥ 130/80 mmHg）@@\n- @@血脂異常@@：HDL < 35 mg/dL 或 TG > 250 mg/dL（台灣研究約 50% 發病前有高血壓或高血脂）\n- 女性 @@多囊性卵巢症候群（PCOS）@@（雄性素高導致胰島素阻抗）\n- 不運動、脂肪肝、黑色棘皮症（acanthosis nigricans）"
+          "head": "超重／肥胖門檻（合併任一危險因子即篩檢）",
+          "body": "一般成人 @@BMI ≥ 25 kg/m²@@；@@亞裔成人 BMI ≥ 23 kg/m²@@ 即屬過重，不可直接套用歐美標準。"
         },
         {
-          "head": "年齡與特殊族群篩檢頻率",
-          "body": "- @@所有成人 ≥ 35 歲@@：開始篩檢，正常者@@每 3 年重複一次@@。\n- @@Pre-DM 病史@@：每年追蹤並調整生活型態。\n- @@GDM 病史@@：屬於終身 T2DM 高風險群。\n- 其他：HIV（抗病毒藥阻抗）、器官移植免疫抑制劑、癌症免疫療法、牙周病、胰臟炎病史。"
+          "head": "最重要的兩大代謝危險因子",
+          "body": "- @@高血壓（≥ 130/80 mmHg）@@：老師強調為 70% 糖尿病患者的來源。\n- @@血脂異常@@：HDL < 35 mg/dL 或三酸甘油酯 TG > 250 mg/dL；台灣研究顯示約 50% 病患發病前已合併高血壓或高血脂。"
         },
         {
-          "head": "兒童與青少年（< 18 歲）篩檢標準",
-          "body": "不可直接套成人 BMI 切點，須查同齡百分位表：> 85th 過重、> 95th 肥胖。合併下列任一項（@@母親有 GDM 最重要@@、出生過重 > 4000–4500g 或過輕 < 2000–2800g 導致追趕性生長、家族史、阻抗徵象），自滿 10 歲或青春期起每 3 年篩檢。"
+          "head": "其他成人核心危險因子",
+          "body": "- 一等親有 DM、高風險種族（亞裔、非裔、拉丁裔）、心血管疾病病史\n- 女性 @@多囊性卵巢症候群（PCOS）@@：約 70–80% 患者雄性素過多，顯著增加胰島素阻抗\n- 缺乏運動（久坐）、脂肪肝、黑色棘皮症（acanthosis nigricans）"
         },
         {
-          "head": "舊版 ADA 風險測驗項目（今年未提）",
-          "body": "年齡、男性風險較高、GDM、家族史、高血壓、久坐不動、體重等 7 項自評表。",
+          "head": "年齡與追蹤頻率",
+          "body": "- @@所有成人 ≥ 35 歲@@：無危險因子也應開始篩檢，結果正常者@@每 3 年重複一次@@。\n- Pre-DM 病史者：每年追蹤並強化生活型態介入。\n- 曾有 GDM 病史者：屬終身 T2DM 高風險族群（產後亦須定期追蹤）。"
+        }
+      ],
+      "callout": {
+        "kind": "tip",
+        "title": "臨床篩檢小提醒：為何不可只用尿糖篩檢？",
+        "body": "腎臟的糖閾值（renal threshold）通常在血糖約 180 mg/dL 左右，因此血糖介於 126–179 mg/dL 的早期糖尿病患者尿液可能完全測不到糖；臨床診斷 DM 只看血糖與 HbA1c，@@絕對不能用尿糖診斷@@。"
+      }
+    },
+    {
+      "layout": "criteria_checklist",
+      "title": "兒童與青少年（< 18 歲）T2DM 篩檢標準與特殊高風險族群",
+      "subtitle": "兒童肥胖須查同齡百分位表而非套用成人 BMI；母親 GDM 病史與出生體重異常是早發 DM 關鍵",
+      "source_ref": "PPT p.6｜共筆 p.65, 86",
+      "criteria_meta": "適用對象：未滿 18 歲兒童與青少年，自@@滿 10 歲或進入青春期後@@開始評估；若結果正常且仍有風險，至少每 3 年重複一次（BMI 持續上升或風險惡化則須更頻繁）。",
+      "bullets": [
+        {
+          "head": "第一步：確認是否過重或肥胖（查全國同齡性別百分位表）",
+          "body": "不可直接套用成人 BMI ≥ 23 或 25 的切點！兒童定義為：> 第 85 百分位（> 85th percentile）屬過重（overweight）；> 第 95 百分位（> 95th percentile）屬肥胖（obesity）。"
+        },
+        {
+          "head": "第二步：合併下列任一危險因子即應篩檢",
+          "body": "- @@母親在孕期有 GDM（最重要危險因子）@@：子宮內高血糖暴露會顯著增加子代早發型 T2DM 風險。\n- @@出生體重異常@@：過重（> 4000–4500 g）或過輕（< 2000–2800 g，因後續追趕性生長 catch-up growth 使營養吸收效率過高、內臟脂肪增加）。\n- 一等親或二等親有 T2DM 家族病史，或高風險種族背景。\n- 出現胰島素阻抗徵象：黑色棘皮症、高血壓、血脂異常、PCOS 或小於胎齡兒（SGA）。"
+        },
+        {
+          "head": "成人特殊藥物與共病高風險族群",
+          "body": "除典型代謝症候群外，共筆補充以下族群也須警覺續發性或早發糖尿病：@@HIV 感染者@@（抗病毒藥物導致胰島素阻抗與脂肪重新分布）、使用降膽固醇藥（statins）或類固醇者、@@器官移植接受免疫抑制劑@@者、@@癌症免疫治療（ICI）@@患者、嚴重牙周病與曾患胰臟炎者。"
+        },
+        {
+          "head": "舊版 ADA 風險自評 7 項測驗（今年未提）",
+          "body": "包含年齡、男性風險較高、GDM、父母手足病史、高血壓、久坐不動（醒著一半以上時間坐著）與體重分級，屬衛教工具。",
           "low_priority": true
         }
-      ]
+      ],
+      "trap": {
+        "kind": "basic",
+        "title": "零基礎筆記｜為何「出生過輕」反而會增加成年後糖尿病？",
+        "body": "這源自胚胎期的「節儉表現型（thrifty phenotype）」概念：胎兒在子宮內營養不足時，代謝會被設定成高度節能模式；出生後若遇到熱量充足環境而發生快速追趕性生長（catch-up growth），多餘能量特別容易轉成內臟脂肪與胰島素阻抗，導致青壯年即出現早發型 T2DM。"
+      }
     },
     {
       "layout": "comparison_table",
-      "title": "WHO 2019 糖尿病六大分類與妊娠糖尿病（GDM）診斷",
-      "subtitle": "嚴格區分「DM in pregnancy（真糖尿病）」與「GDM（胎盤荷爾蒙誘發、不用看 A1C）」",
-      "source_ref": "PPT p.7–8｜共筆 p.65–67, 86–87",
+      "title": "WHO 2019 糖尿病六大分類（含混合型與未分類型）",
+      "subtitle": "從傳統「非一即二」演進為涵蓋連續光譜的六大分類，臨床暫時無法定型者應於 6 個月後重評",
+      "source_ref": "PPT p.7｜共筆 p.65–66, 86–87",
       "headers": [
-        "分類／策略",
-        "核心特徵與發病時機",
-        "關鍵細節與臨床處置"
+        "分類名稱",
+        "核心機轉與定義特徵",
+        "包含亞型或常見實例",
+        "臨床處置與追蹤重點"
       ],
       "rows": [
         [
-          "1. Type 1 DM\n2. Type 2 DM",
-          "T1DM：慢性 T 細胞破壞 β 細胞\nT2DM：多基因＋環境導致阻抗與代償衰竭",
-          "兩者分別佔臨床大宗；台灣 T2DM 平均發病 58–60 歲，T1DM 好發於兒童至青春期前後。"
+          "1. @@Type 1 DM@@\n第一型糖尿病",
+          "慢性 @@T 細胞媒介自體免疫@@破壞 β 細胞，導致絕對胰島素缺乏",
+          "涵蓋舊稱 Type 1A（自體抗體陽性）與 Type 1B（特發性、抗體陰性）",
+          "終身需要外源性胰島素治療；留意 DKA 與合併甲狀腺自體免疫疾病"
         ],
         [
-          "3. Hybrid forms\n（混合型）",
-          "介於 1 與 2 型之間，包含：\n- @@LADA@@（緩慢進展免疫媒介型，舊稱 1.5 型）\n- Ketosis-prone T2DM",
-          "Ketosis-prone T2DM 可再依自體抗體有無及 C-peptide 高低分為 4 亞型。"
+          "2. @@Type 2 DM@@\n第二型糖尿病",
+          "多基因遺傳＋環境因素引起之@@胰島素阻抗與相對分泌不足@@",
+          "台灣平均發病約 58–60 歲，常見代謝症候群與肥胖共病",
+          "生活型態為基石，依心腎風險與體重目標選用口服藥、GLP-1 RA 或胰島素"
         ],
         [
-          "4. Other specific types\n（其他特定型）",
-          "找得出明確病因：單基因（MODY / Neonatal DM）、胰臟疾病、藥物、感染、內分泌疾病（如 Cushing）",
-          "屬於可辨識原因的次發性或單基因糖尿病。"
+          "3. @@Hybrid forms@@\n混合型糖尿病",
+          "同時具備 T1DM 與 T2DM 特徵，界線模糊，病程中可能轉歸為任一型",
+          "- @@LADA（1.5 型）@@：緩慢進展免疫媒介型成人糖尿病（常見 20–30 歲後發作）\n- @@Ketosis-prone T2DM@@：可依抗體有無與 C-peptide 高低再分四種",
+          "早期辨識 LADA 可避免誤用 SU 加速 β 細胞衰竭；Ketosis-prone T2DM 急性期控糖後部分可停胰島素"
         ],
         [
-          "5. Unclassified DM",
-          "初診難以歸類者（暫放類別）",
-          "必須在 @@6 個月後重新評估@@再分類。"
+          "4. @@Other specific types@@\n其他特定型糖尿病",
+          "可明確找到單一基因、器官病變、荷爾蒙或藥物病因",
+          "- @@單基因 DM@@（MODY、Neonatal DM）\n- 胰臟外分泌病變、內分泌疾病（Cushing、肢端肥大）\n- 藥物／化學物、先天感染、罕見免疫症候群",
+          "依根本原因精準治療（如 KCNJ11/MODY3 改用 SU、GCK 多不需用藥）"
         ],
         [
-          "6. 懷孕期高血糖\n（DM in pregnancy vs GDM）",
-          "DM in pregnancy：孕前已有糖尿病（孕初即測得）\nGDM：懷孕 24–28 週（約 6–7 月）因胎盤荷爾蒙導致胰島素阻抗而血糖升高",
-          "GDM 並非真正 DM，但產後仍是高風險群（10–20 年內約 35–60% 可能進展為 DM）。!!若孕期血糖已達 DM 診斷門檻，應歸類為 overt DM!!"
+          "5. @@Unclassified DM@@\n未分類糖尿病",
+          "初診斷當下證據不足，暫時無法歸入前四類（老師稱「暫存垃圾桶」）",
+          "例：急性感染壓力期、抗體報告未出或臨床表現矛盾者",
+          "==6 個月後必須重新評估==，補測 C-peptide、抗體或基因後再重新分類"
+        ],
+        [
+          "6. @@Hyperglycemia in pregnancy@@\n孕期高血糖",
+          "明確區分「孕前即有」與「孕中受胎盤激素誘發」兩種截然不同的狀態",
+          "- @@DM in pregnancy（overt DM）@@：本來就有 DM，懷孕第一天就能測出達 DM 標準\n- @@GDM（妊娠糖尿病）@@：孕期 24–28 週因胎盤抗胰島素激素才升高",
+          "Overt DM 依一般糖尿病積極治療；GDM 採較嚴格診斷標準且產後須追蹤終身 T2DM 風險"
         ]
       ],
       "footer": {
         "kind": "tip",
-        "title": "GDM 診斷兩大策略比較（{{prof:切記 GDM 不看 A1C}}！）",
-        "body": "- @@One-step strategy（台灣主流）@@：懷孕 24–28 週空腹 8 小時做 @@75 g OGTT@@，任一點超標即確診：Fasting ≥ ==92== mg/dL（5.1 mmol/L）、1-hr ≥ ==180== mg/dL（10.0）、2-hr ≥ ==153== mg/dL（8.5）。\n- @@Two-step strategy（Carpenter-Coustan）@@：先做免空腹 50 g GLT，1-hr ≥ 130/135/140 mg/dL 者改日空腹做 100 g OGTT，任一項超標即確診：Fasting ≥ 95、1-hr ≥ 180、2-hr ≥ 155、3-hr ≥ 140 mg/dL。"
+        "title": "零基礎筆記｜Overt DM vs GDM 的區辨關鍵",
+        "body": "懷孕早期（第一孕期甚至懷孕第一天）若空腹血糖 ≥ 126 mg/dL、HbA1c ≥ 6.5% 或隨機血糖 ≥ 200 mg/dL 合併症狀，代表病人原本就有糖尿病（@@DM in pregnancy / overt DM@@），不能誤判為妊娠糖尿病！GDM 是懷孕中後期（24–28 週）胎盤分泌人類胎盤泌乳素（hPL）、雌激素與黃體素造成嚴重胰島素阻抗所致，生產後胎盤娩出血糖多會恢復正常。"
+      }
+    },
+    {
+      "layout": "comparison_table",
+      "title": "妊娠糖尿病（GDM）診斷：One-step vs Two-step 完整對照",
+      "subtitle": "懷孕 24–28 週執行；診斷切點較一般 DM 低，且絕對不可使用 HbA1c 診斷 GDM",
+      "source_ref": "PPT p.8｜共筆 p.66–67, 85",
+      "headers": [
+        "比較項目",
+        "One-step Strategy（IADPSG）\n台灣臨床多採用",
+        "Two-step Strategy（Carpenter-Coustan）\n部分美國與中國機構採用"
+      ],
+      "rows": [
+        [
+          "適用時機與對象",
+          "懷孕 @@24–28 週@@（約 6–7 個月），先前未診斷 DM 之所有孕婦",
+          "懷孕 @@24–28 週@@，先前未診斷 DM 之所有孕婦"
+        ],
+        [
+          "前置空腹要求",
+          "直接空腹至少 8 小時後進行",
+          "Step 1（50 g GLT）@@免空腹@@；陽性者才改天@@空腹@@做 Step 2"
+        ],
+        [
+          "檢測步驟與糖量",
+          "一次完成：@@75 g OGTT@@，測量空腹、1 小時、2 小時共 3 點血糖",
+          "- Step 1：喝 @@50 g GLT@@，測 1 小時血糖；≥ 130、135 或 140 mg/dL（ACOG 認可任一切點）即進 Step 2\n- Step 2：@@100 g OGTT@@，測空腹、1h、2h、3h 共 4 點血糖"
+        ],
+        [
+          "各時間點切點",
+          "- 空腹：{{prof:≥ 92 mg/dL}} (5.1 mmol/L)\n- 1 小時：{{prof:≥ 180 mg/dL}} (10.0 mmol/L)\n- 2 小時：{{prof:≥ 153 mg/dL}} (8.5 mmol/L)",
+          "- 空腹：≥ 95 mg/dL (5.3 mmol/L)\n- 1 小時：≥ 180 mg/dL (10.0 mmol/L)\n- 2 小時：≥ 155 mg/dL (8.6 mmol/L)\n- 3 小時：≥ 140 mg/dL (7.8 mmol/L)"
+        ],
+        [
+          "陽性確診條件",
+          "3 點中符合 @@任 1 項異常@@ 即確診 GDM",
+          "ADA 2026 原表（Carpenter-Coustan）：4 點中達 @@≥ 2 項異常@@ 確診（註：ACOG 補充若僅 1 項異常亦可診斷；共筆簡記 1 項）"
+        ],
+        [
+          "HbA1c 角色",
+          "{{prof:GDM 不看 HbA1c}}",
+          "{{prof:GDM 不看 HbA1c}}"
+        ]
+      ],
+      "footer": {
+        "kind": "exam",
+        "title": "易混淆細節提醒：為何 GDM 切點比較低且不用 HbA1c？",
+        "body": "懷孕期母體紅血球轉換加快、生理性貧血與血容量擴張會使 HbA1c 假性偏低，因此無法準確反映短期高血糖暴露；同時胎兒只要處在輕微高血糖環境就容易巨嬰症與新生兒低血糖，所以採用較嚴格的 92 / 180 / 153 切點。若孕期抽血已達一般 DM 門檻，應直接歸類為 overt DM 而非 GDM。"
+      }
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "第一型糖尿病（T1DM）鑑別分類：Type 1A vs Type 1B",
+      "subtitle": "現代分類已不再強制拆分，但兩者概念有助理解「測不到抗體，不代表不是 T1DM」",
+      "source_ref": "PPT p.9｜共筆 p.67, 87",
+      "columns": [
+        {
+          "title": "Type 1A（免疫媒介型，佔 > 90%）",
+          "prose": "傳統定義為可檢測到至少一種抗胰島自體抗體（anti-islet autoAb）的 @@T 細胞自體免疫疾病@@，需使用高特異性與高敏感度的放射免疫分析檢測。",
+          "bullets": [
+            {
+              "head": "診斷最關鍵證據",
+              "body": "檢測到抗胰島自體抗體（如 GAD65、IAA、IA-2、ZnT8）；但須謹記抗體只是 B 細胞連帶產生的標記，致病主兇仍是 T 細胞。"
+            },
+            {
+              "head": "兩大常見臨床迷思",
+              "body": "- @@肥胖並不能排除 Type 1A DM@@：體型較胖的年輕人仍可能發生自體免疫型 T1DM。\n- 病人可以@@同時合併胰島素阻抗與 Type 1A DM@@（所謂 double diabetes）。"
+            },
+            {
+              "head": "仍可能測不到抗體",
+              "body": "有一小群典型兒童 Type 1A DM 患者常規面板測不到抗體，原因在於已知與未知的自體抗體種類繁多，並非單一檢測就能完全涵蓋。"
+            },
+            {
+              "head": "種族 HLA 差異",
+              "body": "歐美族群高風險常見 HLA-DR3、DR4（保護基因為 DQB1*0602）；華人族群則常見 @@DR4/DR4、DR4/DR9@@。"
+            }
+          ]
+        },
+        {
+          "title": "Type 1B（特發性／非抗體型，約 10%）",
+          "prose": "臨床表現與 Type 1A 幾乎相同，會有嚴重的胰島素分泌缺乏與酮酸中毒風險，但在常規檢測中@@驗不到任何自體抗體@@。",
+          "bullets": [
+            {
+              "head": "可能致病機轉",
+              "body": "可能涉及尚未被定義的多基因易感性、非典型 T 細胞免疫攻擊，或先天免疫系統（innate immunity）引起的 β 細胞損傷。"
+            },
+            {
+              "head": "臨床重要關聯（補充）",
+              "body": "許多@@猛爆型第一型糖尿病（fulminant T1DM）@@屬於此群：病程極短、常與病毒感染或懷孕前期有關，就診時已發生嚴重 DKA，但 @@HbA1c 甚至來不及明顯升高@@。"
+            },
+            {
+              "head": "核心考試觀念",
+              "body": "胡老師特別強調：@@「沒驗到自體抗體，絕不能直接排除 T1DM！」@@診斷仍須整合年齡、體型、酮酸傾向、家族史與 C-peptide 分泌功能判斷。"
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "零基礎筆記｜為何 T1DM 是 T 細胞疾病卻要抽「抗體」？",
+        "body": "抽血要直接定量活體胰臟裡的 T 細胞攻擊非常困難（需要做複雜的 T-cell immunoblot），相對地，CD4+ 輔助 T 細胞活化後會順帶刺激 B 細胞產生自體抗體，這些抗體在血液中穩定又好測，特異度高達 99%。因此臨床是把抗體當作「@@兇手留下的指紋（標記）@@」，而非破壞 β 細胞的真正武器。"
       }
     },
     {
       "layout": "figure_study",
-      "title": "第一型糖尿病（T1DM）病理特徵與 T 細胞致病機轉",
-      "subtitle": "T1DM 是慢性 T 細胞疾病（不是 B 細胞疾病！）；抗體只是伴隨的診斷標記",
-      "source_ref": "PPT p.9–12｜共筆 p.67–70, 87",
-      "fig_grid": true,
+      "title": "T1DM 胰臟病理特徵：胰島炎（Insulitis）與選擇性 β 細胞破壞",
+      "subtitle": "典型切片可見 CD3+ T 細胞浸潤胰島、β 細胞大幅喪失，但非 β 細胞與整體結構仍受影響",
+      "source_ref": "PPT p.10｜共筆 p.68, 87",
+      "fig_pos": "left",
       "figures": [
         {
           "image": "lec_01_fig_2.jpg",
-          "caption": "Williams 13e T1DM 胰臟病理圖：A. 免疫染色可見胰島內 CD3+ T 細胞浸潤（insulitis，棕色）；B. 胰島內可見 β 細胞喪失、MHC class I 過度表現；C. 胰臟整體變輕、外分泌萎縮與偽萎縮胰島。"
-        },
-        {
-          "image": "lec_01_fig_3.jpg",
-          "caption": "T1DM 免疫攻擊機轉（Curr Opin Immunol 2017）：β 細胞釋出抗原活化 APC 至淋巴結，經 MHC II 活化 CD4+ T 細胞、MHC I 活化 CD8+ T 細胞直接殺死 β 細胞；IL-2 誘發 Treg 抑制免疫；ER stress 使 β 細胞去分化逃避攻擊。"
+          "caption": "Williams 13e T1DM 胰臟病理圖：A. 免疫染色可見胰島內 CD3+ T 細胞浸潤（insulitis，棕色）；B. 胰島內可見 β 細胞喪失、MHC class I 過度表現；C. 胰臟整體變輕、外分泌腺萎縮與偽萎縮胰島。"
         }
       ],
-      "panel_title": "讀懂 T1DM 的兩大分類與免疫逃脫",
-      "prose": "雖然現行指引不再硬切 Type 1A / 1B，胡師仍保留此分類方便理解：@@沒測到自體抗體並不代表不是 T1DM@@！",
+      "panel_title": "讀懂 T1DM 胰臟切片的三大病理線索",
+      "prose": "正常胰島（islet of Langerhans）內部以分泌胰島素的 β 細胞為主體。在 T1DM 患者發病初期，免疫細胞大軍會聚集於胰島周邊並侵入內部，這種發炎現象稱為 {{prof:Insulitis（胰島炎）}}。",
       "bullets": [
         {
-          "head": "舊分類 Type 1A vs Type 1B",
-          "body": "- @@Type 1A（> 90%）@@：immune-mediated，血中多測得到 anti-islet autoAb；@@肥胖不排除 T1DM@@，病人可同時合併胰島素阻抗。\n- @@Type 1B（約 10%）@@：idiopathic，測不到自體抗體，但仍有嚴重胰島素缺乏（許多猛爆型 T1DM 屬此類，發病太快連 A1C 都來不及升高）。"
+          "head": "胰島炎（Insulitis）的細胞組成",
+          "body": "免疫組織化學染色（CD3+）可見大量 T 淋巴球浸潤，其中以 @@CD8+ 胞毒型 T 細胞（cytotoxic T cells）@@ 為直接殺傷主力，伴隨 CD4+ T 細胞與巨噬細胞。"
         },
         {
-          "head": "T 細胞免疫攻擊與 Insulitis",
-          "body": "- @@Insulitis（胰島炎）@@ 為典型病理特徵，CD4+ T 細胞走 FasL 路徑與巨噬細胞（IL-1/TNF）誘導凋亡，@@CD8+ 毒殺型 T 細胞@@是直接破壞 β 細胞的主力。\n- CD4+ 分泌 @@IL-2@@ 促進 @@Treg（調節型 T 細胞）@@增生，經 IL-10 / TGF-β 反過來抑制 CD4、CD8 與巨噬細胞。"
+          "head": "MHC class I 過度表現與 β 細胞喪失",
+          "body": "受發炎細胞激素影響，胰島細胞會過度表現 @@MHC class I@@，讓原本就處於警戒狀態的 CD8+ T 細胞更容易辨識並摧毀 β 細胞，形成惡性循環。"
         },
         {
-          "head": "β 細胞求生：ER stress 與去分化",
-          "body": "受攻擊的 β 細胞會因 ER stress 進行 @@dedifferentiation（變裝成胎兒期 epsilon 細胞）@@，並表現 @@PD-L1@@ 以逃避免疫追殺；實驗上可用 @@Imatinib@@ 減緩 ER stress。"
+          "head": "不是只有 β 細胞單純消失",
+          "body": "發病長達數十年的 T1DM 患者（如 Joslin Medalist 研究），解剖仍可在部分葉片找到散在的殘餘 insulin(+) 細胞（可能涉及去分化與再分化）；此外，整個胰臟重量減輕、外分泌部輕度萎縮，α、δ、F 等細胞排列與功能也會間接受累。"
+        }
+      ],
+      "callout": {
+        "kind": "tip",
+        "title": "病理與臨床的對應",
+        "body": "Insulitis 具有「@@分葉斑駁分布（lobular heterogeneity）@@」特性——同一個胰臟中，某些胰島已經完全空洞纖維化（pseudo-atrophic islets），隔壁的胰島卻可能還保有完整 β 細胞與活躍發炎浸潤，說明免疫破壞是緩慢且非同步進行的。"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "T-cell Immunoblot：直接偵測對胰島有反應的 T 細胞",
+      "subtitle": "將病人周邊血單核球滴到 20 片人類胰島抗原墨點上，≥ 4 片呈現增生反應即為陽性",
+      "source_ref": "PPT p.11｜共筆 p.68, 88",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_01_fig_15.jpg",
+          "caption": "T-cell cellular immunoblot 散佈圖：左為健康對照組（n=178），多數落於 4 片以下；右為 T1DM 患者（n=173），絕大多數落於 4 片以上（陽性切點黃線）。兩群之間仍可見少數重疊。"
+        }
+      ],
+      "panel_title": "實驗原理、陽性切點與個體異質性",
+      "prose": "由於自體抗體只是間接標記，研究上會使用 @@細胞免疫墨點法（cellular immunoblotting）@@ 來直接測試病患血液裡的 T 細胞，是否真的會把胰島蛋白當成敵人並大量增生。",
+      "bullets": [
+        {
+          "head": "實驗操作三步驟",
+          "body": "1. 向美國 NIH 取得人類胰臟胰島組織，將其蛋白質依分子量電泳分離並切分成約 20 個墨點區段（blot sections）。\n2. 抽出病患周邊血並分離出單核球（PBMC，內含 T 細胞）。\n3. 將單核球與各區段共同培養，測量 T 細胞是否出現異常增生反應。"
         },
         {
-          "head": "T-cell immunoblot（研究型檢測）",
-          "body": "將病人周邊單核球滴到 20 片人類胰島切片上，若 @@≥ 4 片被破壞@@即為 positive；反映個體差異大，僅供研究概念參考。",
-          "low_priority": true
+          "head": "陽性判定標準",
+          "body": "在所有測試區段中，若有 @@≥ 4 片墨點出現陽性增生反應@@，即判定為 T-cell immunoblot positive。"
+        },
+        {
+          "head": "判讀侷限與異質性",
+          "body": "圖中可見正常對照組也有少數人 ≥ 4 片（可能本身帶有其他 T 細胞自體免疫傾向），而少數 T1DM 患者亦落於 4 片以下。因此此法多用於研究與評估 LADA 免疫異質性，並非台灣常規診斷工具。"
+        }
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "零基礎筆記｜為何這項技術能解釋「抗體陰性但仍屬免疫型」？",
+        "body": "部分病患在傳統抗體檢測中呈陰性（Ab−），卻在 T-cell immunoblot 中呈現強烈陽性（T+）。這證明他們體內確實有針對胰島的自體反應 T 細胞正在破壞 β 細胞，只是尚未產生我們剛好會測的那 4 種抗體而已。"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "T1DM T 細胞致病機轉全景圖解：APC、CD4/CD8、Treg 與去分化",
+      "subtitle": "CD8+ 胞毒 T 細胞為主要殺手；Treg 負責剎車；β 細胞在 ER stress 下會「變裝逃跑」成前驅細胞",
+      "source_ref": "PPT p.12｜共筆 p.69, 87",
+      "fig_pos": "bottom",
+      "figures": [
+        {
+          "image": "lec_01_fig_3.jpg",
+          "caption": "T1DM 免疫攻擊機轉（Curr Opin Immunol 2017）：β 細胞釋出抗原活化樹突細胞（APC）移行至淋巴結，經 MHC II 活化 CD4+ T 細胞、經 MHC I 活化 CD8+ T 細胞直接摧毀 β 細胞；IL-2 可誘發 Treg 進行煞車調節；ER stress 則促使 β 細胞去分化逃避免疫辨識。"
+        }
+      ],
+      "panel_title": "免疫攻擊與自我防禦的三條主路徑",
+      "prose": "這張圖是胡老師課堂詳細逐段講解的核心機轉圖。請用「@@點火 → 出兵 → 煞車 → 躲藏@@」四個動詞把它串起來：",
+      "bullets": [
+        {
+          "head": "路徑一：β 細胞凋亡（雙軌攻擊）",
+          "body": "胰島受到不明初始傷害釋出 β 細胞抗原，被抗原呈現細胞（APC，如樹突細胞）吞噬後移動至鄰近淋巴結呈現：\n- 經 @@MHC class II 活化 CD4+ 輔助 T 細胞@@ → 自體反應性 T 細胞增生回流胰島 → 經由 @@Fas–FasL 路徑@@誘發 β 細胞凋亡，並協助 B 細胞產生自體抗體。\n- 經 @@MHC class I 活化 CD8+ 胞毒 T 細胞@@ → 直接回流胰島毒殺 β 細胞（主要殺手）。\n- 同時巨噬細胞（macrophage）分泌 @@IL-1 與 TNF-α@@ 等發炎激素，進一步放大局部破壞。"
+        },
+        {
+          "head": "路徑二：Treg（調節性 T 細胞）的煞車功能",
+          "body": "活化的 CD4+ T 細胞會分泌 @@IL-2@@，誘導 @@Treg（Regulatory T cells）@@增生；Treg 可同步抑制 CD4+ T 細胞、CD8+ T 細胞以及胰島內的巨噬細胞，是人體維持免疫耐受、防止攻擊失控的關鍵煞車。"
+        },
+        {
+          "head": "路徑三：ER Stress 與 β 細胞「變裝逃跑」",
+          "body": "長期處於發炎與高分泌壓力的 β 細胞會產生內質網壓力（@@ER stress@@），此時部分細胞並不直接死亡，而是進行@@去分化（dedifferentiation）@@，退回類似胎兒前驅細胞的 epsilon-like cell 狀態——不再表現胰島素抗原，讓 T 細胞「認不出來」而暫時保命。共筆補充未來研究方向包括以 @@Imatinib@@ 減緩 ER stress，或藉 @@PD-L1@@ 免疫檢查點讓這些細胞安全地再分化回 β 細胞工作。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "T1DM 流行病學、HLA 基因、環境因子與自體抗體預測",
-      "subtitle": "抗體特異性 > 99%，陽性種類越多、發病越快——但抗體濃度無法用來推算發病時間",
-      "source_ref": "PPT p.13–17｜共筆 p.70–71, 87–88",
-      "fig_grid": true,
+      "title": "T1DM 流行病學、HLA 易感／保護基因與環境誘發因子",
+      "subtitle": "高緯度盛行率最高、父親遺傳風險略高於母親、同卵雙胞胎約 50%——證明基因之外仍有環境觸發",
+      "source_ref": "PPT p.13｜共筆 p.70, 87",
+      "fig_pos": "right",
       "figures": [
         {
           "image": "lec_01_fig_4.jpg",
-          "caption": "Williams 15e T1DM 流行病學與風險因子：高緯度國家（芬蘭、瑞典）發生率最高；同卵雙胞胎共病率約 50%；高風險 HLA 為 DR3-DQ2 與 DR4-DQ8，強保護基因為 DR1501-DQB1*0602。"
-        },
-        {
-          "image": "lec_01_fig_5.jpg",
-          "caption": "T1DM 高風險親屬追蹤預測曲線（Verge et al. 1996）：僅 1 種自體抗體者 10 年仍多未發病，但具 3 種抗體者約 7.5 年內幾乎全數進展為胰島素依賴。"
+          "caption": "Williams 15e T1DM 流行病學與風險因子：高緯度國家（如芬蘭、瑞典）發生率居全球之冠；同卵雙胞胎共病率約 50%；高風險 HLA 為 DR3-DQ2 與 DR4-DQ8，強保護單倍型為 DR1501-DQB1*0602。"
         }
       ],
-      "panel_title": "四大自體抗體與伴隨自體免疫疾病",
-      "prose": "台灣 T1DM 長期維持約一萬名患者（每年新增 300–400 人）。遺傳風險：一般人 0.3% ＜ 母親患病 2% ＜ 父親患病 4.6% ＜ 雙親皆有 10% ＜ @@同卵雙胞胎 50%@@。",
+      "panel_title": "遺傳易感性 × 環境誘因的雙重打擊",
+      "prose": "T1DM 呈現顯著的地理梯度，@@緯度愈高發生率愈高@@（如北歐芬蘭、瑞典最高）；台灣則相對低但穩定，長期維持約一萬名病患，每年新增三、四百位新個案。",
       "bullets": [
         {
-          "head": "環境危險因子",
-          "body": "- 感染：@@先天性德國麻疹（Congenital rubella）@@、腸病毒（Enterovirus）、輪狀病毒（Rotavirus）、COVID-19。\n- 飲食：過早或過量攝取牛奶（母乳不足）、未滿 3 個月即吃副食品（接觸異質蛋白）。"
+          "head": "家族遺傳風險數據（數字值得建立量感）",
+          "body": "- 一般族群終身風險：約 0.3%\n- 母親有 T1DM，子女風險：約 2%\n- 父親有 T1DM，子女風險：約 4.6%（@@父傳子高於母傳子@@）\n- 父母皆有 T1DM，子女風險：約 10%\n- @@同卵雙胞胎一致率：約 50%@@（不是 100%，代表環境因子不可或缺）"
         },
         {
-          "head": "四大自體免疫抗體標記（Specificity > 99%）",
-          "body": "1. @@GAD65@@（Glutamic acid decarboxylase）：==臨床最常測==。\n2. @@IAA@@（Insulin autoantibody）：==最敏感==，但若病人已打過外源胰島素就無法判讀。\n3. @@IA-2（ICA512）@@ 與 @@ZnT8@@：屬於 β 細胞膜蛋白，陽性反映 β 細胞損傷。\n（註：T1DM 患者約 85% 驗得到多種抗體；抗體量隨病程下降，無法用來精準推算發病多久。）"
+          "head": "HLA class II 基因多型性（主要遺傳決定因子）",
+          "body": "HLA class II 的 DR 與 DQ 區域決定胰島素抗原是否容易被呈獻給 T 細胞辨識：\n- @@高風險易感基因@@：歐美常見 @@HLA-DR3-DQ2、HLA-DR4-DQ8@@；華人常見 DR4/DR4、DR4/DR9。\n- @@強保護性基因@@：@@HLA-DR2 / DR1501-DQB1*0602@@（具有此單倍型者極少發展為 T1DM）。"
         },
         {
-          "head": "伴隨之其他自體免疫疾病",
-          "body": "- 台灣最常見：@@甲狀腺自體免疫（Graves' / Hashimoto's）@@——病程 > 10 年者 anti-thyroid microsomal Ab 陽性率反升，應定期追蹤甲狀腺功能。\n- 歐美最常見：@@乳糜瀉（Celiac disease）@@。"
+          "head": "主要環境觸發因子",
+          "body": "- @@病毒感染@@：先天性德國麻疹（Congenital rubella infection，故產前必檢）、腸病毒（Enterovirus）、輪狀病毒（Rotavirus）與 COVID-19 皆曾被證實或懷疑有關。\n- @@飲食因素@@：嬰兒期過早或過量攝取牛奶（母乳哺育不足）、@@未滿 3 個月就接觸副食品@@（可能因腸道免疫屏障尚未成熟就接觸異質蛋白質，誘發分子模擬反應）。\n- 疫苗接種：目前研究顯示因果關聯尚不明確。"
+        }
+      ],
+      "callout": {
+        "kind": "tip",
+        "title": "記憶陷阱區辨：家族史風險比較",
+        "body": "許多人直覺以為 T1DM 遺傳性比較強，其實 @@T2DM 的整體家族史與遺傳傾向反而高於 T1DM@@！只是 T1DM 涉及的 HLA 單倍型效應極強、容易定量風險；T2DM 則屬於數百個微效基因（polygenic，如 TCF7L2、FTO）疊加生活型態所致。"
+      }
+    },
+    {
+      "layout": "comparison_table",
+      "title": "T1DM 四大自體免疫抗體標記與伴隨自體免疫疾病",
+      "subtitle": "特異度皆高達 99%（正常人 < 1% 陽性）；陽性抗體種類愈多，進展至臨床 T1DM 的風險愈高",
+      "source_ref": "PPT p.14, 16｜共筆 p.70–71, 88",
+      "headers": [
+        "自體免疫抗體標記",
+        "敏感度（新診斷）",
+        "特異度",
+        "臨床特性與檢測提醒"
+      ],
+      "rows": [
+        [
+          "@@GAD65@@\nGlutamic acid decarboxylase",
+          "70–90%\n（最高）",
+          "99%",
+          "@@臨床最常檢測@@、陽性持續時間較長；也是成人 @@LADA 最常見@@的自體抗體"
+        ],
+        [
+          "@@IAA@@\nInsulin autoantibody",
+          "40–70%\n（兒童極早期高）",
+          "99%",
+          "老師強調早期最敏感，但@@一旦施打過外源性胰島素便會干擾結果@@，故常來不及於初診斷後補測"
+        ],
+        [
+          "@@IA-2 (ICA512)@@\nTyrosine phosphatase",
+          "50–70%",
+          "99%",
+          "為 β 細胞分泌顆粒膜蛋白，測得陽性直接提示 @@β 細胞正在遭受損傷@@"
+        ],
+        [
+          "@@ZnT8@@\nZinc transporter 8",
+          "50–70%",
+          "99%",
+          "為 β 細胞特有鋅離子轉運蛋白，同樣代表 β 細胞結構破壞，能補足其他抗體陰性缺口"
+        ]
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "零基礎筆記｜ICA、85% 多抗體與最常合併的自體免疫疾病",
+        "body": "- 傳統上也會提到 @@ICA（islet cell antibody）@@，但台灣臨床目前無常規 ICA 免疫螢光檢驗，實務上改驗上述四項特異性分子標記。新診斷 T1DM 患者中有高達 @@約 85% 會同時驗出 ≥ 3 種抗體@@。\n- @@最常伴隨的兩種自體免疫疾病@@：\n  1. @@甲狀腺自體免疫疾病@@：Graves' disease 或 Hashimoto's thyroiditis（台灣最常見，常測 anti-TPO / anti-microsomal Ab）。\n  2. @@乳糜瀉（Celiac disease）@@：歐美常見，對麩質產生腸道自體免疫反應。"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "T1DM 抗體隨病程消長與高風險親屬預測模型",
+      "subtitle": "具 3 種以上自體抗體的親屬約 7.5 年內幾近全數發病；抗體濃度隨時間下降，不能拿來推算發病幾年",
+      "source_ref": "PPT p.15, 17｜共筆 p.71, 73, 88",
+      "fig_pos": "left",
+      "figures": [
+        {
+          "image": "lec_01_fig_5.jpg",
+          "caption": "T1DM 高風險一等親長期追蹤預測曲線（Verge et al. 1996）：僅 1 種自體抗體者 10 年追蹤多數仍未發病；但具備 3 種抗體者，約 7.5 年內幾乎全數進展至胰島素依賴。"
+        }
+      ],
+      "panel_title": "讀懂抗體「種類數 vs 濃度變化」的兩個考點",
+      "prose": "自體抗體在臨床上有兩大用途：一是輔助鑑別 T1DM 與 T2DM，二是對高風險親屬進行發病預測。但抗體在不同病程階段有截然不同的動態表現。",
+      "bullets": [
+        {
+          "head": "抗體種類數決定發病速度",
+          "body": "高風險親屬中，@@「抗體種類愈多、愈快發病」@@是鐵律——單一抗體陽性進展緩慢，兩種以上抗體陽性即被歸類為進入早期自體免疫階段，三種陽性者約 7.5 年內多半需要依賴胰島素。"
         },
         {
-          "head": "HLA 易感 vs 保護基因",
-          "body": "歐美高風險為 @@DR3-DQ2、DR4-DQ8@@；華人高風險為 DR4/DR4、DR4/DR9；強保護性基因型為 @@DR2（DRB1*1501）-DQ6（DQB1*0602）@@。"
+          "head": "抗體濃度隨時間的消長差異（Chuang 1997）",
+          "body": "- @@GAD65 抗體@@：隨病程拉長、β 細胞抗原逐步減少而呈@@下降趨勢@@。\n- @@Anti-thyroid microsomal Ab（甲狀腺微粒體抗體）@@：反而隨 T1DM 病程增加而@@逐步上升@@。因此患有 T1DM 超過 10 年以上者，臨床務必定期追蹤甲狀腺功能！"
+        },
+        {
+          "head": "抗體定量的核心限制",
+          "body": "雖然抗體濃度可反映疾病存在與部分免疫活性，但個體差異很大，@@無法用來精確回推「已經發病多久（time since onset）」@@。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "T1DM 自然病程分期（Stage 1–3）與免疫／幹細胞新療法",
-      "subtitle": "Type 1A 不是急性病！早期篩檢目的在於抓出 Stage 2 / 3a，適時以 Teplizumab 延緩進展",
-      "source_ref": "PPT p.18–22｜共筆 p.71–74, 87–88",
-      "fig_grid": true,
+      "title": "T1DM 自然病程分期（Stage 1–3）：不是一場突然發生的急性病",
+      "subtitle": "受孕與出生時遺傳免疫風險即已埋下；早期分期的核心目的，是在 β 細胞全毀前以免疫藥物介入",
+      "source_ref": "PPT p.18–21｜共筆 p.71–72, 87",
+      "fig_pos": "left",
       "figures": [
         {
           "image": "lec_01_fig_6.jpg",
-          "caption": "Williams 15e 與 ADA 2024 T1DM 三期分期圖表：Stage 1 具多重抗體但血糖正常；Stage 2 出現血糖異常（dysglycemia，無症狀）；Stage 3 出現高血糖與臨床症狀（β 細胞喪失大半）。"
-        },
-        {
-          "image": "lec_01_fig_7.jpg",
-          "caption": "新興胰島移植免疫療法示意圖（2025 補充，屬研究階段）：左為 hESC 分化之 islet-like clusters（Zimislecel，需免類固醇免疫抑制劑，門靜脈輸注）；右為基因編輯（B2M/CIITA 剔除＋CD47 轉染）O 型血遺體胰島（肌肉注射，不需免疫抑制劑）。"
+          "caption": "Williams 15e 與 ADA 分期架構圖：橫軸顯示從遺傳易感性到環境觸發、β 細胞質量緩慢階梯下降；Stage 1 具多重抗體但血糖正常；Stage 2 出現血糖異常（dysglycemia）但仍無症狀；Stage 3 出現高血糖與臨床症狀。"
         }
       ],
-      "panel_title": "分期切點與治療策略",
-      "prose": "@@C-peptide@@ 是 proinsulin 切割釋放胰島素的等莫耳副產物，用來評估內生性 β 細胞殘存量；Stage 3 晚期幾乎無 C-peptide。",
+      "panel_title": "Stage 1 → Stage 2 → Stage 3 核心切點比較",
+      "prose": "許多初學者誤以為 T1DM 是某一天突然發作的急性疾病。事實上，從自體抗體陽轉到真正出現多尿口渴或 DKA，背後往往潛伏了@@數月至數年@@的慢性免疫破壞。",
       "bullets": [
         {
-          "head": "T1DM 三期臨床定義",
-          "body": "- @@Stage 1@@：≥ 2 種自體抗體陽性，血糖正常（無症狀）。\n- @@Stage 2@@：≥ 2 種自體抗體＋@@dysglycemia@@（FPG 100–125、2-h PG 140–199 或 A1C 5.7–6.4%，無症狀）。\n- @@Stage 3@@：符合 DM 診斷標準（3a 尚無症狀，3b 有典型症狀）。"
+          "head": "Stage 1（無症狀、血糖正常）",
+          "body": "血液已測得 @@≥ 2 種胰島自體抗體@@（通常在所謂 1b 階段後轉陽），但空腹與負荷後血糖完全正常，病人毫無症狀。"
         },
         {
-          "head": "分期目的：{{prof:Teplizumab}}（anti-CD3 單株抗體）",
-          "body": "結合 T 細胞 CD3 受體誘導免疫耐受與無反應性（anergy）；可用於 ==Stage 2 與早期 Stage 3（C-peptide 不為零者）==，延緩 β 細胞衰竭與進展為臨床胰島素依賴。"
+          "head": "Stage 2（無症狀、出現 dysglycemia）",
+          "body": "具 ≥ 2 種自體抗體，且已出現@@血糖調節異常（dysglycemia）@@——例如 FPG 介於 Pre-DM 範圍（略低於 126 mg/dL）或 OGTT/A1C 開始偏高，但仍未達臨床 DM 症狀門檻。"
         },
         {
-          "head": "T1DM 常規治療與新進展",
-          "body": "- @@胰島素治療@@：速效/超速效搭配中長效胰島素；現代已有 @@Automatic Insulin Delivery（AID，閉迴路自動幫浦）@@。\n- @@胰臟／胰島移植@@與新式免疫療法：主要保留給研究或特定重症病人（C-peptide 為零者仍靠胰島素或移植）。",
-          "low_priority": true
+          "head": "Stage 3（臨床 T1DM 發病）",
+          "body": "達糖尿病診斷標準；此時 @@β 細胞質量通常已大幅喪失（共筆備註剩餘極少、破壞近 90%）@@。可再細分：Stage 3a 為早期無明顯症狀階段，Stage 3b/3c 出現典型症狀與嚴重缺乏，最終 C-peptide 趨近於零。"
+        },
+        {
+          "head": "為何要早期分期？",
+          "body": "因為 {{prof:Stage 2 與早期 Stage 3}} 仍保有可觀的殘餘 β 細胞（C-peptide 不為零），是給予抗 CD3 單株抗體 {{prof:Teplizumab}} 延緩進展至臨床胰島素依賴的黃金窗口！"
         }
-      ]
+      ],
+      "callout": {
+        "kind": "tip",
+        "title": "C-peptide 臨床小知識（PPT p.21）",
+        "body": "C-peptide 是胰島素原（proinsulin）切割釋放出胰島素時，以 @@1:1 等莫耳數同步釋放的副產物@@。因為外源性施打的胰島素製劑不含 C-peptide，抽血測 C-peptide 就能精準評估病人「自己胰臟還剩下多少分泌功能」。"
+      }
     },
     {
-      "layout": "contrast_columns",
-      "title": "緩慢進展免疫媒介型糖尿病（LADA／1.5 型）",
-      "subtitle": "外表像 T2DM、骨子裡有自體免疫抗體——早期鑑別最重要，切勿單用 Sulfonylurea（SU）！",
-      "source_ref": "PPT p.23–27｜共筆 p.75–76, 89",
-      "columns": [
+      "layout": "pathway_steps",
+      "title": "T1DM 治療總覽：胰島素、移植與抗 CD3 免疫療法",
+      "subtitle": "C-peptide 不為零者搶救殘餘 β 細胞；已無 β 細胞者則仰賴胰島素替代或器官／胰島移植",
+      "source_ref": "PPT p.22｜共筆 p.72–74, 88",
+      "prose": "第一型糖尿病的治療策略依「病人體內是否還留有殘餘 β 細胞（C-peptide 是否 > 0）」分為替代療法與免疫保存兩大方向（詳細胰島素藥動學將於第三堂課深入講解）：",
+      "steps": [
         {
-          "title": "LADA 定義、免疫特性與光譜定位",
-          "bullets": [
-            {
-              "head": "佔比與臨床三大定義",
-              "body": "約佔所有糖尿病患者 @@5%@@。定義包含：\n1. @@Latent onset@@：發病較 T1DM 晚（多在 25–30 歲以上成人）。\n2. 血中可測得 @@DM 相關自體抗體@@（成人最常見為 @@GAD65@@）。\n3. 確診後至少 ==6 個月內不需胰島素且無 DKA==（對比：典型 T1DM 未打胰島素會迅速發生 DKA）。"
-            },
-            {
-              "head": "T1DM 與 LADA 屬不同免疫機制",
-              "body": "- 研究比較 Ab / T 細胞狀態：@@Ab(−) T(+) 者 C-peptide 較低@@，β 細胞受損更重。\n- 基因差異：HLA class I（HLA-A/B）很少與 LADA 相關，但與兒童期發病 T1DM 強烈相關；LADA 在光譜上同時具備 T1DM（抗體）與 T2DM（代謝症候群、TCF7L2/FTO）部分特徵。"
-            }
-          ]
+          "step_label": "策略 1",
+          "title": "外源性胰島素替代治療（所有 Stage 3 核心基石）",
+          "detail": "涵蓋速效／超速效（rapid/ultrafast-acting）模擬餐時分泌、中效與長效（intermediate/long-acting）模擬基礎分泌，以及新型製劑與不同給藥途徑。胡老師特別點名現今主流趨勢為 @@自動胰島素輸注系統（Automatic Insulin Delivery, AID）@@——結合連續血糖監測儀（CGM）與胰島素幫浦，自動偵測並即時微調劑量。"
         },
         {
-          "title": "關鍵治療禁忌與臨床處置",
-          "bullets": [
-            {
-              "head": "SU vs Insulin 關鍵對比",
-              "body": "日本 Maruyama 臨床研究（p.25）證實：==若把 LADA 誤當 T2DM 單獨給予 Sulfonylurea（SU）==，會過度鞭策 β 細胞，導致更快速耗竭並提早進入胰島素依賴。",
-              "exam": true
-            },
-            {
-              "head": "LADA 治療原則",
-              "body": "- 治療目標為@@保存殘存 β 細胞功能@@。\n- @@早期給予少量長效胰島素@@最能保存 β 細胞並改善生活品質；臨床實務上口述亦可搭配 DPP-4 抑制劑等不耗損 β 細胞的口服藥。"
-            },
-            {
-              "head": "臨床鑑別提醒",
-              "body": "切勿見到 20–40 歲成人非肥胖糖尿病就只當 T2DM 給 SU；若有家族免疫病史或口服藥迅速失效，應驗 @@GAD65 抗體與 C-peptide@@。"
-            }
-          ]
+          "step_label": "策略 2",
+          "title": "抗 CD3 單株抗體免疫療法：{{prof:Teplizumab}}",
+          "detail": "適用於高風險 Stage 2（以及研究中之早期 Stage 3a）、@@體內仍有 C-peptide 分泌者@@。機轉為結合致病性自體反應 T 細胞表面的 CD3，誘導@@免疫耐受（tolerance）與無反應性（anergy）@@，進而延緩 β 細胞進一步破壞與進入臨床胰島素依賴的時間。"
+        },
+        {
+          "step_label": "策略 3",
+          "title": "廣義免疫調節研究方向（尚處試驗階段）",
+          "detail": "包括非特異性免疫抑制劑、抗原免疫耐受疫苗，以及針對防止 β 細胞凋亡與 ER stress 之保護策略（如共筆提及的 Imatinib 研究方向）。"
+        },
+        {
+          "step_label": "策略 4",
+          "title": "全胰臟或胰島細胞移植（已無 β 細胞者）",
+          "detail": "適用於血糖極度不穩定、反覆嚴重低血糖或合併腎衰竭（可同時做胰腎合併移植 SPK）的患者；傳統移植最大的限制在於捐贈來源短缺與需長期服用免疫抑制劑。"
+        }
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "零基礎筆記｜為何不能用 SGLT2 抑制劑當作 T1DM 首選保護藥？",
+        "body": "雖然 SGLT2i 能降血糖並具心腎保護，但在缺乏內生性胰島素的 T1DM 患者使用，會顯著增加@@正常血糖型糖尿病酮酸中毒（euglycemic DKA）@@的致命風險！因此 SGLT2i 絕非 T1DM 保護 β 細胞的首選常規藥物。"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "low_priority": true,
+      "title": "【研究階段補充】新興幹細胞分化與基因編輯胰島移植",
+      "subtitle": "今年老師明示「尚在研究階段，有興趣可以看」，閱讀重點在於兩種技術如何克服捐贈短缺與免疫排斥",
+      "source_ref": "PPT 補充｜共筆 p.74, 88",
+      "fig_pos": "top",
+      "figures": [
+        {
+          "image": "lec_01_fig_7.jpg",
+          "caption": "2025 新興胰島細胞移植概念比較（研究階段）：左為 hESC 分化之 islet-like clusters（Zimislecel，經門靜脈輸注，需免類固醇免疫抑制劑）；右為基因編輯 O 型血遺體捐贈胰島（剔除 B2M/CIITA 並轉染 CD47，肌肉注射，不需免疫抑制劑）。"
+        }
+      ],
+      "panel_title": "兩大次世代細胞療法技術對照（僅供補充理解）",
+      "prose": "這兩項技術都是為了提供幾乎無限或免疫隱形的 β 細胞來源，主要鎖定已經沒有內生性 C-peptide 的 T1DM 患者：",
+      "bullets": [
+        {
+          "head": "方法一：hESC 分化類胰島細胞團（Zimislecel）",
+          "body": "- 來源：人類胚胎幹細胞（hESCs）依序誘導分化 → 內胚層 → 胰臟前驅細胞 → 最終組成含 β-like 與 α-like 細胞的類胰島團塊。\n- 移植途徑與免疫：經由@@門靜脈輸注（portal vein infusion）@@植入肝臟；因仍具外來 MHC 抗原，必須搭配@@免類固醇免疫抑制劑（glucocorticoid-free）@@來抑制 CD4+/CD8+ T 細胞與先天免疫排斥。"
+        },
+        {
+          "head": "方法二：基因編輯 O 型血遺體胰島細胞",
+          "body": "- 來源與編輯：從 O 型血遺體捐贈者胰臟分離胰島後解離，利用基因編輯剪掉引發排斥的分子——剔除 @@B2M（消除 MHC class I）@@、剔除 @@CIITA（消除 MHC class II）@@，並轉染表達 @@CD47（對巨噬細胞發出「別吃我」訊號）@@。\n- 移植途徑與免疫：採@@肌肉注射（intramuscular injection）@@植回人體；由於已達成免疫隱形，理論上@@不需長期服用免疫抑制劑@@。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "第二型糖尿病（T2DM）：自然病程、血管風險與八重奏機轉",
-      "subtitle": "確診當天大血管風險已是常人 2 倍！T2DM 是多基因（如 TCF7L2、FTO）與環境交互作用的結果",
-      "source_ref": "PPT p.28–30｜共筆 p.77–78, 88–89",
-      "fig_grid": true,
+      "title": "緩慢進展免疫媒介型糖尿病（LADA／1.5 型）：定義與連續光譜",
+      "subtitle": "臨床表現看似 T2DM，骨子裡卻是自體免疫破壞 β 細胞；免疫機制與典型兒童 T1DM 不盡相同",
+      "source_ref": "PPT p.23–24, 27｜共筆 p.75–76, 89",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_01_fig_18.jpg",
+          "caption": "臨床異質性光譜圖（Trends Endocrinol Metab 2018）：由上而下為兒童發病 T1DM → 成人發病 T1DM → LADA → T2DM。藍色倒三角代表自體免疫／胰島素需求／HLA 關聯隨往下遞減；紅色正三角代表年齡／代謝症候群／TCF7L2-FTO 基因／系統發炎／C-peptide 隨往下遞增。"
+        }
+      ],
+      "panel_title": "LADA 臨床三大定義與免疫異質性",
+      "prose": "LADA（Latent Autoimmune Diabetes in Adults）在 WHO 2019 分類中已正名為@@緩慢進展免疫媒介型糖尿病（Slowly evolving immune-mediated diabetes）@@，約佔所有糖尿病患者的 @@5%@@，因兼具一、二型特徵常被俗稱為「1.5 型」。",
+      "bullets": [
+        {
+          "head": "LADA 臨床診斷三大要件",
+          "body": "1. @@較晚發病（latent onset）@@：比典型兒童 T1DM 晚，常在 25–30 歲以後（臨床亦見中年）發作，外觀極易被誤診為 T2DM。\n2. @@具糖尿病相關自體免疫抗體@@：成人族群中壓倒性最常見者為 @@GAD65 抗體@@。\n3. @@確診後至少 6 個月內不需胰島素治療且未發生 DKA@@（對比典型 T1DM：不打胰島素很快就會進展為酮酸中毒）。"
+        },
+        {
+          "head": "與典型 T1DM 的關鍵差異",
+          "body": "- 雖然同樣屬 T 細胞相關免疫疾病，但 @@LADA 與典型 T1DM 的免疫反應與表位機制不同@@（現今視為連續光譜上的不同實體）。\n- 基因面：LADA 同時共享部分 T1DM 與 T2DM 基因特徵；但簡報紅字特別強調 @@HLA class I 基因（HLA-A 與 HLA-B）極少與 LADA 相關@@，卻強烈關聯於兒童發病 T1DM。"
+        },
+        {
+          "head": "Ab vs T-cell 反應的臨床意義（Brooks-Worrell 2011）",
+          "body": "在診斷 < 5 年的臨床 T2DM 中檢測自體抗體與 T-cell immunoblot 發現：相較於「Ab+ / T−」，屬於 @@「Ab− / T+」的病患 C-peptide 反而更低@@、β 細胞被破壞得更嚴重，再次凸顯 T 細胞才是真正殺傷元兇。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "LADA 治療策略：避免單用 Sulfonylureas 與 β 細胞保存實證",
+      "subtitle": "早期給予胰島素可顯著延長非胰島素依賴期；單用 SU 反而會刺激過勞的 β 細胞加速耗竭",
+      "source_ref": "PPT p.25–26｜共筆 p.75–76, 89",
+      "fig_pos": "left",
+      "figures": [
+        {
+          "image": "lec_01_fig_16.jpg",
+          "caption": "日本多中心研究 Kaplan-Meier 曲線（Maruyama 2008, JCEM）：LADA（SPIDDM）病患隨機分組為早期使用胰島素（實線）vs 使用 Sulfonylurea（虛線）。60 個月追蹤顯示胰島素組明顯保留較高比率不進入完全胰島素依賴狀態（p = 0.003）。"
+        }
+      ],
+      "panel_title": "為何 LADA 不能直接當成一般 T2DM 治療？",
+      "prose": "LADA 治療的首要目標不只是壓低眼前的血糖數字，更是@@儘早保存僅存的 β 細胞質量（C-peptide）@@，因此早期把他們從「普通 T2DM 群組」裡辨識出來至關重要。",
+      "bullets": [
+        {
+          "head": "避免單用 Sulfonylureas（SU）",
+          "body": "SU 類藥物會強迫已經處於自體免疫壓力下的 β 細胞「加班」釋放胰島素，長期下來反而@@加速 β 細胞凋亡與耗竭@@，使病患更快淪為完全胰島素依賴。"
+        },
+        {
+          "head": "早期胰島素治療（首選保存策略）",
+          "body": "在疾病早期適度給予一點胰島素（如長效基礎胰島素）能讓 β 細胞獲得休息（beta-cell rest），減少自體抗原暴露與內質網壓力，同時有效控制 HbA1c，是目前保存效果最明確的療法。"
+        },
+        {
+          "head": "其他藥物研究證據（Cochrane / 亞洲 LADA 整理）",
+          "body": "- @@Insulin@@：β 細胞保存（Yes）／血糖控制（Yes）。\n- @@Thiazolidinediones（TZD）@@：研究顯示具 β 細胞保存潛力（Yes），但代謝控糖證據較弱（No）。\n- @@Sulfonylureas@@：血糖控制（Yes）／β 細胞保存（No，反而惡化）。\n- @@Metformin 與 Incretin@@：當時系統回顧證據不足；但胡老師口述臨床上部分 LADA 病患也會使用 @@DPP-4 抑制劑@@ 輔助控糖。"
+        }
+      ],
+      "callout": {
+        "kind": "tip",
+        "title": "臨床實務線索：哪些「看似 T2DM」的病人應該懷疑 LADA？",
+        "body": "年輕發病（25–40 歲）、體型不胖甚至偏瘦、沒有明顯代謝症候群、合併其他自體免疫病（如甲狀腺疾病），或口服降血糖藥（尤其 SU）短短一兩年內就迅速失效者，應抽測 @@GAD65 抗體與 C-peptide@@ 排除 LADA。"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "第二型糖尿病（T2DM）自然病程、血管風險與多基因背景",
+      "subtitle": "發病前 20 年病變就已悄悄啟動；確診當天大血管風險即已達常人 2 倍",
+      "source_ref": "PPT p.28–29｜共筆 p.77, 88",
+      "fig_pos": "right",
       "figures": [
         {
           "image": "lec_01_fig_8.jpg",
-          "caption": "T2DM 臨床病程（Kendall 2001）：發病前 20 年即出現胰島素阻抗與 β 細胞異常，前 15 年飯後血糖上升；小血管病變隨診斷切點呈正比攀升，但大血管風險在確診當天即已達常人 2 倍。"
-        },
-        {
-          "image": "lec_01_fig_9.jpg",
-          "caption": "DeFronzo（2009）「不祥的八重奏（Ominous Octet）」：涵蓋胰島素分泌不足、α 細胞升糖素過多、incretin 效應減弱、肝糖輸出增加、骨骼肌攝取減少、脂肪分解上升、腎臟 SGLT2 再吸收增加與大腦神經傳導異常。"
+          "caption": "T2DM 臨床病程演變圖（Kendall 2001）：發病前 20 年即開始出現胰島素阻抗與 β 細胞功能異常，發病前 15 年飯後血糖逐步上升；小血管病變隨診斷切點呈直線上升，而大血管風險在確診前就已開始累積並於確診時達常人約 2 倍。"
         }
       ],
-      "panel_title": "兩大核心病因與常見基因交集",
-      "prose": "台灣 T2DM 平均發病年齡為 58–60 歲，多伴隨高血壓與血脂異常。老師特別補充：@@各種代謝性狀（肥胖、腰圍、血糖）GWAS 交集都出現的基因是 FTO@@（與 TCF7L2 同為重要易感基因）。",
+      "panel_title": "讀懂 T2DM 的時間軸與遺傳特色",
+      "prose": "台灣 T2DM 平均發病年齡約 @@58–60 歲@@，但真正致病的時鐘早在此之前一、二十年就已經開始走動；大部分病患同時伴隨高血壓與血脂異常。",
       "bullets": [
         {
-          "head": "大血管 vs 小血管併發症",
-          "body": "- @@小血管病變（視網膜/腎/神經）@@：與空腹血糖呈線性正相關，診斷切點就是依此訂定。\n- @@大血管病變（MI/Stroke/CKD/HF）@@：非線性，@@確診時風險已達常人 2 倍@@；近年新藥（SGLT2i、GLP-1 RA）已證實可降低心血管風險。"
+          "head": "發病前的隱形 20 年",
+          "body": "- 發病前約 @@20 年@@：開始產生胰島素阻抗與早期 β 細胞機能異常。\n- 發病前約 @@15 年@@：飯後血糖（postprandial hyperglycemia）開始上升（老師提醒：飯後血糖升 12、空腹升 4 就已相當顯著）。\n- 進入臨床確診前皆稱 Pre-DM；確診後即正式進入 T2DM。"
         },
         {
-          "head": "胰島素分泌缺失（3 環節）",
-          "body": "1. β 細胞胰島素分泌減少。\n2. 腸道 @@incretin 分泌與反應下降@@。\n3. 胰臟 α 細胞@@升糖素（glucagon）分泌無法被壓制@@（兼有分泌不足與 α 細胞阻抗）。"
+          "head": "小血管 vs 大血管病變曲線差異",
+          "body": "- @@小血管病變（視網膜／腎臟／神經）@@：與空腹血糖／診斷切點呈高度@@正比線性關係@@（現行診斷標準即是依據視網膜病變閾值制定）。\n- @@大血管病變（心肌梗塞／中風／心衰）@@：與空腹血糖呈非線性關係——在 Pre-DM 階段風險就已攀升，@@確診當天大血管風險即已是常人的 2 倍@@！現代新型降糖藥（如 SGLT2i、GLP-1 RA）已證實能顯著改善心血管結局。"
         },
         {
-          "head": "胰島素阻抗（5 器官表現）",
-          "body": "- @@肝臟@@：肝糖輸出（HGP／糖質新生）上升。\n- @@骨骼肌@@：葡萄糖攝取顯著下降。\n- @@脂肪組織@@：HSL 活化、@@lipolysis 上升@@，血中游離脂肪酸（FFA）增多。\n- @@腎臟@@：SGLT2 表現代償增加，葡萄糖再吸收上升。\n- @@大腦@@：下視丘食慾調控與神經傳導異常。"
+          "head": "多基因疾病（Polygenic Disease）與 FTO",
+          "body": "GWAS 研究顯示 T2DM 由大量微效基因共同疊加（如 @@TCF7L2@@），並與肥胖、空腹血糖、腰圍、胰島素相關基因重疊。老師特別點名：在各種代謝性狀交集中@@唯一共同出現的基因是 FTO@@。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "DeFronzo「不祥的八重奏（Ominous Octet）」：八大器官總解構",
+      "subtitle": "現代 T2DM 早已跳脫「只看胰臟＋肌肉」，八大器官協同失衡才是高血糖與藥物設計的完整藍圖",
+      "source_ref": "PPT p.30｜共筆 p.78, 88–89",
+      "fig_pos": "left",
+      "figures": [
+        {
+          "image": "lec_01_fig_9.jpg",
+          "caption": "DeFronzo（2009）「不祥的八重奏（Ominous Octet）」：整合造成高血糖的八大病理生理環節，包含胰島 β 與 α 細胞、腸胃道 incretin、肝臟、骨骼肌、脂肪組織、腎臟與大腦中樞神經系統。"
+        }
+      ],
+      "panel_title": "八大失衡機轉逐一拆解（串聯後續藥物治療）",
+      "prose": "這張經典圖示將所有引起 T2DM 高血糖的機轉濃縮為八個互相惡化的器官缺損；讀懂這八點，下一堂課的每一類降血糖藥物就能自然對號入座！",
+      "bullets": [
+        {
+          "head": "① 胰島 β 細胞（胰島素分泌 ↓）與 ② α 細胞（升糖素分泌 ↑）",
+          "body": "β 細胞分泌減少導致血糖下降慢；α 細胞同時受「分泌不足（缺乏胰島素壓制）」與「α 細胞自身胰島素阻抗」雙重影響，在飯後與空腹持續過度分泌@@升糖素（glucagon）@@，不斷逼肝臟放糖。"
+        },
+        {
+          "head": "③ 腸胃道（Incretin 效應 ↓）",
+          "body": "進食後小腸分泌的 @@GLP-1 與 GIP@@ 作用減弱，失去正常放大餐後胰島素與抑制升糖素的腸胰軸效應（GLP-1 RA、DPP-4i 靶點）。"
+        },
+        {
+          "head": "④ 肝臟（肝糖輸出 HGP ↑）",
+          "body": "因肝臟胰島素阻抗加上升糖素過多，即使在空腹與餐後仍不斷進行@@糖質新生與肝糖分解@@（Metformin 核心靶點）。"
+        },
+        {
+          "head": "⑤ 骨骼肌（葡萄糖攝取 ↓）",
+          "body": "周邊組織中最大宗的葡萄糖處理工廠對胰島素訊號反應遲鈍，GLUT4 轉位受阻，是餐後血糖飆升的主因。"
+        },
+        {
+          "head": "⑥ 脂肪組織（脂解作用 lipolysis ↑）",
+          "body": "正常胰島素會抑制脂肪分解；阻抗時激素敏感性脂肪酶（HSL）不受煞車，導致@@脂解作用增加（注意陷阱：是「增加」而非減少！）@@，釋出大量游離脂肪酸（FFA）毒害肌肉與 β 細胞。"
+        },
+        {
+          "head": "⑦ 腎臟（SGLT2 表現 ↑）與 ⑧ 大腦（神經傳導異常）",
+          "body": "長期高血糖上調近曲小管 @@SGLT2@@ 受體，把更多尿糖再吸收回體內惡化高血糖（SGLT2i 靶點）；大腦下視丘則因中樞胰島素阻抗導致@@食慾控制失調、對高熱量甜食渴望增加@@。"
         }
       ]
     },
     {
       "layout": "figure_study",
       "title": "雙曲線模型（SI × AIRg = DI）與 T2DM 兩階段進展",
-      "subtitle": "阻抗先起跑（正常→Pre-DM），β 細胞撐不住才是跨入 DM 的關鍵最後一擊",
+      "subtitle": "阻抗上升時正常人會沿著雙曲線補償分泌；一旦 β 細胞跟不上，乘積 DI 跌落即踏入 DM",
       "source_ref": "PPT p.31–35｜共筆 p.78–80, 89",
       "fig_grid": true,
       "figures": [
         {
           "image": "lec_01_fig_10.jpg",
-          "caption": "Kahn SE（2003）雙曲線關係圖（AIRg × SI = DI）：正常人沿雙曲線移動代償；T2DM 患者的胰島素敏感度（SI）與急性分泌反應（AIRg）雙低，落於最左下角。"
+          "caption": "Kahn SE（2003）雙曲線關係圖（AIRg × SI = DI）：縱軸為急性胰島素分泌反應（AIRg），橫軸為胰島素敏感度（SI）。健康人不管變胖變瘦皆沿著同一條雙曲線補償維持常數 DI；T2DM 患者則同時雙低，掉入圖形最左下角。"
         },
         {
           "image": "lec_01_fig_11.jpg",
-          "caption": "Saad MF（1991）T2DM 兩階段發展模型：Step 1 由正常到 Pre-DM（IGT）主要由胰島素阻抗主導；Step 2 由 Pre-DM 跨越到 DM 則由 β 細胞功能缺損（糖毒性、脂毒性、老化、遺傳）主導。"
+          "caption": "Saad MF（1991）T2DM 兩階段進展模型：Step 1（正常 → IGT/Pre-DM）主要由胰島素阻抗主導；Step 2（IGT → DM）則由 β 細胞功能衰退（糖毒性、脂毒性、老化、遺傳）主導。"
         }
       ],
-      "panel_title": "用一個乘積看懂所有 DM 進展題",
-      "prose": "核心公式：@@SI（胰島素敏感度）× AIRg（急性胰島素分泌反應）＝ DI（Disposition Index）@@，且 DI 與空腹血糖（FPG）呈負相關——乘積越高，血糖越穩。",
+      "panel_title": "讀懂數學直覺：Disposition Index 與 Belfast 10 年追蹤",
+      "prose": "單看「胰島素抽血高或低」容易誤判病況，必須同時比較敏感度與分泌量。兩者乘積構成代謝補償能力指標——@@處置指數（Disposition Index, DI）@@：",
       "bullets": [
         {
-          "head": "Progressors vs Non-progressors（Pima 印地安人研究）",
-          "body": "- @@Non-progressors@@：敏感度下降時會提高胰島素分泌，始終留在同一條雙曲線上。\n- @@Progressors@@：β 細胞無法代償，AIRg 陡降，整條軌跡往左下掉進 IGT → DM（==關鍵是分泌下降＋阻抗增加雙重夾擊==）。"
+          "head": "核心雙曲線公式（必理解）",
+          "body": "@@SI（胰島素敏感度）× AIRg（急性胰島素反應）= DI（Disposition Index）@@，且 DI 與空腹血糖（FPG）呈@@負相關@@（DI 愈小，空腹血糖愈高）。\n- 初期敏感度下降（變胖、阻抗增加）時，健康人的 β 細胞會拼命代償多分泌胰島素，點位沿著雙曲線往左上滑，血糖仍維持正常。\n- 若天生遺傳 β 細胞儲備差，或長期受損導致無法代償，曲線會整個往左下塌陷，正式發病為 T2DM。"
         },
         {
-          "head": "診斷後 10 年病程差異（Belfast Diet Study）",
-          "body": "初診時病人之間的 @@β 細胞功能差異很大（diverse）@@，但最終仍隨時間一路衰退（決定何時需加藥/打胰島素）；反觀 @@胰島素阻抗程度病人間相差不大（saturated）@@。"
+          "head": "Pima 印地安人追蹤（Weyer 1999）",
+          "body": "未發病者（non-progressors）能一直在同一條雙曲線上移動；最終進展成 DM 者（progressors）則因為 @@AIRg 急遽下降@@，導致乘積 DI 崩盤掉向原點。"
         },
         {
-          "head": "Two-step model 重點摘要",
-          "body": "- @@Step 1（正常 → Pre-DM）@@：以@@胰島素阻抗@@為主，β 細胞已開始疲勞。\n- @@Step 2（Pre-DM → DM）@@：以@@β 細胞缺損@@為主（受糖毒性、脂毒性、老化與基因影響）。"
+          "head": "Two-step Model 與兩者異質性（Belfast Diet Study）",
+          "body": "- @@Step 1（Normal → Pre-DM / IGT）@@：胰島素阻抗（IR）為主要推手，但 β 細胞功能已在悄悄受損。\n- @@Step 2（Pre-DM → DM）@@：β 細胞機能衰竭為決定性推手，受@@糖毒性、脂毒性、遺傳與老化（aging）@@等多重打擊加速崩壞。\n- 初診斷時各病患的 @@β 細胞功能差異很大（diverse）@@，決定誰能先靠飲食撐 5–10 年、誰很快就需要胰島素；相對地，多數病患的@@胰島素阻抗差異不大（saturated）@@。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "骨骼肌阻抗、β 細胞病理變化與 Incretin Effect",
-      "subtitle": "FPG ≥ 126 mg/dL 時第一期胰島素分泌幾乎歸零；口服糖為何比靜脈輸注分泌更多胰島素？",
-      "source_ref": "PPT p.36–44｜共筆 p.81–82, 89",
+      "title": "骨骼肌胰島素阻抗起源與 β 細胞病理／分泌期喪失",
+      "subtitle": "骨骼肌是胰島素刺激下葡萄糖處置的最大受害器官；FPG ≥ 126 mg/dL 時第一期分泌已歸零",
+      "source_ref": "PPT p.36–40｜共筆 p.81–82, 89",
       "fig_grid": true,
       "figures": [
         {
           "image": "lec_01_fig_12.jpg",
-          "caption": "人體葡萄糖攝取部位比較（Williams 11e）：相較於大腦、內臟與脂肪組織，骨骼肌（muscle）是胰島素刺激下最主要的葡萄糖攝取器官，也是 T2DM 下降最顯著的部位。"
+          "caption": "人體葡萄糖處置部位比較（Williams 11e）：在胰島素刺激狀態下，骨骼肌（skeletal muscle）承擔絕大部分的葡萄糖攝取，也是 T2DM 患者受損最顯著的核心組織。"
         },
         {
           "image": "lec_01_fig_13.jpg",
-          "caption": "T2DM 胰島結構演變（Rhodes 2005）：肥胖初期（代償期）胰島變大變多、β 細胞增生；失代償期（T2DM）則出現胰島數量減少、β 細胞質量萎縮與類澱粉沉積（amyloidosis）。"
+          "caption": "T2DM 胰島結構演變（Rhodes 2005）：非糖尿病肥胖者（代償期）胰島變大變多、β 細胞增生；失代償進入 T2DM 後，出現胰島數量銳減、β 細胞萎縮凋亡與類澱粉蛋白沉積（amyloidosis）。"
         }
       ],
-      "panel_title": "胰島素分泌異常與腸胰軸（Entero-insular axis）",
-      "prose": "正常人受葡萄糖刺激會呈現兩階段脈動式（oscillatory，非線性）分泌：@@first phase（數分鐘內尖峰）@@與 @@second phase（持續 2–3 小時）@@。",
+      "panel_title": "肌肉阻抗機轉 × 第一／二期胰島素分泌缺損",
+      "prose": "正常進食後血糖升高，身體超過八成受到胰島素刺激的葡萄糖會被送進@@骨骼肌@@儲存或燃燒；因此骨骼肌是 T2DM 胰島素阻抗最核心的戰場。",
       "bullets": [
         {
-          "head": "T2DM 四大胰島素分泌異常",
-          "body": "1. 分泌脈動（oscillation）異常。\n2. @@First phase 顯著減少或消失@@（==當 FPG ≥ 126 mg/dL 時，AIRg 與 first phase 幾乎歸零==）。\n3. Second phase 反應遲緩且低下（即使給 SU 如 glimepiride 仍難恢復正常）。\n4. 對 @@incretin 刺激反應減弱@@。"
+          "head": "骨骼肌胰島素阻抗重點",
+          "body": "高脂血症與游離脂肪酸（lipotoxicity）會干擾肌細胞內的胰島素受體訊號傳遞（IRS-1／PI3K-Akt 路徑），使 @@GLUT4 葡萄糖轉運蛋白@@ 無法順利移至細胞膜，導致葡萄糖滯留於血液中，這被認為是 T2DM 病程最早的起點之一。"
         },
         {
-          "head": "阻抗主力器官：骨骼肌（Muscle）",
-          "body": "在胰島素阻抗狀態下，@@骨骼肌葡萄糖攝取下降最顯著@@，是最主要造成高血糖的周邊組織（大腦吸收則不依賴胰島素）。"
+          "head": "β 細胞結構從代償走向失代償",
+          "body": "- 代償期（肥胖／懷孕／Pre-DM）：胰島數量與體積增大、β 細胞增生肥大以應付高需求。\n- 失代償期（T2DM）：發生不可逆變化，包括 @@類澱粉沉積（amyloidosis，由 IAPP 堆積）@@、β 細胞凋亡導致質量萎縮，以及部分細胞去分化為 epsilon 細胞。"
         },
         {
-          "head": "Incretin Effect 與腸胰軸比例",
-          "body": "進食口服葡萄糖刺激的胰島素分泌遠大於等血糖靜脈輸注（稱 @@incretin effect@@），T2DM 患者此效應明顯減弱：\n- @@內分泌（Incretin）與神經（Vagus n.）路徑@@：共佔 @@50–70%@@，其中小腸分泌的 @@GLP-1 與 GIP@@ 佔 incretin effect 的 90%。\n- @@基質刺激（血糖/胺基酸）@@：佔 @@30–50%@@。"
+          "head": "T2DM 胰島素分泌四大缺損",
+          "body": "1. @@震盪（oscillation）異常@@：正常胰島素是以分鐘為單位脈衝式震盪分泌（非平滑直線）。\n2. @@First phase（第一期，進食／注射後數分鐘尖峰）顯著減少甚至消失@@；關鍵門檻：當 {{prof:FPG ≥ 126 mg/dL}} 時，AIRg 與 first phase 即已趨近於零！\n3. @@Second phase（第二期，持續 2–3 小時）低下@@：即使使用 glimepiride（SU）治療仍無法完全恢復正常對照組高度。\n4. 對腸泌素（incretin）刺激之反應明顯遲鈍。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "單基因糖尿病（Neonatal DM & MODY）與其他特定型 DM",
-      "subtitle": "高度家族史＋體染色體顯性遺傳；記熟兩大新生兒基因與 MODY2 / MODY3 / MODY5 三大考點",
-      "source_ref": "PPT p.45–48｜共筆 p.83–84, 90",
+      "title": "腸泌素效應（Incretin Effect）：GLP-1 vs GIP 與腸胰軸比例",
+      "subtitle": "口服葡萄糖誘發的胰島素遠多於靜脈輸注；在 T2DM 患者中，空腹血糖愈高，此效應衰退愈嚴重",
+      "source_ref": "PPT p.41–44｜共筆 p.82, 89",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_01_fig_17.jpg",
+          "caption": "Incretin effect 比例與空腹血糖之相關散佈圖（Meier & Nauck 2010, Diabetes）：健康對照組（深藍圓點）與一等親（綠菱形）的 incretin effect 高達約 50–80%；進入 T2DM（紅點）後隨著 FPG 升高而明顯下降（r² = 0.48, p < 0.0001）。"
+        }
+      ],
+      "panel_title": "Priming the Pancreas：口服為何贏過靜脈？",
+      "prose": "當食物進入腸道時，小腸黏膜會提前對胰臟「喊話：血糖來了，趕快準備分泌胰島素！」——讓口服葡萄糖比做到相同血糖曲線的靜脈輸注，多誘發出一大段胰島素分泌，這就是 @@Incretin effect（腸泌素效應）@@。",
+      "bullets": [
+        {
+          "head": "兩大核心腸泌素（佔腸泌素效應 ~90%）",
+          "body": "兩者皆屬 glucagon-related peptide 超家族，能以@@葡萄糖依賴性（glucose-dependent）@@方式促進胰島素分泌：\n- @@GLP-1（glucagon-like peptide-1）@@：由遠端小腸 L 細胞分泌，兼能抑制升糖素、延緩胃排空與抑制食慾。\n- @@GIP（glucose-dependent insulinotropic polypeptide）@@：由近端小腸 K 細胞分泌。"
+        },
+        {
+          "head": "腸胰軸（Entero-insular axis）三大訊息來源",
+          "body": "共筆與 Creutzfeldt（1979）架構整理：\n- @@內分泌傳遞（incretins）與神經傳遞（迷走神經 vagus n.）@@：合計佔餐後胰島素分泌的 @@50–70%@@（進食時副交感神經興奮亦助 β 細胞分泌）。\n- @@受質直接刺激（substrate stimulation）@@：葡萄糖與胺基酸經血液直接刺激 β 細胞，佔約 @@30–50%@@。"
+        },
+        {
+          "head": "臨床藥物橋樑",
+          "body": "因 T2DM 患者的 incretin effect 大幅衰退，現代藥物發展出注射與口服 GLP-1 RA、GIP/GLP-1 雙促效劑（Tirzepatide）以及 DPP-4 抑制劑（阻止內生性 GLP-1/GIP 被分解），詳見第三堂藥物治療！"
+        }
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "零基礎筆記｜為何「葡萄糖濃度 vs 胰島素釋放」不是簡單直線？",
+        "body": "因為胰島素釋放同時受脈衝震盪（oscillation）、第一／二期動力學、腸泌素放大效應與長期高血糖毒性抑制所調控，所以不會是一條線性直線（考古經典錯誤敘述題）。"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "其他特定型 DM 與新生兒糖尿病（Neonatal DM）",
+      "subtitle": "出生 6 個月內發病的單基因糖尿病——必記 KCNJ11 與 ABCC8，多數患者可用口服 SU 取代終身打針",
+      "source_ref": "PPT p.45–46｜共筆 p.83, 90",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_01_fig_14.jpg",
-          "caption": "WHO 其他特定型糖尿病分類表與 MODY β 細胞機轉圖（Williams 13e / NEJM 2001）：展示葡萄糖感受器 GCK、細胞核轉錄因子（HNF-4α/1α/1β、IPF-1、NeuroD1）與 KATP 通道（KCNJ11/ABCC8）的位置。"
+          "caption": "WHO 其他特定型糖尿病分類表與 β 細胞單基因機轉示意圖（Williams 13e / NEJM 2001）：清楚標出細胞膜葡萄糖感受器 GCK、細胞核轉錄因子（HNF-4α / HNF-1α / IPF-1 / HNF-1β / NeuroD1）以及 ATP 敏感鉀通道（KATP：KCNJ11 / ABCC8）的位置。"
         }
       ],
-      "panel_title": "新生兒 DM 與 MODY 基因／治療對照",
-      "prose": "單基因糖尿病多為@@體染色體顯性遺傳（AD）、無自體免疫、非酮症性@@，家族篩檢極為重要。",
+      "panel_title": "次發性病因分類 × Neonatal DM 核心基因（ADA 2026）",
+      "prose": "當糖尿病可以追溯到單一基因缺陷、特定器官疾病、荷爾蒙異常或藥物傷害時，就屬於「Other specific types」。其中最富精準醫療價值的就是 @@Neonatal DM（出生 ≤ 6 個月發病）@@。",
       "bullets": [
         {
-          "head": "新生兒糖尿病（Neonatal DM，出生 6 個月內發病）",
-          "body": "分暫時性（transient）與永久性（permanent）。永久性最常突變且必記的兩大基因：{{prof:KCNJ11}}、{{prof:ABCC8}}（皆為 KATP 通道亞基，部分患者可改用口服高劑量 SU 治療）。"
+          "head": "四大常見非單基因次發性 DM",
+          "body": "- @@胰臟外分泌疾病@@：慢性胰臟炎、纖維鈣化胰臟病變、創傷／胰臟切除、腫瘤、囊腫性纖維化（CF）、血色沉著症。\n- @@內分泌疾病@@：Cushing 氏症候群、肢端肥大症、嗜鉻細胞瘤、升糖素瘤、甲狀腺亢進、體抑素瘤。\n- @@藥物／化學物@@：類固醇、免疫抑制劑、抗精神病藥、HIV 藥物等。\n- @@感染與罕見免疫@@：先天性德國麻疹、CMV；抗胰島素抗體（insulin autoimmune syndrome）、抗胰島素受體抗體、僵硬人症候群。"
         },
         {
-          "head": "最常見三大 MODY（必分清基因與腎臟併發症！）",
-          "body": "- @@MODY2（GCK / Glucokinase）@@：β 細胞的葡萄糖感受器壞掉（設定點上移）；輕微穩定空腹高血糖、極少併發症，@@通常不需用藥@@（孕期若胎兒也遺傳才需評估）。\n- @@MODY3（HNF1A / TCF1）@@：==最常見==（與 MODY2 合計佔約 2/3），β 細胞功能漸衰；@@優先口服 SU 治療@@（部分後期需胰島素）。\n- @@MODY5（HNF1B / TCF2）@@：合併==腎囊腫與生殖泌尿道畸形（RCAD）==，臨床表現較差，@@通常需要胰島素治療@@。"
+          "head": "Neonatal DM 兩大必背核心基因（KATP 通道）",
+          "body": "可分暫時型（Transient）與永久型（Permanent，多為體染色體顯性 AD）：\n- {{prof:KCNJ11}}（Kir6.2 次單元，AD）：最常見！可伴 IUGR、發育遲緩與癲癇（DEND）；==多數對口服 SU 反應極佳==。\n- {{prof:ABCC8}}（SUR1 次單元，AD）：罕見發育遲緩；同樣==對口服 SU 反應極佳==。"
         },
         {
-          "head": "其他 MODY 速記（治療與嚴重度）",
-          "body": "- @@MODY1（HNF4A）@@：口服 SU 為主，少數需胰島素。\n- @@MODY4（IPF1 / PDX1）@@：口服 SU 為主，部分需胰島素。\n- @@MODY6（NeuroD1）@@與老師特別提及的 {{prof:MODY9}}：表現較嚴重，@@需要胰島素治療@@。"
+          "head": "ADA 2026 原表其他新生兒糖尿病基因速覽",
+          "body": "- @@INS@@（AD）：永久型，需胰島素。\n- @@6q24（PLAGL1/HYMA1）@@：暫時型（TNDM），伴 IUGR、巨舌、臍疝氣，機制為父系重複／UPD6／母系甲基化異常。\n- @@GATA6@@（AD）：胰臟發育不全＋心臟畸形＋外分泌不足（需胰島素）。\n- @@EIF2AK3@@（AR）：Wolcott-Rallison 症候群（骨骺發育不良＋外分泌不足，需胰島素）。\n- @@EIF2B1@@（AD）：伴波動性肝功能異常。\n- @@FOXP3@@（X-linked）：IPEX 症候群（免疫失調、多內分泌病、腸病、剝落性皮膚炎，需胰島素）。"
         }
-      ]
+      ],
+      "callout": {
+        "kind": "tip",
+        "title": "臨床奇蹟：為何 KCNJ11 / ABCC8 突變改吃 SU 就能停打針？",
+        "body": "這些基因突變讓 KATP 通道卡在「打不開卻永遠開著」的鎖死狀態，葡萄糖產生的 ATP 關不掉它；而 @@Sulfonylureas（SU）可以直接結合並強制關閉 KATP 通道@@，繞過上游缺陷恢復胰島素釋放！"
+      }
+    },
+    {
+      "layout": "comparison_table",
+      "title": "MODY 1–14（重點 1–9）基因、機轉、臨床表現與治療總表",
+      "subtitle": "青少年～早成年發病、高度家族史、多數為體染色體顯性（AD）；MODY 2 與 MODY 3 合計佔約 2/3",
+      "source_ref": "PPT p.47–48｜共筆 p.83–84, 90, 104",
+      "headers": [
+        "分型與比例",
+        "致病基因（別名）",
+        "病理機轉與特徵表型",
+        "首選治療原則（要否胰島素）"
+      ],
+      "rows": [
+        [
+          "@@MODY 1@@\n罕見",
+          "@@HNF4A@@\n肝細胞核因子 4α",
+          "轉錄因子缺損 → β 細胞功能異常；青少年／早成年發病；可伴新生兒暫時性低血糖",
+          "多數以口服 @@SU@@ 為主，少數需胰島素"
+        ],
+        [
+          "@@MODY 2@@\n第二常見",
+          "@@GCK@@\n葡萄糖激酶",
+          "β 細胞的 @@glucose sensor@@ 調高閾值（非退化）；出生即可見輕度穩定空腹高血糖、出生體重略低、罕有併發症",
+          "{{prof:飲食運動即可，多不用藥}}（懷孕時需檢查，若胎兒無突變才需治療母體）"
+        ],
+        [
+          "@@MODY 3@@\n{{prof:最常見}}",
+          "@@HNF1A@@\n（TCF1）",
+          "轉錄因子缺損 → β 細胞功能隨年齡漸差；青少年／早成年發病；對 SU 極度敏感",
+          "早期飲食 → 首選口服 @@SU@@（敏感），部分晚期需胰島素"
+        ],
+        [
+          "@@MODY 4@@\n罕見",
+          "@@IPF1@@\n（PDX1）",
+          "轉錄因子缺損 → β 細胞發育與功能異常；早成年或更晚發病",
+          "口服 @@SU@@ 或飲食，部分需胰島素"
+        ],
+        [
+          "@@MODY 5@@\n罕見",
+          "@@HNF1B@@\n（TCF2）",
+          "β 細胞功能異常＋{{prof:腎囊腫與生殖泌尿道畸形}}（RCAD 症候群），預後較差",
+          "@@需要胰島素@@（對 SU 反應差），同步處理腎囊腫／腎衰竭"
+        ],
+        [
+          "@@MODY 6@@\n罕見",
+          "@@NEUROD1@@\n（BETA2）",
+          "轉錄因子缺損 → β 細胞分化與功能異常；多於第四個十年（30–40 歲）發病",
+          "以@@胰島素@@為主（Li 2022 亦列部分口服藥）"
+        ],
+        [
+          "@@MODY 7–8@@\n罕見",
+          "@@KLF11@@（7）\n@@CEL@@（8）",
+          "MODY 7：β 細胞功能異常\nMODY 8：@@胰臟內分泌＋外分泌共同失調@@",
+          "口服藥／胰島素（MODY 8 需同時處理外分泌與飲食）"
+        ],
+        [
+          "@@MODY 9@@\n罕見（老師點名）",
+          "@@PAX4@@\n（PPT 表誤植 MOSY9）",
+          "轉錄因子缺損 → β 細胞功能異常；老師口述臨床@@表現較嚴重@@",
+          "多需要@@胰島素@@（依嚴重度併用口服藥／飲食）"
+        ],
+        [
+          "@@MODY 10–14@@\n極罕見（PPT p.47 總表）",
+          "INS (10)、BLK (11)\nABCC8 (12)、KCNJ11 (13)\nAPPL1 (14)",
+          "10：胰島素基因突變；11/14：胰島素分泌缺損；12/13：KATP 通道功能異常（與 Neonatal DM 基因重疊）",
+          "依機轉個別化：飲食／口服藥（12/13 常對 SU 有效）或胰島素"
+        ]
+      ],
+      "footer": {
+        "kind": "exam",
+        "title": "MODY 超高頻陷阱對照（務必分清 MODY 3 vs MODY 5！）",
+        "body": "MODY 3 是 @@HNF1A（TCF1）@@，最常見、對 SU 敏感且無腎囊腫；MODY 5 才是 @@HNF1B（TCF2）@@，合併@@腎囊腫與生殖泌尿道畸形（RCAD）@@且需打胰島素！另外記得治療速記：不用藥 → MODY 2；口服 SU 為主 → MODY 1、3、4；需胰島素 → MODY 5、6、9。"
+      }
     },
     {
       "layout": "clinical_takeaways",
       "title": "考前檢核表與高頻記憶錨點：糖尿病診斷與病生理總結",
-      "subtitle": "考前 5 分鐘速刷：確認診斷等號、T1DM 分期/抗體、T2DM 雙曲線與 MODY 三巨頭",
-      "source_ref": "PPT p.1–48｜共筆 p.85–90",
+      "subtitle": "串聯 ADA 2026 診斷門檻、T1DM/LADA/T2DM 三大軸線與單基因精準治療",
+      "source_ref": "全單元總整｜PPT p.1–48｜共筆 p.62–90",
       "take_homes": [
         {
-          "head": "DM / Pre-DM 切點與確認",
-          "body": "FPG ≥ 126（隔夜空腹 8h）、2-h PG ≥ 200（75g OGTT）、A1C ≥ 6.5%（NGSP/DCCT）；前三項須兩項異常或兩次同測異常。有典型症狀＋隨機 ≥ 200 可直接確診。",
-          "exam": true
+          "head": "診斷與等號（必拿基本分）",
+          "body": "FPG ≥ 126（隔夜 8h）、2-h PG ≥ 200（75g OGTT）、A1C ≥ 6.5%（NGSP/DCCT），前 3 項需雙重確認；有典型症狀＋RPG ≥ 200 直接確診。絕對不能用尿糖診斷 DM，也不能用 HbA1c 診斷 GDM。"
         },
         {
-          "head": "GDM 絕不看 A1C",
-          "body": "台灣主流 One-step 75g OGTT（24–28 週）：92 / 180 / 153 mg/dL 任一超標即確診；孕期已達 DM 標準者歸類為 overt DM。",
-          "exam": true
+          "head": "GDM 兩套標準與 Overt DM",
+          "body": "孕期 24–28 週做 GDM 篩檢：台灣多用 One-step（75 g OGTT：92 / 180 / 153，任 1 項異常確診）；Two-step 為 50 g GLT → 100 g OGTT（95 / 180 / 155 / 140）。若達一般 DM 門檻歸類為 overt DM。"
         },
         {
-          "head": "T1DM 是 T 細胞疾病",
-          "body": "病理見 Insulitis；抗體（GAD65 最常測、IAA 最敏感、IA-2、ZnT8）特異度 > 99%，測不到抗體不排除 T1DM。Stage 2 / 3a 可用 Teplizumab 延緩進展。",
-          "exam": true
+          "head": "T1DM：T 細胞疾病＋早期分期",
+          "body": "病理見 Insulitis；CD8+ 為直接殺手、Treg 煞車、ER stress 致去分化。四大抗體 GAD65（最常測／LADA）、IAA、IA-2、ZnT8，沒驗到抗體仍可能是 T1DM。Stage 2–3a 可藉 Teplizumab 延緩進展。"
         },
         {
-          "head": "LADA（1.5 型）用藥地雷",
-          "body": "晚發、具自體抗體（GAD65）、6 個月內不需胰島素且無 DKA。切勿誤當 T2DM 單用 SU，會加速 β 細胞衰竭；應早期考慮胰島素保存 β 細胞。"
+          "head": "LADA：不可當作一般 T2DM 狂給 SU",
+          "body": "晚發病、GAD65 陽性、6 個月內不需胰島素且無 DKA。免疫機轉與兒童 T1DM 不同（HLA-A/B 少見）；避免單用 SU 加速 β 細胞耗竭，早期胰島素保存效果最佳。"
         },
         {
-          "head": "T2DM 雙曲線與阻抗部位",
-          "body": "SI × AIRg = DI（與 FPG 負相關）；Step 1（正常→PreDM）靠阻抗，Step 2（PreDM→DM）靠 β 細胞缺損。阻抗下降最顯著處為骨骼肌；FPG ≥ 126 時 AIRg 消失。"
+          "head": "T2DM：八重奏 × 雙曲線 × 骨骼肌 × 腸泌素",
+          "body": "確診當天大血管風險即已 2 倍；SI × AIRg = DI 與 FPG 負相關；Step 1 阻抗主導、Step 2 β 細胞衰退主導；骨骼肌阻抗最明顯；脂肪是脂解增加；FPG ≥ 126 時 AIRg 歸零；GLP-1/GIP 佔 incretin effect 90%。"
         },
         {
-          "head": "單基因 DM 速配",
-          "body": "Neonatal DM 必記 KCNJ11/ABCC8；MODY2（GCK）輕微不用藥；MODY3（HNF1A）最常見、先用 SU；MODY5（HNF1B）合併腎囊腫、需胰島素。"
+          "head": "單基因精準治療速記",
+          "body": "Neonatal DM 記 KCNJ11 / ABCC8（SU 有效）；MODY 2（GCK）多不用藥；MODY 3（HNF1A）最常見、SU 敏感；MODY 5（HNF1B）合併腎囊腫需胰島素；MODY 9（PAX4）較嚴重。"
         }
       ],
-      "mnemonic_title": "高頻記憶口訣與數字錨點",
-      "mnemonics": "- ==GDM One-step 切點==：「就愛・一把・一碗飯」（Fasting 92、1h 180、2h 153 mg/dL，任一異常即中）\n- ==T1DM 抗體特性==：「G 最常、I 最敏、2 跟 8 傷 β 細胞」（GAD65 最常測、IAA 最敏感、IA-2/ZnT8 代表 β 細胞損傷）\n- ==T2DM 雙曲線==：「敏感度（SI）× 分泌（AIRg）＝ 表現指數（DI），左下掉落＝發病」\n- ==MODY 治療口訣==：「2 不用、1/3/4 吃 SU、5/6/9 打胰島素」（MODY5 有腎病、MODY9 嚴重）\n- ==Neonatal DM 基因==：「6 個月內看 KCNJ11 & ABCC8（KATP 通道）」"
+      "mnemonic_title": "高頻記憶錨點與口訣",
+      "mnemonics": "- @@DM 確診數字@@：「空 126、飯 200、糖化 6.5、雙重確認（有症狀配隨機 200 免重測）」。\n- @@GDM 75 g One-step@@：「92、180、153 — 任一異常即中，不看 A1C」。\n- @@T1DM 四大抗體@@：「G（GAD65 最常測）、I（IAA 早敏怕打針）、2（IA-2 損）、8（ZnT8 損）」。\n- @@HLA 易感 vs 保護@@：「DR3-DQ2 / DR4-DQ8 易感；DR2-DQ6 保護」。\n- @@T2DM 雙曲線@@：「SI × AIRg = DI，DI 越小 FPG 越高；左下角落 T2DM」。\n- @@MODY 治療口訣@@：「2 不用藥（GCK）；1-3-4 試 SU（HNF4A / HNF1A / PDX1）；5（腎囊腫 HNF1B）6（NEUROD1）9（PAX4）打胰島素」。"
     }
   ],
   "quizzes": [

@@ -15,46 +15,46 @@ window.ENDO_LECTURES["09"] = {
     {
       "layout": "editorial_lead",
       "title": "課程總覽與零基礎導讀：PPT 紅字全鎖定 × MEN1–5 與 MEONs 一網打盡",
-      "subtitle": "新老師明言「考 PPT 紅字」：先把 11q13/MEN1、10q11.21/RET 與六大 MEONs 的基因配對牢牢釘進腦袋",
+      "subtitle": "林道承醫師（118 新老師）明示「考試就考 PPT 中的紅字」：先把 11q13/MEN1、10q11.21/RET 與六大 MEONs 基因配對釘牢！",
       "source_ref": "PPT p.1–42｜共筆 p.1–21",
       "paragraphs": [
-        "多發性內分泌腫瘤（MEN）是指@@同一個病人身上發生波及 ≥ 2 個內分泌腺體的腫瘤@@（含 MEN1–5）。此外，若同時侵犯內分泌與非內分泌器官，則稱為多發性內分泌與其他器官腫瘤症候群（MEONs，共 6 種）。除 @@McCune-Albright syndrome（MAS）為受精卵後體細胞嵌合突變（mosaicism）@@外，其餘幾乎皆為 {{prof:Autosomal-dominant (AD)}} 體染色體顯性遺傳。",
-        "林道承醫師今年全新授課並直接畫好考點——所有 PPT 紅字皆已於本講義標為紅底重點。注意：**本堂為 118 新老師，所有歷屆考古題（含 117）皆標註「舊老師」，絕不可只背舊考古而漏看 MEN4、MEN5 與 MEONs！**"
+        "多發性內分泌腫瘤（MEN）是指@@同一個病人身上發生波及 ≥ 2 個內分泌腺體的腫瘤@@（涵蓋 MEN1–MEN5）。若腫瘤同時侵犯內分泌與「其他非內分泌器官」（如視網膜、腎臟、心臟、顎骨或皮膚），則歸類為多發性內分泌及其他器官腫瘤症候群（MEONs，共 6 種）。除 @@McCune-Albright syndrome（MAS）為受精卵後體細胞嵌合突變（mosaicism）@@外，其餘幾乎全部屬於 {{prof:Autosomal-dominant (AD)}} 體染色體顯性遺傳。",
+        "零基礎學習提醒：本堂為 118 新老師林道承醫師全新授課，本講義已將 PPT 所有紅字精確標示為紅底重點，且@@完全不混入舊老師黃色考古螢光筆@@（歷屆 108–117 考古含 117 均非林師命題）。請務必優先背死紅字核心，再透過各症候群專頁掌握臨床鑑別與預防性手術原則！"
       ],
       "bullets": [
         {
           "head": "MEN1（Wermer, 11q13）紅字",
-          "body": "抑癌基因編碼 {{prof:menin}}（610 aa）。三大表現：{{prof:Parathyroid}}、{{prof:Pituitary}}、{{prof:Duodenopancreatic}}。{{prof:PHPT}} 為最常見且 75–90% 為 {{prof:first manifestation}}；腦下垂體瘤以 {{prof:Prolactinomas}}（40–75%）最常見。",
+          "body": "抑癌基因編碼 {{prof:menin}}（610 aa）。三大表現（3P）：{{prof:Parathyroid}}、{{prof:Pituitary}}、{{prof:Duodenopancreatic}}。{{prof:Parathyroid tumors}}（{{prof:PHPT}}）為{{prof:most common}}且 75–90% 為 {{prof:first manifestation}}；腦下垂體瘤以 {{prof:Prolactinomas}}（40–75%）最多。",
           "exam": true
         },
         {
           "head": "MEN2 / MEN3（10q11.21）紅字",
-          "body": "{{prof:RET}} 為 {{prof:Proto-oncogene}}。MEN2（2A）熱點 {{prof:Cys634}}（胞外 ECD，85%），三聯徵為 {{prof:MTC}}、{{prof:Pheochromocytoma}}、{{prof:Parathyroid tumors}}；MEN3（2B）熱點 {{prof:Met918}}（胞內 TK，95%），關鍵鑑別點為 {{prof:without parathyroid}} 侵犯。",
+          "body": "{{prof:RET}} 為 {{prof:Proto-oncogene}}。MEN2（2A）熱點 {{prof:Cys634}}（胞外 ECD，85%），三聯徵：{{prof:MTC}}、{{prof:Pheochromocytoma}}、{{prof:Parathyroid tumors}}；MEN3（2B）熱點 {{prof:Met918}}（胞內 TK，95%），關鍵鑑別點：{{prof:without parathyroid}} 侵犯！",
           "exam": true
         },
         {
           "head": "MEN4 / MEN5 必知基因配對",
-          "body": "MEN4（12p13）= @@CDKN1B（p27Kip1）@@，表型像 MEN1；MEN5（14q23.3）= @@MAX@@（抑癌基因），主打早發雙側/多發性嗜鉻細胞瘤。",
+          "body": "MEN4（12p13）＝@@CDKN1B（p27Kip1）@@，表型似 MEN1；MEN5（14q23.3）＝@@MAX@@（MYC/MAX 軸抑癌基因），主打早發雙側／多發性嗜鉻細胞瘤。",
           "exam": true
         },
         {
           "head": "MEONs 六大疾病與紅字",
-          "body": "HPT-JT（CDC73，重點：{{prof:carcinoma}} 機會相對高！）、VHL（3p25）、Carney（PRKAR1A）、NF1（17q11.2）、MAS（GNAS，唯一非 AD）、Cowden（PTEN）。"
+          "body": "HPT-JT（CDC73，重點：副甲狀腺 {{prof:carcinoma}} 機會相對高！）、VHL（3p25）、Carney（PRKAR1A）、NF1（17q11.2）、Cowden（PTEN）、MAS（GNAS，唯一非 AD）。"
         }
       ],
-      "exam_focus": "林道承醫師 PPT 紅字清單（本堂最高優先必背！）：\n1. ==遺傳模式==：{{prof:Autosomal-dominant (AD)}}（例外：MAS 為體細胞嵌合突變）。\n2. ==MEN1==：三大表現 {{prof:Parathyroid}}、{{prof:Pituitary}}、{{prof:Duodenopancreatic}}；{{prof:Parathyroid tumors}} 於 75–90% 為 {{prof:first manifestation}}（{{prof:PHPT}} 最常見）；基因編碼 {{prof:menin}}；腦下垂體瘤最多為 {{prof:Prolactinomas}}（40–75%）。\n3. ==MEN2 vs MEN3==：{{prof:RET}}（{{prof:Proto-oncogene}}）；MEN2 熱點 {{prof:Cys634}}、三聯徵 {{prof:MTC}} / {{prof:Pheochromocytoma}} / {{prof:Parathyroid tumors}}；MEN3 熱點 {{prof:Met918}}（Met918Thr）、最大差別 {{prof:without parathyroid}}。\n4. ==HPT-JT==：副甲狀腺腺瘤與 {{prof:carcinoma}}（惡性機會相對高！）。",
-      "skip_scope": "以下內容屬於舊老師考點或今年老師快速帶過（了解概念即可）：\n1. 自體免疫多發性內分泌症候群 APS-1（AIRE）與 APS-2（HLA）——**今年林師 PPT 完全沒教**，僅保留於舊考古區。\n2. VHL 分型細表與 Carney / VHL 的細部追蹤年份。\n3. MEN1 細胞內各訊號路徑分子（JUND、PRMT5、MLL1、SMAD3 等）細節。",
-      "study_route": "先讀 p.3 掌握 MEN1–5 全家族總覽表 → p.4–8 吃透 MEN1 基因與雙重打擊、PHPT、腦下垂體瘤、pNETs 治療與篩檢年齡表 → p.9–11 徹底攻克 RET 雙聚化 vs 單體活化、MEN2 vs MEN3 與 ATA 風險/預防性甲狀腺切除表 → p.12 辨識 MEN4 與 MEN5 → p.13–14 橫向比較六大 MEONs 與 VHL/Carney 附表 → 最後用 p.15 檢核表搭配 20 題舊老師考古題驗收。"
+      "exam_focus": "林道承醫師 PPT 紅字清單（本堂最高優先必背！）：\n1. ==遺傳模式==：{{prof:Autosomal-dominant (AD)}}（例外：MAS 為體細胞嵌合突變）。\n2. ==MEN1==：三大表現 {{prof:Parathyroid}}、{{prof:Pituitary}}、{{prof:Duodenopancreatic}}；{{prof:PHPT}} 為{{prof:most common}}且 75–90% 為 {{prof:first manifestation}}；抑癌蛋白 {{prof:menin}}；腦下垂體瘤最多為 {{prof:Prolactinomas}}（40–75%）。\n3. ==MEN2 vs MEN3==：{{prof:RET}}（{{prof:Proto-oncogene}}）；MEN2 熱點 {{prof:Cys634}}、三聯徵 {{prof:MTC}} / {{prof:Pheochromocytoma}} / {{prof:Parathyroid tumors}}；MEN3 熱點 {{prof:Met918}}（Met918Thr）、最大差別 {{prof:without parathyroid}}。\n4. ==HPT-JT==：副甲狀腺腺瘤與 {{prof:carcinoma}}（惡性癌機會相對較高！）。",
+      "skip_scope": "以下內容屬於舊老師考點或今年林師快速帶過／未收錄之內容：\n1. 自體免疫多發性內分泌症候群 APS-1（AIRE）與 APS-2（HLA）——今年林師 PPT 完全沒教，僅收錄於末頁低優先參考供辨識舊考古。\n2. Menin 細胞內各訊號分子細部蛋白交互作用（JUND、PRMT5、MLL1/2、SMAD3 等）。\n3. VHL 各亞型與 Carney 12 項診斷細目（老師十秒帶過，了解核心特徵即可）。",
+      "study_route": "先讀第 3 頁建立 MEN1–5 全家族鳥瞰 → 第 4–12 頁徹底吃透 MEN1（診斷外顯率、Menin 雙重打擊、PHPT、Gastrinoma、Insulinoma、罕見 pNETs/NF-pNETs、Pituitary 與相關腫瘤、基因檢測與 Table 42.2 篩檢年齡）→ 第 13–18 頁攻克 RET 雙聚化 vs 單體活化、MEN2 vs MEN3、MTC/Pheo 處置鐵律、變異型（HSCR/CLA/FMTC）與 ATA 風險/預防切除表 → 第 19 頁認識 MEN4/MEN5 → 第 20–23 頁橫向比較六大 MEONs、VHL 分型表與 Carney 標準 → 第 24 頁低優先對照 APS-1/2 → 最後用第 25 頁檢核表搭配 20 題舊老師考古題收尾。"
     },
     {
       "layout": "comparison_table",
-      "title": "MEN1–MEN5 全家族總覽：基因、遺傳與核心表現",
-      "subtitle": "全部皆為體染色體顯性遺傳（AD）；唯有 MEN2/3 是原致癌基因（Proto-oncogene），其餘皆為抑癌基因！",
+      "title": "MEN1–MEN5 全家族總覽：基因、遺傳與核心腫瘤",
+      "subtitle": "全部皆為體染色體顯性遺傳（{{prof:Autosomal-dominant (AD)}}）；唯有 MEN2/3 是原致癌基因（Proto-oncogene），其餘皆為抑癌基因！",
       "source_ref": "PPT p.4–5, 22–25, 31–34｜共筆 p.2–3, 20",
       "headers": [
         "症候群（別名）",
         "基因（染色體位置）",
-        "基因性質／熱點",
+        "基因性質／突變熱點",
         "核心腫瘤與關鍵鑑別"
       ],
       "rows": [
@@ -79,451 +79,909 @@ window.ENDO_LECTURES["09"] = {
         [
           "MEN4",
           "CDKN1B\n（12p13）",
-          "抑癌基因：編碼 p27Kip1\n無特定熱點",
-          "@@表型高度似 MEN1@@（副甲狀腺、腦下垂體、生殖器官腫瘤）；用於 MEN1 基因陰性但臨床像 MEN1 者"
+          "抑癌基因：編碼 p27Kip1\n（細胞週期抑制蛋白）無共同熱點",
+          "表型似 MEN1：副甲狀腺瘤、腦下垂體瘤、生殖器官腫瘤（睪丸／子宮頸 NET）、腎上腺／腎腫瘤"
         ],
         [
           "MEN5",
           "MAX\n（14q23.3）",
-          "抑癌基因：MYC/MAX 軸\n無特定熱點",
-          "主打@@早發（~30 歲）雙側／多發性嗜鉻細胞瘤@@；伴隨腦垂腺瘤、神經脊腫瘤、RCC、嗜酸細胞瘤"
+          "抑癌基因（MYC/MAX/MXD1 軸）\n無共同熱點",
+          "核心：早發雙側／多發性嗜鉻細胞瘤（~30 歲）；伴隨腦垂腺瘤、神經脊腫瘤、副甲狀腺瘤、pNET、腎細胞癌"
         ]
       ],
       "footer": {
-        "kind": "tip",
-        "title": "遺傳模式紅字鐵律",
-        "body": "PPT p.4 紅字明確標註：所有 MEN1–5 與絕大部分 MEONs 皆為 {{prof:Autosomal-dominant (AD)}}；**唯一例外**是 @@McCune-Albright syndrome（MAS）@@，為受精卵後體細胞嵌合突變（postzygotic somatic mosaicism）。"
+        "kind": "basic",
+        "title": "零基礎筆記：原致癌基因（Proto-oncogene）vs 抑癌基因（Tumor Suppressor）",
+        "body": "原致癌基因像「油門」，只要「單一顆等位基因」突變卡住油門（gain-of-function），就會致癌（如 MEN2/3 的 RET）；抑癌基因像「煞車」，需要「雙重打擊（Knudson two-hit）」讓兩份煞車都壞光（loss-of-function），才會長腫瘤（如 MEN1、MEN4、MEN5）。"
       }
     },
     {
       "layout": "figure_study",
-      "title": "MEN1（Wermer Syndrome）：診斷標準、外顯率與 Menin 雙重打擊",
-      "subtitle": "盛行率約 1:30,000；≤ 5 歲罕見，18–21 歲時約 20–70% 出現 ≥ 1 個腫瘤",
-      "source_ref": "PPT p.5–8｜共筆 p.3–4, 9",
-      "fig_grid": true,
+      "title": "MEN1（Wermer Syndrome）：臨床診斷標準與年齡外顯率",
+      "subtitle": "盛行率約 1:30,000；三大經典表現（3P）於 5 歲以前罕見，成年後外顯率急遽攀升！",
+      "source_ref": "PPT p.5–6｜共筆 p.3–4",
+      "fig_pos": "right",
       "figures": [
         {
           "image": "lec_09_fig_1.jpg",
-          "caption": "MEN1（11q13）各腫瘤外顯率總表：副甲狀腺腺瘤最高（約 90–95%），其次為腸胰神經內分泌腫瘤（30–70%）與腦下垂體腺瘤（30–40%）；相關非內分泌皮膚病灶包括 angiofibromas（85%）、collagenomas（70%）、lipomas（30%）。"
-        },
-        {
-          "image": "lec_09_fig_2.jpg",
-          "caption": "Menin 抑癌蛋白細胞內外調控示意圖：Menin 在細胞核與細胞質交互作用於多種訊號路徑（如 WNT/β-catenin、PI3K/AKT/mTOR、KRAS/MAPK、JunD/Gastrin），一旦缺失將導致細胞失控增殖。"
+          "caption": "MEN1（11q13）各腫瘤外顯率總表：副甲狀腺腺瘤最高（約 90–95%），其次為腸胰神經內分泌腫瘤（30–80%）與腦下垂體腺瘤（30–50%）；亦伴隨多種非內分泌與相關腫瘤。"
         }
       ],
-      "panel_title": "三大診斷標準與致瘤機轉",
+      "panel_title": "三大表現（3P）、診斷三擇一與外顯率重點",
       "bullets": [
         {
-          "head": "MEN1 臨床診斷三選一",
-          "body": "1. 發生 @@≥ 2 個@@原發性 MEN1 相關內分泌腫瘤（副甲狀腺、腸胰、腦下垂體）。\n2. 臨床確診 MEN1 病人之@@一等親@@發生其中 1 種相關腫瘤。\n3. 鑑定出帶有生殖系（germline）MEN1 基因突變。"
+          "head": "MEN1 核心三大表現（3P，PPT 紅字）",
+          "body": "1. =={{prof:Parathyroid}}（副甲狀腺）==：最常見（~95%），且在 75–90% 患者中為 =={{prof:first manifestation}}==。\n2. =={{prof:Pituitary}}（腦下垂體）==：30–50%，以 {{prof:Prolactinomas}} 最常見。\n3. =={{prof:Duodenopancreatic}}（十二指腸胰臟）==：pNETs（30–80%），是導致過早死亡的主要原因。",
+          "exam": true
         },
         {
-          "head": "MEN1 基因與 Knudson 雙重打擊",
-          "body": "位於 @@11q13@@（10 exons），編碼 {{prof:menin}}（610 胺基酸抑癌蛋白）。\n- First Hit（生殖系）：遺傳一個異型合子致病突變。\n- Second Hit（體細胞）：另一正常等位基因失活（多經 @@LOH@@ 異質性缺失，亦可為點突變/小片段插入缺失而無可偵測 LOH）。"
+          "head": "隨年齡增加的外顯率（Age-related penetrance）",
+          "body": "- 幼兒期（@@≤ 5 歲@@）：腫瘤罕見。\n- 18–21 歲時：約 @@20%–70%@@ 的患者已至少出現 ≥ 1 個 MEN1 相關腫瘤。\n- 終生累積：隨年齡持續升高。"
         },
         {
-          "head": "MEN1 基因檢測適應症",
-          "body": "經典 ≥ 2 腫瘤指標個案；已確診帶因者之一等親；高度懷疑者（< 30 歲副甲狀腺瘤、多腺體副甲狀腺病、任一年齡胃泌素瘤或多發 pNETs、≥ 2 個非經典 MEN1 相關腫瘤）。"
+          "head": "臨床診斷三大標準（符合任 1 項即確診！）",
+          "body": "1. 發生 @@≥ 2 個@@原發性 MEN1 相關經典內分泌腫瘤（副甲狀腺腺瘤、腸胰腫瘤、腦下垂體腺瘤）。\n2. 臨床確診 MEN1 病人之@@一等親@@，發生其中 @@1 種@@ MEN1 相關腫瘤。\n3. 在個體中鑑定出@@生殖系 MEN1 基因突變（germline mutation）@@。",
+          "exam": true
         }
-      ]
+      ],
+      "callout": {
+        "kind": "exam",
+        "title": "MEN1 絕不包含什麼？（舊老師高頻考點）",
+        "body": "!!嗜鉻細胞瘤（Pheochromocytoma）與甲狀腺髓質癌（MTC）屬於 MEN2 / MEN3，絕對不是 MEN1 的經典 3P 表現！!!"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "MEN1 基因與致瘤機轉：Menin 抑癌蛋白與 Knudson 雙重打擊",
+      "subtitle": "位於染色體 11q13（10 exons），編碼 610 個胺基酸的核蛋白 menin，一旦失活即解除細胞增殖煞車",
+      "source_ref": "PPT p.7–8｜共筆 p.4",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_09_fig_2.jpg",
+          "caption": "Menin 細胞核與細胞質交互作用總覽（Nat Rev Endocrinol 2018）：Menin 缺失後會釋放 WNT/β-catenin、PI3K/AKT/mTOR 與 KRAS/MAPK 訊號，全面推動內分泌細胞失控增殖。"
+        }
+      ],
+      "panel_title": "Menin 功能、雙重打擊（Two-Hit）與核／質訊號總覽",
+      "bullets": [
+        {
+          "head": "基因結構與紅字功能",
+          "body": "染色體 @@11q13@@，含 @@10 個外顯子（exons）@@，編碼 =={{prof:menin}}（610 aa 抑癌蛋白）==。核心任務為調控：@@轉錄（transcription）、染色質結構（chromatin structure）、基因體穩定性（genome stability）與細胞增殖@@。",
+          "exam": true
+        },
+        {
+          "head": "Knudson 雙重打擊假說（Two-Hit Hypothesis）",
+          "body": "1. @@First Hit（生殖系遺傳 Germline）@@：出生即遺傳一條帶有異型合子致病突變的 MEN1 等位基因（帶因者具易感性）。\n2. @@Second Hit（體細胞後天 Somatic）@@：特定內分泌細胞中僅存的那條正常野生型等位基因也發生失活。\n- 主要失活途徑：@@異質性缺失（LOH, Loss of Heterozygosity）@@（如大片段染色體缺失）。\n- 替代途徑：點突變（nonsense / missense）或小片段插入／缺失（indels）——此時@@偵測不到 LOH@@，但基因實質已失去功能！",
+          "exam": true
+        },
+        {
+          "head": "細胞核與細胞質效應（PPT p.8 概要，了解即可）",
+          "body": "- 細胞核效應：影響 JUND/PRMT5（釋放 Gastrin 與 GAS1 抑制）、MLL1/MLL2/SMAD3（TGF-β 路徑），並促進 β-catenin 入核活化 @@WNT 訊號@@。\n- 細胞質效應：原本 menin 可拉住 AKT 煞車；缺失後活化 @@PI3K/AKT/mTOR@@ 與 @@KRAS/MAPK@@ 路徑推動增生。"
+        }
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "零基礎筆記：為什麼遺傳的是 AD（顯性），機制卻是「雙重打擊」？",
+        "body": "在「家族層級」看，只要爸爸或媽媽傳給你一條壞基因，你這輩子有幾十萬顆內分泌細胞，總有一顆會不小心撞到第二次突變而發病——所以表現出來是「體染色體顯性遺傳（AD）」；但在「單一細胞層級」看，必須兩份 menin 都壞掉才會變成腫瘤（隱性失活）！"
+      }
     },
     {
       "layout": "contrast_columns",
-      "title": "MEN1 各論（一）：副甲狀腺腫瘤（PHPT）＆ 腦下垂體腫瘤",
-      "subtitle": "PHPT 是最常見且首發表現；腦下垂體瘤以 Prolactinoma 最多（首選藥物治療！）",
-      "source_ref": "PPT p.10, 17–18｜共筆 p.4–5, 7, 9",
+      "title": "MEN1 各論（一）：副甲狀腺腫瘤（PHPT）與手術原則",
+      "subtitle": "95% 發生率、75–90% 為首發表現（{{prof:first manifestation}}）——跟偶發性 PHPT 比起來有四大明顯差異！",
+      "source_ref": "PPT p.10｜共筆 p.4–5",
       "columns": [
         {
-          "title": "副甲狀腺腫瘤（PHPT）＆ 其他相關腫瘤",
+          "title": "MEN1-PHPT vs 偶發性（Sporadic）PHPT",
           "bullets": [
             {
-              "head": "最常見且最常首發（紅字！）",
-              "body": "{{prof:PHPT}} 發生於約 @@95%@@ 病人，且在 75–90% 個案中是 {{prof:first manifestation}}（多於 15 歲後出現）。",
+              "head": "發生率與發病年齡（PPT 紅字）",
+              "body": "=={{prof:PHPT}} 是 MEN1 {{prof:most common}} 特徵（約 95%）==，且在 ==75–90% 為 {{prof:first manifestation}}==；通常於 @@15 歲之後@@開始表現（表 42.2 建議 8 歲開始抽血篩檢！）。",
               "exam": true
             },
             {
-              "head": "與偶發性（Sporadic）PHPT 三大差異",
-              "body": "- 性別比：MEN1 為 @@1:1@@（偶發性為男:女 1:3）。\n- 侵犯腺體：@@全部 4 顆@@同步或異時多腺體疾病（偶發性多為單顆腺瘤）。\n- 骨質影響：比偶發性造成更嚴重的 BMD 下降。"
+              "head": "性別比例（男女平等 vs 女性偏多）",
+              "body": "- MEN1 相關 PHPT：@@男 : 女 = 1 : 1@@。\n- 偶發性 PHPT：男 : 女 = 1 : 3（女性居多）。"
             },
             {
-              "head": "標準手術與胸腺切除",
-              "body": "次全副甲狀腺切除，或全切除合併冷凍保存組織自體移植；建議同時做@@經頸胸腺切除術（transcervical thymectomy）@@以移除異位多生腺體並降低胸腺 NET 風險。"
-            },
-            {
-              "head": "其他 MEN1 相關腫瘤",
-              "body": "- 腎上腺皮質腫瘤（20–55%）：多無功能無症狀。\n- @@胸腺 NET（2–8%）@@：強烈好發成年男性、極具侵襲性（佔 MEN1 過早死亡 20%，10 年存活僅 35%）。\n- 支氣管肺 NET（組織確認 < 5%、影像 20–30%）：多 < 1 cm 且無症狀。"
+              "head": "侵犯顆數與骨骼影響",
+              "body": "- MEN1 相關：@@多腺體疾病（multiglandular disease）@@，同時性或異時性波及全部四顆副甲狀腺！\n- 骨質影響：較偶發性造成@@更嚴重的骨質密度（BMD）下降@@。"
             }
           ]
         },
         {
-          "title": "腦下垂體腫瘤（30–50%，女 > 男）",
+          "title": "標準外科手術與「順便切胸腺」的雙重理由",
           "bullets": [
             {
-              "head": "發病年齡",
-              "body": "平均 @@30–40 歲@@，最年輕報告為 @@5 歲男童@@（10–20% 為首發表現）。"
+              "head": "兩大標準副甲狀腺術式",
+              "body": "1. @@次全副甲狀腺切除術（Subtotal parathyroidectomy，切除 3.5 顆）@@。\n2. @@全副甲狀腺切除術（Total parathyroidectomy）＋ 冷凍保存副甲狀腺組織自體移植（auto-transplantation，常種於前臂）@@。"
             },
             {
-              "head": "亞型比例（紅字必背！）",
-              "body": "- =={{prof:Prolactinomas}}（泌乳素瘤）：40–75%==（最常見！）\n- 無功能性（NF）：15–40%\n- GH 分泌型（肢端肥大）：5–15%\n- ACTH 分泌型（庫欣）：3–7%\n- 多荷爾蒙分泌型",
+              "head": "同時進行經頸胸腺切除術（Concurrent Transcervical Thymectomy）",
+              "body": "頸部探查時建議一併切除胸腺，目的有兩個：\n1. 移除可能藏匿於胸腺內的@@額外（多生性）副甲狀腺組織@@，降低高血鈣復發。\n2. 降低（但無法完全消除）日後發生高致命性@@胸腺神經內分泌腫瘤（thymic NETs）@@的風險！",
               "exam": true
-            },
-            {
-              "head": "治療原則",
-              "body": "- Prolactinoma 首選@@內科藥物（Dopamine agonist）@@，僅壓迫視神經等少數需手術。\n- GH 瘤等其他功能性腺瘤多以@@經蝶竇切除術@@為主，輔以 SSA / pegvisomant（GH 受體拮抗劑）；放射治療保留給殘餘或無法切除病灶。"
             }
           ]
         }
-      ]
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "零基礎筆記：為什麼 MEN1 不能只切掉最大那一顆副甲狀腺？",
+        "body": "因為所有四顆副甲狀腺都帶有 MEN1 突變、隨時可能先後增生！如果只切單顆，短期內另一顆又會長大復發；但如果全切又不留半點，病人會終身嚴重低血鈣抽搐，因此標準解法是「留半顆（subtotal）」或「全切後把一小塊種在手臂方便未來追蹤修正（total + autotransplant）」。"
+      }
     },
     {
       "layout": "comparison_table",
-      "title": "MEN1 各論（二）：十二指腸胰臟神經內分泌腫瘤（pNETs）",
-      "subtitle": "pNETs 是 MEN1 過早死亡的最主要原因！無功能性與 > 2 cm 者建議手術切除",
-      "source_ref": "PPT p.11–16｜共筆 p.5–6",
+      "title": "MEN1 各論（二）：pNETs 總覽與胃泌素瘤（Gastrinoma / ZES）",
+      "subtitle": "十二指腸胰臟神經內分泌腫瘤（pNETs）是 MEN1 病人過早死亡的最主要原因！",
+      "source_ref": "PPT p.11–12｜共筆 p.5",
       "headers": [
-        "腫瘤亞型（發生率）",
-        "位置／分泌物質",
-        "典型臨床表現與診斷",
-        "治療與手術時機"
+        "比較面向",
+        "pNETs 整體關鍵數據",
+        "胃泌素瘤（Gastrinoma / ZES）"
       ],
       "rows": [
         [
-          "Gastrinoma\n胃泌素瘤（20–60%）",
-          "多發、微小（< 5 mm），常位於@@十二指腸黏膜深層@@（非胰臟！）\n分泌 Gastrin",
-          "@@Zollinger-Ellison syndrome（ZES）@@：復發消化性潰瘍、腹瀉、脂肪便、Barrett esophagus；診斷停用 PPI 測空腹 gastrin",
-          "內科首選 @@PPI@@；腫瘤 @@> 2 cm@@ 建議手術切除（30–70% 診斷時已有淋巴結轉移）"
+          "發生率與臨床地位",
+          "臨床明顯者 @@30%–80%@@\n@@MEN1 過早死亡之主要原因@@",
+          "佔 MEN1 患者 @@20%–60%@@（最常見的功能性腸胰腫瘤）"
         ],
         [
-          "Insulinoma\n胰島素瘤（10–30%）",
-          "胰島 β-cells（30–40% 多發/多中心，多 < 40 歲）\n分泌 Insulin",
-          "@@低血糖症狀@@（冒汗、虛弱、抽搐、意識喪失）；@@監督 72 小時禁食測試@@（BG < 40 mg/dL 併 ↑insulin/proinsulin/C-peptide）",
-          "首選@@手術切除@@（ASVS 輔助定位）；無法手術者給頻繁複合碳水、@@Diazoxide@@ 或 SSA"
+          "解剖位置與病理特徵",
+          "包含功能性（胃泌素／胰島素／升糖素等）與無功能性（NF-pNETs）",
+          "特徵：@@多發性、體積小（< 5 mm）、位於十二指腸黏膜深處@@（> 80% 在十二指腸，而非胰臟！）"
         ],
         [
-          "NF-pNETs\n無功能性（15–55%）",
-          "無臨床荷爾蒙症候群\n（@@過早死亡最主因@@）",
-          "主要表現腫塊效應或肝轉移（< 1 cm 肝轉移 4%；> 3 cm 高達 43%）",
-          "@@> 2 cm@@ 標準切除；< 2 cm 若快速生長或 WHO grade ≥ 2 亦切除"
+          "臨床表現與併發症",
+          "依分泌激素表現症候群，或因腫塊壓迫／轉移發現",
+          "卓-艾氏症候群（ZES）：高胃酸致@@復發性嚴重消化性潰瘍@@、腹痛、胃灼熱、體重減輕、腹瀉／脂肪便、食道狹窄、Barrett 食道"
         ],
         [
-          "Glucagonoma\n升糖素瘤（< 1%）",
-          "胰島 α-cells\n分泌 Glucagon",
-          "壞死溶解性游走性紅斑（@@NME@@）、口角炎、體重減輕、VTE、貧血",
-          "視大小與轉移狀況決定切除與全身治療"
+          "轉移風險與存活率",
+          "非轉移性 5/10 年存活率：@@95% / 86%@@\n出現肝轉移時驟降為：@@65% / 50%@@",
+          "診斷時 @@30%–70%@@ 已有局部淋巴結轉移（但肝轉移罕見）。整體 5/10 年存活率 @@83% / 65%@@"
         ],
         [
-          "VIPoma\n（< 1%）",
-          "分泌 VIP",
-          "@@WDHA syndrome@@（水瀉、低血鉀、無胃酸；又稱 Verner-Morrison syndrome）",
-          "補正電解質／SSA／手術"
+          "預後不良指標／診斷陷阱",
+          "NF-pNET 肝轉移率與腫瘤大小直接正相關",
+          "預後差 4 指標：① 肝轉移、② Gastrin @@> 20× ULN@@、③ 併發 > 2 cm 胰臟瘤、④ 年齡 > 40 歲。\n舊老師考點：測空腹 gastrin 前應@@先停用 PPI@@（避免假性升高），經典診斷為 > 10× ULN 且胃液 pH ≤ 2！"
         ],
         [
-          "Somatostatinoma",
-          "分泌 Somatostatin",
-          "高血糖/糖尿病、膽結石、脂肪便、低胃酸、貧血、體重減輕",
-          "視分期手術與支持治療"
+          "治療與手術切點",
+          "@@> 2 cm@@ 或 < 2 cm 但快速生長／高分級者 → 手術切除",
+          "內科控制首選 @@PPI（氫離子幫浦阻斷劑）@@（或 H2 blocker）；腫瘤 @@> 2 cm@@ 建議手術切除"
         ]
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "MEN1 治療模式、診斷演算法與建議篩檢年齡表",
-      "subtitle": "把「幾歲開始篩檢哪個器官」配上對應的抽血／影像工具（常考小兒門診題！）",
-      "source_ref": "PPT p.9, 16, 19｜共筆 p.7–8, 30",
-      "fig_grid": true,
-      "figures": [
-        {
-          "image": "lec_09_fig_3.jpg",
-          "caption": "MEN1 基因檢測與追蹤演算法：確認帶因者後，所有一等親建議諮詢檢測；若陰性則無需長期監測（relieves non-carriers）。若呈 VUS 則進一步做家族與 ACMG 評估。"
-        },
-        {
-          "image": "lec_09_fig_5.jpg",
-          "caption": "Table 42.2 MEN1 建議篩檢年齡表：5 歲起篩 Insulinoma（glucose）、Prolactinoma（PRL）、GH 瘤（IGF-1）；8 歲起篩副甲狀腺（Ca、PTH）；10 歲起篩其他 pNET（MRI/EUS）；15 歲胸腔 CT/MRI；20 歲空腹 gastrin！"
-        }
       ],
-      "panel_title": "篩檢年齡速記（搭配 108–115 考古題）",
-      "bullets": [
-        {
-          "head": "5 歲起（最早！）",
-          "body": "Insulinoma（空腹血糖 ± 胰島素）、Prolactinoma（PRL）、Somatotropinoma（IGF-1）。"
-        },
-        {
-          "head": "8 歲起",
-          "body": "副甲狀腺瘤（@@Ionized Ca²⁺ 與 PTH@@）——9 歲小男孩案例題必選此項！"
-        },
-        {
-          "head": "10 / 15 / 20 歲",
-          "body": "- @@10 歲@@：其他 pNET（Chromogranin A/腹部 MRI/EUS）、無功能腦垂腺瘤（MRI q3y）、腎上腺（< 10 歲）。\n- @@15 歲@@：胸腺／支氣管肺 carcinoid（胸部 CT/MRI q1–2y）。\n- @@20 歲@@：Gastrinoma（空腹 gastrin）。"
-        },
-        {
-          "head": "pNET 多元治療工具（補充參考）",
-          "body": "手術、放療、動脈介入治療，以及內科標靶（Somatostatin analogs、mTOR inhibitor、RTK inhibitor、VEGFA 抗體）與化療。"
-        }
-      ]
+      "footer": {
+        "kind": "trap",
+        "title": "舊老師考點提醒：測空腹 Gastrin 時要繼續吃 PPI 嗎？",
+        "body": "不行！PPI 抑酸會透過負回饋讓 G 細胞拼命分泌胃泌素，造成「假性高胃泌素血症」干擾診斷；因此「診斷抽血前」要先停用 PPI，但「確診後控制潰瘍與腹瀉」時 PPI 才是內科第一線救星！"
+      }
     },
     {
       "layout": "figure_study",
-      "title": "pNET 治療方式示意圖",
-      "subtitle": "整合內科生物製劑／化療、外科手術與放射／動脈介入治療",
-      "source_ref": "PPT p.16｜共筆 p.5",
+      "title": "MEN1 各論（三）：胰島素瘤（Insulinoma）與 pNET 多專科治療",
+      "subtitle": "發病早於 40 歲、72 小時禁食測驗確認低血糖伴隨高胰島素／高 C-peptide；手術為首選！",
+      "source_ref": "PPT p.13, 16｜共筆 p.5–6",
+      "fig_pos": "right",
       "figures": [
         {
           "image": "lec_09_fig_4.jpg",
-          "caption": "pNETs 多專科治療總覽：包括體抑素類似物（SSTR）、mTOR 抑制劑、RTK 抑制劑、VEGFA 抗體、細胞毒性化療、手術切除、體外放療及經動脈介入治療。"
+          "caption": "pNETs 多專科治療方式總覽（Nat Rev Endocrinol 2018）：依分期與腫瘤特性整合手術切除、體抑素類似物（SSTR agonists）、mTOR 抑制劑、RTK 抑制劑、抗 VEGFA、化療、體外放療與經動脈介入治療。"
         }
       ],
+      "panel_title": "Insulinoma（胰島 β 細胞瘤）臨床、診斷與治療",
       "bullets": [
         {
-          "head": "非轉移 vs 肝轉移預後差異",
-          "body": "非轉移 duodenopancreatic NETs 的 5/10 年存活率為 @@95% / 86%@@；一旦合併肝轉移則驟降至 @@65% / 50%@@。"
+          "head": "流行病學與發病年齡",
+          "body": "- 佔 MEN1 患者 @@10%–30%@@；反過來說，所有胰島素瘤病患中約 @@5%–10%@@ 帶有 MEN1 突變。\n- 特徵性於 @@40 歲以前@@發病（文獻最年輕僅 5 歲），約 10% 為 MEN1 第一個臨床表現。\n- 多發性／多中心性比例高（@@30%–40%@@），但@@惡性轉化罕見@@。"
+        },
+        {
+          "head": "臨床表現（低血糖！非高血糖）",
+          "body": "由禁食或體力活動誘發，進食碳水化合物後緩解（經典 Whipple triad 概念）：虛弱、頭痛、盜汗、暈厥前兆、焦慮、行為改變、癲癇發作與意識喪失。"
+        },
+        {
+          "head": "確診黃金檢驗：72 小時監測禁食測驗",
+          "body": "於醫療監督下進行 @@72 小時禁食測試（supervised 72-hour fast）@@，必須同時證實：\n1. 低血糖：@@glucose < 2.2 mmol/L（40 mg/dL）@@\n2. 不適當升高之 @@insulin、proinsulin 與 C-peptide@@。（舊老師考點：動脈刺激靜脈採樣 ASVS 有助於術前定位！）",
+          "exam": true
+        },
+        {
+          "head": "治療策略",
+          "body": "首選為@@手術切除@@；術前或無法手術者使用：頻繁攝取複合性碳水化合物、@@Diazoxide（抑制胰島素分泌）@@、體抑素類似物（SSAs）。"
         }
-      ]
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "零基礎筆記：為什麼測 C-peptide 這麼重要？",
+        "body": "人體自己製造的胰島素是從「proinsulin」切開來的，每切出 1 分子 insulin 就會同時釋放 1 分子 C-peptide；如果是「偷打外源胰島素」，血中 insulin 會很高但 C-peptide 很低。只有胰島素瘤（內源性過度分泌）才會看到 insulin、proinsulin、C-peptide 三者同步飆高！"
+      }
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "MEN1 各論（四）：罕見功能性 pNETs 與無功能性 NF-pNETs",
+      "subtitle": "記死三大經典症候群（NME、WDHA、膽結石脂肪便）與 NF-pNET「> 2 cm 手術切除」鐵律！",
+      "source_ref": "PPT p.14–15｜共筆 p.6",
+      "columns": [
+        {
+          "title": "三大罕見功能性 pNETs（PPT p.14）",
+          "bullets": [
+            {
+              "head": "① 升糖素瘤（Glucagonoma｜α 細胞）",
+              "body": "經典特徵：@@壞死溶解性游走性紅斑（necrolytic migratory erythema, NME）@@、口角炎／口腔炎、體重減輕、靜脈血栓栓塞（VTE）與貧血。（註：在 MEN1 患者身上上述典型表現經常缺席！）"
+            },
+            {
+              "head": "② 血管活性腸肽瘤（VIPoma）",
+              "body": "又稱 @@Verner-Morrison syndrome@@，分泌 VIP 引發 @@WDHA 症候群@@：\n- @@W@@atery Diarrhea（大量水瀉）\n- @@H@@ypokalemia（低血鉀）\n- @@A@@chlorhydria（胃酸缺乏）"
+            },
+            {
+              "head": "③ 體抑素瘤（Somatostatinoma）",
+              "body": "過度分泌體抑素造成全身性「煞車症候群」：@@高血糖／糖尿病、膽結石（cholelithiasis）、脂肪便（steatorrhea）、胃酸過低@@、腹痛、貧血與體重減輕。"
+            }
+          ]
+        },
+        {
+          "title": "無功能性胰臟 NET（NF-pNETs｜PPT p.15）",
+          "bullets": [
+            {
+              "head": "臨床地位與比例",
+              "body": "無明顯荷爾蒙症候群（僅可能見無症狀 PP 或 glucagon 微幅上升），主要靠腫塊壓迫或轉移發現。發生率 @@15%–55%@@，是 MEN1 族群@@過早死亡的最主要原因@@！"
+            },
+            {
+              "head": "腫瘤大小直接決定肝轉移風險",
+              "body": "- 腫瘤 < 1 cm：肝轉移率僅約 @@4%@@。\n- 腫瘤 > 3 cm：肝轉移率暴增至 @@43%@@！",
+              "exam": true
+            },
+            {
+              "head": "標準手術切除切點：> 2 cm",
+              "body": "- @@> 2 cm@@：標準建議@@手術切除@@。\n- @@< 2 cm@@：一般保守追蹤，僅在出現@@快速生長@@或@@侵襲性組織學（WHO grade ≥ 2）@@時才開刀。",
+              "exam": true
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "零基礎筆記：記住 pNETs 的「2 公分法則」與 Chromogranin A",
+        "body": "不論是 Gastrinoma 還是無功能性 NF-pNET，在 MEN1 中只要超過 2 cm 就亮紅燈建議手術切除！另外，Chromogranin A 雖可用於輔助監測部分 NET，但敏感度與特異度有限，無法診斷「所有」種類的 NET。"
+      }
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "MEN1 各論（五）：腦下垂體腫瘤與其他相關腫瘤",
+      "subtitle": "腦下垂體瘤以 {{prof:Prolactinomas}}（40–75%）居首；相關非經典腫瘤以胸腺 NET 最兇惡！",
+      "source_ref": "PPT p.17–18｜共筆 p.7",
+      "columns": [
+        {
+          "title": "腦下垂體腫瘤（Pituitary Tumors｜30–50%）",
+          "bullets": [
+            {
+              "head": "流行病學與首發比例",
+              "body": "發生於 @@30%–50%@@ 的 MEN1 患者（女性 > 男性），平均發病年齡 @@30–40 歲@@（文獻最年輕為 5 歲男童），在 10–20% 為首發表現。（與偶發型相比，MEN1 相關者往往較大且具侵襲性。）"
+            },
+            {
+              "head": "亞型佔比（PPT 紅字必背！）",
+              "body": "1. =={{prof:Prolactinomas}}（泌乳素瘤）：40%–75%（最多！）==\n2. 無功能性腫瘤（NF）：15%–40%\n3. GH 分泌型（肢端肥大）：5%–15%\n4. ACTH 分泌型（庫欣病）：3%–7%\n5. 多荷爾蒙分泌型（Plurihormonal）",
+              "exam": true
+            },
+            {
+              "head": "處置原則（多數可先用藥！）",
+              "body": "- @@Prolactinoma 首選藥物治療@@（多巴胺促效劑 dopamine agonists，例如 cabergoline），並非大多數都需要開刀！\n- GH 瘤等則常採經蝶竇腺瘤切除術，搭配體抑素類似物（SSA）或 GH 受體拮抗劑（pegvisomant）；放射治療僅保留給殘餘或無法切除病灶。"
+            }
+          ]
+        },
+        {
+          "title": "MEN1 其他相關腫瘤（Associated Tumors）",
+          "bullets": [
+            {
+              "head": "腎上腺皮質腫瘤（20%–55%）",
+              "body": "發生率高，但@@大多數不具內分泌分泌功能且無症狀@@（建議 < 10 歲起腹部 MRI 追蹤，超過 1 cm 或有症狀再查功能）。"
+            },
+            {
+              "head": "胸腺神經內分泌腫瘤（Thymic NETs｜2%–8%）",
+              "body": "高度好發於@@成年男性@@，病程極度兇惡，佔 MEN1 過早死亡約 @@20%@@！超過 50% 診斷時已遠端轉移，10 年整體存活率僅約 @@35%@@（這也是做副甲狀腺手術時順便做經頸胸腺切除的重要原因！）。",
+              "exam": true
+            },
+            {
+              "head": "支氣管肺 NETs ＆ 皮膚良性表現",
+              "body": "- 支氣管肺 NETs：病理確診 < 5%，影像盛行率高達 @@20%–30%@@（男女相等，中位數 40–45 歲），大多小於 1 cm、多發／雙側且無類癌症候群。\n- 皮膚良性特徵（表層線索）：顏面血管纖維瘤（angiofibromas）、膠原瘤（collagenomas）、脂肪瘤（lipomas）。"
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "kind": "exam",
+        "title": "核心鑑別：MEN1 腦下垂體瘤 vs 胸腺 NET",
+        "body": "Prolactinoma 是 MEN1 最常見垂體瘤且首選「藥物」治療（非手術！）；胸腺 NET 雖然發生率不到 8%，卻好發成年男性、極早轉移、10 年存活率僅 35%，是追蹤時絕不能忽略的殺手！"
+      }
     },
     {
       "layout": "figure_study",
-      "title": "RET 基因與受體活化機轉：MEN2（2A）vs MEN3（2B）",
-      "subtitle": "同樣是 RET 突變，位置在「胞外」還是「胞內」直接決定二聚化需求、惡性度與有無副甲狀腺侵犯",
-      "source_ref": "PPT p.21–23｜共筆 p.10–11, 20",
+      "title": "MEN1 基因檢測適應症與診斷追蹤演算法",
+      "subtitle": "驗出基因突變可提前啟動篩檢救命；驗出陰性則讓家族未帶因者徹底安心免除終身追蹤！",
+      "source_ref": "PPT p.19–20｜共筆 p.8",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_09_fig_3.jpg",
+          "caption": "MEN1 基因檢測與遺傳諮詢演算法：確診帶因者後所有一等親均建議檢測；陽性者進入定期篩檢流程，陰性者則解除終身追蹤負擔。若遇臨床意義未明變異（VUS）須結合家族共分離分析。"
+        }
+      ],
+      "panel_title": "基因檢測三大目的與三大適應症（PPT p.20）",
+      "bullets": [
+        {
+          "head": "基因檢測的三大目的",
+          "body": "1. @@確認診斷（Confirms Diagnosis）@@：為疑似指標個案確立分子層級診斷。\n2. @@指引監測（Guides Surveillance）@@：揪出突變陽性親屬，及早啟動腫瘤篩檢與介入。\n3. @@讓未帶因者放心（Relieves Non-Carriers）@@：確認陰性之家族成員無需進行昂貴且反覆的長期追蹤。"
+        },
+        {
+          "head": "三大檢測適應症（Indications）",
+          "body": "- @@經典指標個案@@：出現 ≥ 2 個經典 MEN1 腫瘤（副甲狀腺、胰島、腦下垂體前葉）。\n- @@一等親家屬@@：已確認帶有 MEN1 生殖系突變個體之所有一等親。\n- @@高度懷疑／非典型表現（符合任一即驗！）@@：\n  - < 30 歲診斷副甲狀腺腺瘤\n  - 多腺體副甲狀腺疾病（multi-gland disease）\n  - 任何年齡發生胃泌素瘤或多發性 pNETs\n  - 發生 ≥ 2 個經典三合症以外的 MEN1 相關腫瘤",
+          "exam": true
+        }
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "零基礎筆記：門診看到「55 歲阿姨只有一顆副甲狀腺瘤」要先驗基因嗎？",
+        "body": "不用急著直接驗基因（尤其不要去驗跟 MEN2 相關的 RET！）。單發且 > 30 歲的副甲狀腺瘤絕大多數是偶發性（sporadic），先確認家族史、核醫 Sestamibi 與其他內分泌指標（PRL、gastrin、血糖／胰島素）更合理。"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "MEN1 建議篩檢年齡與追蹤指引表（Table 42.2）",
+      "subtitle": "把表 42.2 的起始年齡記成一條時間軸：5 歲 → 8 歲 → 10 歲 → 15 歲 → 20 歲！",
+      "source_ref": "PPT p.21｜共筆 p.7–8",
+      "fig_pos": "bottom",
+      "figures": [
+        {
+          "image": "lec_09_fig_5.jpg",
+          "caption": "Table 42.2 MEN1 高風險個體建議篩檢表：涵蓋起始年齡、年度生化抽血與影像追蹤間隔。"
+        }
+      ],
+      "panel_title": "五個關鍵年齡里程碑（一眼背完 Table 42.2！）",
+      "bullets": [
+        {
+          "head": "5 歲起（最早開始的生化三項！）",
+          "body": "- Insulinoma：空腹血糖（± insulin），每年。\n- Prolactinoma：血清 @@Prolactin@@，每年。\n- Somatotropinoma（GH 瘤）：@@IGF-1@@，每年。"
+        },
+        {
+          "head": "8 歲起：副甲狀腺（PHPT）",
+          "body": "抽血測 @@游離鈣／血鈣（Calcium）與副甲狀腺素（PTH）@@，每年一次（無常規影像需求）。",
+          "exam": true
+        },
+        {
+          "head": "10 歲起：無功能 pNET、腦垂腺影像與腎上腺",
+          "body": "- Other pNET：每年 Chromogranin A / GI 荷爾蒙 ＋ @@腹部 MRI 或 EUS@@。\n- Other pituitary adenoma：@@腦部 MRI（每 3 年）@@。\n- Adrenocortical（< 10 歲起）：@@腹部 MRI（每年）@@（功能檢查僅在有症狀或腫瘤 > 1 cm 時做）。"
+        },
+        {
+          "head": "15 歲起：胸腺／支氣管肺類癌",
+          "body": "每 @@1–2 年@@安排@@胸部 CT 或 MRI@@（無常規生化指標）。"
+        },
+        {
+          "head": "20 歲起：胃泌素瘤（Gastrinoma）",
+          "body": "每年檢測@@空腹胃泌素（Fasting gastrin）@@。"
+        }
+      ],
+      "callout": {
+        "kind": "exam",
+        "title": "情境練習：9 歲帶有 menin 突變的小男孩該做哪些檢查？（舊老師高頻題）",
+        "body": "對照時間軸：9 歲已經過了「5 歲」與「8 歲」，但還沒到「10、15、20 歲」！所以要驗 Ca/PTH（8 歲）、血糖/PRL/IGF-1（5 歲）；還不必驗空腹 gastrin（20 歲）或胸部 CT（15 歲），更不要驗 MEN2 的 RET 或 Metanephrines！"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "RET 基因與受體活化機轉：MEN2（Cys634）vs MEN3（Met918）",
+      "subtitle": "同樣都是 10q11.21 的 {{prof:RET}} 原致癌基因，突變落在胞外還是胞內，決定了雙聚化 vs 單體活化與疾病兇猛度！",
+      "source_ref": "PPT p.22–23｜共筆 p.10–11",
       "fig_grid": true,
       "figures": [
         {
           "image": "lec_09_fig_6.jpg",
-          "caption": "MEN2 / MEN3（10q11.2）核心特徵與突變熱點總覽：MEN2A 佔 > 90%（Cys634），MEN2B 佔 5–10%（Met918）。"
+          "caption": "MEN2 / MEN3（10q11.21）核心基因與占比：MEN2（MEN2A）佔 > 90%（熱點 Cys634），MEN3（MEN2B）僅佔 5–10%（熱點 Met918）。"
         },
         {
           "image": "lec_09_fig_7.jpg",
-          "caption": "RET 受體結構與致癌活化：（A）胞外富含半胱氨酸區（MEN2 Cys634）vs 胞內酪胺酸激酶區（MEN3 Met918Thr）；（B）正常需 GDNF + GFRα1 結合才雙聚化；（C）胞外突變形成雙硫鍵自發雙聚化，胞內突變則以單體（monomer）直接持續活化！"
+          "caption": "RET 受體結構與致癌活化機轉：（A）胞外富含半胱氨酸區（ECD）、穿膜區（TM）、胞內酪胺酸激酶區（TK）；（B）正常活化需 GDNF 家族配體 + GFRα 協受體促成雙聚化；（C）MEN2 胞外突變形成異常雙硫鍵強制雙聚化，MEN3 胞內 Met918Thr 突變則可在單體狀態直接持續活化！"
         }
       ],
-      "panel_title": "PPT 紅字核心必背",
+      "panel_title": "RET 原致癌基因結構與兩大致癌機制（PPT 紅字必背！）",
       "bullets": [
         {
-          "head": "RET 全名與定位",
-          "body": "REarranged during Transfection（{{prof:RET}}），位於 @@10q11.21@@，屬 {{prof:Proto-oncogene}}，編碼對神經脊發育極為重要的 RTK。",
+          "head": "{{prof:RET}} 基因身份與正常生理",
+          "body": "全名 REarranged during Transfection，位於 @@10q11.21@@，屬於 =={{prof:Proto-oncogene}}（原致癌基因）==，編碼對神經脊（neural crest）發育極為重要的酪胺酸激酶受體（RTK）。正常需結合 GDNF 家族配體與 GFRα 協受體才能雙聚化並自體磷酸化。"
+        },
+        {
+          "head": "MEN2（MEN2A）突變熱點：=={{prof:Cys634}}==",
+          "body": "- 約 95% 位於@@胞外富含半胱氨酸結構域（ECD）@@，其中 codon =={{prof:Cys634}}== 單一點就佔了所有 MEN2 的 @@85%@@！\n- 致癌機轉：未配對的半胱氨酸形成異常分子間雙硫鍵 → @@不依賴配體的持續性同質雙聚化（ligand-independent homodimerization）@@。",
           "exam": true
         },
         {
-          "head": "MEN2（MEN2A / Sipple，> 90%）",
-          "body": "95% 位於胞外富含半胱氨酸結構域（ECD），熱點為 =={{prof:Cys634}}==（85%）；未配對 cysteine 形成雙硫鍵 → 不依賴配體的同質雙聚化持續活化。\n- 經典三聯徵：{{prof:MTC}}（90%）、{{prof:Pheochromocytoma}}（50%）、{{prof:Parathyroid tumors}}（20–30%）。\n- 三大變異型：合併巨結腸（HSCR，多在 Exon 10）、皮膚苔癬類澱粉沉著（CLA，多在 C634）、FMTC。",
-          "exam": true
-        },
-        {
-          "head": "MEN3（MEN2B，5–10%）",
-          "body": "95% 位於胞內催化性激酶區（TK domain），熱點為 =={{prof:Met918}}==（Met918Thr）；直接改變構型而在**單體狀態**持續活化（惡性度最高！）。\n- 最大鑑別點：=={{prof:without parathyroid}}==（沒有副甲狀腺侵犯！）。\n- 非內分泌特徵：黏膜神經瘤（mucosal neuromas）、類馬凡體態、角膜神經纖維髓鞘化、巨結腸。",
+          "head": "MEN3（MEN2B）突變熱點：=={{prof:Met918}}==",
+          "body": "- 約 95% 位於@@胞內催化性酪胺酸激酶結構域（TK domain）@@，以 =={{prof:Met918}}（M918T，Met → Thr）== 最常見！\n- 致癌機轉：直接改變激酶受質特異性 → @@在單體狀態（monomeric state）即可高強度持續活化，不需雙聚化@@（理論上還可被配體進一步強化，風險最高！）。",
           "exam": true
         }
-      ]
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "零基礎筆記：一句話記死 634 vs 918",
+        "body": "「634 住門外（ECD），手牽手結雙硫鍵（雙聚化）＝MEN2A」；「918 住門內（TK），自己一個人就能狂踩油門（單體活化）＝MEN2B（MEN3），所以發病最早也最兇猛！」"
+      }
     },
     {
       "layout": "contrast_columns",
-      "title": "MEN2 / MEN3 兩大核心腫瘤：MTC 與 Pheochromocytoma",
-      "subtitle": "MTC 最早發作、最致命（出生後即需評估）；嗜鉻細胞瘤常雙側但 > 95% 為良性且位於腎上腺內",
-      "source_ref": "PPT p.26–27, 30｜共筆 p.13, 15, 21",
+      "title": "MEN2（MEN2A / Sipple）vs MEN3（MEN2B）臨床症候群",
+      "subtitle": "林道承醫師 PPT 紅字最核心鑑別點：MEN2 有副甲狀腺侵犯，MEN3 =={{prof:without parathyroid}}== 侵犯！",
+      "source_ref": "PPT p.24–25｜共筆 p.12–13, 20",
       "columns": [
         {
-          "title": "甲狀腺髓質癌（MTC）",
+          "title": "MEN2（MEN2A / Sipple syndrome）",
           "bullets": [
             {
-              "head": "臨床重要性",
-              "body": "MEN2/3 最常見且最早出現的腫瘤（常在兒童或嬰兒期發病），起源於分泌降鈣素的濾泡旁 C 細胞，是@@過早死亡的主因@@。"
+              "head": "流行病學與遺傳",
+              "body": "佔所有 RET 症候群 @@> 90%@@；盛行率約 1:80,000～200,000 活產；體染色體顯性遺傳（AD）。"
             },
             {
-              "head": "荷爾蒙症狀與副腫瘤併發症",
-              "body": "- @@分泌性腹瀉（~30%）@@與潮紅：因 Calcitonin、Serotonin、前列腺素上升；腹瀉嚴重度與腫瘤負荷量及肝轉移強烈相關。\n- 罕見引發@@異位性庫欣氏症（ACTH/CRH）@@（預後極差）。"
+              "head": "經典三聯徵（PPT 紅字必背！）",
+              "body": "1. =={{prof:MTC}}（甲狀腺髓質癌，~90%）==\n2. =={{prof:Pheochromocytoma}}（嗜鉻細胞瘤，~50%）==\n3. =={{prof:Parathyroid tumors}}（PHPT，20%–30%）==",
+              "exam": true
             },
             {
-              "head": "診斷與治療",
-              "body": "局部轉移頸部/縱膈淋巴結，遠端轉移骨/肝/肺/腦。以 @@FNA＋基礎血清 Calcitonin@@ 診斷；標準治療為@@全甲狀腺切除術＋頸部淋巴結廓清術@@。"
+              "head": "三大臨床變異型",
+              "body": "- 合併先天性巨結腸症（HSCR）\n- 合併皮膚苔癬類澱粉沉著症（CLA）\n- 家族性甲狀腺髓質癌（FMTC）"
             }
           ]
         },
         {
-          "title": "嗜鉻細胞瘤（Pheochromocytoma）",
+          "title": "MEN3（MEN2B）",
           "bullets": [
             {
-              "head": "發生率與特色",
-              "body": "MEN2/3 第二常見腫瘤，整體外顯率 @@40–50%@@。"
+              "head": "流行病學與核心差別（PPT 紅字！）",
+              "body": "僅佔 @@5%–10%@@；同樣有 MTC（> 90%）與 Pheochromocytoma（40–50%），但關鍵差別為 =={{prof:without parathyroid}} 侵犯（無副甲狀腺腺瘤！）==。",
+              "exam": true
             },
             {
-              "head": "三大「50 / 95」記憶數",
-              "body": "- 約 @@50%@@ 為雙側性（同時或異時發生）。\n- @@> 95%@@ 位於腎上腺內（腎上腺外 paraganglioma 極罕見）。\n- @@> 95%@@ 為@@良性@@！\n- 術前務必先排除/處理 PHEO，再開甲狀腺手術（防術中高血壓危象）。"
+              "head": "獨特非內分泌外觀特徵（一看就認出！）",
+              "body": "- @@黏膜神經瘤（Mucosal neuromas）@@：嘴唇厚腫、舌緣結節\n- @@類馬凡氏身型（Marfanoid habitus）@@：瘦長、關節鬆弛\n- @@角膜神經纖維髓鞘化（Medullated corneal nerve fibers）@@\n- 腸道自律神經節發育異常 → 容易@@巨結腸（megacolon）@@與嚴重便祕"
+            },
+            {
+              "head": "病程與惡性度",
+              "body": "MTC 發病極早——@@常在嬰兒期（出生第一年）即出現@@，且遠比 MEN2A 更早轉移、更具侵襲性！"
             }
           ]
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "ATA MTC 風險分層與預防性甲狀腺切除時機",
-      "subtitle": "老師特別提醒「沒紅字但還是重要」：Met918Thr 最高風險 → 1 歲內就要開刀！",
-      "source_ref": "PPT p.28–29｜共筆 p.14–15",
-      "fig_grid": true,
-      "figures": [
-        {
-          "image": "lec_09_fig_8.jpg",
-          "caption": "Table 42.3 ATA 常見 RET 突變風險對照：Exon 10 多合併 Hirschsprung disease（HD）；Exon 11 Cys634 為 High risk 並合併 CLA；Exon 16 Met918Thr 為 Highest risk（MEN2B / MEN3）。"
-        },
-        {
-          "image": "lec_09_fig_9.jpg",
-          "caption": "Table 42.4 ATA 篩檢與預防性甲狀腺切除建議年齡：Highest（Met918Thr）→ 基因/Calcitonin/預防切除皆在 1 歲內儘快完成（且無需篩檢 PHPT！）；High（Cys634/Ala883）→ ≤ 5 歲切除、11 歲起篩 PHEO 與 PHPT；Moderate → > 5 歲切除、16 歲起篩 PHEO 與 PHPT。"
         }
       ],
-      "panel_title": "ATA 三階風險速記",
-      "bullets": [
-        {
-          "head": "Highest（Met918Thr，MEN3）",
-          "body": "ASAP 且 @@< 1 歲@@做基因檢測、Calcitonin 與預防性全甲狀腺切除；11 歲起篩 PHEO；**免篩 PHPT**。"
-        },
-        {
-          "head": "High（Cys634、Ala883Phe）",
-          "body": "< 3 歲檢測、3 歲測 Calcitonin、@@≤ 5 歲@@切除；11 歲起篩 PHEO 與 PHPT。"
-        },
-        {
-          "head": "Moderate（如 Exon 10、Leu790Phe）",
-          "body": "< 3–5 歲檢測、5 歲測 Calcitonin、> 5 歲視數值切除；16 歲起篩 PHEO 與 PHPT。"
-        }
-      ]
+      "footer": {
+        "kind": "trap",
+        "title": "秒殺鑑別題：副甲狀腺腺瘤同時出現在 MEN1、MEN2A、MEN2B？",
+        "body": "!!錯！副甲狀腺腫瘤出現在「MEN1、MEN2A（MEN2）與 MEN4」，絕不出現在「MEN3（MEN2B）」！看到 {{prof:without parathyroid}} 立刻鎖定 MEN3！!!"
+      }
     },
     {
       "layout": "contrast_columns",
-      "title": "MEN4 與 MEN5：別再漏讀的新型亞型！",
-      "subtitle": "MEN4 是 MEN1 的分身；MEN5 主打早發雙側嗜鉻細胞瘤",
-      "source_ref": "PPT p.31–34｜共筆 p.15–16, 20",
+      "title": "MEN2 / MEN3 兩大核心腫瘤：MTC 與嗜鉻細胞瘤",
+      "subtitle": "臨床外科第一鐵律：任何 MEN2/3 病人在切除甲狀腺前，務必先排除並切除嗜鉻細胞瘤！",
+      "source_ref": "PPT p.26–27, 30｜共筆 p.13–15, 21",
       "columns": [
         {
-          "title": "MEN4（12p13 / CDKN1B）",
+          "title": "甲狀腺髓質癌（{{prof:MTC}}）",
           "bullets": [
             {
-              "head": "基因與機轉",
-              "body": "罕見 AD 遺傳，基因 @@CDKN1B（12p13）@@，編碼細胞週期抑制蛋白／抑癌基因 @@p27Kip1@@（無特定熱點突變）。"
+              "head": "來源與臨床地位",
+              "body": "起源於甲狀腺濾泡旁 @@C 細胞（parafollicular cells，分泌降鈣素 calcitonin）@@。是 MEN2/3 @@最早出現@@且導致過早死亡的首要元兇，常於兒童期發病。"
             },
             {
-              "head": "臨床特徵",
-              "body": "==高度類似 MEN1==（副甲狀腺瘤、腦下垂體瘤），另可見@@生殖器官腫瘤@@（睪丸癌、神經內分泌子宮頸癌）及可能腎/腎上腺腫瘤。"
+              "head": "荷爾蒙症狀與副腫瘤症候群",
+              "body": "- @@分泌性腹瀉（~30%）與皮膚潮紅@@：由 calcitonin、serotonin、prostaglandins 引起；腹瀉程度與高腫瘤負荷及肝轉移強烈相關！\n- 罕見副腫瘤併發症：分泌 ACTH / CRH 引發@@異位性庫欣氏症（ectopic Cushing，佔異位庫欣 1–3%）@@，出現即代表晚期遠端擴散、預後極差。"
             },
             {
-              "head": "檢測時機",
-              "body": "表現像 MEN1 但 @@MEN1 基因檢測陰性@@之患者，及其已確診家屬之一等親。"
+              "head": "轉移、診斷與治療",
+              "body": "- 局部轉移：頸部與縱膈腔淋巴結；遠端轉移：@@骨、肝、肺、腦@@。\n- 診斷：結節細針抽吸（@@FNA@@）＋ 基礎血清 @@calcitonin@@（與 CEA）顯著升高。\n- 治療：@@全甲狀腺切除術（total thyroidectomy）＋ 頸部淋巴結廓清術@@。"
             }
           ]
         },
         {
-          "title": "MEN5（14q23.3 / MAX）",
+          "title": "嗜鉻細胞瘤（{{prof:Pheochromocytoma}}）",
           "bullets": [
             {
-              "head": "基因與機轉",
-              "body": "罕見 AD 遺傳，基因 @@MAX（14q23.3）@@（MYC/MAX/MXD1 軸），屬@@抑癌基因@@（PPT 黃底紅字特別標示 Tumor suppressor！）。"
+              "head": "外顯率與三大「多數」特徵（PPT p.30）",
+              "body": "MEN2/3 第二常見腫瘤，整體外顯率 @@40%–50%@@：\n1. 約 @@50%@@ 為@@雙側性（bilateral）@@（同時或異時發生）\n2. @@> 95% 位於腎上腺內@@（背景常伴腎上腺髓質增生；腎上腺外 PGL 極罕見！）\n3. @@> 95% 為良性（benign）@@",
+              "exam": true
             },
             {
-              "head": "臨床特徵",
-              "body": "核心為@@早發（~30 歲）嗜鉻細胞瘤@@，典型為雙側、多發或具轉移性；伴隨腦垂腺瘤（GH/PRL）、神經脊腫瘤（節神經瘤、神經母細胞瘤）、副甲狀腺瘤、pNETs、以及腎細胞癌（RCC）／嗜酸細胞瘤。"
+              "head": "篩檢工具與術前絕對安全鐵律！",
+              "body": "- 篩檢指標：血漿游離或 24 小時尿液 metanephrines。\n- !!開刀順序鐵律：在進行任何甲狀腺切除術（或其他手術／懷孕生產）前，務必先排除並優先切除嗜鉻細胞瘤（先給予 α-blocker 控制血壓）！!! 否則麻醉刺激引發兒茶酚胺風暴，恐造成致命性高血壓危象與心律不整。",
+              "exam": true
             }
           ]
         }
-      ]
+      ],
+      "footer": {
+        "kind": "exam",
+        "title": "為什麼 MEN2 新生兒要「最早」篩檢 MTC？",
+        "body": "因為 MTC 是最早發病（尤其 MEN3 嬰兒期即現）、惡性度最高且最早轉移的腫瘤；確診 RET 基因帶因後即應依風險層級安排預防性全甲狀腺切除，而嗜鉻細胞瘤通常 11–16 歲後才開始篩檢。"
+      }
     },
     {
       "layout": "comparison_table",
-      "title": "六大 MEONs（多發性內分泌及其他器官腫瘤症候群）總整理",
-      "subtitle": "把「疾病 × 基因染色體 × 招牌臨床表現」一一對連；特別注意 HPT-JT 的副甲狀腺癌紅字！",
-      "source_ref": "PPT p.35–42｜共筆 p.17–19, 21",
+      "title": "MEN2（MEN2A）三大臨床變異型：HSCR、CLA 與 FMTC",
+      "subtitle": "不只單純三聯徵：特定外顯子突變會合併皮膚搔癢斑塊或先天性腸道神經缺損",
+      "source_ref": "PPT p.24, 28｜共筆 p.12, 20",
       "headers": [
-        "症候群",
-        "基因（染色體／遺傳）",
-        "招牌腫瘤與特徵",
-        "關鍵鑑別點"
+        "MEN2 臨床變異型",
+        "相關 RET 突變位置",
+        "特色臨床表現",
+        "記憶與鑑別重點"
       ],
       "rows": [
         [
-          "HPT-JT\n副甲狀腺亢進—顎骨瘤",
-          "CDC73\n（1q31.2，AD）",
-          "副甲狀腺腺瘤及 =={{prof:carcinoma}}==、下顎骨化纖維瘤、腎病變（RCC/Wilms）、子宮腫瘤",
-          "PPT 紅字：@@副甲狀腺癌機會相對較高@@！檢查盡量用 MRI/US 避免游離輻射"
+          "MEN2A 合併\n皮膚苔癬類澱粉沉著症\n（CLA）",
+          "典型相關：Exon 11\n=={{prof:Cys634}}==",
+          "上背部@@肩胛骨之間（interscapular region）@@出現反覆搔癢、苔癬化且色素沉著之斑塊，抓癢誘發類澱粉沉積",
+          "看到「上背肩胛間劇癢斑塊 ＋ 家族甲狀腺癌／高血壓」就要想到 CLA 變異型！"
         ],
         [
-          "VHL\n逢希伯-林道",
-          "VHL\n（3p25，AD）",
-          "視網膜／CNS 血管母細胞瘤、亮細胞 RCC、PHEO、胰囊腫/NET、內耳淋巴囊腫瘤（ELST）",
-          "Type 1 無 PHEO；Type 2 有 PHEO（2A 無 RCC、2B 有 RCC、2C 僅 PHEO）"
+          "MEN2A 合併\n先天性巨結腸症\n（Hirschsprung disease, HSCR）",
+          "典型相關：Exon 10\n（Cys609 / 611 / 618 / 620）",
+          "新生兒期腸道缺乏副交感神經節細胞（aganglionosis）導致嚴重胎便延遲、腹脹與巨結腸",
+          "Exon 10 突變具「功能獲得（致癌 MTC）」與「局部功能喪失（腸道神經節無法移行）」雙重現象"
         ],
         [
-          "Carney complex\n卡尼複合症",
-          "PRKAR1A\n（17q24.2，AD）",
-          "斑狀皮膚色素沉著、@@心臟/皮膚黏液瘤@@、PPNAD（庫欣）、GH 瘤、睪丸 LCCSCT、PMS",
-          "Liddle test 皮質醇@@反常上升@@；每年心臟超音波＋24h UFC"
-        ],
-        [
-          "NF1\n第一型神經纖維瘤",
-          "NF1\n（17q11.2，AD）",
-          "咖啡牛奶斑、腋下/鼠蹊雀斑、神經纖維瘤、Lisch 結節（虹膜錯構瘤）、視路膠質瘤、長骨發育不良",
-          "視路膠質瘤壓迫下視丘致性早熟/GH↑；亦見 PHEO 與胃腸胰 NET"
-        ],
-        [
-          "MAS\nMcCune-Albright",
-          "GNAS\n（20q13.3，==非 AD==）",
-          "@@多骨性纖維結構不良@@、咖啡牛奶斑、自律性內分泌亢進（性早熟、甲亢、低磷佝僂症、GH/PRL 瘤）",
-          "==唯一非 AD==：受精卵後體細胞嵌合突變（Mosaicism）"
-        ],
-        [
-          "Cowden（CS）\n考登症候群",
-          "PTEN\n（10q23.31，AD）",
-          "多發性錯構瘤（Hamartomas）；@@乳癌、甲狀腺癌、子宮內膜癌、RCC、黑色素瘤@@風險↑",
-          "次要基因：SDHB/D、KLLN、PIK3CA、AKT1、SEC23B"
+          "家族性甲狀腺髓質癌\n（FMTC）",
+          "常見 Exon 8, 10, 11, 13, 14, 15 等（如 Leu790Phe 等低～中度風險突變）",
+          "家族中僅出現遺傳性 MTC，缺少或極低比例伴隨嗜鉻細胞瘤與副甲狀腺瘤",
+          "現代 ATA 分類視 FMTC 為 MEN2A 的光譜延伸，仍須持續留意是否晚期出現 PHEO／PHPT"
         ]
-      ]
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "零基礎筆記：Exon 10 vs Exon 11 一秒配對",
+        "body": "Exon 10（609/611/618/620）→ 連到「HD（Hirschsprung 巨結腸）」；Exon 11（{{prof:Cys634}}）→ 連到「CLA（皮膚苔癬類澱粉沉著）」，且 PHEO 50%、PHPT 20–30% 外顯率最高！"
+      }
     },
     {
       "layout": "figure_study",
-      "title": "MEONs 補充附表：VHL 基因型—表型關聯與 Carney 診斷標準",
-      "subtitle": "快速瀏覽備查（老師約十秒帶過，有印象即可）",
-      "source_ref": "PPT p.37, 39｜共筆 p.17–18",
+      "title": "ATA 常見 RET 突變風險分層（Table 42.3）",
+      "subtitle": "從橘色分界線切開：Exon 8/10/11 屬胞外域，Exon 13–16 屬胞內域，風險等級決定手術時機！",
+      "source_ref": "PPT p.28｜共筆 p.14",
+      "fig_pos": "bottom",
+      "figures": [
+        {
+          "image": "lec_09_fig_8.jpg",
+          "caption": "Table 42.3 常見 RET 突變與 ATA MTC 風險分層、嗜鉻細胞瘤（PHEO）及原發性副甲狀腺亢進（PHPT）外顯率完整對照表。"
+        }
+      ],
+      "panel_title": "ATA 三級風險代表突變快速索引",
+      "bullets": [
+        {
+          "head": "Highest risk（最高風險｜Exon 16）",
+          "body": "=={{prof:Met918}}Thr（M918T）== → MEN3（MEN2B）；PHEO ~50%、@@無 PHPT@@、合併黏膜神經瘤／類馬凡體型！",
+          "exam": true
+        },
+        {
+          "head": "High risk（高風險｜Exon 11 ＆ Exon 15）",
+          "body": "- Exon 11：=={{prof:Cys634}}Phe/Gly/Arg/Ser/Trp/Tyr==（MEN2A）→ PHEO ~50%、PHPT 20–30%、合併 CLA。\n- Exon 15：@@Ala883Phe@@（MEN2B/3）→ PHEO ~50%、@@無 PHPT@@。",
+          "exam": true
+        },
+        {
+          "head": "Moderate risk（中度風險）",
+          "body": "- Exon 8：Gly533Cys。\n- Exon 10：C609 / C611 / C618 / C620（合併 HD）。\n- Exon 11：Asp631Tyr、Lys666Glu。\n- Exon 13：Lys768Asp、Leu790Phe｜Exon 14：Val804Leu / Val804Met｜Exon 15：Ser891Ala｜Exon 16：Arg912Pro。"
+        }
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "零基礎筆記：只有三個突變需要特別死背！",
+        "body": "Highest = @@M918T（Exon 16）@@；High = @@C634（Exon 11）與 A883F（Exon 15）@@！其他已確認的致病突變通通歸類為 Moderate risk（舊老師 110-69 就曾以 Leu790Phe 當例子考下一步測 calcitonin 與頸部超音波）。"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "ATA MTC 篩檢與預防性甲狀腺切除時機表（Table 42.4）",
+      "subtitle": "風險越高、越早把甲狀腺切掉——Highest risk（M918T）建議在出生 1 歲內儘快完成預防性切除！",
+      "source_ref": "PPT p.29｜共筆 p.15",
+      "fig_pos": "bottom",
+      "figures": [
+        {
+          "image": "lec_09_fig_9.jpg",
+          "caption": "Table 42.4 ATA 建議之基因檢測、首次血清降鈣素／頸部超音波、預防性全甲狀腺切除、嗜鉻細胞瘤與 PHPT 篩檢年齡總表。"
+        }
+      ],
+      "panel_title": "三級風險介入年齡一目瞭然",
+      "bullets": [
+        {
+          "head": "Highest（Met918Thr｜MEN3）",
+          "body": "- RET 基因檢測：@@ASAP 且 < 1 歲@@\n- 首次 Calcitonin＋頸部 US：@@ASAP 且 < 0.5–1 歲@@\n- 預防性全甲狀腺切除：@@ASAP 且 ≤ 1 歲@@\n- PHEO 篩檢：11 歲起｜PHPT 篩檢：@@無須（—，因非 MEN3 表現！）@@",
+          "exam": true
+        },
+        {
+          "head": "High（Cys634 / Ala883Phe）",
+          "body": "- RET 基因檢測：< 3 歲｜首次 Calcitonin＋US：3 歲\n- 預防性全甲狀腺切除：@@5 歲或更早@@（視 calcitonin 決定）\n- PHEO 與 PHPT 篩檢：均 @@11 歲起@@"
+        },
+        {
+          "head": "Moderate（其餘致病突變）",
+          "body": "- RET 基因檢測：< 3–5 歲｜首次 Calcitonin＋US：5 歲\n- 預防性全甲狀腺切除：@@> 5 歲@@（若指標正常可與家屬討論延後）\n- PHEO 與 PHPT 篩檢：均 @@16 歲起@@"
+        }
+      ],
+      "callout": {
+        "kind": "exam",
+        "title": "臨床情境秒殺：MEN2 父親剛生下新生兒，現在第一步要做什麼？",
+        "body": "先幫寶寶做「RET 基因檢測」確認有沒有遺傳到突變（不要還沒驗就直接抓去開全甲狀腺切除！）；確認陽性後再依 Table 42.4 的風險等級決定何時測 calcitonin 與動刀。記住 PHEO 術前永遠要先排除！"
+      }
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "新型亞型：MEN4（CDKN1B）與 MEN5（MAX）",
+      "subtitle": "不要只會 MEN1–3！MEN4 長得像 MEN1，MEN5 主打早發雙側／多發性嗜鉻細胞瘤",
+      "source_ref": "PPT p.31–34｜共筆 p.15–16, 20",
+      "columns": [
+        {
+          "title": "MEN4（12p13｜CDKN1B）",
+          "bullets": [
+            {
+              "head": "基因與抑癌機轉",
+              "body": "罕見體染色體顯性遺傳（AD），位於 @@12p13@@，基因 @@CDKN1B@@ 編碼細胞週期抑制蛋白／抑癌蛋白 @@p27（p27Kip1）@@；無常見突變熱點。"
+            },
+            {
+              "head": "臨床表型：高度類似 MEN1！（非 MEN2！）",
+              "body": "- 副甲狀腺腺瘤（Parathyroid adenoma）\n- 腦下垂體腺瘤（Pituitary adenoma）\n- 生殖器官腫瘤（如睪丸癌、神經內分泌子宮頸癌）\n- 可能伴隨腎上腺或腎臟腫瘤\n（文獻報告不到 50 例指標個案）",
+              "exam": true
+            },
+            {
+              "head": "檢測適應症",
+              "body": "1. 具有典型或非典型 MEN1 表現，但 @@MEN1 基因檢測為陰性@@者。\n2. 確診帶有 CDKN1B 致病突變者的無症狀一等親。"
+            }
+          ]
+        },
+        {
+          "title": "MEN5（14q23.3｜MAX）",
+          "bullets": [
+            {
+              "head": "基因與抑癌機轉",
+              "body": "罕見體染色體顯性遺傳（AD），位於 @@14q23.3@@，@@MAX@@ 基因編碼 MYC-associated factor X，屬於 @@MYC/MAX/MXD1 軸之核心轉錄調控抑癌基因@@；無常見突變熱點。"
+            },
+            {
+              "head": "核心標誌表現",
+              "body": "@@早發性嗜鉻細胞瘤（平均約 30 歲）@@，特徵為高度傾向@@雙側性（bilateral）、多發性（multifocal）或轉移性@@！",
+              "exam": true
+            },
+            {
+              "head": "伴隨腫瘤光譜",
+              "body": "- 內分泌腫瘤：腦下垂體腺瘤（可能分泌 GH / PRL）、神經脊腫瘤（節神經瘤／神經母細胞瘤）、副甲狀腺瘤、pNETs。\n- 非內分泌腫瘤：@@腎細胞癌（RCC）、腎嗜酸細胞瘤（renal oncocytoma）@@、軟骨肉瘤。"
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "kind": "trap",
+        "title": "口訣區分：MEN4 像 1，MEN5 打嗜鉻！",
+        "body": "舊老師 112-61 就考過「MEN4 表型像 MEN2」是錯的！正確記憶：@@MEN4 = CDKN1B（p27），表型像 MEN1；MEN5 = MAX，早發雙側／多發嗜鉻細胞瘤！@@"
+      }
+    },
+    {
+      "layout": "comparison_table",
+      "title": "六大 MEONs（多發性內分泌及其他器官腫瘤症候群）全表總覽",
+      "subtitle": "同時侵犯內分泌與非內分泌器官——唯有 MAS 為受精卵後體細胞嵌合突變，其餘 5 種全都是 AD 遺傳！",
+      "source_ref": "PPT p.4, 35–42｜共筆 p.3, 17–19, 21",
+      "headers": [
+        "疾病縮寫與名稱",
+        "基因（染色體位置）",
+        "遺傳模式",
+        "核心腫瘤與最關鍵記憶點"
+      ],
+      "rows": [
+        [
+          "HPT-JT\n副甲狀腺亢進—下顎腫瘤症候群",
+          "CDC73\n（1q31.2）",
+          "AD",
+          "副甲狀腺腺瘤與 =={{prof:carcinoma}}（惡性癌機會相對較高！）==、下顎骨化纖維瘤、腎病變（RCC/Wilms）、子宮腫瘤、胰臟／睪丸／甲狀腺 Hürthle 瘤"
+        ],
+        [
+          "VHL\n馮希伯-林道症候群",
+          "VHL\n（3p25）",
+          "AD",
+          "視網膜／CNS 血管母細胞瘤、亮細胞 RCC、PHEO、胰囊腫／NET、內耳淋巴囊腫瘤（ELST）"
+        ],
+        [
+          "Carney complex\n（CNC）",
+          "PRKAR1A\n（17q24.2）",
+          "AD",
+          "點狀皮膚色素沉著、心臟／皮膚黏液瘤、PPNAD（庫欣，Liddle test 皮質醇反常上升）、GH 瘤、睪丸 LCCSCT、PMS"
+        ],
+        [
+          "NF1\n第一型神經纖維瘤症",
+          "NF1\n（17q11.2）",
+          "AD",
+          "咖啡牛奶斑、腋下／鼠蹊雀斑、神經纖維瘤、Lisch 虹膜結節、長骨發育不良、視路膠質瘤（性早熟/GH↑）、PHEO、胃腸胰 NET"
+        ],
+        [
+          "Cowden syndrome\n（CS）",
+          "PTEN\n（10q23.31）",
+          "AD",
+          "多發性錯構瘤（hamartomas）；乳癌、甲狀腺癌、子宮內膜癌、腎細胞癌、黑色素瘤風險上升"
+        ],
+        [
+          "McCune-Albright\n（MAS）",
+          "GNAS\n（20q13.3）",
+          "@@體細胞嵌合突變@@\n（唯一非 AD！）",
+          "多骨性纖維結構不良、咖啡牛奶斑、自律性內分泌亢進（性早熟、GH/PRL 瘤、高皮質醇、甲亢、低磷佝僂症）"
+        ]
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "零基礎筆記：MEONs 基因位置一串背",
+        "body": "HPT-JT = CDC73（1q）；VHL = VHL（3p25）；Carney = PRKAR1A（17q24）；NF1 = NF1（17q11）；Cowden = PTEN（10q23）；MAS = GNAS（20q13，唯一受精卵後體細胞嵌合突變！）。"
+      }
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "MEONs 各論（一）：HPT-JT（CDC73）與 VHL（3p25）",
+      "subtitle": "林師紅字特別點名 HPT-JT 的副甲狀腺 =={{prof:carcinoma}}== 風險偏高！",
+      "source_ref": "PPT p.36–37｜共筆 p.17",
+      "columns": [
+        {
+          "title": "HPT-JT 症候群（CDC73｜1q31.2）",
+          "bullets": [
+            {
+              "head": "核心惡性警訊（PPT 紅字！）",
+              "body": "除了副甲狀腺腺瘤外，發生 ==副甲狀腺癌（{{prof:carcinoma}}）的機會相對較高==！",
+              "exam": true
+            },
+            {
+              "head": "全身多器官表現（PPT p.36）",
+              "body": "- 下顎骨化性纖維瘤（fibro-osseous tumors of the jaw）\n- 腎臟病變：囊腫、錯構瘤、亮細胞／乳突狀 RCC、Wilms 瘤\n- 子宮腫瘤：腺纖維瘤、肌瘤、腺肌症、腺肉瘤\n- 其他：胰臟腺癌／NETs、睪丸混合生殖細胞瘤、甲狀腺 Hürthle cell 腺瘤、腦下垂體瘤（PRL/GH）"
+            },
+            {
+              "head": "追蹤建議（Table 42.6，避免游離輻射！）",
+              "body": "每 6–12 月抽 Ca/PTH；每 5 年下顎全景 X 光與腹部 MRI（優於 CT）；每年骨盆超音波／MRI。@@盡量避免游離輻射以免誘發二次突變！@@"
+            }
+          ]
+        },
+        {
+          "title": "Von Hippel–Lindau（VHL｜3p25）",
+          "bullets": [
+            {
+              "head": "六大經典表現（PPT p.37）",
+              "body": "1. @@視網膜血管瘤（Retinal angiomas）@@\n2. @@CNS 血管母細胞瘤（Hemangioblastomas）@@（小腦、腦幹、脊髓）\n3. @@腎囊腫與亮細胞腎細胞癌（RCC）@@\n4. @@嗜鉻細胞瘤（Pheochromocytoma）@@（偶見副神經節瘤）\n5. 胰臟囊腫與神經內分泌腫瘤（pNETs）\n6. @@內耳淋巴囊腫瘤（Endolymphatic sac tumors, ELSTs）@@（耳鳴、聽力喪失）"
+            },
+            {
+              "head": "臨床監測重點",
+              "body": "主要仰賴定期眼科眼底、腦／脊髓與腹部影像學追蹤，並配合血壓與血漿／尿液 metanephrines 篩檢嗜鉻細胞瘤。"
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "零基礎筆記：兩個容易搞混的「下顎／副甲狀腺」與「血管瘤」",
+        "body": "看到「副甲狀腺癌＋下顎腫瘤＋腎/子宮瘤」＝ HPT-JT（CDC73）；看到「小腦/視網膜血管母細胞瘤＋RCC＋嗜鉻＋內耳腫瘤」＝ VHL！"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "MEONs 附表深讀：VHL 基因型—表型表 ＆ Carney Complex 標準",
+      "subtitle": "老師雖快速帶過，但這兩張原圖（Table 42.7 ＆ Box 42.2）把分型差異與診斷關鍵整理得一目瞭然",
+      "source_ref": "PPT p.38–40｜共筆 p.17–18, 21",
       "fig_grid": true,
       "figures": [
         {
           "image": "lec_09_fig_10.jpg",
-          "caption": "Table 42.7 VHL 分型與高風險表型：Type 1/1B 以血管母細胞瘤為主（較無 PHEO）；Type 2A 有 PHEO 無 RCC；Type 2B 兩者皆有；Type 2C 幾乎僅有 PHEO。"
+          "caption": "Table 42.7 VHL 基因型—表型關聯表：Type 1/1B 較無 PHEO；Type 2 皆有 PHEO（2A 無 RCC、2B 有 RCC、2C 僅表現 PHEO）。"
         },
         {
           "image": "lec_09_fig_11.jpg",
-          "caption": "Box 42.2 Carney complex（CNC）診斷標準與補充標準（PRKAR1A 突變、一等親罹病）；特別留意斑狀色素沉著、心臟黏液瘤、PPNAD 與睪丸 LCCSCT。"
+          "caption": "Box 42.2 Carney complex（CNC）12 項診斷標準與 2 項補充標準（PRKAR1A 突變／一等親罹病）。"
         }
       ],
+      "panel_title": "兩張附表的一分鐘重點摘要",
       "bullets": [
         {
-          "head": "複習重點提示",
-          "body": "本頁表格屬進階查閱，考試主軸仍集中在 PPT 紅字與前頁的「疾病—基因—招牌表現」三欄配對。"
+          "head": "VHL 分型：有 PHEO 就是 Type 2！",
+          "body": "- @@Type 1@@（deletion/nonsense/frameshift/missense）：CNS/視網膜血管母細胞瘤＋亮細胞 RCC（@@無 PHEO@@）。\n- @@Type 1B@@（相鄰基因大缺失）：僅 CNS/視網膜血管母細胞瘤。\n- @@Type 2A@@（missense）：血管母細胞瘤＋PHEO（無 RCC）。\n- @@Type 2B@@（missense）：血管母細胞瘤＋RCC＋PHEO（全滿貫！）。\n- @@Type 2C@@（missense）：@@僅有 PHEO@@。"
+        },
+        {
+          "head": "Carney Complex（CNC｜PRKAR1A, 17q24.2）核心特徵",
+          "body": "- 皮膚：@@斑狀色素沉著@@（唇、結膜、眼角、黏膜）、皮膚黏液瘤、多發性藍痣。\n- 心臟／乳房：@@心臟黏液瘤（每年追蹤心臟超音波！）@@、乳房黏液瘤病／導管腺瘤。\n- 內分泌：@@PPNAD（原發性色素結節性腎上腺病變，Liddle test 皮質醇反常上升！）@@、肢端肥大症（GH 瘤）、睪丸大細胞鈣化支持細胞瘤（LCCSCT）、甲狀腺癌或多發低回音結節。\n- 神經：沙粒體黑素性神經鞘瘤（PMS）。"
         }
-      ]
+      ],
+      "callout": {
+        "kind": "basic",
+        "title": "零基礎筆記：Carney complex 記憶法",
+        "body": "記三個「P」和一個「M」：@@P@@igmented skin（點狀色素沉著）、@@P@@PNAD（腎上腺皮質結節造成庫欣，地塞米松抑制反常上升！）、@@P@@MS（神經鞘瘤），加上心臟／皮膚 @@M@@yxoma（黏液瘤）！"
+      }
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "MEONs 各論（二）：NF1、Cowden（CS）與 McCune-Albright（MAS）",
+      "subtitle": "辨認兩個「咖啡牛奶斑」的超級鑑別（NF1 vs MAS），以及唯一的非 AD 遺傳症候群！",
+      "source_ref": "PPT p.41–42｜共筆 p.18–19, 21",
+      "columns": [
+        {
+          "title": "NF1（17q11.2）＆ Cowden Syndrome（PTEN）",
+          "bullets": [
+            {
+              "head": "NF1（第一型神經纖維瘤症｜AD）",
+              "body": "- 典型非內分泌特徵（符合 ≥ 2 項確診；有家族史則 1 項）：@@咖啡牛奶斑（Café-au-lait macules）@@、@@腋下／鼠蹊雀斑@@、皮膚或叢狀神經纖維瘤、@@虹膜錯構瘤（Lisch nodules）@@、視路膠質瘤（optic pathway gliomas）、長骨發育不良。\n- 內分泌表現：視路膠質瘤壓迫致@@性早熟或 GH 過多@@、嗜鉻細胞瘤／副神經節瘤、胃腸胰 NETs。"
+            },
+            {
+              "head": "Cowden syndrome（CS｜PTEN, 10q23.31｜AD）",
+              "body": "- 次要相關基因：SDHB/SDHD、KLLN、PIK3CA、AKT1、SEC23B。\n- 表現：@@多發性錯構瘤（multiple hamartomas）@@。\n- 五大高風險惡性腫瘤：@@乳癌、甲狀腺癌、子宮內膜癌、腎細胞癌（RCC）、黑色素瘤@@。"
+            }
+          ]
+        },
+        {
+          "title": "McCune-Albright Syndrome（MAS｜GNAS）",
+          "bullets": [
+            {
+              "head": "基因與唯一非 AD 遺傳！（高頻鑑別！）",
+              "body": "位於 @@20q13.3@@ 的 @@GNAS 基因（Gsα 活化突變）@@，屬於六大 MEONs 中@@唯一非體染色體顯性遺傳者——為受精卵後體細胞嵌合突變（postzygotic somatic mosaicism）@@！",
+              "exam": true
+            },
+            {
+              "head": "經典三聯徵與內分泌自律亢進",
+              "body": "1. @@多骨性纖維結構不良（Polyostotic fibrous dysplasia）@@\n2. @@咖啡牛奶斑色素沉著（Café-au-lait pigmentation）@@（通常呈鋸齒狀邊緣、不跨中線）\n3. @@自律性內分泌功能亢進（Autonomous endocrine function）@@：性早熟（precocious puberty）、腦下垂體瘤（GH/PRL 分泌）、新生兒高皮質醇血症、甲狀腺結節與甲狀腺毒症、@@低磷酸鹽血性佝僂症（FGF23 過多）@@。"
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "零基礎筆記：兩個都有咖啡牛奶斑怎麼分？",
+        "body": "① 伴隨「神經纖維瘤、腋下雀斑、Lisch 結節」＝ @@NF1（17q11.2，AD）@@；② 伴隨「多骨性纖維發育不良、性早熟、甲亢／低磷佝僂症」＝ @@MAS（GNAS，唯一非 AD 體細胞嵌合突變！）@@。"
+      }
+    },
+    {
+      "layout": "criteria_checklist",
+      "low_priority": true,
+      "title": "舊老師考古補充：自體免疫多發性內分泌症候群 APS-1 vs APS-2",
+      "subtitle": "低優先｜今年林道承醫師 PPT 完全沒教此主題，僅留存概念協助辨識舊老師考古題（Q18–Q20）",
+      "source_ref": "舊老師考古題 Q18–Q20｜共筆 p.26–28, 34",
+      "criteria_meta": "低優先範圍：本堂 118 新老師講義未收錄 APS-1 / APS-2，以下純供舊題參考。",
+      "bullets": [
+        {
+          "head": "APS-1（APECED｜AIRE 基因突變，體染色體隱性 AR）",
+          "body": "核心與抗體：@@AIRE gene mutation@@（與 HLA complex 無關！）、anti-interferon antibody。典型三聯徵：慢性黏膜皮膚念珠菌病（mucocutaneous candidiasis）、副甲狀腺低下、愛迪生氏病（Addison's disease）。"
+        },
+        {
+          "head": "APS-2（Schmidt syndrome｜HLA-B8 / DR3 相關）",
+          "body": "與 AIRE 無關！三大主要組成（須符合 ≥ 2 項）：@@第 1 型糖尿病（T1DM）、自體免疫甲狀腺疾病、Addison's disease@@（CT 可見腎上腺萎縮）。其他次要表現：原發性卵巢早衰、重症肌無力、乳糜瀉。"
+        },
+        {
+          "head": "舊題 20 判讀重點（T1DM + POI + 21-OH/TPO 抗體陽性）",
+          "body": "該病人已同時出現 21-hydroxylase 抗體陽性，最重要下一步是評估是否罹患 @@Addison's disease@@（測清晨皮質醇，必要時做 ACTH 刺激測試）！"
+        }
+      ],
+      "trap": {
+        "kind": "basic",
+        "title": "學習分配建議",
+        "body": "考前時間有限時，請先確保前面所有 PPT 紅字（MEN1–3、HPT-JT 癌）與 MEN4/5/MEONs 表格 100% 熟練，本頁瀏覽有印象即可。"
+      }
     },
     {
       "layout": "clinical_takeaways",
       "title": "考前最後檢核與高頻記憶錨點",
-      "subtitle": "牢記 PPT 紅字清單：10 秒鎖定 MEN1–5 與 MEONs 所有基因與關鍵差別",
-      "source_ref": "全堂課精華彙整",
+      "subtitle": "把林道承醫師（118 新老師）所有 PPT 紅字與 MEN1–5 / MEONs 基因配對收束於一頁",
+      "source_ref": "全單元總複習",
       "take_homes": [
         {
-          "head": "MEN1（11q13 / menin）",
-          "body": "3P = Parathyroid（PHPT 95%、75–90% 首發）、Pituitary（Prolactinoma 40–75% 最多）、Duodenopancreatic（pNET 過早死亡主因，Gastrinoma 多在十二指腸）。"
+          "head": "遺傳總則（PPT 紅字）",
+          "body": "幾乎全為 {{prof:Autosomal-dominant (AD)}}；唯一例外是 @@McCune-Albright（GNAS, 體細胞嵌合突變）@@。唯有 {{prof:RET}} 是 {{prof:Proto-oncogene}}，其他（MEN1/4/5/MEONs）皆為抑癌基因。"
         },
         {
-          "head": "MEN2 vs MEN3（10q11.21 / RET）",
-          "body": "Proto-oncogene！MEN2（2A）Cys634 胞外 ECD、雙聚化活化、有副甲狀腺（三聯徵）；MEN3（2B）Met918 胞內 TK、單體活化、無副甲狀腺、嬰兒期最惡性 MTC。"
+          "head": "MEN1（Wermer, 11q13）紅字",
+          "body": "編碼 {{prof:menin}}（610 aa，雙重打擊／LOH）。三大表現：{{prof:Parathyroid}}（{{prof:PHPT}} 95%，75–90% 為 {{prof:first manifestation}}）、{{prof:Pituitary}}（{{prof:Prolactinomas}} 40–75% 最多）、{{prof:Duodenopancreatic}}（pNET 早死主因，> 2 cm 開刀）。篩檢時間軸：5→8→10→15→20 歲。"
         },
         {
-          "head": "MEN4 & MEN5",
-          "body": "MEN4 = CDKN1B（12p13，像 MEN1）；MEN5 = MAX（14q23.3，早發雙側 PHEO、抑癌基因）。"
+          "head": "MEN2 vs MEN3（RET, 10q11.21）紅字",
+          "body": "MEN2（> 90%）熱點 {{prof:Cys634}}（胞外 ECD 雙聚化），三聯徵：{{prof:MTC}}、{{prof:Pheochromocytoma}}、{{prof:Parathyroid tumors}}。MEN3（5–10%）熱點 {{prof:Met918}}（胞內 TK 單體活化），關鍵鑑別：{{prof:without parathyroid}}！開甲狀腺前務必先排除嗜鉻細胞瘤！"
         },
         {
-          "head": "六大 MEONs 與遺傳例外",
-          "body": "全部幾乎為 AD，唯一例外 MAS（GNAS，嵌合突變）。HPT-JT（CDC73）特別小心副甲狀腺癌（carcinoma）！"
+          "head": "MEN4 / MEN5 與 ATA 風險",
+          "body": "MEN4＝@@CDKN1B（p27）@@表型似 MEN1；MEN5＝@@MAX@@主打早發雙側／多發嗜鉻細胞瘤。ATA 最高風險 @@M918T（≤ 1 歲切甲狀腺）@@、高風險 @@C634 / A883F（≤ 5 歲）@@。"
         },
         {
-          "head": "APS-1 / APS-2（舊老師考點）",
-          "body": "今年林師未教，但舊題曾考：APS-1 = AIRE 基因（黏膜念珠菌、副甲低下、Addison）；APS-2 = HLA-B8/DR3（Addison + 自體免疫甲狀腺 + T1DM）。"
+          "head": "MEONs 六大家族紅字",
+          "body": "HPT-JT（CDC73，副甲狀腺 {{prof:carcinoma}} 風險高！）、VHL（3p25，Type 1 無 PHEO / Type 2 有 PHEO）、Carney（PRKAR1A，PPNAD＋心黏液瘤）、NF1（17q11.2）、Cowden（PTEN）、MAS（GNAS，唯一非 AD）。"
         }
       ],
-      "mnemonic_title": "秒殺口訣：MEN 基因與紅字 4 句",
-      "mnemonics": "- **「MEN1 叫 11q menin，3P 首發副甲狀、垂體泌乳最多」**：Parathyroid first + Prolactinoma。\n- **「2A 634 三合一，2B 918 沒副甲」**：Cys634（ECD，有 PHPT）vs Met918（TK，without parathyroid）。\n- **「4 像 1（CDKN1B），5 嗜鉻（MAX）」**：MEN4 補 MEN1 陰性、MEN5 主打雙側 PHEO。\n- **「唯有 MAS 非顯性，HPT-JT 小心癌」**：MAS 體細胞嵌合；CDC73 副甲狀腺癌高風險！"
+      "mnemonic_title": "高頻秒殺記憶錨點",
+      "mnemonics": "- 3P 首發：@@MEN1 副甲首發（75–90%），垂體最多泌乳素（40–75%）@@。\n- 634 vs 918：@@634 住門外結雙硫（MEN2 三聯徵）；918 住門內單體狂飆（MEN3 無副甲、≤ 1 歲切！）@@。\n- 篩檢年齡：@@5（胰島/垂體）→ 8（鈣/PTH）→ 10（pNET MRI/EUS）→ 15（胸類癌）→ 20（胃泌素）@@。\n- 新亞型：@@MEN4 像 1（CDKN1B/p27）；MEN5 嗜鉻王（MAX）@@。\n- 手術鐵律：@@MTC 開刀前，先查先切嗜鉻細胞瘤！@@"
     }
   ],
   "quizzes": [

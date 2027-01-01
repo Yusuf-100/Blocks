@@ -18,32 +18,32 @@ window.ENDO_LECTURES["15"] = {
       "subtitle": "大腦唯一能量來源是葡萄糖；掌握低血糖四道防線、Whipple's triad 與 DKA/HHS 診斷計算，穩拿滿分！",
       "source_ref": "PPT p.1–40｜共筆 p.1–14",
       "paragraphs": [
-        "本堂課涵蓋糖尿病照護最常致命的兩大急症光譜：「過低」的@@低血糖（Hypoglycemia）@@與「過高」的@@糖尿病急性高血糖急症（DKA / HHS）@@。無論哪一端，考題核心皆圍繞@@正常生理機轉、診斷切點、實驗室鑑別邏輯與治療優先順序@@。",
-        "林時逸醫師的投影片中紅字（本講義以紅底螢光標示）幾乎就是命題原句，且 113–118 年考古題高度固定。只要熟記「@@第一道防線是 insulin 下降（80–85 mg/dL，早於症狀出現）@@」、「@@高 C-peptide = 內源性 vs 低 C-peptide = 外源性胰島素@@」以及「@@Effective osmolarity = 2Na⁺ + Glucose/18@@」，搭配下方兩頁魔法特訓與 20 題完整考古，本堂可輕鬆拿滿分。"
+        "本堂課橫跨糖尿病照護中最常致命的兩大急症光譜：「過低」的@@低血糖（Hypoglycemia）@@與「過高」的@@急性高血糖急症（DKA / HHS）@@。無論哪一端，核心都建立在「正常生理機轉、精準診斷切點、實驗室鑑別邏輯與治療先後順序」這四大支柱上。",
+        "林時逸醫師的投影片紅字幾乎就是命題原句，且 113–118 年考古題高度固定。本講義把低血糖四道防線、HAAF 低血糖不自覺症、Whipple's triad、72 小時禁食試驗與實驗室全盤解讀、DKA 與 HHS 各自機轉、四大必算臨床公式（有效滲透壓、校正血鈉、陰離子間隙、HCO₃⁻ 缺損量）與治療五大支柱逐一展開成獨立頁面，搭配兩頁魔法特訓與 20 題完整考古，幫助你從零基礎一路穩拿滿分。"
       ],
       "bullets": [
         {
-          "head": "低血糖四道防線（必考！）",
-          "body": "第一道 {{prof:first defense}} 為 @@Insulin↓（80–85 mg/dL）@@（早於症狀出現！）；第二道 {{prof:second defense}} 為 Glucagon↑（65–70）；第三道 {{prof:third defense}} 為 Epinephrine↑；持續 > 4 小時才輪到 Cortisol 與 GH。",
+          "head": "低血糖四道防線（投影片紅字必考！）",
+          "body": "第一道 {{prof:first defense}} 為 @@Insulin↓（80–85 mg/dL，早於症狀出現！）@@；第二道 {{prof:second defense}} 為 Glucagon↑（65–70）；第三道 {{prof:third defense}} 為 Epinephrine↑；持續 > 4 小時才輪到 Cortisol 與 GH。",
           "exam": true
         },
         {
-          "head": "Whipple's Triad 與診斷切點",
-          "body": "臨床診斷須符合三要件：低血糖症狀、精準靜脈血糖 {{prof:< 55 mg/dL}}（不可用指尖血糖機）、補糖後症狀緩解；實驗室診斷為 {{prof:< 45–50 mg/dL}}。"
+          "head": "Whipple's Triad 與鑑別邏輯",
+          "body": "低血糖症狀＋精準靜脈血糖 {{prof:< 55 mg/dL}}（不可用指尖血糖機）＋補糖緩解；實驗室 < 45–50 mg/dL。@@高 C-peptide＝內源性 vs 低 C-peptide＝外源性胰島素@@。"
         },
         {
           "head": "DKA vs HHS 核心差異",
-          "body": "DKA（年輕、Type 1 為主但 ==Type 2 也會發生==、血糖 > 250、pH < 7.3、HCO₃⁻ ≤ 15、酮體 ≥ 2+、脫水 6 L）；HHS（年老 Type 2、血糖 > 600、pH > 7.3、滲透壓 > 320、==脫水 10 L，死亡率 10–50%==）。",
+          "body": "DKA（年輕、Type 1 為主但 ==Type 2 也會發生==、Glu > 250、pH < 7.3、HCO₃⁻ ≤ 15、酮體 ≥ 2+、脫水 6 L）；HHS（年老 Type 2、Glu > 600、pH > 7.3、滲透壓 > 320、==脫水 10 L，死亡率 10–50%==）。",
           "exam": true
         },
         {
-          "head": "高頻計算公式與禁忌",
-          "body": "=={{past:2 Na⁺ + Glucose/18}}==（如 Na 154、Glu 720 → 308 + 40 = 348 mOsm/kg，陷阱常寫 294）；DKA ==非人人皆須給 NaHCO₃==；妥善衛教可預防 DKA 與 HHS。"
+          "head": "高頻公式與紅線安全",
+          "body": "有效滲透壓 {{past:2 Na⁺ + Glucose/18}}（Na 154、Glu 720 → @@348 mOsm/kg@@）；==K⁺ < 3.3 mEq/L 必須先補鉀暫緩胰島素==；DKA 非人人必給 NaHCO₃。"
         }
       ],
-      "exam_focus": "林時逸醫師五大高頻完全考古區塊：\n1. ==低血糖生理調控==：血糖下降時最早啟動的 {{prof:first defense}} 是 β-cell insulin 下降（80–85 mg/dL，早於低血糖症狀出現）；Cortisol 與 GH 僅在 {{prof:prolonged beyond 4 h}} 時才支援，對急性低血糖無防禦角色。\n2. ==空腹葡萄糖來源與風險族群==：肝臟肝醣分解（{{past:hepatic glycogenolysis}}）＋肝臟與腎臟糖質新生（{{past:renal gluconeogenesis}}，==非骨骼肌！==）。肝腎衰竭病患低血糖風險高，務必加強衛教。\n3. ==低血糖鑑別診斷==：低血糖時同時驗 Insulin、C-peptide、磺醯尿素藥物與抗體。==高 Insulin ＋ 高 C-peptide 為內源性==（Insulinoma 或 Sulfonylurea）；高 Insulin + 低 C-peptide = 外源性胰島素；非 β 細胞腫瘤則分泌 {{past:IGF-2}} 並抑制內源性 insulin。\n4. ==DKA 診斷與處置==：血糖 > 250（懷孕／酗酒可 Euglycemic DKA）、酮體（{{past:Acetoacetate}}、{{past:β-hydroxybutyrate}}、{{past:Acetone}}）、高 AG 代謝酸中毒（pH < 7.3、HCO₃⁻ ≤ 15）。==Type 2 DM 也會得 DKA==，且 NaHCO₃ 僅用於休克／昏迷／pH < 7.1 等極重症。\n5. ==HHS 滲透壓與治療==：有效滲透壓 {{past:2 Na⁺ + Glucose/18}} > 320 mOsm/kg、脫水約 10 L（==補水為第一且最重要處置==）、死亡率 10–50%、低血壓與高黏稠度易併血栓；衛教與就醫溝通可有效預防。",
-      "skip_scope": "以下細部內容老師上課未特別強調或標記「看過去就好」（了解概念即可）：\n1. Insulinoma 各種侵入性定位檢查的精準敏感度百分比（ASVS 88–100%、THPVS 67–90%、IOUS 86–100%）。\n2. Diazoxide 與 Somatostatin 藥物副作用細節。\n3. DKA/HHS 每小時細部輸液流速微調表與 RI 泡製細節（老師僅要求掌握大原則：液體、胰島素、鉀離子、重度才補 NaHCO₃、處理誘因）。\n4. 112-54 與 109-60 題目原稿含少量印刷筆誤（如 hypertension/pH<7），已於考古區詳解誠實註明。",
-      "study_route": "先讀 p.3 掌握血糖恆定與低血糖四道防線（投影片紅字必考） → p.4 認識自律神經 vs 神經學症狀與低血糖不自覺症、Whipple's triad → p.5–6 熟記病因與低血糖實驗室鑑別流程圖 → p.7–8 精讀 DKA vs HHS 完整比較表 → p.9–10 演練 DKA/HHS 治療原則、有效滲透壓計算與 Diabetes Care 2009 流程圖 → p.11–12 衝刺兩頁完全考古魔法特訓 → 最後用 p.13 檢核表搭配 20 題考古題拿滿分。"
+      "exam_focus": "林時逸醫師五大高頻完全考古區塊：\n1. ==低血糖生理調控==：血糖下降最早啟動的 {{prof:first defense}} 是 β-cell insulin 下降（80–85 mg/dL，早於低血糖症狀出現）；Cortisol 與 GH 僅在 {{prof:prolonged beyond 4 h}} 時支援，對急性低血糖無防禦角色。\n2. ==空腹葡萄糖來源與風險族群==：肝臟肝醣分解（{{past:hepatic glycogenolysis}}）＋肝臟與腎臟糖質新生（{{past:renal gluconeogenesis}}，==非骨骼肌！==）。肝腎衰竭病患低血糖風險大增，務必加強衛教。\n3. ==低血糖鑑別診斷==：低血糖時同時驗 Insulin、C-peptide、磺醯尿素藥物與抗體。@@高 Insulin ＋ 高 C-peptide 為內源性@@（Insulinoma 或 Sulfonylurea）；高 Insulin + 低 C-peptide = 外源性胰島素；非 β 細胞腫瘤分泌 {{past:IGF-2}} 並抑制內源性 insulin。\n4. ==DKA 診斷與處置==：血糖 > 250（懷孕／酗酒可 Euglycemic DKA）、酮體（{{past:Acetoacetate}}、{{past:β-hydroxybutyrate}}、{{past:Acetone}}）、高 AG 代謝酸中毒（pH < 7.3、HCO₃⁻ ≤ 15）。==Type 2 DM 也會得 DKA==，且 NaHCO₃ 僅用於休克／昏迷／pH < 7.1（或 < 6.9）等極重症。\n5. ==HHS 滲透壓與治療==：有效滲透壓 {{past:2 Na⁺ + Glucose/18}} > 320 mOsm/kg、脫水約 10 L（==補水為第一且最重要處置==）、死亡率 10–50%、低血壓與高黏稠度易併血栓；衛教與就醫溝通可有效預防。",
+      "skip_scope": "以下細部內容老師上課未特別強調或標記「看過去就好」（理解概念即可）：\n1. Insulinoma 各種侵入性定位檢查的精準敏感度百分比（ASVS 88–100%、THPVS 67–90%、IOUS 86–100%）。\n2. Diazoxide 與 Somatostatin 藥物副作用細節。\n3. DKA/HHS 每小時細部輸液流速微調表與 RI 泡製細節（老師僅要求掌握大原則：液體、胰島素、鉀離子、重度才補 NaHCO₃、處理誘因）。\n4. 112-54 與 109-60 題目原稿含少量印刷筆誤（如 hypertension/pH<7），已於考古區詳解誠實註明。",
+      "study_route": "先讀 p.3–4 血糖恆定與低血糖四道防線 → p.5 理解自律／神經症狀與 HAAF 不自覺症 → p.6 Whipple's triad 診斷標準 → p.7–8 低血糖病因全譜與三大經典疾病 → p.9–10 72 小時禁食試驗與實驗室判讀流程圖 → p.11–13 深入 DKA、HHS 機轉與完整比較表 → p.14 演練四大臨床必算公式 → p.15–16 掌握治療五大支柱與 Diabetes Care 2009 流程圖 → p.17–18 衝刺兩頁完全考古魔法特訓 → 最後 p.19 臨床總結搭配 20 題考古題拿滿分。"
     },
     {
       "layout": "narrative_figure",
@@ -52,115 +52,263 @@ window.ENDO_LECTURES["15"] = {
       "source_ref": "PPT p.3–6｜共筆 p.3–4",
       "image": "lec_15_fig_1.jpg",
       "caption": "圖 1：低血糖時的正常荷爾蒙防禦反應閾值（Cryer PE, Am J Physiol 1993）：Insulin 下降（80–85 mg/dL）→ Glucagon 上升（65–70）→ Epinephrine 上升（65–70）→ GH（65–70）→ Cortisol（55–60）。",
+      "prose": "葡萄糖是大腦的 {{prof:obligate metabolic fuel}}（唯一能量來源），腦細胞自己幾乎不儲存肝醣，必須仰賴血液源源不絕供應。空腹狀態下，正常血漿血糖維持在 {{prof:70–100 mg/dL}}，主要靠兩大內源性產糖途徑。",
       "bullets": [
         {
-          "head": "血糖恆定與空腹來源",
-          "body": "葡萄糖是大腦的 {{prof:obligate metabolic fuel}}（唯一能量來源）。空腹時正常血漿血糖維持在 {{prof:70–100 mg/dL}}，主要靠：\n- 肝臟肝醣分解（{{past:hepatic glycogenolysis}}）。\n- @@肝臟與腎臟@@糖質新生（{{past:renal gluconeogenesis}}；==絕對不是骨骼肌！==）。",
+          "head": "空腹血糖維持兩大來源（113–117 必考！）",
+          "body": "1. @@肝臟肝醣分解@@（{{past:hepatic glycogenolysis}}）。\n2. @@肝臟與腎臟糖質新生@@（{{past:renal gluconeogenesis}}）。\n==陷阱：骨骼肌不會進行糖質新生輸出血糖至血液（肌肉沒有 glucose-6-phosphatase）！==",
           "exam": true
         },
         {
           "head": "第一道防線（80–85 mg/dL）：Insulin ↓",
-          "body": "{{prof:first defense}}：胰臟 β-cell 分泌 insulin 下降 → 開源（肝醣分解↑、肝腎糖質新生↑）＋節流（周邊葡萄糖吸收↓、促脂肪與蛋白質分解供糖質新生原料）。==發生於出現任何低血糖症狀「之前」！==",
+          "body": "{{prof:first defense}}：胰臟 β-cell 分泌 insulin 下降 → 開源（肝醣分解↑、肝腎糖質新生↑）＋節流（周邊組織吸收↓、促脂肪與蛋白質分解供原料）。==發生於任何低血糖症狀出現「之前」！==",
           "exam": true
         },
         {
           "head": "第二道防線（65–70 mg/dL）：Glucagon ↑",
-          "body": "{{prof:second defense}}：胰臟 α-cell 分泌 glucagon，刺激肝臟肝醣分解與糖質新生的酵素。"
+          "body": "{{prof:second defense}}：胰臟 α-cell 分泌 glucagon，刺激肝臟肝醣分解與糖質新生相關酵素。"
         },
         {
-          "head": "第三道防線（Glucagon 不足時）：Epinephrine ↑",
-          "body": "{{prof:third defense}}：正常情況並非最關鍵，但當 glucagon 缺乏時變得至關重要；刺激肝臟肝醣分解與肝腎糖質新生。"
+          "head": "第三道防線（65–70 mg/dL）：Epinephrine ↑",
+          "body": "{{prof:third defense}}：正常情況並非最關鍵，但當 glucagon 缺乏時變得至關重要（如第一型糖尿病病程久者），刺激肝臟肝醣分解與肝腎糖質新生。"
         },
         {
-          "head": "長期低血糖（＞ 4 小時）：Cortisol & GH ↑",
-          "body": "僅於低血糖 {{prof:prolonged beyond 4 h}} 時才支援葡萄糖製造（補充糖質新生原料）；==對急性低血糖沒有防禦角色！=="
+          "head": "長期支援（＞ 4 小時）：Cortisol（55–60）& GH（65–70）",
+          "body": "僅於低血糖 {{prof:prolonged beyond 4 h}} 時才支援葡萄糖製造（補充脂肪／蛋白質作為糖質新生原料）；==對急性低血糖沒有防禦角色！=="
         }
       ]
     },
     {
+      "layout": "comparison_table",
+      "title": "低血糖四道防線：閾值、器官效應與失靈機轉總表",
+      "subtitle": "分清「急性救命三防線」與「超過 4 小時才幫上忙的長期二夥伴」",
+      "source_ref": "PPT p.4–6｜共筆 p.3–4",
+      "headers": [
+        "防線順序",
+        "啟動血糖閾值",
+        "荷爾蒙變化與來源",
+        "主要生理作用與臨床意義"
+      ],
+      "rows": [
+        [
+          "第一道防線\n（最重要／最早）",
+          "@@80–85 mg/dL@@",
+          "β-cell：@@Insulin ↓@@",
+          "開源（肝醣分解↑、肝腎糖質新生↑）＋節流（周邊利用↓、脂解／蛋白分解↑）；==早於症狀出現！=="
+        ],
+        [
+          "第二道防線",
+          "@@65–70 mg/dL@@",
+          "α-cell：@@Glucagon ↑@@",
+          "刺激肝臟肝醣分解與糖質新生酵素（T1DM 病程久常連這道一起喪失）"
+        ],
+        [
+          "第三道防線\n（救命警訊來源）",
+          "@@65–70 mg/dL@@",
+          "腎上腺髓質：@@Epinephrine ↑@@",
+          "同時製造@@自律神經警告症狀@@（冒汗心悸手抖），也是 glucagon 失效時的關鍵後盾"
+        ],
+        [
+          "長期支援\n（非急性防禦）",
+          "GH：@@65–70@@\nCortisol：@@55–60 mg/dL@@",
+          "腦垂腺：GH ↑\n腎上腺皮質：Cortisol ↑",
+          "低血糖持續 @@> 4 小時@@且肝醣耗盡時，才負責提供糖質新生原料並減少周邊耗糖"
+        ]
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "零基礎筆記：為什麼「低血糖」像火災警報？",
+        "body": "血糖掉到 80–85 → 保全悄悄降低冷氣（Insulin↓，沒人感覺得到）；掉到 65–70 → 自動灑水啟動（Glucagon↑）；若還不夠 → 火災警鈴大作（Epinephrine↑ → 心悸冒汗手抖提醒你快去喝糖水！）。"
+      }
+    },
+    {
       "layout": "contrast_columns",
-      "title": "低血糖臨床症狀、不自覺症與 Whipple's Triad 診斷",
-      "subtitle": "自律神經症狀是救命警訊（Warning stage），反覆低血糖會導致不自覺症直接昏迷！",
-      "source_ref": "PPT p.7–9｜共筆 p.4–5",
+      "title": "低血糖兩階段症狀與 HAAF（低血糖不自覺症）機轉",
+      "subtitle": "自律神經症狀是救命警訊；反覆低血糖會觸發 HAAF 惡性循環，嚴格避免 2–3 週有機會逆轉！",
+      "source_ref": "PPT p.7–8｜共筆 p.4–5",
       "columns": [
         {
-          "title": "兩階段症狀與不自覺症",
+          "title": "兩階段臨床表現（Towler 1993）",
           "bullets": [
             {
-              "head": "Stage 1｜自律神經症狀（Autonomic）",
-              "body": "源自第三道防線 Epinephrine 釋放（重要的 @@warning sign@@）：\n- 飢餓感（Hunger）、冒汗（Sweating）、顫抖（Tremulousness）、感覺異常。\n- 心悸、心搏過速（Tachycardia）、臉色蒼白（Pallor）、脈壓上升、焦躁不安。"
+              "head": "Stage 1｜自律神經症狀（Autonomic，警訊期）",
+              "body": "源自血糖下降觸發之自律神經活化（Warning stage）：\n- @@腎上腺素能（adrenergic）@@：心悸（palpitations）、心搏過速（tachycardia）、顫抖（tremulousness）、臉色蒼白（pallor）、脈壓變寬、焦躁不安（anxiety）。\n- @@膽鹼性（cholinergic，補充區分）@@：冒汗（sweating）、飢餓感（hunger）、感覺異常（paresthesia）。"
             },
             {
-              "head": "Stage 2｜神經學症狀（Neuroglycopenic）",
-              "body": "血糖 < 70 甚至 50–60 mg/dL 影響腦細胞功能：\n- 虛弱疲倦、行為異常、認知障礙、暈眩、混亂（Confusion）、頭痛。\n- 嚴重時：低體溫、癲癇（Seizures）、皮質盲（Cortical blindness）、昏迷、死亡。"
-            },
-            {
-              "head": "{{past:Hypoglycemia unawareness}}（低血糖不自覺症）",
-              "body": "好發於 Type 1 DM 或病程長之 Type 2 DM（及高齡、神經病變者）：短時間內@@反覆發生低血糖@@，導致反調節反應的@@血糖閾值降低且反應幅度減弱@@（自律神經警訊消失），但神經學症狀閾值不變，因而直接暈厥！將控制目標適度放寬（如 130 → 180）有機會恢復。",
-              "exam": true
+              "head": "Stage 2｜神經學症狀（Neuroglycopenic，腦缺糖）",
+              "body": "血糖 < 70 甚至 50–60 mg/dL 直接影響大腦功能：\n- 輕中度：虛弱疲倦、行為改變、認知障礙、暈眩、混亂（confusion）、頭痛。\n- 重度危及生命：低體溫（hypothermia）、癲癇（seizures）、@@皮質盲（cortical blindness）@@、昏迷（coma）、死亡。"
             }
           ]
         },
         {
-          "title": "低血糖診斷標準（必考！）",
+          "title": "{{past:Hypoglycemia unawareness}} / HAAF",
           "bullets": [
             {
-              "head": "臨床診斷：{{past:Whipple's triad}}（三者皆須符合）",
-              "body": "1. 出現符合低血糖之症狀（Autonomic / Neuroglycopenic）。\n2. 以@@精準方法@@測得低血漿血糖（{{prof:< 55 mg/dL}}，==不可僅用指尖血糖機 glucose monitor！==）。\n3. 補充葡萄糖升高血糖後，症狀迅速緩解。",
+              "head": "發生族群與惡性循環（Cryer 2013）",
+              "body": "好發於 Type 1 DM 或病程長之 Type 2 DM（及高齡、自律神經病變者）：短時間內@@反覆發生低血糖@@會引發 @@Hypoglycemia-Associated Autonomic Failure（HAAF）@@：\n1. 反調節反應的@@血糖閾值下移（shift to lower glucose）@@——血糖掉到很低才啟動防禦。\n2. 反調節反應@@幅度減弱（reduced magnitude）@@——Epinephrine 警報失聲！\n3. ==但腦缺糖神經症狀閾值不變！== 結果病人毫無預警直接昏倒。",
               "exam": true
             },
             {
-              "head": "實驗室診斷切點",
-              "body": "血漿血糖濃度 {{prof:< 45–50 mg/dL}}（正常空腹下限約 70 mg/dL；臨床上糖尿病患 60–70 有症狀亦可視為低血糖處置）。"
-            },
-            {
-              "head": "糖尿病 vs 非糖尿病首要任務",
-              "body": "- 糖尿病患：最常見原因為藥物（{{prof:insulin / SU / glinide}}）→ 首要任務是@@調整藥物並衛教，{{prof:eliminate hypoglycemia}}@@。\n- 非糖尿病患：病因多樣 → 首要任務是@@找出病因並 {{prof:diagnose hypoglycemia}}@@。"
+              "head": "逆轉策略（臨床極重要！）",
+              "body": "++放寬血糖控制目標（如從 130 放寬至 180 mg/dL）並嚴格避免低血糖 2–3 週++，加上提高自我監測血糖（或 CGM）頻率，自律神經警訊與閾值往往有機會恢復！"
             }
           ]
         }
-      ]
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "零基礎筆記：為什麼糖尿病患吃 β-blocker 要小心？",
+        "body": "非選擇性 β-blocker 會掩蓋心悸、手抖等 adrenergic 警告症狀，但@@不會掩蓋「冒汗（cholinergic）」@@。所以看到病人突然莫名狂流冷汗，仍要第一時間驗血糖！"
+      }
+    },
+    {
+      "layout": "criteria_checklist",
+      "title": "Whipple's Triad 診斷標準與糖尿病 vs 非糖尿病首要任務",
+      "subtitle": "臨床診斷必備三要件（精準靜脈血漿血糖 < 55 mg/dL，不可只靠指尖血糖機！）",
+      "source_ref": "PPT p.9, 11–12｜共筆 p.5",
+      "criteria_meta": "正常生理狀態下空腹血漿血糖通常 ≥ 70 mg/dL；但在無糖尿病族群確立低血糖症候群時，必須完整符合 {{past:Whipple's triad}} 三要件，避免對「假性偏低」安排無謂的腹部影像檢查。",
+      "bullets": [
+        {
+          "head": "要件 1｜出現符合低血糖之症狀",
+          "body": "Autonomic（冒汗、心悸、顫抖）或 Neuroglycopenic（混亂、嗜睡、癲癇、昏迷）症狀。"
+        },
+        {
+          "head": "要件 2｜精準測得低血漿血糖（{{prof:< 55 mg/dL}}）",
+          "body": "必須以實驗室精準靜脈血漿血糖方法測定；==不可僅憑指尖血糖機（glucose monitor）下診斷！==（實驗室診斷切點通常定義為 {{prof:< 45–50 mg/dL}}。）",
+          "exam": true
+        },
+        {
+          "head": "要件 3｜升高血糖後症狀迅速緩解",
+          "body": "補充葡萄糖後，自律與神經學症狀隨即改善（若補完糖血糖正常卻依然昏迷，須尋找中風／感染等其他病因）。"
+        },
+        {
+          "head": "糖尿病患首要任務：{{prof:eliminate hypoglycemia}}",
+          "body": "糖尿病患最常見原因就是治療藥物（{{prof:insulin / SU / glinide}}）；首要任務是@@調整藥物劑量與加強衛教@@，把低血糖風險降到最低（臨床上糖尿病患 60–70 mg/dL 有症狀亦可視為低血糖處理）。"
+        },
+        {
+          "head": "非糖尿病患首要任務：{{prof:diagnose hypoglycemia}}",
+          "body": "病因多樣且潛在嚴重疾病，首要任務是@@確立低血糖並找出根本病因@@（而非對所有人立刻排腹部 CT/MRI！）。"
+        }
+      ],
+      "trap": {
+        "kind": "exam",
+        "title": "108-29 經典陷阱提醒",
+        "body": "題目說「Arrange abdominal imaging immediately to rule out malignancy for all patients」→ ==錯！== 必須先證實 Whipple's triad 並在發作當下驗 Insulin / C-peptide，才能決定要不要找胰島素瘤。"
+      }
     },
     {
       "layout": "contrast_columns",
-      "title": "低血糖病因與三大高頻疾病（Insulinoma / 非 β 細胞腫瘤 / 偽裝）",
+      "title": "低血糖完整病因譜：糖尿病藥物 vs 非糖尿病疾病",
       "subtitle": "記住最常見原因永遠是「糖尿病藥物」，肝腎衰竭病患也是極高危族群！",
-      "source_ref": "PPT p.10–18｜共筆 p.5–7",
+      "source_ref": "PPT p.10–12｜共筆 p.5–6",
       "columns": [
         {
-          "title": "低血糖原因分類與急性治療",
+          "title": "糖尿病患者（Diabetes mellitus）",
           "bullets": [
             {
-              "head": "糖尿病患者",
-              "body": "藥物（{{prof:insulin / SU / glinide}}）為==最常見原因==（絕非惡性腫瘤！）；其他含酒精與藥物交互作用。反覆低血糖可能預測未來心血管事件風險。"
+              "head": "藥物（最常見原因！）",
+              "body": "{{prof:insulin / SU / glinide}} 過量、進食不足或運動增加所致；==絕非惡性腫瘤（108-25 陷阱）！=="
             },
             {
-              "head": "非糖尿病患者",
-              "body": "- @@關鍵器官衰竭（尤其肝、腎衰竭）@@ → 糖質新生與肝醣分解變差，務必做好衛教！\n- 敗血症（sepsis）、營養不良（inanition）。\n- 荷爾蒙缺乏（反調節激素不足；反之 Cushing's 過多 cortisol 會高血糖）。\n- 非 β 細胞腫瘤、胰島素瘤（Insulinoma）、腸胃手術史（餐後低血糖）。"
-            },
-            {
-              "head": "急性治療原則",
-              "body": "- 在家：口服葡萄糖或果汁／單醣；備妥 SC/IM Glucagon 急救。\n- 在醫院：靜脈推注 @@25 g of 50% dextrose@@（接續 5% 或 10% dextrose）。\n- ==Sulfonylurea 引起之低血糖常持續較久，需監測 ≥ 24 小時！=="
+              "head": "其他誘因與長期風險",
+              "body": "飲酒（抑制肝臟糖質新生）、藥物交互作用、腎功能惡化使藥物清除變慢；@@反覆低血糖可能預測未來心血管事件風險@@。"
             }
           ]
         },
         {
-          "title": "空腹低血糖三大經典鑑別",
+          "title": "非糖尿病患者（Non-diabetic）",
           "bullets": [
             {
-              "head": "胰島素瘤（Insulinoma）",
-              "body": "- 罕見（4/1,000,000）、10% 惡性、1–2 cm、頭體尾各佔 1/3、1/3 肥胖、40–60 歲女性多。\n- 診斷（@@低血糖發作當下抽血@@或 72-hr fasting test）：高 Insulin（{{past:Insulin > 6 μU/mL}}）、@@高 C-peptide@@、{{past:Insulin/Glucose > 0.3}}（非肥胖 > 0.25）。\n- 治療：@@外科手術為主@@（無法手術用 Diazoxide / Somatostatin）。",
+              "head": "關鍵器官衰竭（肝臟、腎臟）",
+              "body": "肝衰竭與 CKD 導致肝醣分解與糖質新生雙雙下降，==低血糖風險顯著增加（113–117 必考：用藥前必衛教！）==。",
               "exam": true
             },
             {
-              "head": "非 β 細胞腫瘤（Non-β-cell tumor）",
-              "body": "大型間質／上皮腫瘤（常見@@肝癌 hepatocellular carcinoma@@）。機轉為分泌 {{past:IGF-2}}，作用於胰島素受體並@@抑制內源性 insulin 與 GH@@（故抽血 Insulin 低！）。治療原發腫瘤＋高頻率餵食。"
+              "head": "重症感染與營養耗竭",
+              "body": "敗血症（sepsis）、嚴重營養不良（inanition）、酒精中毒（alcohol intoxication）。"
             },
             {
-              "head": "人為／偽裝低血糖（Factitious）",
-              "body": "無糖尿病卻自行施打胰島素（高 Insulin、==低 C-peptide==）或偷服 Sulfonylurea（高 Insulin、高 C-peptide，需驗血中藥物濃度）。"
+              "head": "荷爾蒙缺乏（反調節激素不足）",
+              "body": "如腎上腺功能不全（缺 cortisol）、腦垂腺機能低下。==陷阱：Cushing's syndrome（cortisol 過多）會導致高血糖而非低血糖！=="
+            },
+            {
+              "head": "腫瘤與胃部手術史",
+              "body": "非 β 細胞腫瘤（IGF-2）、胰島素瘤（Insulinoma）；胃切除／減重手術後常出現@@餐後 1–4 小時低血糖（late dumping）@@。"
             }
           ]
+        }
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "空腹低血糖經典鑑別：Insulinoma vs NICTH vs 偽裝／自體免疫",
+      "subtitle": "抓住 C-peptide 與抗體／藥物篩檢，一秒分辨內源性腫瘤、外源性偷打與 IGF-2 腫瘤！",
+      "source_ref": "PPT p.13–17｜共筆 p.5–8",
+      "headers": [
+        "疾病",
+        "流行病學與機轉",
+        "低血糖當下關鍵抽血",
+        "核心治療與提醒"
+      ],
+      "rows": [
+        [
+          "@@Insulinoma@@\n（胰島素瘤）",
+          "極罕見（4/1,000,000）；@@10% 惡性@@、1–2 cm、頭體尾各 1/3、1/3 肥胖（餓就吃）、40–60 歲女性多；空腹／運動發作",
+          "- {{past:Insulin > 6 μU/mL}}（判讀表 ≥ 3）\n- @@高 C-peptide（≥ 0.6 ng/mL）@@\n- {{past:Insulin/Glucose > 0.3}}（非肥胖 > 0.25）\n- 藥（-）、抗體 IAA（-）",
+          "++外科手術切除為主++（無法手術／惡性用 Diazoxide＋Thiazide 或 Somatostatin [Sandostatin / Lanreotide]）；定位百分比免硬背"
+        ],
+        [
+          "@@NICTH / Non-β-cell tumor@@\n（如肝癌 HCC）",
+          "大型間質或上皮腫瘤（副腫瘤症候群），分泌 {{past:IGF-2}} 作用於胰島素受體並@@抑制內源性 insulin 與 GH@@",
+          "- @@Insulin 極低（< 3 μU/mL）@@\n- C-peptide 極低（< 0.6 ng/mL）\n- IGF-2 上升",
+          "++治療原發腫瘤＋高頻率餵食／葡萄糖輸液++"
+        ],
+        [
+          "@@Factitious@@\n（偷打外源胰島素）",
+          "無糖尿病卻自行施打胰島素，負回饋完全壓抑自身 β-cell 分泌",
+          "- @@Insulin 飆高（>> 3 μU/mL）@@\n- ==C-peptide 極低（< 0.6 ng/mL）==\n- 藥（-）",
+          "辨識來源、心理關懷與安全處置"
+        ],
+        [
+          "@@Factitious / Iatrogenic@@\n（口服 Sulfonylurea）",
+          "誤服或偷服 SU 促胰島素分泌劑，生化表現完全模仿胰島素瘤",
+          "- Insulin 高、C-peptide 高\n- ==血中 SU 藥物濃度（+）==",
+          "停藥並++監測血糖 ≥ 24 小時++（SU 作用持續久！）"
+        ],
+        [
+          "@@Insulin autoimmune (Hirata)@@",
+          "自體抗體 IAA 先綁住胰島素致餐後短暫高糖，隨後大量釋放游離胰島素引發嚴重低血糖",
+          "- Insulin 極高（>> 3）、C-peptide 極高（>> 0.6）\n- 藥（-）、==IAA 抗體（+）==",
+          "少量多餐、停用誘發藥物，嚴重者考慮免疫調節"
+        ]
+      ]
+    },
+    {
+      "layout": "pathway_steps",
+      "title": "72 小時禁食試驗流程與急性低血糖急救（Rule of 15g）",
+      "subtitle": "病人就診時若非低血糖狀態，就靠住院監督的 72 小時禁食試驗「抓現行」",
+      "source_ref": "PPT p.14, 18｜共筆 p.6–7",
+      "prose": "診斷低血糖最難的地方在於「發作當下沒抽到血」。這頁把標準的住院誘發流程與急診／居家急救 SOP 一次整理：",
+      "steps": [
+        {
+          "step_label": "禁食啟動",
+          "title": "住院嚴密監督進行 72-hour supervised fasting test",
+          "detail": "病人僅能飲用無熱量無咖啡因飲料，規律監測床邊症狀與靜脈血漿血糖。@@不可單獨留病患在房內，須隨時備妥 D50W@@。"
+        },
+        {
+          "step_label": "終止抽血",
+          "title": "一旦誘發 Whipple's triad（血糖 ≤ 45–55 mg/dL 且有症狀）",
+          "detail": "在給予葡萄糖之前立刻抽齊整套檢驗：@@Plasma glucose、Insulin、C-peptide、Proinsulin（補充）、β-hydroxybutyrate（β-OHB，補充）與 Sulfonylurea 藥物篩檢@@；抽完可考慮追加 IV glucagon 1 mg 觀察血糖回升反應（內源性胰島素過多者血糖仍會上升 > 25 mg/dL，補充概念）。"
+        },
+        {
+          "step_label": "居家急救",
+          "title": "清醒可吞嚥者：口服 15 g 快速吸收碳水化合物（Rule of 15）",
+          "detail": "給予口服葡萄糖片或果汁／單醣約 15 g，@@15 分鐘後重測血糖@@，若仍偏低再重複一次。糖尿病高危族群建議家中備妥 ++SC / IM Glucagon++ 供意識不清時家屬急救。"
+        },
+        {
+          "step_label": "醫院急救",
+          "title": "意識不清或無法吞嚥者：IV D50W 25 g",
+          "detail": "靜脈推注 ++25 g of 50% dextrose solution（即 D50W 50 mL）++，若須持續腸外支持則接續 5% 或 10% dextrose 點滴。==Sulfonylurea 所致低血糖極易反彈，務必監測 ≥ 24 小時！=="
         }
       ]
     },
@@ -169,6 +317,7 @@ window.ENDO_LECTURES["15"] = {
       "title": "低血糖鑑別診斷流程圖與實驗室判讀總表（117 師強調！）",
       "subtitle": "發作當下（Glu < 55）依序看：① Insulin → ② C-peptide → ③ 血中降血糖藥 → ④ Insulin 抗體",
       "source_ref": "PPT p.19｜共筆 p.7–8",
+      "fig_grid": true,
       "figures": [
         {
           "image": "lec_15_fig_2.jpg",
@@ -179,17 +328,90 @@ window.ENDO_LECTURES["15"] = {
           "caption": "圖 3：低血糖實驗室判讀完整對照表（Insulin、C-peptide、Sulfonylurea 血中藥物濃度與 Insulin autoantibody）。"
         }
       ],
+      "prose": "考場上遇到低血糖檢驗數值題（例如 Miss Lee：Glu 30、Ins 110、C-pep 9.6），只要照著下列四步走就絕對不會掉進陷阱：",
       "bullets": [
         {
-          "head": "四步驟破案邏輯",
-          "body": "1. @@Insulin < 3 μU/mL（不高）@@ → 非胰島素媒介（器官衰竭、非 β 細胞腫瘤 IGF-2、敗血症）。\n2. @@Insulin 高 ＋ C-peptide 低（< 0.6 ng/mL）@@ → ==外源性胰島素（self-insulin injection）==。\n3. @@Insulin 高 ＋ C-peptide 高（≥ 0.6 ng/mL）@@ → 驗血中降血糖藥：陽性為 @@Sulfonylurea（口服降血糖藥）@@。\n4. 藥物陰性 → 驗胰島素抗體（IAA）：陽性為 @@Insulin autoimmune syndrome@@；陰性為 ==Insulinoma==。"
+          "head": "四步驟破案流程",
+          "body": "1. @@Insulin < 3 μU/mL（低／正常）@@ → 非胰島素媒介（器官衰竭、非 β 細胞腫瘤 IGF-2、敗血症；補充：此時 β-OHB 會上升 > 2.7 mmol/L）。\n2. @@Insulin 高（>> 3）＋ C-peptide 低（< 0.6 ng/mL）@@ → ==外源性胰島素（self-insulin injection）==。\n3. @@Insulin 高（≥ 3）＋ C-peptide 高（≥ 0.6 ng/mL）@@ → 驗血中降血糖藥：陽性為 @@Sulfonylurea（口服藥）@@。\n4. 藥物陰性 → 驗 IAA 抗體：陽性為 @@Insulin autoimmune syndrome@@；陰性為 ==Insulinoma==（補充：高 Proinsulin ≥ 5 pmol/L、低 β-OHB ≤ 2.7 mmol/L）。"
+        }
+      ]
+    },
+    {
+      "layout": "pathway_steps",
+      "title": "DKA（糖尿病酮酸中毒）致病機轉、5 I's 誘因與診斷條件",
+      "subtitle": "極端缺乏胰島素 → 脂肪瘋狂分解生酮 → 高 AG 代謝酸中毒；記得 Type 2 DM 也會發生！",
+      "source_ref": "PPT p.20–26｜共筆 p.9–10",
+      "prose": "DKA 常見於年輕人（< 65 歲）、女性與 Type 1 DM（但 ==Type 2 DM 也有可能發生！==），死亡率約 @@1–5%@@（死因 2/3 敗血性休克、1/3 呼吸窘迫症）。拆解「D–K–A」三個字母就懂完整機轉：",
+      "steps": [
+        {
+          "step_label": "5 I's 誘因",
+          "title": "尋找潛在誘發因子（臨床補充口訣）",
+          "detail": "最常見五大誘因為：@@Infection（感染，如肺炎／UTI）@@、@@Insulin deficiency（停打或劑量不足）@@、@@Infarction（心肌梗塞／中風）@@、@@Intoxication（酒精／藥物）@@、@@Iatrogenic / Inflammation（類固醇／胰臟炎／懷孕）@@。"
+        },
+        {
+          "step_label": "D｜高血糖",
+          "title": "胰島素缺乏＋反調節激素過量 → 脫水約 6 L",
+          "detail": "周邊無法耗糖、肝腎糖質新生↑、肝醣分解↑ → 高血糖 → 滲透性利尿（osmotic diuresis）→ 脫水約 @@6 L（100 mL/kg）@@、口渴多尿、休克。"
+        },
+        {
+          "step_label": "K｜生酮",
+          "title": "脂肪分解失控 → 三大酮體生成",
+          "detail": "極端缺胰島素無法抑制脂解（lipase↑）→ 游離脂肪酸湧入肝臟（hepatic carnitine↑、malonyl-CoA↓）進入粒線體 β 氧化產生三大酮體：{{past:Acetoacetate}}、{{past:β-hydroxybutyrate}}、{{past:Acetone}}（前兩者為強酸，致噁心嘔吐腹痛）。"
+        },
+        {
+          "step_label": "A｜酸中毒",
+          "title": "三大診斷標準與 Euglycemic DKA 例外",
+          "detail": "1. {{past:血糖 > 250 mg/dL}}（==例外：懷孕、酗酒或 SGLT2i 可出現血糖 < 250 的 Euglycemic DKA！==）\n2. 顯著酮症：血酮 ≥ 2+／尿酮（+）\n3. 高 Anion Gap 代謝酸中毒：=={{past:pH < 7.3}} 且 {{past:HCO₃⁻ ≤ 15 mEq/L}}==（呼吸代償為 @@Kussmaul's 快深呼吸與丙酮水果味@@）。"
+        }
+      ]
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "HHS（高滲透壓高血糖狀態）：機轉、高黏稠血栓與表現",
+      "subtitle": "尚存少量胰島素足以抑制生酮，但極度脫水 10 L 與高滲透壓（> 320）使死亡率高達 10–50%！",
+      "source_ref": "PPT p.32–35｜共筆 p.11–12",
+      "columns": [
+        {
+          "title": "為什麼 HHS「超高血糖卻不太生酮」？",
+          "bullets": [
+            {
+              "head": "殘餘胰島素的關鍵保護作用",
+              "body": "HHS 是 @@Type 2 DM 最嚴重的急性併發症@@，多發生於年長者（> 65 歲）。病患仍保有少量內源性胰島素——@@雖不足以壓低血糖，卻足夠抑制脂肪分解與大量生酮@@，因此通常無明顯酮酸中毒（pH > 7.3、HCO₃⁻ > 15）。"
+            },
+            {
+              "head": "惡性脫水與高死亡率（10–50%）",
+              "body": "加上常見誘因（感染、心腦血管急症、不規則用藥）與年長者@@口渴感遲鈍／無法自行喝水@@，腎臟灌流下降排糖變少，使血糖一路飆破 600–1000 mg/dL。因初期少了 DKA 的噁心嘔吐，往往很晚才就醫，死亡率遠高於 DKA！"
+            },
+            {
+              "head": "重疊狀態（Ketotic hyperosmolar syndrome）",
+              "body": "DKA 與 HHS 並非絕對互斥，臨床上可以同時重疊出現（死亡率更高！）。"
+            }
+          ]
+        },
+        {
+          "title": "臨床表現與三大致命陷阱",
+          "bullets": [
+            {
+              "head": "極度脫水與神經學症狀（50% 昏迷）",
+              "body": "脫水達 @@10–15%（約 10 L，150 mL/kg）@@，皮膚黏膜乾燥無彈性、低血壓休克；約 @@50% 發生昏迷@@（與滲透壓及血鈉變化有關），也可出現@@類腦中風、局限性抽筋或不自主動作@@，易跌倒頭部外傷！"
+            },
+            {
+              "head": "低血壓 ＋ 高黏稠度 → 全身血栓！",
+              "body": "極度血管內體液萎縮導致低血壓與血液高黏稠度（hyperviscosity），容易併發@@冠狀動脈、腦部、肺部與腸繫膜（mesenteric）血管血栓栓塞疾病@@。",
+              "exam": true
+            },
+            {
+              "head": "診斷條件",
+              "body": "{{past:血糖 > 600 mg/dL}}、pH > 7.3、HCO₃⁻ > 15（或 > 20）mEq/L、=={{past:血漿滲透壓 > 320 mOsm/kg}}==、重度脫水（3+）與明顯神經學意識變化。"
+            }
+          ]
         }
       ]
     },
     {
       "layout": "comparison_table",
       "title": "糖尿病兩大急性併發症完整比較：DKA vs HHS",
-      "subtitle": "林時逸醫師最愛出臨床模擬題（Mr. Lin DKA & Mrs. Chen HHS）！抓緊 pH、酮體、滲透壓與脫水量差異",
+      "subtitle": "林時逸醫師最愛出臨床模擬題（Mr. Lin DKA & Mrs. Chen HHS）！抓緊 pH、酮體、滲透壓與脫水量",
       "source_ref": "PPT p.20–38｜共筆 p.9–14",
       "headers": [
         "比較項目",
@@ -199,96 +421,112 @@ window.ENDO_LECTURES["15"] = {
       "rows": [
         [
           "好發族群與類型",
-          "多見於 @@Type 1 DM@@、年輕人（< 65 歲）、女性較多；==但 Type 2 DM 也有可能發生！==",
-          "Type 2 DM 最嚴重急性併發症；多見於@@年長者（> 65 歲）@@；Type 1 少見"
+          "年輕（< 65 歲）、女性、Type 1 為主；==但 Type 2 DM 也會發生！==",
+          "年長（> 65 歲）、Type 2 DM 最嚴重急症（Type 1 少見）"
         ],
         [
-          "死亡率",
-          "@@1–5%@@（死因：2/3 敗血性休克、1/3 呼吸窘迫症）",
-          "高達 @@10–50%@@（因初期無明顯嘔吐症狀，就醫較晚）"
-        ],
-        [
-          "核心機轉",
-          "極度缺乏胰島素＋反調節激素↑ → 脂肪分解（Lipase↑、Carnitine↑、Malonyl CoA↓）入粒線體產生三大酮體：{{past:Acetoacetate}}、{{past:β-hydroxybutyrate}}、{{past:Acetone}}",
-          "胰島素缺乏／阻抗＋常見誘因（感染、心腦血管急症、停藥）＋口渴感遲鈍無法補水 → 極度脫水＋腎損傷排尿減少 → 惡性高血糖"
-        ],
-        [
-          "典型症狀",
-          "高血糖多尿口渴；酸血症致 @@Kussmaul's 呼吸（快＋深）與丙酮水果味@@；酮體致噁心嘔吐腹痛；脫水休克",
-          "嚴重脫水（3+）、@@昏迷（50%）@@、類腦中風／局限性抽筋與跌倒外傷；低血壓與血液高黏稠度易引發@@冠狀／腦／肺／腸繫膜血管血栓@@"
+          "死亡率與死因",
+          "@@1–5%@@（2/3 敗血性休克、1/3 呼吸窘迫症）",
+          "高達 @@10–50%@@（症狀較隱匿就醫晚）"
         ],
         [
           "診斷血糖",
-          "{{past:血糖 > 250 mg/dL}}（註：懷孕或酗酒可發生 Euglycemic DKA）",
+          "{{past:血糖 > 250 mg/dL}}（懷孕／酗酒可 Euglycemic）",
           "{{past:血糖 > 600 mg/dL}}"
         ],
         [
           "酸鹼與酮體",
-          "=={{past:pH < 7.3}} 且 {{past:HCO₃⁻ ≤ 15 mEq/L}}==（高 Anion Gap 代謝酸中毒）；血酮 ≥ 2+／尿酮（+）",
-          "@@pH > 7.3@@ 且 HCO₃⁻ > 15（或 > 20）mEq/L；通常無明顯酮體（可與 DKA 重疊稱 ketotic hyperosmolar syndrome）"
+          "=={{past:pH < 7.3}}、{{past:HCO₃⁻ ≤ 15}}==（高 AG）；血酮 ≥ 2+",
+          "@@pH > 7.3@@、HCO₃⁻ > 15（或 > 20）；通常無顯著酮體"
         ],
         [
           "有效滲透壓",
-          "通常輕度上升或正常",
-          "=={{past:血漿滲透壓 > 320 mOsm/kg}}==（{{past:2 Na⁺ + Glucose/18}}）"
+          "輕度上升或正常",
+          "=={{past:血漿滲透壓 > 320 mOsm/kg}}=="
         ],
         [
-          "估計脫水量與治療首位",
-          "脫水約 @@6 L（100 mL/kg）@@；同時進行胰島素＋補液＋補鉀＋處理誘因",
-          "@@{{past:脫水 10 L}}（150 mL/kg）@@；@@積極補水為第一且最重要治療！@@"
+          "估計脫水量",
+          "約 @@6 L（100 mL/kg）@@",
+          "約 @@{{past:脫水 10 L}}（150 mL/kg）@@"
+        ],
+        [
+          "治療第一優先",
+          "胰島素＋補水＋補鉀（重度才給 NaHCO₃）",
+          "@@積極補水為第一且最重要治療！@@（不需常規給 NaHCO₃）"
         ]
       ],
       "footer": {
         "kind": "tip",
-        "title": "DKA 與 HHS 共同關鍵：衛教可以預防！",
-        "body": "歷屆考題最常把正確觀念改成「Prevention of HHS / DKA is @@NOT possible@@ through proper patient education」。牢記：@@妥善衛教與生病期間主動與醫護溝通，確實能預防 DKA 與 HHS！@@"
+        "title": "DKA 與 HHS 共同萬年考點：衛教確實可以預防！",
+        "body": "歷屆考題最常把正確觀念改成「Prevention of HHS / DKA is @@NOT possible@@ through proper patient education」。記死：@@妥善衛教與生病期間主動就醫溝通，確實能有效預防 DKA 與 HHS！@@"
       }
     },
     {
       "layout": "contrast_columns",
-      "title": "DKA / HHS 治療大原則與有效滲透壓計算演練",
-      "subtitle": "重點掌握輸液先後、低血鉀陷阱（K < 3.3 先補鉀再給胰島素）與 NaHCO₃ 嚴格適應症",
-      "source_ref": "PPT p.27–38｜共筆 p.10–12",
+      "title": "四大臨床必算公式實戰演練（HHS 滲透壓年年必考！）",
+      "subtitle": "把「有效滲透壓、校正血鈉、陰離子間隙、HCO₃⁻ 缺損量」一次算懂，考場秒殺 Mrs. Chen 計算題",
+      "source_ref": "PPT p.26, 35｜共筆 p.11–12, 16–18",
       "columns": [
         {
-          "title": "DKA／HHS 治療四大支柱",
+          "title": "公式 1 & 2：有效滲透壓 & 校正血鈉",
           "bullets": [
             {
-              "head": "1. 液體補充（HHS 最優先！）",
-              "body": "- 估計缺水：DKA @@6 L@@ vs HHS @@10 L@@。\n- 低血容休克：N/S 快速輸注 15–20 mL/kg × 60 min，再 1 L/hr × 2–3 hr。\n- 輕微低血壓依血鈉調整：高／正常血鈉用 half saline（0.45% NaCl），低血鈉用 N/S（0.9% NaCl）。"
+              "head": "1. 有效血清滲透壓（Effective osmolarity，必考！）",
+              "body": "公式：@@2 × Na⁺ + Glucose (mg/dL) ÷ 18@@（註：BUN 可自由進出細胞膜，不算在有效滲透壓裡！）\n- 歷屆原題代入（Mrs. Chen / Mrs. Lin：Na = @@154@@、Glu = @@720@@）：\n  2 × 154 ＝ 308\n  720 ÷ 18 ＝ 40\n  合計 ＝ @@308 + 40 = 348 mOsm/kg@@（> 320，確診 HHS！）\n==考古陷阱固定寫成「around 294 mOsm/L」，秒殺判錯！==",
+              "exam": true
             },
             {
-              "head": "2. 胰島素補充（Regular Insulin）",
-              "body": "- DKA：初始 0.1 U/kg IV bolus，維持 0.1 U/kg/hr；第一小時血糖未降 50–70 mg/dL 則調升 50–100%；轉 SC 時需 @@IV 與 SC 重疊 > 0.5–1 hr@@。\n- HHS：初始 5–10 U IV bolus，維持 0.1–0.15 U/kg/hr。"
-            },
-            {
-              "head": "3. 鉀離子補充（必防低血鉀心律不整！）",
-              "body": "酸血症＋脫水會掩蓋真實缺鉀（總流失 3–5 mmol/kg），給胰島素與補液後血鉀驟降：\n- K ≥ 5.5 mEq/L → 暫緩補鉀。\n- 3.3 ≤ K < 5.5 → 補 20–30 mEq/L。\n- ==K < 3.3 → 先行補鉀 40 mEq/hr，胰島素延遲 60–90 分鐘！==（監測 EKG 與 Q2H 追鉀）"
-            },
-            {
-              "head": "4. NaHCO₃ 校正酸中毒（非常規使用！）",
-              "body": "==目前不建議常規給予！== 僅限休克或昏迷、嚴重酸血症（pH < 7.1 或 < 7.0）、緩衝耗竭（NaHCO₃ < 5）、酸血症誘發心肺異常或嚴重高血鉀時才考慮使用。"
+              "head": "2. 校正血鈉（Corrected Na⁺，臨床補充）",
+              "body": "高血糖會把細胞內水份拉到血管裡「稀釋」血鈉（假性低血鈉）。\n- 經驗公式：血糖每高出 100 mg/dL，校正血鈉加上 @@1.6 mEq/L@@（極高血糖 > 400 時常用 @@2.4 mEq/L@@）。\n- 範例（Mrs. Chen：Na 154、Glu 720）：比 100 多出 620（約 6.2 個 100），154 + 6.2 × 1.6 ≈ @@164 mEq/L@@（真實嚴重高血鈉缺水！所以之後常須換用 0.45% half saline）。"
             }
           ]
         },
         {
-          "title": "有效滲透壓計算實戰（必考！）",
+          "title": "公式 3 & 4：陰離子間隙 & HCO₃⁻ 缺損量",
           "bullets": [
             {
-              "head": "核心公式",
-              "body": "@@Effective osmolarity (mOsm/kg)@@ ＝ ==2 × Na⁺ + Glucose (mg/dL) ÷ 18==",
-              "exam": true
+              "head": "3. 陰離子間隙（Anion Gap, AG）",
+              "body": "公式：@@AG = Na⁺ − (Cl⁻ + HCO₃⁻)@@（正常約 8–12 mEq/L）。\n- 範例（Mr. Lin）：Na 135、HCO₃⁻ 14，題目已給 @@AG = 24@@（> 12，代表血液中有未測得的強酸陰離子，即 DKA 酮體！）。"
             },
             {
-              "head": "歷屆原題代入計算（Mrs. Chen / Mrs. Lin）",
-              "body": "條件：血鈉 Na = @@154 mEq/L@@、血糖 Glucose = @@720 mg/dL@@、pH 7.3、HCO₃⁻ 18 mEq/L。\n- 2 × 154 = 308\n- 720 ÷ 18 = 40\n- 合計 = @@308 + 40 = 348 mOsm/kg@@（> 320，確診 HHS！）\n==考古陷阱固定寫成「around 294 mOsm/L」，秒殺判錯！==",
-              "exam": true
-            },
-            {
-              "head": "最後一步（課堂補充）",
-              "body": "務必同步搜尋並@@治療誘發因子（precipitating factors）@@，如感染（肺炎／泌尿道感染）、心肌梗塞、腦中風或藥物未規則使用。"
+              "head": "4. 碳酸氫根缺損量概念（HCO₃⁻ deficit，補充）",
+              "body": "概念公式：@@0.5 × 體重(kg) × (目標 HCO₃⁻ − 實測 HCO₃⁻)@@。\n- 但臨床鐵律：==DKA 給胰島素就會自動把酮體代謝回 HCO₃⁻，絕不能照缺損量一次補滿！== 僅在極重度酸血症（如 pH < 6.9 / 7.0）才少量稀釋緩慢給予（見下頁）。"
             }
           ]
+        }
+      ]
+    },
+    {
+      "layout": "pathway_steps",
+      "title": "DKA / HHS 治療五大支柱（K⁺ < 3.3 是保命紅線！）",
+      "subtitle": "補液 → 胰島素 → 補鉀防心律不整 → 重度才給 NaHCO₃ → 避開腦水腫並治療誘因",
+      "source_ref": "PPT p.27–31, 36–38｜共筆 p.10–12",
+      "prose": "急性高血糖急症治療的順序比劑量更重要！尤其@@胰島素與酸血症改善都會把鉀離子瞬間掃進細胞內@@，沒先看鉀就推胰島素可能直接引發致死性心律不整：",
+      "steps": [
+        {
+          "step_label": "支柱 1｜液體",
+          "title": "輸液補充（HHS 第一優先！估計缺水 DKA 6L／HHS 10L）",
+          "detail": "- 低血容休克：++N/S（0.9% NaCl）15–20 mL/kg × 60 min++，接續 1 L/hr × 2–3 hr。\n- 輕微低血壓依校正血鈉調整：高／正常血鈉改 ++half saline（0.45% NaCl）250–500 mL/hr++；低血鈉續用 0.9% N/S。"
+        },
+        {
+          "step_label": "支柱 2｜胰島素",
+          "title": "Regular Insulin 靜脈輸注與 SC 重疊規則",
+          "detail": "- DKA：初始 10–15 U（0.1 U/kg）IV bolus → 維持 0.1 U/kg/hr（1 hr 血糖未降 50–70 mg/dL 則調升 50–100%；AG 正常／HCO₃⁻ > 15 降為 1–2 U/hr）。HHS：5–10 U bolus → 0.1–0.15 U/kg/hr。\n- @@轉皮下（SC）胰島素時，必須先與 IV 重疊 1–2 小時（PPT ≥ 0.5–1 hr）再停點滴@@，防反彈性酮酸中毒！"
+        },
+        {
+          "step_label": "支柱 3｜鉀離子",
+          "title": "防致命低血鉀（總流失 3–5 mmol/kg，必追 EKG 與 Q2H 血鉀）",
+          "detail": "- K⁺ ≥ 5.5 mEq/L → 暫緩補鉀。\n- 3.3 ≤ K⁺ < 5.5 mEq/L → 每公升輸液補 20–30 mEq KCl。\n- ==紅線警報：K⁺ < 3.3 mEq/L → 先行補鉀 40 mEq/hr，胰島素必須延遲 60–90 分鐘！=="
+        },
+        {
+          "step_label": "支柱 4｜酸中毒",
+          "title": "NaHCO₃ 非常規使用（僅極重症考慮）",
+          "detail": "==目前不建議常規給予 NaHCO₃！== 僅限：① 休克或昏迷、② 極重度酸血症（@@pH < 6.9／< 7.0 或 PPT 寫 < 7.1@@）、③ 緩衝耗竭（NaHCO₃ < 5）、④ 酸血症致心肺異常或嚴重高血鉀時，才以 50–100 mEq 稀釋於 1 L half saline 輸注 30–60 min。"
+        },
+        {
+          "step_label": "支柱 5｜安全",
+          "title": "避免腦水腫（cerebral edema）與處理誘因",
+          "detail": "降糖與降滲透壓切忌過快（尤其兒童 DKA 易發生腦水腫！）；全程同步搜尋並@@治療誘發因子（感染、心肌梗塞、中風、停藥）@@。"
         }
       ]
     },
@@ -299,10 +537,15 @@ window.ENDO_LECTURES["15"] = {
       "source_ref": "PPT p.39｜共筆 p.12（Diabetes Care 2009;32(7):1335-43）",
       "image": "lec_15_fig_4.jpg",
       "caption": "圖 4：高血糖急症（DKA / HHS）四大處理軌道整合圖：IV Fluids（依血鈉選 0.45% vs 0.9% NaCl）、Bicarbonate（僅極重度酸血症）、Regular Insulin（血糖達 DKA 200 / HHS 300 時調降並改加 D5W）、Potassium（K < 3.3 先補鉀暫緩胰島素）。",
+      "prose": "實戰中最容易出錯的時刻是「血糖終於降下來了，但酮酸中毒還沒完全解開」。這張 2009 年經典指引流程圖精準定義了切換點滴與銜接皮下胰島素的時機：",
       "bullets": [
         {
-          "head": "流程圖臨床精華",
-          "body": "- DKA 血糖降至 @@200 mg/dL@@ 或 HHS 降至 @@300 mg/dL@@ 時，輸液改為 D5 + 0.45% NaCl 並調降胰島素，避免低血糖與滲透壓驟降。\n- 症狀緩解且能進食後，轉為皮下（SC）胰島素時必須@@先重疊靜脈（IV）1–2 小時@@再關閉點滴，防止反彈性酮酸中毒。"
+          "head": "兩大防低血糖／防腦水腫切換點",
+          "body": "- @@DKA 血糖降至 200 mg/dL@@（且 AG 仍未正常）或 @@HHS 血糖降至 300 mg/dL@@ 時，輸液改換成 ++D5 + 0.45% NaCl++ 並調降胰島素流速，讓胰島素繼續清除酮體同時不致低血糖或滲透壓驟降。"
+        },
+        {
+          "head": "停點滴前最後一關：Overlap 1–2 小時",
+          "body": "確認病人意識清醒、能經口進食且酸中毒已解除（DKA 緩解指標：血糖 < 200 且滿足 pH > 7.3、HCO₃⁻ ≥ 15、AG ≤ 12 中任兩項）後，@@先打皮下胰島素並重疊 IV 1–2 小時再關點滴@@。"
         }
       ]
     },
@@ -363,8 +606,8 @@ window.ENDO_LECTURES["15"] = {
           "body": "Insulin↓（80–85，早於症狀）→ Glucagon↑（65–70）→ Epinephrine↑ → Cortisol / GH（> 4 小時才幫上忙）。空腹維持靠肝醣分解與@@肝腎（非肌肉）糖質新生@@。"
         },
         {
-          "head": "Whipple's Triad 與不自覺症",
-          "body": "症狀＋精準血漿血糖 < 55 mg/dL＋補糖緩解；實驗室 < 45–50 mg/dL。反覆低血糖導致@@低血糖不自覺症@@（自律神經警訊消失）。"
+          "head": "Whipple's Triad 與 HAAF",
+          "body": "症狀＋精準血漿血糖 < 55 mg/dL＋補糖緩解；實驗室 < 45–50 mg/dL。反覆低血糖導致@@低血糖不自覺症（HAAF）@@，嚴格避開 2–3 週有機會恢復。"
         },
         {
           "head": "Insulin vs C-peptide 鑑別表",
@@ -379,8 +622,8 @@ window.ENDO_LECTURES["15"] = {
           "body": "年老 Type 2、Glu > 600、pH > 7.3、@@2Na⁺ + Glu/18 > 320 mOsm/kg@@、脫水 10 L（補水第一優先）、死亡率 10–50%、高黏稠度易血栓。"
         },
         {
-          "head": "鉀離子安全防線",
-          "body": "開始治療後血鉀驟降易致命心律不整；@@K < 3.3 mEq/L 必須先補鉀再給胰島素@@。"
+          "head": "鉀離子紅線與 SC 重疊",
+          "body": "@@K < 3.3 mEq/L 必須先補鉀再給胰島素@@；DKA 200 / HHS 300 換加 D5W；轉 SC 胰島素前重疊 IV 1–2 小時。"
         },
         {
           "head": "衛教無敵",
@@ -388,24 +631,7 @@ window.ENDO_LECTURES["15"] = {
         }
       ],
       "mnemonic_title": "四大秒殺口訣",
-      "mnemonics": [
-        {
-          "code": "一胰・二升・三腎上・四久",
-          "desc": "Insulin↓（早於症狀）→ Glucagon↑ → Epinephrine↑（自律警訊）→ Cortisol / GH（> 4hr）。"
-        },
-        {
-          "code": "C 肽分內外",
-          "desc": "高 Ins 低 C → 外源注射；高 Ins 高 C → 內源（SU 藥物 / Insulinoma / 抗體）；低 Ins → 肝腎 / IGF-2 腫瘤。"
-        },
-        {
-          "code": "DKA 250・7.3・15・6L",
-          "desc": "Glu > 250、pH < 7.3、HCO₃⁻ ≤ 15、脫水 6 L；T2DM 也會得，NaHCO₃ 重症才給。"
-        },
-        {
-          "code": "HHS 600・320・10L",
-          "desc": "Glu > 600、2Na⁺ + Glu/18 > 320（題目 154/720 = 348！）、脫水 10 L，補水第一優先。"
-        }
-      ]
+      "mnemonics": "1. @@一胰・二升・三腎上・四久@@：Insulin↓（早於症狀）→ Glucagon↑ → Epinephrine↑（自律警訊）→ Cortisol / GH（> 4hr）。\n2. @@C 肽分內外@@：高 Ins 低 C → 外源注射；高 Ins 高 C → 內源（SU 藥物 / Insulinoma / 抗體）；低 Ins → 肝腎 / IGF-2 腫瘤。\n3. @@DKA 250・7.3・15・6L@@：Glu > 250、pH < 7.3、HCO₃⁻ ≤ 15、脫水 6 L；T2DM 也會得，NaHCO₃ 重症才給。\n4. @@HHS 600・320・10L@@：Glu > 600、2Na⁺ + Glu/18 > 320（題目 154/720 = 348！）、脫水 10 L，補水第一優先。"
     }
   ],
   "quizzes": [
