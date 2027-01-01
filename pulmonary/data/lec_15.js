@@ -14,39 +14,44 @@ window.PULM_LECTURES["15"] = {
   "sections": [
     {
       "layout": "editorial_lead",
-      "title": "課程總覽與零基礎導讀：肺癌外科手術與兩大必背星號題",
-      "subtitle": "從低劑量 CT 篩檢、單孔 VATS 與肺切除範圍，一路掌握轉移肺瘤準則與良性腫瘤冠軍",
+      "title": "課程總覽與零基礎導讀：肺臟外科手術（肺癌篩檢 × 微創 × 定位 × 圍術期新證據）",
+      "subtitle": "許瀚水醫師｜整合「112–117 五連考超佛心考古」與「2026 新版英文 AI 投影片（JCOG/CALGB/ADAURA）」",
       "source_ref": "PPT p.1–56｜共筆 p.1–21",
       "paragraphs": [
-        "本堂課雖名為「肺臟手術」，但臨床上超過 80% 的應用都集中在@@非小細胞肺癌（NSCLC）的早期發現與精準微創切除@@。許瀚水醫師強調的核心觀念非常清楚：肺癌難以完全預防，只能依靠@@低劑量電腦斷層（LDCT）篩檢早期發現、早期開刀治療@@，才能真正降低死亡率。",
-        "今年簡報以全新排版介紹了許多大型臨床試驗（如 JCOG0802/0804、CALGB 140503 與圍手術期免疫／標靶治療），核心結論其實很友善——@@「切得小不一定比較差，依 GGO/CTR 生物特性決定切除範圍」@@。考試面則屬於高度重複的魔法題型，務必把六大高頻考點一次收齊！"
+        "肺癌長年盤踞台灣十大癌症發生率與死亡率之首（分別在男女單獨不是第一，但總和第一！2022 年標準化死亡率達 **43.1 / 100,000**）。受惠於低劑量電腦斷層（LDCT）篩檢普及，台灣肺癌確診越來越早、結節越來越小，胸腔外科也從傷口長達 60 cm 的傳統大開胸，進化到 **95% 以上皆採微創 VATS（特別是單孔 Uniportal VATS）** 搭配 Hybrid OR 定位的精準切除時代。",
+        "本單元考點超級友善：務必記死共筆打星號的兩大秒殺名詞（上課沒細講卻連年照考）＝ **{{prof:Sarcomatoid carcinoma}}（最少見肺癌）** 與 **{{prof:Hamartoma}}（最常見良性肺腫瘤）**；加上致病因子 vs 術前生理評估（**無 Sex 性別陷阱！**）、肺轉移切除準則與 Stage I 首選手術。同時完整收錄新版投影片所有臨床數據與手術細節。"
       ],
       "bullets": [
         {
-          "head": "共筆雙星號必背（上課常略提但愛考）",
-          "body": "{{prof:Sarcomatoid carcinoma}} ＝ ==最少見的肺癌類型==（< 5%）；{{prof:Hamartoma（錯構瘤）}} ＝ ==最常見的良性肺部腫瘤==。",
+          "head": "兩大共筆星號秒殺名詞",
+          "body": "**最少見肺癌** ＝ {{past:Sarcomatoid carcinoma}}（<5%，112–117 五連考！）；**最常見良性肺腫瘤** ＝ {{past:Hamartoma}}（錯構瘤，116-42，次為 Sclerosing hemangioma）。",
           "exam": true
         },
         {
-          "head": "兩大因素清單千萬別搞混",
-          "body": "{{past:肺癌危險因子}}包含 Sex/Gender（性別）、Tobacco、Family history、Radon 等；但{{past:術前生理評估考量}}@@不包含 Sex（性別）@@！",
+          "head": "致病因子 vs 術前評估（性別陷阱！）",
+          "body": "**致病因子（有性別！）**：抽菸/二手菸、家族史、**性別**、COPD/纖維化、**氡氣**、PM2.5、石綿。**術前生理評估（無 Sex！）**：年齡、肺功能、心臟、抽菸史、行動力、V/Q scan、復健（116-40 正解 Sex！）。",
           "exam": true
         },
         {
-          "head": "早期治療與轉移瘤原則",
-          "body": "{{past:Stage I 肺癌首選為手術切除}}；轉移性肺腫瘤切除須符合五大準則（原發已控制、所有結節皆可切、術後肺功能足夠、無胸腔外轉移）。",
+          "head": "早期治療與肺轉移切除標準",
+          "body": "**Stage I 首選** ＝ {{past:手術切除（Surgery）}}（116-41）；**肺轉移切除 4 要件**：原發控制、無胸外轉移、所有結節皆可切除、術後肺功能足夠（112–115 四連考！）。",
+          "exam": true
+        },
+        {
+          "head": "次肺葉切除與圍術期新證據",
+          "body": "GGO（CTR≤0.25）**JCOG0804**：5yr RFS **>99%**；實性 ≤2 cm **JCOG0802**：肺節切除 OS **優於** 肺葉（94.3% vs 91.1%）；**ADAURA** Osimertinib **HR 0.17**。",
           "exam": true
         }
       ],
-      "exam_focus": "==112–117 連年高頻必考清單（投報率極高）==：\n1. {{prof:肺癌危險因子}}（Predisposing factors）：{{past:Tobacco exposure}}、{{past:Family history}}、{{past:Gender}}、{{past:Radon exposure}}、PM2.5、石棉、其他肺病與飲食 → 考題常選 All of the above。\n2. {{prof:最少見肺癌（★星號題）}}：{{past:Sarcomatoid carcinoma}}（112–115, 117-35 連考）；最常見為 Adenocarcinoma（全球 40%、台灣約 65–70%）。\n3. {{prof:肺切除術前生理考量}}：{{past:Age}}、{{past:Pulmonary function}}、{{past:Heart condition}}、{{past:Smoking history}}、日常行動力與 V/Q scan；!!不含 Sex（性別）!!（116-40 陷阱）。\n4. {{prof:Stage I 肺癌首選治療}}：{{past:Surgery}}（116-41）。\n5. {{prof:肺轉移瘤切除準則}}：{{past:Control of primary tumor}}、{{past:all nodules resectable}}、{{past:pulmonary reserve}}、{{past:no extrathoracic mets}}。\n6. {{prof:最常見良性肺腫瘤（★星號題）}}：{{past:Hamartoma}}（116-42），次要認識 Sclerosing hemangioma（pneumocytoma）。",
-      "skip_scope": "!!以下細節老師帶過或僅供臨床興趣（考前可略讀）!!：\n1. 傳統開胸術式（Posterior/Posterolateral thoracotomy）的多層肌肉縫合步驟（現代佔 < 5%）。\n2. 支氣管肺節（bronchopulmonary segments）細部名稱背誦（老師說看看就好）。\n3. 臨床試驗精確 HR 與 CI 統計數字（掌握「GGO 主導與 ≤ 2 cm 周邊實性腫瘤可做 sublobar resection」的大原則即可）。\n4. 111 級以前舊老師考題（如 MVV、CPET、VO2 max、術後 ICU/HDU 收治條件），本年度未特別教導。",
-      "study_route": "先讀 p.3 掌握肺癌流行病學、組織學比例（★星號題）與危險因子 → p.4–5 看懂 VATS 微創演進與四種肺切除範圍 → p.6 熟悉術前生理評估（不含 Sex！）與第 9 版分期 → p.7–8 理解 LDCT 篩檢、GGO/CTR、定位技術與次肺葉切除試驗 → p.9 速覽 N2 晚期與圍手術期治療 → p.10 熟背轉移瘤切除準則與 Hamartoma → p.11 認識肺移植適應症 → p.12–13 用魔法題目與總結檢核表驗收。"
+      "exam_focus": "1. **112–117 五連考鐵膽區**：① 致病因子（Tobacco/Family hx/Gender/Radon 全對）；② 最少見肺癌＝**Sarcomatoid carcinoma**；③ 術前生理評估不含 **Sex**（116-40）；④ 肺轉移切除 4 準則；⑤ Stage I 首選＝**Surgery**；⑥ 最常見良性腫瘤＝**Hamartoma**。\n2. **舊題補充（110–111）**：肺葉切除最常見重大併發症為 **Respiratory complications**；術前評估含 CPET/FEV1/DLCO/VO2 max（**不含 MVV**）；預計術後用 NIV 者轉 ICU/HDU。\n3. **2026 新版投影片**：PM2.5 *Nature 2023* 腫瘤促進者、LDCT（NLST 降 20%）、CTR×大小 JCOG 表、Mobile CT vs Hybrid OR 比較、IASLC 9th N2a/N2b、四大圍術期試驗。",
+      "skip_scope": "以下為投影片收錄但老師課堂帶過或屬較進階／舊題參考，本講義仍完整教學並標灰：\n- **傳統開胸後側切開（Posterolateral thoracotomy）細節**（傷口約 60 cm、多層肌肉縫合）。\n- **IASLC 第 9 版 TNM 細表**與 **非惡性發炎性肺病手術**（氣泡肺、肺膿瘍、NTM 空洞、肺隔離症）。\n- **110–111 舊老師 CPET / MVV / ICU 適應症題目**。",
+      "study_route": "依序精讀 p.3–4 台灣肺癌流行病學、組織學比例、8 大致病因子與 LDCT → p.5–6 傳統開胸 vs Uniportal VATS、肺節解剖與四種切除範圍 → p.7 術前生理評估（無 Sex！）與分期原則 → p.8–10 GGO/CTR 策略表、定位技術（ICG/Hybrid OR）與次肺葉四大試驗 → p.11 N2 決策與圍術期四大試驗 → p.12–13 肺轉移 4 標準、良性腫瘤（Hamartoma）與肺移植 → p.14 考前檢核表＋11 題考古驗收。"
     },
     {
-      "layout": "narrative_figure",
-      "title": "肺癌流行病學、組織學比例與{{prof:危險因子（必考）}}",
-      "subtitle": "台灣發生率與死亡率雙料第一；特別鎖定 ★ 最少見肺癌 Sarcomatoid carcinoma",
-      "source_ref": "PPT p.3–9｜共筆 p.2–3, 12, 21",
+      "layout": "figure_study",
+      "title": "台灣肺癌流行病學、組織學比例與 8 大致病因子",
+      "subtitle": "反差必背：台灣最常見＝肺腺癌（65%–70%）；全球最少見正解＝Sarcomatoid carcinoma！",
+      "source_ref": "PPT p.4–9｜共筆 p.2–3, 12, 18",
       "fig_pos": "right",
       "figures": [
         {
@@ -54,93 +59,106 @@ window.PULM_LECTURES["15"] = {
           "caption": "全球肺癌組織學分布比例：SCLC 佔 15%；NSCLC 佔 85%（Adenocarcinoma 40%、Squamous cell carcinoma 30%、Large cell carcinoma 10%、Other 5%）。台灣肺腺癌比例更高達約 65–70%。"
         }
       ],
-      "prose": "台灣肺癌標準化死亡率從 2012 年的 37.2 上升至 2022 年的 43.1（每十萬人），高居十大癌症之首。國健署已針對具家族史或重度吸菸者提供@@每兩年一次免費 LDCT 篩檢@@，希望提高早期可開刀比例而非僅依賴晚期治癒率。",
+      "panel_title": "台灣死因之首、存活率變遷與致癌因子",
+      "prose": "氣管、支氣管與肺癌是台灣 **發生率與死亡率總和第一名** 的癌症（標準化死亡率自 2012 年 **37.2** 升至 2022 年 **43.1 / 100,000，+16%**）。許醫師強調肺癌目前「**無法完全預防，只能早期發現早期治療**」：早期能開刀比例僅 2 成（死亡率高達 9 成），如今透過篩檢拉高早期比例，存活率已顯著提升至 3–5 成（**關鍵在於增加早期發現比例，而非只靠末期新藥！**）。",
       "bullets": [
         {
-          "head": "{{prof:★ 星號必背：最少見 vs 最常見肺癌}}",
-          "body": "- ==最少見肺癌（112–115, 117-35 連考）==：{{past:Sarcomatoid carcinoma}}（肉瘤樣癌，佔比 < 5%）。\n- ==最常見肺癌==：@@Adenocarcinoma（肺腺癌）@@（全球約 40%；台灣約 65–70%）。\n- 其餘比例：Squamous cell carcinoma（30%）、Small cell carcinoma（15%）、Large cell carcinoma（10%）。",
+          "head": "組織學比例（右圖必背・5 連考名詞！）",
+          "body": "- **SCLC（小細胞癌）**：**15%**（大多不適合開刀，治療主力在 NSCLC！）。\n- **NSCLC（非小細胞癌）**：**85%** —— ① **Adenocarcinoma（肺腺癌，全球 40%、台灣高達 65%–70%！）**；② **Squamous cell carcinoma（鱗癌，30%）**；③ **Large cell carcinoma（大細胞癌，10%）**；④ **Other（5%）**。\n- **共筆星號五連考（112–117）**：**{{past:Sarcomatoid carcinoma}}（肉瘤樣癌，<5%）** 為 **最少見** 的肺癌類型！",
           "exam": true
         },
         {
-          "head": "{{prof:肺癌危險因子}}（Predisposing factors）",
-          "body": "務必熟記以下清單（考題多選 All of the above）：\n- {{past:Tobacco exposure}}（主動吸菸與二手菸）\n- {{past:Family history}}／基因易感性\n- {{past:Gender}}（性別：過去男多於女，現今東亞非吸菸女性肺腺癌急升）\n- {{past:Radon exposure}}（氡氣放射性暴露）\n- @@空氣污染（PM2.5）@@：2023 Nature 研究指出細懸浮微粒如同「腫瘤促進劑（promoter）」，會喚醒氣道上皮中原本休眠的突變細胞株。\n- 其他肺部疾病（COPD、肺纖維化）、職業致癌物（石棉 asbestos）、飲食。",
-          "exam": true
-        },
-        {
-          "head": "肺癌治療大原則",
-          "body": "- {{past:Stage I & II（早期）}}：==手術切除（Surgical resection）為唯一治癒首選==。\n- @@Stage III（局部晚期）@@：跨科團隊會議（MDTD）討論，常先採術前輔助化／放／免疫治療再評估開刀。\n- @@Stage IV（晚期）@@：原則上不開刀，以標靶、免疫、化療或放療為主。"
+          "head": "肺癌 8 大致病因子（112–115 四連考！）",
+          "body": "1. **Tobacco exposure（抽菸與二手菸）**：全球最重要可改變因子。\n2. **Genetic / Family history（家族史）**：台灣國健署已補助有家族史或重度吸菸者 **每兩年一次 LDCT**。\n3. **Gender & Ethnicity（性別與種族）**：過去男＞女，但近年東亞非吸菸女性肺腺癌急升、比例接近（**注意：風險因子「有」性別，術前生理評估「沒有」！**）。\n4. **Other lung diseases**：COPD、肺纖維化與慢性氣道阻塞。\n5. **Radon（氡氣暴露）**：具放射性（115-12）。\n6. **Air pollution（PM2.5 空污）**：*Nature 2023* 突破指出 PM2.5 較非傳統突變劑，而是作為 **「腫瘤促進者（Tumour promoter）」**，喚醒非吸菸者上皮中已休眠的突變細胞株！\n7. **Occupational carcinogens**：石綿（Asbestosis）等。\n8. **Diet（飲食）**：證據相對較弱。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "胸腔手術徑路演進：傳統開胸 vs 單孔微創 VATS",
-      "subtitle": "現代超過 95% 的胸腔外科手術皆採微創 VATS，恢復快、疼痛少、平均 3–5 天出院",
-      "source_ref": "PPT p.12–15｜共筆 p.4–5, 14",
-      "fig_grid": true,
+      "title": "LDCT 低劑量斷層篩檢（NLST 2011）與早期隱匿轉移警訊",
+      "subtitle": "53,454 人證明年度 LDCT 降 20% 肺癌死亡率；但「不是一看到小結節就要馬上切」！",
+      "source_ref": "PPT p.6–7, 22｜共筆 p.3, 8, 13",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_15_fig_6.jpg",
+          "caption": "2011 NLST（NEJM）低劑量 CT 篩檢試驗：收案 53,454 名高風險者進行連續 3 年年度篩檢，LDCT 組相較傳統 CXR 組可降低 20% 肺癌特異性死亡率。"
+        }
+      ],
+      "panel_title": "CXR vs Chest CT、NLST 證據與腫瘤生物學案例",
+      "bullets": [
+        {
+          "head": "CXR vs Chest CT 偵測差異",
+          "body": "- **CXR（胸部 X 光）**：第一線便宜篩檢，主要抓到 **> 2 cm** 的實心大腫瘤或明顯縱隔腫塊。\n- **Chest CT（電腦斷層）**：可發現 **< 1 cm（sub-centimeter）** 小結節、分辨 **毛玻璃（GGO） vs 實心（solid）** 比例，並精準評估縱隔腔侵犯。"
+        },
+        {
+          "head": "2011 NLST 里程碑試驗（NEJM，右圖）",
+          "body": "針對 **53,454 名** 高風險吸菸者執行連續 3 年年度篩檢（**LDCT vs 傳統 CXR**），證實 **LDCT 組相對肺癌特異性死亡率大幅降低 20%**！此後各國（含台灣）積極推動 LDCT，使手術結節越來越小、切除範圍也越切越小。"
+        },
+        {
+          "head": "篩檢雙面刃：不確定肺結節（IPN）與隱匿肋膜轉移",
+          "body": "- **臨床副作用**：LDCT 常抓出難以判定良惡性的小結節（indeterminate pulmonary nodules），引起病人恐慌——務必依大小與實心比例評估，絕非一律急著開刀！\n- **PPT p.7 案例提醒**：一名 33 歲女性健檢 CT 只看到一顆小小的右側結節，胸腔鏡一進去卻發現 **瀰漫性肋膜播散（diffuse pleural studding）** → 提醒我們 **「腫瘤生物學，而不只是大小，才是決定預後的關鍵！」**"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "胸腔外科手術路徑：傳統大開胸 vs 微創單孔 Uniportal VATS",
+      "subtitle": "胸腔手術 >80% 為了肺癌！現代 >95% 採 VATS——單孔 2–3 cm，平均 3–5 天出院！",
+      "source_ref": "PPT p.12–14｜共筆 p.4–5, 14",
+      "fig_pos": "right",
       "figures": [
         {
           "image": "lec_15_fig_2.jpg",
           "caption": "單孔胸腔鏡微創手術（Uniportal VATS）：通常於第 5 肋間前腋線僅開一個 2–3 cm 切口，胸腔鏡與內視鏡器械共用同一通道，減少術後疼痛，但學習曲線較陡。"
-        },
-        {
-          "image": "lec_15_fig_3.jpg",
-          "caption": "支氣管肺節（Bronchopulmonary segments）解剖圖：右肺 3 葉共 10 肺節，左肺 2 葉共 8–10 肺節（常有變異）。每個肺節具獨立動脈、靜脈與支氣管，支氣管血管束鞘決定解剖切除面。"
         }
       ],
-      "panel_title": "傳統手術 vs 微創 VATS 重點比較",
+      "panel_title": "三大傳統切口 vs 北榮「3 孔 → 2 孔 → 單孔」進化史",
       "bullets": [
         {
-          "head": "傳統開胸手術（佔比 < 5%）",
-          "body": "- @@Median sternotomy（正中胸骨切開）@@：適於雙側病灶、前縱隔巨大腫瘤或合併心臟手術。\n- @@Posterior thoracotomy（後方開胸）@@：經典用於肺尖腫瘤（Pancoast / superior sulcus tumor）與胸壁大範圍整塊切除。\n- 缺點：傷口長且切開多層肌肉，術後疼痛與復原較難。"
+          "head": "傳統開胸切口（Open incisions，現代佔比 < 5%）",
+          "body": "- **Median sternotomy（正中胸骨切開）**：縱向劈開胸骨，同時進入雙側胸腔與心臟，適合 **雙側手術、合併心臟手術或縱隔腫瘤**，但恢復較長且有胸骨併發症風險。\n- **Posterior thoracotomy（後方開胸）**：經典用於 **肺尖腫瘤（Superior sulcus / Pancoast tumor）**，切開背闊肌與斜方肌，可整塊切除受侵犯胸壁與神經血管。\n- **Posterolateral thoracotomy（後側開胸，傷口長約 60 cm）**：視野極廣但須切開多層肌肉並逐層縫回，現代僅保留給 **極大型腫瘤或嚴重出血**。",
+          "low_priority": true
         },
         {
-          "head": "Multiport VATS → Uniportal VATS（佔比 > 95%）",
-          "body": "- @@Multiport（多孔）@@：1 個鏡頭口＋ 1–2 個工作口，使用內視鏡直線切割吻合器（articulating linear staplers）處理血管與支氣管。\n- @@Uniportal（單孔）@@：僅開單一 2–3 cm 切口同時放入 4–5 支器械；腫瘤控制效果與多孔相當，且@@術後疼痛指數更低@@（缺點是器械易打架、學習曲線較陡）。"
-        },
-        {
-          "head": "3D 重建與術中融合技術",
-          "body": "術前利用病人 CT 進行 3D 氣管與血管樹建模，搭配複合式手術室（Hybrid OR）疊加即時影像，協助精準執行肺節切除（segmentectomy）。"
+          "head": "VATS 內視鏡微創手術（佔北榮 > 95% 胸腔手術！）",
+          "body": "- **Multiport VATS（2–3 孔）**：免撐開肋骨！開 1 個鏡頭孔（camera port）＋ 1–2 個操作孔，搭配 **內視鏡直線切割縫合器（articulating linear stapler）** 分離血管與支氣管。\n- **Uniportal VATS（單孔，右圖）**：於 **第 5 肋間前腋線（AAL）** 僅開 **單一 2–3 cm 切口**，同時放入鏡頭與 4–5 支器械（須協調角度避免器械「打架 fencing」且學習曲線較陡）。腫瘤控制效果與多孔相當，但 **疼痛更低、胸管天數更短、平均 3–5 天出院**！"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "四種肺切除術式（Extent of Pulmonary Resection）比較",
-      "subtitle": "範圍由小到大：楔狀切除 → 肺節切除 → 肺葉切除 → 全肺切除",
-      "source_ref": "PPT p.17｜共筆 p.5, 15",
-      "fig_pos": "left",
+      "title": "支氣管肺節解剖與四大肺切除範圍（Wedge → Pneumonectomy）",
+      "subtitle": "右肺 10 肺節、左肺 8–10 肺節；術前 3-D CT 重建輔助辨認變異血管與切除平面！",
+      "source_ref": "PPT p.15–17｜共筆 p.5, 15",
+      "fig_grid": true,
       "figures": [
+        {
+          "image": "lec_15_fig_3.jpg",
+          "caption": "支氣管肺節（Bronchopulmonary segments）解剖圖：右肺 3 葉共 10 肺節，左肺 2 葉共 8–10 肺節（常有變異）。每個肺節具獨立動脈、靜脈與支氣管，支氣管血管束鞘決定解剖切除面。"
+        },
         {
           "image": "lec_15_fig_4.jpg",
           "caption": "肺切除範圍示意圖（Asamura et al., ASCO 2017）：(A) Wedge resection 楔狀切除（非解剖性）；(B) Segmentectomy 肺節切除（解剖性）；(C) Lobectomy 肺葉切除；(D) Pneumonectomy 全肺切除。"
         }
       ],
-      "panel_title": "四大術式特點與臨床適用時機",
+      "panel_title": "解剖平面、3-D 建模與四階切除術式對照",
       "bullets": [
         {
-          "head": "Wedge resection（楔狀切除）",
-          "body": "非解剖性（non-anatomic）切除腫瘤與周邊部分肺實質。適合極小的周邊毛玻璃結節（GGO），手術時間短（約 1 小時）、恢復快。"
+          "head": "支氣管肺節解剖（Bronchopulmonary segments，左圖）",
+          "body": "- **右肺（3 葉）＝ 10 肺節**（上 3、中 2、下 5）；**左肺（2 葉）＝ 8–10 肺節**（解剖變異多，左上＋舌葉與左下 4–5 節）。\n- 每個肺節皆具獨立的 **肺動脈、肺靜脈與支氣管**；**支氣管血管束鞘（bronchovascular sheath）** 決定了肺節間解剖剝離平面！\n- **3-D CT 重建與 Hybrid OR 融合影像**：術前立體模擬血管氣管樹、預演切割縫合線，並可在術中直接疊加至透視影像精準執行肺節切除！"
         },
         {
-          "head": "Segmentectomy（肺節切除）",
-          "body": "解剖性切除單一或多個支氣管肺節（含該節之支氣管、動脈與靜脈），保留其餘健康肺葉。比楔狀切除深且能清除部分淋巴結；對@@周邊 ≤ 2 cm 小型實性腫瘤@@效果不亞於肺葉切除。"
-        },
-        {
-          "head": "Lobectomy（肺葉切除）",
-          "body": "切除整個肺葉。為傳統可切除 NSCLC 的@@標準治療（standard of care）@@，適用於較大、中央型或較具侵犯性之腫瘤。"
-        },
-        {
-          "head": "Pneumonectomy（全肺切除）",
-          "body": "切除整個左肺或右肺。僅保留給中央巨大或廣泛侵犯病灶；因嚴重影響心肺功能且併發症大，現代已少用（多先採術前治療縮小後再改做肺葉切除）。"
+          "head": "四大肺切除範圍完整比較（右圖，由小到大）",
+          "body": "1. **Wedge resection（楔狀切除）**：**非解剖性**挖掉腫瘤與周邊肺組織；手術僅約 **1 小時（一天可開 6 台！）**、恢復極快，適合極小周邊 GGO。\n2. **Segmentectomy（肺節切除）**：**解剖性**切除獨立肺節（含支氣管、動脈與靜脈），比楔狀深且大、**可一併清除部分淋巴結**降低復發，同時保留健康肺組織。\n3. **Lobectomy（肺葉切除）**：切除整片肺葉，為可切除 NSCLC 長年來的 **標準術式**。\n4. **Pneumonectomy（全肺切除）**：整邊肺切光，僅保留給中央或極大腫瘤（併發症與肺功能衝擊極大，現少用，多先化療縮小再做肺葉切除！）。"
         }
       ]
     },
     {
-      "layout": "narrative_figure",
-      "title": "{{prof:術前評估與生理考量（不含 Sex！）}}及 IASLC 第 9 版分期",
-      "subtitle": "肺手術與其他外科最大的不同：切越多肺，剩餘呼吸功能與心臟負擔越重！",
-      "source_ref": "PPT p.19–20｜共筆 p.6, 16",
+      "layout": "figure_study",
+      "title": "術前生理評估（不含 Sex！）、分期治療原則與第 9 版 TNM",
+      "subtitle": "超級五連考陷阱：致病因子「有性別」，術前手術生理評估「沒有 Sex（性別）」！",
+      "source_ref": "PPT p.10, 19｜共筆 p.3–4, 6, 13, 16, 18–20",
       "fig_pos": "right",
       "figures": [
         {
@@ -148,58 +166,54 @@ window.PULM_LECTURES["15"] = {
           "caption": "IASLC 肺癌 TNM 第 9 版分期表（供臨床對照參考）：主要更新在於將 N2 細分為 N2a（單站縱隔淋巴結）與 N2b（多站縱隔淋巴結），以及將 M1c 細分為單器官多處（M1c1）與多器官多處（M1c2）。"
         }
       ],
-      "prose": "決定病人能不能接受肺切除手術與能切多少，需同時評估「腫瘤分期（PET/CT、腦 MRI、CT 導引切片或 EBUS）」與「心肺生理儲備（Physiologic considerations）」。",
+      "panel_title": "術前評估 7 大面向、分期治療全覽與舊題補充",
       "bullets": [
         {
-          "head": "{{prof:肺切除術前生理考量清單（112–117 連考！）}}",
-          "body": "- {{past:Pulmonary function（肺功能）}}：最重要差異點，評估術後剩餘肺功能。\n- {{past:Age（年齡）}}\n- {{past:Heart condition（心臟狀態）}}：心肺連動，心臟太差恐無法耐受單肺通氣與肺葉切除。\n- {{past:Smoking history（吸菸史）}}\n- @@日常活動能力（functional capacity）@@：能否爬樓梯、不休息走完一個街區或做家事。\n- @@定量通氣－灌注掃描（Quantitative V/Q scan）@@：精準估算各肺葉功能比例。\n- @@復健潛力（Rehabilitation）@@：術前肺復健可提升儲備。\n!!必記防呆陷阱（116-40）：術前考量清單「不包含 Sex / 性別」！（有性別的是肺癌 Risk factors！）!!",
+          "head": "{{prof:術前生理評估必考慮項目}}（112–117 五連考）",
+          "body": "1. **Pulmonary function（肺功能）**：**與其他科手術最大差異**！肺切越多功能掉越多，連帶拖累心臟。\n2. **Age（年齡）**、3. **Heart condition（心臟狀態）**、4. **Smoking history（抽菸史）**。\n5. **Functional capacity（日常行動力）**：能否 **爬樓梯、走一個街區不停、無困難做家事**。\n6. **Quantitative V/Q scan**：精算各肺葉功能比例，預測術後殘餘肺功能！\n7. **Rehabilitation（術前復健）**：提升肺儲備與術後恢復。\n- **116-40 正解陷阱**：**不含 {{past:Sex / Gender}}（性別）！**",
           "exam": true
         },
         {
-          "head": "舊老師考題補充（110, 111 術前實證指標）",
-          "body": "（舊老師考點，今年未細講）傳統評估流程包含 FEV1、DLCO、CPET 與運動最大攝氧量 VO2 max（不包含最大自願換氣量 MVV）。",
+          "head": "肺癌多專科治療總覽與分期原則（116-41 必考！）",
+          "body": "- **小結節（如 GGO）**：評估生物學與風險，非一律切除。\n- **{{past:Stage I（及早 II）}}**：**首選手術切除（Surgery）**（唯一治癒機會！）。\n- **Stage III（局部晚期）**：經 **MDTD 多專科團隊會議** 討論，常先採術前輔助化放療／免疫再評估開刀（或根治 CCRT）。\n- **Stage IV**：通常不可開刀，以全身治療（標靶 EGFR/ALK、免疫、化療）± 放療為主。"
+        },
+        {
+          "head": "110–111 舊題補充 ＆ IASLC 第 9 版 TNM（右圖）",
+          "body": "- **舊題補充**：肺葉切除最常見重大併發症為 **Respiratory complications**；術前實證檢查流程含 **CPET、FEV1、DLCO、VO2 max（不含 MVV）**；預計術後須使用 **非侵入性呼吸器（NIV）** 者適合轉入 **ICU / HDU** 觀察。\n- **IASLC 第 9 版更新**：將 **N2 細分為 N2a（單站）／N2b（多站）**；**M1c 細分為 M1c1（單器官多處）／M1c2（多器官多處）**。",
           "low_priority": true
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "LDCT 篩檢、GGO/CTR 病變與現代術前定位技術",
-      "subtitle": "早期篩檢找出許多連手指都摸不到的小結節，須仰賴 ICG 螢光與 Hybrid OR 定位",
-      "source_ref": "PPT p.22–31｜共筆 p.6–8, 13, 15",
-      "fig_grid": true,
+      "title": "毛玻璃結節（GGO）演進、CTR 定義與 JCOG 分級切除表",
+      "subtitle": "從 GGO → 半實性 → 純實性：實心比例（CTR）越高越具侵襲性，切法隨之升級！",
+      "source_ref": "PPT p.24–27｜共筆 p.8, 13, 15",
+      "fig_pos": "right",
       "figures": [
-        {
-          "image": "lec_15_fig_6.jpg",
-          "caption": "2011 NLST（NEJM）低劑量 CT 篩檢試驗：收案 53,454 名高風險者進行連續 3 年年度篩檢，LDCT 組相較傳統 CXR 組可降低 20% 肺癌特異性死亡率。"
-        },
         {
           "image": "lec_15_fig_7.jpg",
           "caption": "肺結節 CT 表現與 CTR 定義（Hattori et al., 2017）：(A) GGO-dominant 毛玻璃為主；(B) Solid-dominant 半實性偏實；(C) Pure-solid 純實性；(D) CTR ＝ 實心直徑 (b) ÷ 腫瘤總直徑 (a)。實心比例越高越具侵犯性。"
         }
       ],
-      "panel_title": "常見術前定位技術（Localizing the Invisible）",
+      "panel_title": "腫瘤生物學演進與 JCOG Stage I 決策矩陣",
       "bullets": [
         {
-          "head": "早期方法（漸被取代）",
-          "body": "手指觸診（Finger palpation）、Hookwire（鐵絲勾針，易脫落且放置疼痛）、傳統染料（容易擴散褪色）。"
+          "head": "三型態與 CTR 定義（右圖）",
+          "body": "- **CTR（Consolidation-to-Tumor Ratio）** ＝ **實心直徑 (b) ÷ 腫瘤總直徑 (a)**。\n- **GGO-predominant**：霧狀透見血管，多屬原位癌（AIS）或微侵襲腺癌（MIA），預後極佳！\n- **Semisolid → Pure-solid**：實心越來越厚、塞住肺泡轉成侵襲性肺癌（易淋巴轉移與復發）。"
         },
         {
-          "head": "現代主流：CT-guided ICG 與 Microcoil",
-          "body": "@@Indocyanine green（ICG，靛氰綠）@@在一般白光下看不出異常，但胸腔鏡切換至@@近紅外光螢光模式@@下會發出清晰綠光且不易消退；較深層結節則可置入 @@Microcoil（微型線圈）@@。"
-        },
-        {
-          "head": "術中定位：Mobile CT vs Hybrid OR（Artis Icono）",
-          "body": "@@Airo Mobile CT@@ 可推進不同手術室讓病患麻醉後一次完成定位與切除；@@Hybrid OR（複合式手術室）@@ 固定於專室，配備機械手臂 C-arm（錐狀束 CT），精準度最高、免去轉送期間標記移位風險。"
+          "head": "JCOG Stage I 風險適應切除策略（大小 × CTR）",
+          "body": "- **pT1a（≤ 1 cm，任一組織型）**：次肺葉 vs 肺葉之 5 年存活率相當。\n- **≤ 2.0 cm**：`CTR ≤ 0.25` → **Wedge / Segmentectomy**（JCOG0804）；`CTR 0.25–0.5` → **Wedge / Segmentectomy**（JCOG1211）；`CTR > 0.5` → **Segmentectomy / Lobectomy**（JCOG0802）。\n- **2.0–3.0 cm**：`CTR ≤ 0.5` → **Segmentectomy**（JCOG1211，**不一定要切淋巴！**）；`CTR > 0.5` → **Lobectomy**。\n- **> 3.0 cm**：不論 CTR → **一律標準 Lobectomy**！"
         }
       ]
     },
     {
-      "layout": "narrative_figure",
-      "title": "ICG 螢光定位與 Hybrid OR 實景＋次肺葉切除策略",
-      "subtitle": "GGO-dominant 與 ≤ 2 cm 周邊實性腫瘤，切小不一定輸給肺葉切除！",
-      "source_ref": "PPT p.26–37｜共筆 p.8–9, 15",
-      "fig_pos": "right",
+      "layout": "figure_study",
+      "title": "看不見的小結節怎麼抓？定位技術演進（ICG × Mobile CT × Hybrid OR）",
+      "subtitle": "早期靠手摸與鐵絲，現代靠 CT 導引 ICG 螢光＋複合式手術室單次麻醉精準打標！",
+      "source_ref": "PPT p.28–31｜共筆 p.6–7, 15",
+      "fig_grid": true,
       "figures": [
         {
           "image": "lec_15_fig_8.jpg",
@@ -210,105 +224,145 @@ window.PULM_LECTURES["15"] = {
           "caption": "複合式手術室（Hybrid OR, Artis Icono）：固定式機械手臂 C-arm 結合即時錐狀束 CT，能在單次麻醉內完成精準針具定位並立即進行微創切除。"
         }
       ],
-      "prose": "整合 Hattori / JCOG / CALGB 四大關鍵臨床試驗，現代對第一期肺癌已改採「依腫瘤大小與 CTR（實心佔比）風險分層」的手術策略：",
+      "panel_title": "傳統定位缺點與現代兩大平台（Mobile CT vs Hybrid OR）",
       "bullets": [
         {
-          "head": "GGO-dominant（CTR ≤ 0.25）",
-          "body": "病程緩慢（多屬原位腺癌或微侵犯性）。依 @@JCOG0804@@ 研究（CTR < 25%），僅做@@次肺葉切除（Wedge 或 Segmentectomy）且不需常規清淋巴結@@，5 年無復發存活率即可 > 99%！"
+          "head": "早期定位方法與限制（逐漸被取代）",
+          "body": "- **Finger palpation（手指觸診）／術中超音波**：肺萎縮後才探查，微創小洞難摸到深層 GGO。\n- **Hookwire（鉤針鐵絲）**：放置疼痛、易掉落移位且有氣胸風險。\n- **Methylene blue 傳統染劑**：容易隨時間擴散淡掉。\n- **Microcoil（微線圈）**：適合 **較深層結節** 的不透射標記；**ENB**：經氣道電磁導航支氣管鏡定位。"
         },
         {
-          "head": "Solid-dominant 周邊型 ≤ 2 cm（CTR > 0.5）",
-          "body": "依 @@JCOG0802（2022 Lancet）@@，肺節切除 vs 肺葉切除之 5 年整體存活率為 @@94.3% vs 91.1%（HR 0.663）@@；美國 @@CALGB 140503（2023 NEJM）@@ 亦證實次肺葉切除（含 wedge 與 segmentectomy）對周邊 IA 期 ≤ 2 cm 具備非劣效性。"
+          "head": "現代主流：CT 導引 ICG 近紅外光螢光（左圖）",
+          "body": "注射 **Indocyanine green（ICG，靛氰綠）**：未開螢光時外觀同正常組織，切換近紅外光後呈現 **鮮明綠色螢光**，維持時間久且併發症低！"
         },
         {
-          "head": "腫瘤 > 3 cm 或中央型侵犯",
-          "body": "無論 CTR 比例為何，@@肺葉切除術（Lobectomy）@@（或更大範圍切除）仍是標準治療。"
+          "head": "Airo Mobile CT vs Hybrid OR（右圖 Artis Icono）",
+          "body": "- **Airo Mobile CT Scanner（移動式）**：針對不想清醒定位的特殊病人，麻醉後直接於開刀房定位再切；優點是 **可推著跑來跑去（一天最多開 7 台！）**，缺點無固定技師且稍耗時。\n- **Hybrid OR（複合式手術室，最新！）**：固定式機械手臂錐狀束 CT，可 **同時打兩針畫十字定位**、**有專屬技師最精準**，並在 **單次麻醉內直接完成微創切除**（消除搬運移位風險！）；唯一缺點是機器固定在該間手術室無法移動。"
         }
       ]
     },
     {
       "layout": "comparison_table",
-      "title": "N2 局部晚期肺癌與圍手術期四大里程碑藥物試驗（2026 更新概念）",
-      "subtitle": "標靶與免疫治療如今從術前到術後「夾擊」腫瘤，不再只有單純開刀",
-      "source_ref": "PPT p.40–48｜共筆 p.9, 13",
+      "title": "改寫標準術式的四大次肺葉切除試驗（Sublobar Trials）",
+      "subtitle": "總結一句話：「切得小不一定比較差！」依腫瘤生物學保留寶貴肺實質（PPT p.32–37）",
+      "source_ref": "PPT p.32–37｜共筆 p.9, 15",
       "headers": [
-        "試驗名稱（年份）",
-        "治療時機與族群",
-        "藥物與對照組",
-        "核心結論（了解大方向即可）"
+        "臨床試驗名稱（年份）",
+        "收案族群",
+        "比較組別",
+        "關鍵結果與臨床意義"
       ],
       "rows": [
         [
-          "@@北榮 pN2 研究（2024）@@",
-          "早期可切除之單站／pN2 NSCLC",
-          "直接手術（Upfront resection）",
-          "早期 N2 經 MDTD 評估後直接開刀有效，但@@腫瘤 > 3 cm@@ 預後顯著較差（p = 0.024）"
+          "**JCOG0804 / WJOG4507L**\n（2021, n=314）",
+          "周邊 GGO 為主\n（0% < CTR < 25%）",
+          "單獨次肺葉切除（免常規淋巴清除）",
+          "5 年 RFS **> 99%**（7 年仍 ≥98%），證實不需常規清淋巴！"
         ],
         [
-          "@@ADAURA（2020 NEJM）@@",
-          "術後輔助（Adjuvant）EGFR 突變 IB–IIIA",
-          "Osimertinib（泰格莎）vs 安慰劑",
-          "大幅延長無病存活期（HR 0.17，II–IIIA），確立 EGFR 術後輔助標靶地位"
+          "**JCOG0802 / WJOG4607L**\n（Lancet 2022, n=1,106）",
+          "周邊實性為主 ≤ 2 cm\n（CTR > 0.5）",
+          "**Segmentectomy vs Lobectomy**",
+          "5 年 OS **94.3% vs 91.1%（HR 0.663 勝出！）**；RFS 相當（87.9 vs 88.0%）。"
         ],
         [
-          "@@IMpower010（2021）@@",
-          "術後輔助化療後 IB–IIIA",
-          "Atezolizumab vs 支持療法",
-          "延長 PD-L1 陽性病患無病存活期（24 月 DFS 74.6% vs 61.0%，HR 0.66）"
+          "**CALGB 140503**\n（NEJM 2023, n=697）",
+          "周邊 Stage IA ≤ 2 cm\n（N0）",
+          "Sublobar vs Lobar resection",
+          "5 年 DFS **63.6% vs 64.1%**、OS **80.3% vs 78.9%**（非劣性 p=0.02）。"
         ],
         [
-          "@@CheckMate 816（2022）@@",
-          "術前新輔助（Neoadjuvant）可切除 NSCLC",
-          "Nivolumab＋化療 vs 單純化療",
-          "中位無事件存活期 31.6 mo vs 20.8 mo（HR 0.63），縮小腫瘤並清除微轉移"
+          "**CALGB 140503 post-hoc**\n（JTCVS 2023）",
+          "T1aN0 ≤ 2 cm",
+          "Segmentectomy (131) vs Wedge (204)",
+          "DFS/OS 相似，局部復發率 **12% vs 14%**（切緣足夠皆安全）。"
+        ]
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "N2 局部晚期決策與「圍術期四大全身治療試驗」",
+      "subtitle": "標靶與免疫療法如今橫跨手術前後夾擊腫瘤！（PPT p.40–48）",
+      "source_ref": "PPT p.40–48｜共筆 p.9, 13",
+      "headers": [
+        "臨床試驗（發表）",
+        "治療時機與角色",
+        "目標族群",
+        "關鍵療效結果"
+      ],
+      "rows": [
+        [
+          "**ADAURA**\n（NEJM 2020）",
+          "**術後輔助標靶**：**Osimertinib**（泰格莎，3rd-gen EGFR-TKI）",
+          "已切除 **EGFR 突變** NSCLC（IB–IIIA）",
+          "II–IIIA DFS **HR 0.17**（安慰劑 19.6 月 vs 未達！）；全族群 HR 0.20。"
         ],
         [
-          "@@KEYNOTE-671（2023）@@",
-          "圍手術期（術前＋術後）早期 NSCLC",
-          "Pembrolizumab vs 安慰劑",
-          "同步顯著提升無事件存活期（EFS）與整體存活率（OS）"
+          "**IMpower010**\n（Lancet Oncol 2021）",
+          "**術後輔助免疫**：化療後接 **Atezolizumab**",
+          "已切除 IB–IIIA（PD-L1 篩選）",
+          "DFS **HR 0.66**；24 個月 DFS **74.6% vs 61.0%**。"
+        ],
+        [
+          "**CheckMate 816**\n（NEJM 2022）",
+          "**術前新輔助**：**Nivolumab ＋ 化療**",
+          "可切除 NSCLC",
+          "EFS **31.6 vs 20.8 月（HR 0.63）**，縮小腫瘤＋消滅微轉移！"
+        ],
+        [
+          "**KEYNOTE-671**\n（NEJM 2023）",
+          "**圍術期夾擊**：術前＋術後 **Pembrolizumab**",
+          "早期可切除 NSCLC（397 vs 400）",
+          "**EFS 與整體存活率（OS）雙雙顯著改善！**"
         ]
       ],
       "footer": {
-        "kind": "tip",
-        "title": "應試提醒",
-        "body": "上述試驗細部 HR 與收案人數不需死背，重點掌握「局部晚期 N2 需靠跨專科團隊（MDTD）分階段治療，並結合術前／術後標靶或免疫治療」的大觀念！"
+        "kind": "basic",
+        "title": "北榮臨床 N2 多專科團隊（MDTD）決策樹（PPT p.41–42）",
+        "body": "Clinical N2 經 PET/CT ± EBUS 確認後一律開 **MDTD** → ① 不適合開刀：化療/TKI ± 放療、免疫；② 適合但不可切（Bulky/多站）：先誘導治療縮小再切；③ 可切單站 N2：直接開刀＋術後輔助。北榮 2024 研究（n=84）：直接手術 pN2 中，**腫瘤 > 3 cm 顯著惡化 RFS（p = 0.024）**。"
       }
     },
     {
-      "layout": "criteria_checklist",
-      "title": "{{prof:轉移性肺腫瘤切除準則}}與{{prof:良性肺腫瘤（★ Hamartoma）}}",
-      "subtitle": "大腸癌是最常轉移至肺並接受切除的原發癌；良性腫瘤冠軍必背 Hamartoma！",
-      "source_ref": "PPT p.50–52｜共筆 p.10, 16",
-      "criteria_meta": "肺是許多癌症血行轉移的第一站（最常見來源：大腸癌 Colorectal cancer、腎細胞癌 RCC、婦科癌症）",
-      "bullets": [
+      "layout": "contrast_columns",
+      "title": "癌症之外：肺轉移切除 4 標準、良性腫瘤（Hamartoma）與非惡性手術",
+      "subtitle": "四連考：肺轉移切除標準！116-42：最常見良性肺腫瘤＝Hamartoma（錯構瘤）！",
+      "source_ref": "PPT p.50–52｜共筆 p.10, 16, 19",
+      "columns": [
         {
-          "head": "{{prof:轉移性肺腫瘤}}五大切除準則（Pulmonary metastasectomy）",
-          "body": "1. 影像學結節特徵符合轉移表現。\n2. {{past:Control of primary tumor}}（原發腫瘤已獲良好控制）。\n3. {{past:all nodules resectable}}（所有結節皆能透過計畫手術完全切除）。\n4. {{past:pulmonary reserve}}（術後剩餘肺功能足夠支撐日常生活）。\n5. {{past:no extrathoracic mets}}（無胸腔外轉移，或已有同步妥善處置計畫）。",
-          "exam": true
+          "title": "肺轉移切除（Pulmonary Metastasectomy）",
+          "bullets": [
+            {
+              "head": "常見來源（肺是全身血行轉移第一站！）",
+              "body": "最常見為 **大腸直腸癌（CRC）**，次為 **腎細胞癌（RCC）** 與 **婦科癌症**。"
+            },
+            {
+              "head": "{{prof:四大必背切除準則}}（112–115 四連考）",
+              "body": "1. **原發腫瘤已控制**（Control of primary tumor）。\n2. **無胸腔外轉移**（No extrathoracic metastases，或已有明確同步處理計畫）。\n3. **所有肺結節皆可完全切除**（All nodules potentially resectable）。\n4. **術後肺功能儲備足夠**（Adequate postoperative pulmonary reserve）。\n- **其他適應目的**：影像一致且需確立診斷、化療後清除殘餘結節、取組織做腫瘤標記／免疫染色、降低腫瘤負荷。",
+              "exam": true
+            }
+          ]
         },
         {
-          "head": "★ 星號必背：{{prof:良性肺腫瘤}}（Benign tumors）",
-          "body": "- ==最常見良性肺部腫瘤（116-42 必考）==：{{past:Hamartoma（錯構瘤）}}（屬於軟組織單發腫瘤 Soft tissue solitary）。\n- 次要認識：@@Sclerosing hemangioma（pneumocytoma，硬化性血管瘤／肺泡細胞瘤）@@。\n- 其他分類：上皮性（Mucus gland adenoma、Oncocytoma、Squamous papilloma）、其他軟組織（Chondroma、Lipoma、Leiomyoma、Schwannoma）、多發性（LAM、Benign metastasizing leiomyoma）。",
-          "exam": true
-        },
-        {
-          "head": "良性與發炎性肺病的手術適應症",
-          "body": "- @@Bullous / Bleb（肺大疱／小泡）@@：復發性氣胸或造成喘的大肺泡。\n- @@肺膿瘍／支氣管擴張症@@：藥物無效的感染或咳血。\n- @@分枝桿菌疾病（抗藥性 TB / NTM）@@：空洞性或毀損肺。\n- @@肺隔離症（Pulmonary sequestration）@@：具異常體循環動脈供血的先天異常，需解剖性切除。"
+          "title": "良性肺腫瘤完整分類 ＆ 非惡性發炎手術",
+          "bullets": [
+            {
+              "head": "{{past:Hamartoma}}（錯構瘤，116-42 星號必考）",
+              "body": "1. **{{past:Hamartoma}}** —— 外科最常見良性肺腫瘤！\n2. **Sclerosing hemangioma（pneumocytoma，硬化性血管瘤）** —— 次常見！\n- **上皮單發**：Mucus gland adenoma、Oncocytoma、Squamous papilloma。\n- **軟組織單發**：Chondroma、Fibroma、Leiomyoma、Lipoma、Schwannoma。\n- **其他單發／多發**：Sugar tumor、Pulmonary meningioma、BML、LAM。"
+            },
+            {
+              "head": "非惡性發炎性肺病手術（補充）",
+              "body": "- **氣泡肺（Bullous/Bleb）**：復發氣胸或巨泡壓迫呼吸困難。\n- **肺膿瘍／支氣管擴張症**：藥物難治之感染或咳血。\n- **分枝桿菌疾病**：抗藥性 TB 或 NTM 空洞毀損肺。\n- **肺隔離症（Pulmonary sequestration）**：先天異常且具 **異常體循環動脈供血**，須解剖性肺切除！",
+              "low_priority": true
+            }
+          ]
         }
-      ],
-      "trap": {
-        "kind": "exam",
-        "title": "星號防漏提醒",
-        "body": "共筆特別強調老師近年口頭沒再講到 Sarcomatoid carcinoma 與 Hamartoma，但 ==116–117 年依然各出一題==！務必死背這兩個名詞！"
-      }
+      ]
     },
     {
-      "layout": "narrative_figure",
-      "title": "肺移植（Lung Transplantation）四大適應症與前後影像",
-      "subtitle": "用於末期肺衰竭且內科藥物無效之病患，重建動脈、靜脈與支氣管吻合",
+      "layout": "figure_study",
+      "title": "終末期肺病最後防線：雙側肺臟移植（Lung Transplantation）",
+      "subtitle": "四大族群：COPD（大宗）、肺纖維化（大宗）、囊狀纖維化（CF）、原發性肺動脈高壓（PAH）",
       "source_ref": "PPT p.53–54｜共筆 p.10, 17",
-      "fig_pos": "right",
+      "fig_grid": true,
       "figures": [
         {
           "image": "lec_15_fig_10.jpg",
@@ -319,101 +373,52 @@ window.PULM_LECTURES["15"] = {
           "caption": "雙側肺臟移植術後胸部 X 光：雙側肺野明顯清澈、充分擴張，肺容積與氣體交換功能恢復。"
         }
       ],
-      "prose": "肺臟移植主要針對無法逆轉的末期肺疾病，術後免疫抑制與感染控制較為艱鉅。需記熟四大代表性適應疾病：",
+      "panel_title": "四大移植適應症與術前／術後影像轉變",
       "bullets": [
         {
-          "head": "COPD（慢性阻塞性肺病，大宗）",
-          "body": "例如 BODE index > 5、FEV1 < 20% 預測值或高碳酸血症（PaCO2 > 50 mmHg）。"
+          "head": "四大主要移植疾病（PPT p.53）",
+          "body": "1. **COPD（大宗）**：BODE index > 5、FEV1 < 20% 預測值、或高碳酸血症（PaCO2 > 50 mmHg）。\n2. **Fibrotic lung disease（肺纖維化，大宗）**：UIP/NSIP 伴隨 FVC／DLCO 惡化或 6 分鐘步行掉氧。\n3. **Cystic fibrosis（囊狀纖維化，白人常見）**：FEV1 < 30%、反覆 ICU 惡化或頑固咳血。\n4. **Pulmonary arterial hypertension（PAH）**：6 分鐘步行差、WHO class III/IV 或藥物難治右心衰。"
         },
         {
-          "head": "Fibrotic lung disease（肺纖維化，大宗）",
-          "body": "UIP/NSIP 型態伴 FVC 或 DLCO 持續惡化、運動血氧下降。"
-        },
-        {
-          "head": "Cystic fibrosis（囊性纖維化）",
-          "body": "歐美族群常見，FEV1 < 30%、反覆 ICU 急性惡化或頑固性咳血。"
-        },
-        {
-          "head": "Pulmonary arterial hypertension（肺動脈高壓，IPAH）",
-          "body": "藥物治療後仍屬 WHO class III/IV、6 分鐘步行距離低下或合併右心衰竭。"
+          "head": "技術概念與術後挑戰",
+          "body": "手術原理同樣是將 **肺動脈、肺靜脈與支氣管精準吻合重建**，真正難度在於 **術後免疫抑制與感染照顧**。如兩張 X 光對比，原本雙側瀰漫白霧的衰竭肺在移植後恢復清澈充分擴張！"
         }
       ]
     },
     {
-      "layout": "magic_drill",
-      "title": "魔法題目特訓（112–117 完全考古＋雙星號秒殺題）",
-      "subtitle": "許瀚水醫師的題目非常友善，只要記住這六題的題眼，滿分唾手可得！",
-      "source_ref": "共筆 p.18–19",
-      "year": "112–117 連年完全考古",
-      "stem": "以下為本堂課連續出現的核心題幹重點，請逐一核對秒殺答案：",
-      "points": [
-        {
-          "head": "肺癌危險因子（112–115）",
-          "body": "Tobacco、Family history、Gender、Radon 皆屬之 → 選 ==All of the above==。",
-          "exam": true
-        },
-        {
-          "head": "★ 最少見肺癌（112–115, 117-35）",
-          "body": "Adenocarcinoma（40%）、SqCC（30%）、SCLC（15%）、Large cell（10%）外 → 選 ==Sarcomatoid carcinoma==（< 5%）。",
-          "exam": true
-        },
-        {
-          "head": "肺切除術前評估考量（112–115, 117-36, 116-40）",
-          "body": "包含 Age、Pulmonary function、Heart condition、Smoking history（正向題選 All of the above）；例外題問 except → 選 ==Sex（性別）==！",
-          "exam": true
-        },
-        {
-          "head": "轉移性肺瘤切除準則（112–115）",
-          "body": "Control of primary tumor、Adequate postoperative pulmonary reserve、No extrathoracic metastases、All nodules potentially resectable → 選 ==All of the above==。",
-          "exam": true
-        },
-        {
-          "head": "Stage I 肺癌首選治療（116-41）",
-          "body": "早期第一期 NSCLC 的治癒性首選 → 選 ==Surgery（手術切除）==。",
-          "exam": true
-        },
-        {
-          "head": "★ 最常見良性肺腫瘤（116-42）",
-          "body": "Chondroma、Leiomyoma、Alveolar adenoma 中 → 選 ==Hamartoma（錯構瘤）==。",
-          "exam": true
-        }
-      ],
-      "takeaway": "特別牢記：有 Sex 的是「肺癌危險因子」；沒有 Sex 的是「術前生理評估考量」！再加上雙星號（Sarcomatoid、Hamartoma）就全對！"
-    },
-    {
       "layout": "clinical_takeaways",
-      "title": "臨床總結與考前最後檢核表",
-      "subtitle": "完整統整肺癌手術核心觀念與必殺記憶錨點",
-      "source_ref": "PPT p.1–56｜共筆 p.12–21",
+      "title": "考前終極檢核表與高頻記憶錨點：肺臟外科手術必考精華",
+      "subtitle": "許瀚水醫師「超佛心 5 連考 ＋ 2026 新證據」1 分鐘總複習",
+      "source_ref": "PPT p.1–56｜共筆 p.11, 17–21",
       "take_homes": [
         {
-          "head": "★ 雙星號名詞必背",
-          "body": "{{past:Sarcomatoid carcinoma}} ＝最少見肺癌；{{past:Hamartoma}} ＝最常見良性肺腫瘤（另記 Sclerosing hemangioma）。",
+          "head": "1. 兩大星號必殺名詞",
+          "body": "最少見肺癌 ＝ **Sarcomatoid carcinoma**（<5%，台灣最常見肺腺癌 65–70%）；最常見良性肺腫瘤 ＝ **Hamartoma（錯構瘤）**（次為 Sclerosing hemangioma）。",
           "exam": true
         },
         {
-          "head": "危險因子 vs 術前考量（必防混淆）",
-          "body": "危險因子@@有性別（Gender）@@、抽菸、家族史、氡氣；術前考量@@無性別（Sex）@@，只看年齡、肺功能、心臟、抽菸史、活動力與 V/Q scan。",
+          "head": "2. 致病因子 vs 術前評估（性別陷阱！）",
+          "body": "致病因子 **有** 性別（＋抽菸/家族史/氡氣/PM2.5/石綿）；術前生理評估 **不含 Sex**（年齡/肺功能/心臟/抽菸/行動力/V/Q scan/復健）。",
           "exam": true
         },
         {
-          "head": "LDCT 與次肺葉切除趨勢",
-          "body": "LDCT 篩檢降 20% 肺癌死亡率；GGO 為主（CTR ≤ 0.25）與周邊 ≤ 2 cm 小實性腫瘤，@@Sublobar resection（肺節／楔狀）@@ 療效不亞於肺葉切除。",
-          "exam": false
-        },
-        {
-          "head": "Stage I 與轉移瘤手術原則",
-          "body": "{{past:Stage I 肺癌首選為 Surgery}}；轉移性肺腫瘤（大腸癌最多）切除前須確認原發已控、結節全可切、肺功能夠、無胸腔外轉移。",
+          "head": "3. 肺轉移切除 4 準則 ＋ Stage I 首選",
+          "body": "**Stage I 首選 Surgery**；肺轉移 4 準則：原發控制、無胸外轉移、全部可切、術後肺功能足夠。",
           "exam": true
         },
         {
-          "head": "肺切除術後最常見嚴重合併症",
-          "body": "肺葉切除術後最常見 major complication 為 @@Respiratory complications（呼吸系統併發症）@@。",
-          "exam": false
+          "head": "4. 現代微創定位與次肺葉試驗",
+          "body": ">95% **VATS（單孔 2–3 cm）**＋**ICG / Hybrid OR**；**JCOG0804**（GGO RFS>99%）、**JCOG0802**（≤2cm 肺節 OS 94.3%>91.1%）、**CALGB 140503**（非劣）。",
+          "exam": true
+        },
+        {
+          "head": "5. 圍術期新藥與肺移植四族群",
+          "body": "**ADAURA**（EGFR 術後 Osimertinib HR 0.17）、IMpower010、CheckMate 816、KEYNOTE-671；肺移植：COPD、纖維化、CF、PAH。",
+          "exam": true
         }
       ],
-      "mnemonic_title": "秒殺口訣錨點",
-      "mnemonics": "- 雙星號：==最稀少肺癌＝Sarcomatoid==；==最常見良性＝Hamartoma==。\n- Sex 去哪了？==致癌風險（Risk）有性別，開刀評估（Eval）無性別==。\n- 肺切除四階：==Wedge（楔狀）＜ Segment（肺節）＜ Lobe（肺葉）＜ Pneumonectomy（全肺）==。\n- 肺移植四大病：==COPD、肺纖維化、囊性纖維化（CF）、原發性肺動脈高壓（IPAH）==。"
+      "mnemonic_title": "許瀚水單元秒殺口訣",
+      "mnemonics": "- **少惡 Sarcomatoid、常良 Hamartoma**\n- **問風險有性別、評開刀沒 Sex**\n- **肺轉移四控**：控原發、無胸外、全可切、肺夠用\n- **右 10 左 8–10 節；Stage I 就是切！**"
     }
   ],
   "quizzes": [

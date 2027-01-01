@@ -15,162 +15,384 @@ window.PULM_LECTURES["03"] = {
     {
       "layout": "editorial_lead",
       "title": "課程總覽與零基礎導讀：新老師星星頁 × GINA 2026 治療新邏輯",
-      "subtitle": "氣喘不是「喘了再吸支氣管擴張劑」——掌握「慢性氣道發炎 × ICS 治本 × 生物製劑精準打擊」",
+      "subtitle": "本年度更換新授課教師（蕭逸函醫師），切勿死背舊考古——全面鎖定 PPT 八大星星頁與今年新制！",
       "source_ref": "PPT p.1–40｜共筆 p.1–23",
       "paragraphs": [
-        "今年氣喘由蕭逸函醫師全新授課，整堂課緊扣 GINA 2026 最新指引。零基礎同學務必記住氣喘的本質：它是一種@@異質性很高的慢性氣道發炎性疾病@@，兩大核心特徵是「{{prof:多變化的呼吸症狀}}（喘鳴、短促、胸悶、咳嗽）」加上「客觀證據支持的{{prof:多變化的呼氣氣流受阻}}」。",
-        "治療哲學更是顛覆舊印象：!!絕對不可以單獨使用 SABA 治療氣喘!!，因為 SABA 只治標不治本，反而會造成耐受性、惡化與死亡率上升。因此 GINA 2026 的首選 @@Track 1@@ 以 {{prof:ICS-formoterol}} 一支搞定（Step 1–2 用 AIR-only；Step 3–5 用 MART；有夜間症狀至少從 Step 3 起跳），並在嚴重氣喘依據生物標記（IgE、BEC、FeNO）選用對應生物製劑。"
+        "本堂氣喘（Asthma）課程自 115 學年度起由臺北榮總胸腔部@@蕭逸函醫師@@新接任授課！老師明確指出考題將從上課投影片@@打星星的八大重點頁（PPT p.3, 8, 10, 15, 18, 20, 29, 39）@@命題，因此本講義@@嚴格不標記舊老師黃色考古螢光筆@@，改用紅色老師螢光筆突顯蕭醫師親點核心。",
+        "全章圍繞兩條主軸：第一條是「@@氣喘是慢性氣道發炎疾病@@」——診斷靠「可變動症狀 ＋ 可變動氣流受阻」，治療絕對禁止單用 SABA，所有成人與青少年皆應採含 ICS 處方（GINA 2026 Track 1 首選 {{prof:ICS-formoterol}}）；第二條是「@@嚴重氣喘與精準生物製劑@@」——先用 3–6 個月排除順從性與共病問題，再依 IgE、BEC、FeNO 三大生物標記精準挑選五大生物製劑，邁向臨床緩解（Clinical remission）。"
       ],
       "bullets": [
         {
-          "head": "老師打星星八大頁（PPT p.3, 8, 10, 15, 18, 20, 29, 39）",
-          "body": "對應內容：氣喘定義與症狀（p.3）、BDR(+) 實例判讀（p.8）、ERS/ATS BDR 標準（p.10）、GINA Track 1/2 總圖（p.15）、輕症 ICS-formoterol 降急診 65%（p.18）、每三個月追蹤評估（p.20）、生物製劑作用機轉（p.29）與 Take-home Messages（p.39）。",
+          "head": "診斷雙條件與 BDR 判讀",
+          "body": "牢記 PPT p.8／p.10 星星頁：{{prof:BDR 陽性判讀標準}}（現行 baseline ≥ 12% 且 ≥ 200 mL vs 2022 預測值 ≥ 10%）與 GINA 2026 無法測肺功能時的 @@FeNO > 50 ppb@@／@@BEC ≥ 150 cells/μL@@。",
           "exam": true
         },
         {
-          "head": "T2 發炎三軸與生物標記",
-          "body": "佔 90% 的 T2-high 分為過敏性與非過敏性嗜酸性氣喘，三大軸線對應三大標記：@@IL-4 ↔ IgE@@、@@IL-5 ↔ Eosinophil（BEC）@@、@@IL-13 ↔ FeNO@@。"
+          "head": "為何絕不可單用 SABA？",
+          "body": "SABA 只擴張氣管不抗發炎（@@治標@@），ICS 才能抗發炎（@@治本@@）；Track 1 首選 {{prof:ICS-formoterol}} 一支搞定 @@AIR-only@@ 與 @@MART@@，輕症急診下降 65%、住院下降 37%。",
+          "exam": true
         },
         {
-          "head": "診斷與 BDR 關鍵數字",
-          "body": "現行 ERS/ATS 標準為吸支氣管擴張劑後 FEV1 或 FVC 增加 {{prof:≥ 12% 且 ≥ 200 mL}}（新建議為 > 10% 預測值）；但@@大部分氣喘病人 BDR 為陰性（僅 14.2%）@@，陰性不能排除氣喘！"
+          "head": "Step 5 ≠ 嚴重氣喘！",
+          "body": "先區分控制不良（24%）、難治型（17%）與真正嚴重氣喘（3.7%／台灣 5%）；每次升階前必查順從性、吸入技巧、風險因子與共病（{{prof:每三個月評估一次}}）。",
+          "exam": true
         },
         {
-          "head": "舊老師考古閱讀提醒",
-          "body": "108–117 舊題考了大量懷孕用藥、術前類固醇、Aspirin 氣喘、ACOS 與 Methacholine 禁忌症，但蕭師今年未重點講授，閱讀時請區分優先序。"
+          "head": "五大生物製劑與臨床緩解",
+          "body": "PPT p.29 星星頁精準對應三大生物標記與共病（@@Omalizumab@@、@@Mepolizumab@@、@@Benralizumab@@、@@Dupilumab@@、@@Tezepelumab@@）；另完整收錄舊老師七大主題於灰底補充區。"
         }
       ],
-      "exam_focus": "蕭逸函醫師明確打星星的核心區塊（共筆灰底段落）：\n1. ==定義與誘發因子==（p.3）：慢性氣道發炎；呼吸症狀與呼氣氣流受阻皆隨時間變化；盛行率與死亡率下降趨勢。\n2. ==診斷與 BDR 標準==（p.8, 10）：{{prof:BDR(+) 標準}}（≥ 12% 且 ≥ 200 mL／> 10% 預測值）；BDR 盛行率僅 14.2%，陰性不能排除；FeNO > 50 ppb 或 BEC ≥ 150 cells/μL 輔助診斷。\n3. ==治療基石與 GINA 2026 Track 1==（p.15, 18, 20）：!!絕不可單用 SABA!!；{{prof:ICS-formoterol}}（AIR-only／MART）降低急診 65% 與住院 37%；有夜間症狀從 Step 3 起跳；{{prof:每三個月評估一次}}。\n4. ==嚴重氣喘生物製劑==（p.29, 39）：區分 uncontrolled／difficult-to-treat／severe asthma；精準對應 {{prof:Omalizumab（IgE）}}、{{prof:Mepolizumab（IL-5）}}、{{prof:Benralizumab（IL-5R）}}、{{prof:Dupilumab（IL-4/13）}}、{{prof:Tezepelumab（TSLP）}}。",
-      "skip_scope": "以下內容老師快速帶過或未列入今年星星重點（略讀了解概念即可）：\n1. Type 2 low asthma 細部機轉（neutrophilic／paucigranulocytic，僅佔 10%，老師快速帶過）。\n2. 台灣嚴重氣喘世代統計細部百分比（PPT p.26，數字極雜且未打星星）。\n3. 舊老師常考但蕭師今年未教的細項：懷孕氣喘處置、胸腹部手術前類固醇規則、Aspirin/NSAID 誘發氣喘、ACOS、One airway disease（已集中於 p.12 供參考，標註灰字／舊老師考點）。",
-      "study_route": "先讀 p.3 掌握定義與 T2-high／T2-low 機轉 → p.4–5 攻克鑑別診斷、BDR 標準與為何禁用 SABA 單藥 → p.6–7 弄懂 GINA Track 1／2 階梯（含 AIR 與 MART）、每三個月評估與 LAMA 定位 → p.8–10 徹底分清嚴重氣喘定義、生物製劑機轉與臨床緩解新概念 → p.11 快速掃過舊老師常考補充（懷孕／術前／Aspirin／ACOS）→ 最後用 p.12 檢核表搭配 37 題舊老師考古題練觀念。"
+      "exam_focus": "蕭逸函醫師明示出題範圍為 ==PPT 八大星星頁（p.3, 8, 10, 15, 18, 20, 29, 39）==：\n1. ==定義與誘發因子（p.3）==：{{prof:慢性氣道發炎性疾病}}、台灣兒童 15.7%／成人 11.53%、死亡率下降、兩大臨床表徵與六大誘發因子。\n2. ==診斷與 BDR（p.8, 10）==：{{prof:BDR(+) 標準}}、盛行率 14.2% vs 17.3%、BDR 陰性不能排除氣喘。\n3. ==GINA 2026 治療與追蹤（p.15, 18, 20）==：{{prof:Track 1 治療首選}}（ICS-formoterol、AIR-only、MART）、輕症降 65%／37%、有夜間症狀從 Step 3 起跳、{{prof:每三個月評估一次}}。\n4. ==嚴重氣喘生物製劑與總結（p.29, 39）==：五大標靶與藥物（IgE／IL-5／IL-5R／IL-4&13／TSLP）以及四大 Take-home Messages。",
+      "skip_scope": "以下內容在蕭醫師投影片中未打星星或快速帶過，本講義仍完整教學並以灰字區隔：\n1. T2-low 氣喘細部機轉、氣道重塑（Airway remodeling）與台灣嚴重氣喘流行病學細項數據（N=343）。\n2. 氣喘各類輔助藥物完整藥理表（LABA、LAMA 細項效益、LTRA、Theophylline、OCS）與 PEF 綠黃紅燈補充。\n3. 舊老師七大考古主題（懷孕用藥、術前口服類固醇、AERD、GERD、ACOS、One airway disease、Methacholine 禁忌症），集中整理於文末灰底專區（僅供參考，無黃／紅螢光筆）。",
+      "study_route": "依序讀完流行病學與定義 → T2-high/T2-low 免疫路徑與氣道重塑 → 鑑別診斷、BDR 與 GINA 2026 流程 → 藥物藥理分類與禁用 SABA 單藥機轉 → GINA 2026 Track 1/2 逐階細解與追蹤循環 → Step 5 與嚴重氣喘鑑別／共病 → 五大生物製劑、非氣喘適應症與臨床緩解 → 最後快速瀏覽舊老師考點補充區與獨立 Take-home 檢核表（搭配 37 題舊考古練習概念理解）。"
     },
     {
-      "layout": "narrative_figure",
-      "title": "氣喘定義、T2-high／T2-low 發炎機轉與三大生物標記",
-      "subtitle": "為何 90% 的氣喘患者屬於 T2-high？看懂 IL-4、IL-5、IL-13 與警告素（Alarmins）分工",
-      "source_ref": "PPT p.3–6｜共筆 p.3–5, 18",
-      "fig_grid": true,
+      "layout": "contrast_columns",
+      "title": "氣喘定義、台灣流行病學與六大誘發因子（PPT p.3 星星頁）",
+      "subtitle": "核心鐵律：異質性極高的慢性氣道發炎性疾病——「變動性」是區別於 COPD 的靈魂",
+      "source_ref": "PPT p.3｜共筆 p.3, 18",
+      "columns": [
+        {
+          "title": "定義與兩大核心臨床表徵",
+          "bullets": [
+            {
+              "head": "核心定義",
+              "body": "氣喘是一種@@異質性（heterogeneous）極大@@的{{prof:慢性氣道發炎性疾病}}——代表不同病人背後的發炎細胞、基因背景與治療反應差異非常巨大。",
+              "exam": true
+            },
+            {
+              "head": "兩大不可或缺的臨床表徵",
+              "body": "1. {{prof:多變化的呼吸症狀}}病史：包含喘鳴（wheeze）、呼吸短促、胸悶與咳嗽，其發生與否、頻率及嚴重度皆會@@隨時間變化@@（若症狀一年到頭完全固定不變，要優先懷疑其他疾病如 COPD！）。\n2. {{prof:可變動的呼氣氣流受阻}}（variable expiratory airflow limitation）：氣道因平滑肌增量、黏膜發炎腫脹而變窄，但程度會隨時間與治療波動。",
+              "exam": true
+            },
+            {
+              "head": "六大急性誘發因子（Triggers）",
+              "body": "1. @@病毒感染@@（最常見誘發急性惡化）\n2. @@過敏原@@（居家或職業：塵蟎、花粉、蟑螂等）\n3. @@吸菸@@\n4. @@運動@@\n5. @@情緒壓力@@\n6. @@某些藥物@@（如 Aspirin／NSAIDs、非選擇性 β 阻斷劑）。"
+            }
+          ]
+        },
+        {
+          "title": "台灣盛行率與死亡率趨勢（健保資料庫）",
+          "bullets": [
+            {
+              "head": "兒童與青少年盛行率（＜ 20 歲）",
+              "body": "2000–2007 年台灣 20 歲以下兒童及青少年曾被診斷為氣喘之比例為 @@15.7%@@。"
+            },
+            {
+              "head": "成人盛行率（＞ 18 歲）",
+              "body": "大於 18 歲成人氣喘盛行率呈現@@上升趨勢@@：由 2000 年的 7.57% 上升至 2011 年的 @@11.53%@@。"
+            },
+            {
+              "head": "氣喘死亡率（顯著下降）",
+              "body": "隨著吸入性類固醇（ICS）普及與照護進步，台灣氣喘死亡率逐年降低：\n- **粗死亡率**：1981 年每 10 萬人 **8.17 人** → 2000 年降至 **4.53 人**。\n- **年齡調整後死亡率**：20 年間由每 10 萬人 **8.17 人** 大幅降至 **2.37 人**。\n*（但仍須警惕未妥善治療的急性惡化具致命風險！）*"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "氣喘免疫機轉：T2-high（90%）與 T2-low（10%）雙路徑與三大生物標記",
+      "subtitle": "所有過敏性與非過敏性 T2 氣喘的終點都指向「嗜酸性球發炎」；三個生物標記精準對應 IL-4／IL-5／IL-13",
+      "source_ref": "PPT p.4–5, 28｜共筆 p.3–4, 18",
+      "fig_grid": 2,
       "figures": [
         {
           "image": "lec_03_fig_1.jpg",
-          "caption": "Type 2（T2-high）氣喘機轉圖（ERS Monograph 2025）：佔約 90%，含左側過敏性嗜酸性氣喘（Allergen → DC → Th2 → IL-4/IL-5/IL-13）與右側非過敏性嗜酸性氣喘（菸害/病毒 → TSLP/IL-25/IL-33 → ILC2 → IL-5）。"
+          "caption": "Type 2（T2-high）氣喘機轉圖（ERS Monograph 2025）：佔約 90%，含左側過敏性嗜酸性氣喘（Allergen → DC → Th2 → IL-4/IL-5/IL-13）與右側非過敏性嗜酸性氣喘（病毒/菸害 → Alarmins → ILC2 → IL-5）。"
         },
         {
           "image": "lec_03_fig_2.jpg",
-          "caption": "Type 2（T2-low）氣喘機轉圖（ERS Monograph 2025）：僅佔約 10%，分為嗜中性球型（Neutrophilic，Th1/Th17 路徑）與少粒細胞型（Paucigranulocytic），機轉與標靶治療皆不明確（老師快速帶過）。"
+          "caption": "Type 2（T2-low）氣喘機轉圖（ERS Monograph 2025）：僅佔約 10%，分為嗜中性球型（Neutrophilic，Th1/Th17 路徑）與少粒細胞型（Paucigranulocytic）。"
         }
       ],
-      "prose": "氣喘是異質性極高的{{prof:慢性氣道發炎性疾病}}，主要兩大表徵為{{prof:隨時間變化的呼吸症狀}}（喘鳴、短促、胸悶、咳嗽）與{{prof:可變動的呼氣氣流受阻}}。台灣 20 歲以下曾診斷氣喘比例為 15.7%、成人盛行率達 11.53%（近年死亡率隨治療進步顯著下降）。誘發因子含病毒感染、過敏原（塵蟎、花粉、蟑螂）、吸菸、運動、壓力與特定藥物。",
+      "panel_title": "兩大 T2-high 亞型、三大細胞激素與對應生物標記",
       "bullets": [
         {
-          "head": "T2-high（佔 90%）：三大細胞激素與生物標記",
-          "body": "- @@過敏性嗜酸性（50%）@@：過敏原刺激樹突細胞（DC）→ naïve T 分化為 @@Th2@@，分泌三種核心細胞激素：\n  - @@IL-4@@（最重要）→ 促 B 細胞轉型分泌 ==IgE== → 結合肥大細胞（mast cell）釋放 histamine、prostaglandin、leukotrienes 引發立即氣管收縮（@@Biomarker：血清 IgE@@）。\n  - @@IL-13@@ → 杯狀細胞增生（產痰）、內皮黏附分子（ICAM-1/VCAM-1/VEGF）、平滑肌增厚，並活化上皮 iNOS 產生 ==NO==（@@Biomarker：FeNO@@）。\n  - @@IL-5@@ → 誘導嗜酸性白血球（eosinophil）活化與趨化（@@Biomarker：血中 BEC@@）。\n- @@非過敏性嗜酸性（30%–40%，年紀較大）@@：抽菸或病毒引發上皮釋放@@警告素（Alarmins：TSLP、IL-25、IL-33）@@ → 活化 ILC2 → 大量分泌 IL-5 導致嗜酸性白血球升高。"
+          "head": "T2-high 路徑一：過敏性嗜酸性氣喘（佔約 50%）",
+          "body": "過敏原接觸呼吸道上皮的@@樹突細胞（DC）@@ → 誘導 naïve T 細胞分化為 @@Th2@@ → 釋放三大核心細胞激素：\n- **IL-4（最重要）**：促 B 細胞 class switching 分泌 @@IgE@@ → 結合肥大細胞（Mast cell），再次接觸過敏原時去顆粒釋放 histamine、prostaglandin、leukotrienes（極強支氣管收縮物質）。【對應標記：@@血清 IgE@@】\n- **IL-13**：引發杯狀細胞增生（產痰）、內皮表現 ICAM-1／VCAM-1／VEGF 招募發炎細胞、平滑肌增厚，並活化上皮 @@iNOS 產生 NO@@。【對應標記：@@吐氣 FeNO@@】\n- **IL-5**：促進嗜酸性白血球（eosinophil）在骨髓生成、活化與趨化。【對應標記：@@血中嗜酸性球 BEC@@】"
         },
         {
-          "head": "T2-low（10%）與氣道重塑（Airway remodeling）",
-          "body": "（老師快速帶過）T2-low 含嗜中性球型與少粒細胞型，對類固醇反應較差且無適用生物製劑。長期發炎則會造成氣道重塑：上皮下纖維化（膠原沉積）、杯狀細胞與黏液腺增生、平滑肌肥大合併過度反應、小氣道氣體滯留（gas trapping），最終導致固定氣流限制。",
+          "head": "T2-high 路徑二：非過敏性嗜酸性氣喘（佔約 30%–40%，年紀較大）",
+          "body": "由抽菸、病毒或刺激物損傷上皮釋放 @@Alarmins（警告素：TSLP、IL-25、IL-33）@@ → 活化第二型先天淋巴細胞（@@ILC2@@）→ 主要大量分泌 **IL-5**，使患者不需過敏原也會產生極高的嗜酸性白血球。（此外 Alarmins 亦可繞過 Th2 放大肥大細胞活化。）"
+        },
+        {
+          "head": "T2-low 氣喘（僅佔約 10%，老師快速帶過）",
+          "body": "非經由 Th2 路徑，而由 **Th1／Th17** 主導，細分為@@嗜中性球型（Neutrophilic）@@與@@少粒細胞型（Paucigranulocytic）@@。對傳統類固醇反應通常較差，且!!目前仍沒有核准的專一生物製劑!!，機轉與治療尚待研究。",
           "low_priority": true
         }
       ]
     },
     {
-      "layout": "figure_study",
-      "title": "鑑別診斷、{{prof:BDR 陽性判讀標準}}與 GINA 2026 診斷流程",
-      "subtitle": "不是所有會喘鳴的病人都是氣喘！BDR 陰性也絕不能排除氣喘",
-      "source_ref": "PPT p.7–11｜共筆 p.6–8, 19",
-      "fig_grid": true,
-      "figures": [
+      "layout": "pathway_steps",
+      "title": "氣道重塑（Airway Remodeling）：長期發炎導致的五層結構變化",
+      "subtitle": "蕭醫師快速帶過，但理解重塑過程有助看懂為何嚴重氣喘會從「可逆」惡化成「固定性阻塞」",
+      "source_ref": "PPT p.6｜共筆 p.5, 18",
+      "low_priority": true,
+      "steps": [
         {
-          "image": "lec_03_fig_3.jpg",
-          "caption": "蕭逸函醫師星星頁（PPT p.8）臨床肺量計實例：54 歲女性慢性夜間咳嗽合併冷空氣惡化與多重過敏原，吸入支氣管擴張劑後 FEV1 由 1.19 L 增加至 1.41 L（增加 220 mL 且幅度達 18%），符合 BDR 陽性標準！"
+          "title": "1. 上皮下纖維化（Sub-epithelial Fibrosis）",
+          "body": "慢性發炎刺激纖維母細胞活化並沉積膠原蛋白（collagen），造成網狀基底膜明顯增厚（reticular basement membrane thickening）。"
         },
         {
-          "image": "lec_03_fig_4.jpg",
-          "caption": "GINA 2026 初始診斷流程圖（Box 1-1）：典型症狀者優先以肺量計（Spirometry）或 PEF 證實可變動氣流受阻；若無法安排肺功能檢查，則可輔以 FeNO（> 50 ppb）或血中嗜酸性球（≥ 150/μL）評估 T2 發炎後試行 ICS。"
-        }
-      ],
-      "panel_title": "診斷鐵律與三大常見鑑別診斷",
-      "prose": "氣喘診斷必須同時滿足「@@典型多變症狀@@（夜間／清晨加劇，由運動、大笑、過敏原、冷空氣誘發）」與「@@客觀可變動氣流受阻證據@@」。",
-      "bullets": [
-        {
-          "head": "並非所有 wheezing 都是氣喘（三大鑑別）",
-          "body": "- @@急性肺水腫／心臟衰竭@@：課堂 11 歲 TOF 術後女童喘鳴，CXR 顯示肺水腫、給利尿劑即改善（端坐呼吸與下肢水腫亦提示心衰）。\n- @@COPD@@：高齡長期吸菸者，症狀持續不隨時間環境大幅變化。"
+          "title": "2. 杯狀細胞與黏液腺體增生",
+          "body": "受 **IL-13** 等介質驅動，上皮杯狀細胞（goblet cell）與黏膜下腺體出現@@增生（hyperplasia）@@（絕非萎縮！），產生過量濃稠痰液阻塞小氣道。"
         },
         {
-          "head": "{{prof:BDR 陽性標準（PPT p.8, 10 星星頁）}}",
-          "body": "- @@現行 ERS/ATS 標準@@：吸 rapid-onset 支氣管擴張劑（salbutamol）後，FEV1 或 FVC 增加 {{prof:≥ 12% 且 ≥ 200 mL}}（相較 baseline）。\n- @@ERS/ATS 新技術標準@@：FEV1 或 FVC 增加 @@> 10% 預測值@@。\n- {{prof:重要臨床陷阱}}：隨機檢測 BDR 陽性率其實不高（2022 年僅 ==14.2%== vs 2005 年 17.3%），因為部分患者已產生持續性氣流限制或用過 ICS——故 @@BDR 陰性絕不能排除氣喘！@@",
-          "exam": true
+          "title": "3. 平滑肌質量增加與過度反應",
+          "body": "支氣管平滑肌層肥大增生且表現高度反應性（hyperresponsiveness），輕微刺激即引發劇烈支氣管痙攣。"
         },
         {
-          "head": "其他客觀氣流變化測試與 Biomarker 門檻",
-          "body": "- @@2 週 PEF 變化@@：平均每日晝夜變異度 > 10%（綠燈 > 80%、黃燈 60–80%、紅燈 < 60%）。\n- @@4 週抗發炎治療後@@：FEV1/FVC 增加 > 12% 且 > 200 mL（或 PEF > 20%）。\n- @@無法做肺功能時之 T2 標記@@：{{prof:FeNO > 50 ppb}}（未使用 ICS 者；已用中高劑量 ICS 者 ≥ 25 ppb）或 {{prof:BEC ≥ 150 cells/μL}}。\n- @@激發試驗@@：運動激發（FEV1 降 > 10% 且 > 200 mL）或 methacholine 激發（FEV1 降 ≥ 20%）。"
+          "title": "4. 小呼吸道功能缺失",
+          "body": "遠端小氣道提前塌陷，造成@@氣體滯留（gas trapping）@@與肺過度充氣（hyperinflation），是活動喘的重要來源。"
+        },
+        {
+          "title": "5. 不可逆氣流受阻（Persistent Airflow Limitation）",
+          "body": "一旦重塑成形，即使給予支氣管擴張劑或高劑量 ICS 也難以完全恢復正常肺功能（BDR 轉陰），凸顯早期介入控制發炎的價值。"
         }
       ]
     },
     {
-      "layout": "narrative_figure",
-      "title": "BDR 準則原文對照與「絕對不可單用 SABA」的核心原因",
-      "subtitle": "SABA 只治標不治本——規律單用 1–2 週就會引發耐受性、反彈性收縮與死亡風險上升！",
-      "source_ref": "PPT p.10, 12–14｜共筆 p.9, 20",
+      "layout": "contrast_columns",
+      "title": "氣喘鑑別診斷核心觀念：不是所有喘鳴（Wheeze）都是氣喘！",
+      "subtitle": "講義三大臨床案例教訓：心臟衰竭肺水腫與 COPD 最常偽裝成氣喘",
+      "source_ref": "PPT p.7｜共筆 p.6, 19",
+      "columns": [
+        {
+          "title": "課堂三大真實鑑別案例",
+          "bullets": [
+            {
+              "head": "案例一（PPT p.7）：11 歲 TOF 術後女童",
+              "body": "法洛氏四合症合併左肺動脈狹窄手術後出現喘鳴（wheeze），術前肺功能正常且初期 CXR 乾淨，一度懷疑氣喘；但 3 天後體重由 57.9 升至 61.2 kg、CXR 呈@@急性肺水腫（acute pulmonary edema）@@，支氣管鏡亦見積水，給予@@利尿劑@@後症狀迅速改善！"
+            },
+            {
+              "head": "案例二：＞ 80 歲老伯伯（菸齡 30 年）",
+              "body": "喘的症狀@@不隨時間或環境明顯變化@@，氣流受阻呈持續固定型態 → 大多應診斷為@@慢性阻塞性肺病（COPD）@@，而非新發氣喘。"
+            },
+            {
+              "head": "案例三：下肢水腫合併平躺咳嗽",
+              "body": "出現端坐呼吸、平躺夜咳加劇與雙下肢水腫，典型指向@@心臟衰竭引起的肺水腫（cardiac asthma）@@，須與氣喘的夜間症狀細心分辨。"
+            }
+          ]
+        },
+        {
+          "title": "問診必查的「典型氣喘症狀變動線索」",
+          "bullets": [
+            {
+              "head": "符合多變化症狀的四項特徵",
+              "body": "1. 同時存在多種呼吸道症狀（喘鳴、氣短、胸悶、咳嗽）。\n2. @@夜間或清晨醒來時明顯加劇@@。\n3. 由運動、大笑、過敏原或冷空氣誘發。\n4. 病毒性上呼吸道感染常引發或使症狀大幅惡化。"
+            },
+            {
+              "head": "反向警訊（提示非氣喘診斷）",
+              "body": "單一孤立症狀（如只有慢性乾咳無其他症狀）、無變動性的固定喘促、合併異常心音／水腫／發燒／體重減輕或局部單側喘鳴（須排除異物、腫瘤或聲帶功能異常 VCD）。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "{{prof:BDR 陽性判讀標準}}與 GINA 2026 初始診斷流程",
+      "subtitle": "PPT p.8 與 p.10 雙星星頁！看懂真實肺量計案例與無法做肺功能時的生物標記替代路徑",
+      "source_ref": "PPT p.8–9, 11｜共筆 p.6–8, 19",
+      "fig_grid": 2,
+      "figures": [
+        {
+          "image": "lec_03_fig_3.jpg",
+          "caption": "蕭逸函醫師星星頁（PPT p.8）臨床肺量計實例：54 歲女性慢性夜間咳嗽合併冷空氣惡化與多重過敏原，吸入支氣管擴張劑後 FEV1 由 1.19 L 增加至 1.41 L（增加 220 mL 且 18%），確認 BDR(+)。"
+        },
+        {
+          "image": "lec_03_fig_4.jpg",
+          "caption": "GINA 2026 初始診斷流程圖（Box 1-1）：典型症狀者優先以肺量計（Spirometry）或 PEF 證實可變動氣流受阻；若無法安排肺功能檢查，則可輔以 FeNO（> 50 ppb）或血中嗜酸性球（≥ 150 cells/μL）並嘗試 ICS 治療。"
+        }
+      ],
+      "panel_title": "GINA 2026 診斷決策與生物標記切點",
+      "bullets": [
+        {
+          "head": "臨床實例驗算（PPT p.8 星星頁）",
+          "body": "54 歲女性，慢性夜咳遇冷空氣惡化、IgE 高達 1,510 IU/mL。吸藥後 FEV1 由 1.19 L 增至 1.41 L（增加 **220 mL** 且 **18%**），符合 {{prof:BDR(+) 標準}}！（注意：FEV1 低下時常伴隨 FEV1/FVC 比值減少。）",
+          "exam": true
+        },
+        {
+          "head": "有典型症狀時的雙軌診斷（GINA 2026 Box 1-1）",
+          "body": "1. **首選路徑**：立即安排肺量計（Spirometry）或 PEF 追蹤，證實存在{{prof:可變動的呼氣氣流受阻}}即可確診並啟動含 ICS 治療。\n2. **替代路徑（無法做肺功能時）**：檢驗第二型發炎生物標記——@@ICS-naïve 時 {{prof:FeNO > 50 ppb}}@@（使用中/高劑量 ICS 者 ≥ 25 ppb）**或** @@{{prof:BEC ≥ 150 cells/μL}}@@。若達標且排除其他疾病，可先試行 ICS 治療，日後再補肺功能確認。"
+        },
+        {
+          "head": "無典型症狀時的處置",
+          "body": "先評估是否存在其他更合理的疾病（如心衰竭、GERD、COPD）；若無其他解釋再安排氣喘相關肺功能檢查。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "BDR 雙準則原文對照、PEF 居家燈號與激發試驗門檻",
+      "subtitle": "切記：BDR 陰性絕不能排除氣喘！大部分氣喘病人在單次門診測出的 BDR 其實是陰性的",
+      "source_ref": "PPT p.10｜共筆 p.7–8, 19",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_03_fig_5.jpg",
-          "caption": "GINA 2026 BDR 判讀準則（PPT p.10 星星頁）：清楚列出現行 ERS/ATS baseline 標準（≥ 12% 且 ≥ 200 mL）與 2022 新技術標準委員會建議（> 10% predicted value），並提醒隨機 BDR 陽性率偏低。"
+          "caption": "GINA 2026 BDR 判讀準則（PPT p.10 星星頁）：清楚列出現行 ERS/ATS baseline 標準（≥ 12% 且 ≥ 200 mL）與 2022 新技術標準委員會預測值標準（≥ 10% predicted），並提醒 BDR 盛行率僅 14.2%。"
         }
       ],
-      "prose": "過去許多病人以為喘了就噴藍色急救吸劑（SABA），但蕭師強調氣喘是{{prof:慢性氣道發炎性疾病}}，@@SABA 只有氣管擴張效果、完全沒有抗發炎作用（治標）@@；唯有@@吸入性類固醇（ICS）@@才能抑制氣道發炎（治本）。",
+      "prose": "許多初學者誤以為「做完支氣管擴張試驗沒過關就不是氣喘」，這是極大的臨床誤區！PPT p.10 星星頁明確顯示氣喘病人 BDR 陽性盛行率僅 **14.2%（2022）vs 17.3%（2005）**——除了受試前未停藥、當時無發作外，部分長期患者已演變為固定氣流受阻。",
       "bullets": [
         {
-          "head": "為何絕不可單用 SABA 治療氣喘？",
-          "body": "1. 規律使用 SABA 僅 1–2 週即可產生惡性循環：@@氣道過度反應上升、支氣管擴張效果下降（耐受性 tolerance）、過敏反應與嗜酸性白血球增加@@，停藥甚至發生反彈性支氣管收縮（rebound bronchoconstriction）。\n2. 過度使用 SABA（如單日 > 6 次或高用量）與 ICS 使用不足，皆顯著增加@@急性惡化與氣喘相關死亡率@@。\n3. 初始就給 SABA 會誤導病人以為它是主力藥物，導致後續 ICS 順從性極差。",
+          "head": "兩套 BDR 陽性判讀標準（PPT p.10 星星頁）",
+          "body": "- **現行 ERS/ATS baseline 標準**：吸入速效支氣管擴張劑（salbutamol）後，FEV1 或 FVC 較 baseline 增加 **@@{{prof:≥ 12% 且 ≥ 200 mL}}@@**（註：共筆本文誤繕「或」，PPT 原文與臨床標準為「且」）。\n- **2022 ERS/ATS 技術標準委員會新準則**：較**正常預測值（predicted value）**增加 **@@≥ 10%@@**。\n- *補充：檢查前若能暫停原支氣管擴張劑較容易呈現陽性；若初次陰性，建議於有症狀或清晨重複測量。*",
           "exam": true
         },
         {
-          "head": "治療核心概念轉變",
-          "body": "所有成人與青少年氣喘患者皆應接受@@含 ICS 的治療@@——確保每次緩解支氣管收縮時，都同時把抗發炎的 ICS 帶進氣道（AIR 概念）。"
+          "head": "PEF（尖峰呼氣流速）變異與運動／抗發炎治療驗證",
+          "body": "- **2 週居家 PEF 追蹤**：平均每日晝夜 PEF 變異度 **＞ 10%**（成人＞10% 支持診斷；早晨最低、傍晚最高）。\n- **4 週抗發炎治療前後比較**：FEV1 或 FVC 增加 ＞ 12% 且 ＞ 200 mL（或 PEF ＞ 20%），排除急性感染。\n- **運動激發試驗**：基準 FEV1 下降 ＞ 10% 且 ＞ 200 mL。\n- **支氣管激發試驗（MPT）**：標準劑量 Methacholine／Histamine 使 FEV1 下降 **≥ 20%**（過度換氣／高滲鹽水／Mannitol 則 ≥ 15%）。"
+        },
+        {
+          "head": "PEF 居家燈號補充（117 共筆灰字，了解即可）",
+          "body": "以 PEFR 佔個人正常預測值比例分三燈：**綠燈 ＞ 80%**（控制穩定）；**黃燈 60%–80%**（須小心警戒）；**紅燈 ＜ 60%**（情況危險應盡速就醫）。*（註：舊共筆亦記日夜變異 ＞ 20% 高度懷疑氣喘、＞ 10% 代表氣流阻塞控制不佳。）*",
+          "low_priority": true
+        }
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "氣喘藥物完整藥理分類：從核心 ICS／SABA 到輔助藥類",
+      "subtitle": "嚴格區分「治本抗發炎（Controller）」與「治標擴張氣管（Reliever）」——灰字藥類為未打星星補充",
+      "source_ref": "PPT p.12, 15, 22｜共筆 p.9–10",
+      "headers": [
+        "藥物類別",
+        "核心藥理機轉",
+        "代表藥物",
+        "臨床定位與重要警告"
+      ],
+      "rows": [
+        [
+          "ICS（吸入性類固醇）",
+          "強力抑制氣道慢性發炎、降低嗜酸性球與黏膜水腫（@@治本@@）",
+          "Budesonide、Fluticasone、Beclomethasone",
+          "所有成人與青少年氣喘治療之@@絕對核心基石@@（需漱口防口腔念珠菌感染）"
+        ],
+        [
+          "SABA（短效 β2 促效劑）",
+          "快速舒張支氣管平滑肌、@@完全無抗發炎作用（治標）@@",
+          "Salbutamol、Terbutaline",
+          "!!嚴禁單獨用於氣喘治療！!! 僅能在併用 ICS 前提下作 Track 2 備用緩解"
+        ],
+        [
+          "LABA（長效 β2 促效劑）",
+          "長效舒張支氣管（≥ 12 小時）",
+          "@@Formoterol（快啟效 5 分鐘！）@@、Salmeterol、Vilanterol",
+          "!!絕不可單獨使用!!；Formoterol 因兼具快啟效＋長效，是唯一用於 MART 的 LABA"
+        ],
+        [
+          "LAMA（長效抗膽鹼劑）",
+          "阻斷毒蕈鹼受體減少氣道收縮與黏液（僅供參考／未打星）",
+          "Tiotropium",
+          "同樣不可單用；GINA Step 5 附加用藥（增 FEV1 80 mL、降惡化 15%，但無明顯症狀改善，不能只為喘開立）"
+        ],
+        [
+          "LTRA（白三烯素受體拮抗劑）",
+          "阻斷 CysLT1 受體減輕氣管收縮與發炎（僅供參考／未打星）",
+          "Montelukast",
+          "口服方便，對@@過敏性鼻炎＋氣喘共病@@及運動／Aspirin 誘發氣喘皆有助益，但抗發炎效力弱於 ICS"
+        ],
+        [
+          "Theophylline（茶鹼類）",
+          "抑制 PDE 輕度擴張氣管（僅供參考／未打星）",
+          "Aminophylline、Theophylline",
+          "治療窗窄、易致心律不整與腸胃副作用；GINA 僅於無法取得吸入 β2 促效劑時才考慮"
+        ],
+        [
+          "OCS（口服／系統性類固醇）",
+          "強力全身性抗發炎（僅供參考／未打星）",
+          "Prednisolone、Methylprednisolone",
+          "用於@@急性重症惡化短期救援@@；長期維持副作用極重（骨鬆、糖尿病、白內障），應積極用生物製劑減量"
+        ]
+      ],
+      "footer": {
+        "kind": "tip",
+        "title": "為何 Formoterol 是 GINA 2026 Track 1 的唯一明星？",
+        "body": "傳統 LABA（如 Salmeterol）起效慢（需 15–30 分鐘），不能當作急救吸劑；唯獨 **Formoterol** 同時具備「@@快速起效（＜ 5 分鐘，媲美 SABA）@@」與「@@長效維持（12 小時）@@」雙重特性，因此 **ICS-formoterol** 能同時擔任日常保養與突發緩解（一支搞定！）。"
+      }
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "鐵律解密：為何絕對不可單用 SABA 治療氣喘？（PPT p.12–14）",
+      "subtitle": "從 Cockcroft 惡性循環到氣喘死亡率數據——理解「過度依賴 SABA ＋ ICS 使用不足」的致命雙重風險",
+      "source_ref": "PPT p.12–14｜共筆 p.9, 20",
+      "columns": [
+        {
+          "title": "單用 SABA 的三大惡性後果（必讀！）",
+          "bullets": [
+            {
+              "head": "1. 規律使用 1–2 週引爆惡性循環（Cockcroft 2006）",
+              "body": "純支氣管擴張劑完全壓不住底層慢性發炎！規律單用 SABA 僅 **1–2 週**，即會導致：@@氣道過度反應（AHR）上升@@、支氣管擴張效力下降、過敏反應增強、嗜酸性球增加 → 病人反而越吸越喘、越喘越狂吸。",
+              "exam": true
+            },
+            {
+              "head": "2. 急劇拉高急性惡化與死亡率",
+              "body": "臨床流行病學證實（Suissa 1994／Nwaru 2020）：單用或過度依賴 SABA 會直接推升@@嚴重急性惡化與氣喘相關死亡率@@！"
+            },
+            {
+              "head": "3. 錯誤行為制約導致 ICS 順從性崩盤",
+              "body": "若一開始就只開 SABA 給新診斷病人，會訓練病人把「馬上吸完就鬆的 SABA」誤當成主要救命藥，日後改加 ICS 時因感覺沒立即爽感，幾乎必然造成低順從性。"
+            }
+          ]
+        },
+        {
+          "title": "耐受性、反彈性收縮與死亡風險數字（灰字補充）",
+          "bullets": [
+            {
+              "head": "耐受性與反彈性支氣管收縮（Hancox 2000）",
+              "body": "規律吸入 SABA（如 terbutaline）初期會出現暫時性早晨尖峰呼氣流速（PEFR）上升，但隨即產生@@擴張耐受性（tolerance）@@；更糟的是停藥時會爆發@@反彈性支氣管收縮（rebound bronchoconstriction）@@，使早晨 PEFR 大幅下滑。",
+              "low_priority": true
+            },
+            {
+              "head": "高危急救頻率紅線",
+              "body": "只要有至少 1 天出現 @@SABA 吸入 ＞ 6 次／天@@（或每年使用多罐 SABA 同時 ICS 罐數極少），即強烈預告未來嚴重急性惡化與氣喘死亡風險顯著上升。",
+              "low_priority": true
+            }
+          ]
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "{{prof:GINA 2026 治療階梯}}（Track 1 vs Track 2）：AIR 與 MART",
-      "subtitle": "PPT p.15 & 18 雙星星頁！Track 1 用 ICS-formoterol 一支搞定，急診就診減少 65%",
-      "source_ref": "PPT p.15–19｜共筆 p.9–11, 20–21",
-      "fig_grid": true,
+      "title": "{{prof:GINA 2026 治療階梯}}：Track 1（首選）vs Track 2（替代）逐階細解",
+      "subtitle": "PPT p.15 星星頁！徹底掌握 AIR、AIR-only 與 MART 三大術語，以及 Step 1–5 完整用藥對應",
+      "source_ref": "PPT p.15–17, 19｜共筆 p.9–11, 20–21",
+      "fig_grid": 2,
       "figures": [
         {
           "image": "lec_03_fig_6.jpg",
-          "caption": "GINA 2026 成人與 ≥ 12 歲氣喘個人化管理總圖（Box 4-6，PPT p.15 星星頁）：上方為每三個月循環的 Review–Assess–Adjust；下方對照首選 Track 1（ICS-formoterol）與替代 Track 2（ICS-SABA 或 ICS/LABA）。"
+          "caption": "GINA 2026 成人與 ≥ 12 歲氣喘個人化管理總圖（Box 4-6，PPT p.15 星星頁）：上方為每三個月循環的 Review–Assess–Adjust；下方對照首選 Track 1（ICS-formoterol）與替代 Track 2（ICS-SABA 或 SABA）。"
         },
         {
           "image": "lec_03_fig_7.jpg",
           "caption": "GINA 三大關鍵術語圖解：AIR（抗發炎緩解劑，含 ICS-formoterol 與 ICS-SABA）、AIR-only（輕症僅需要時使用，無維持劑量）與 MART（維持與緩解單一療法，僅限 ICS-formoterol）。"
         }
       ],
-      "panel_title": "關鍵術語與 Track 1／Track 2 五階速記",
-      "prose": "為何 @@Formoterol@@ 能作為 Track 1 的唯一明星 LABA？因為它兼具@@起效快（5 分鐘內，適合急救緩解）@@與@@藥效長（12 小時，適合每日保養）@@的雙重特性！",
+      "panel_title": "AIR / MART 定義與 Track 1 vs Track 2 逐階對照",
       "bullets": [
         {
-          "head": "{{prof:Track 1 治療首選}}（ICS-formoterol 緩解）",
-          "body": "- @@Step 1–2（AIR-only）@@：需要時使用低劑量 ICS-formoterol（無每日保養）。\n- @@Step 3（MART）@@：低劑量 ICS-formoterol 每日維持＋需要時緩解。{{prof:注意：有夜間症狀者至少從 Step 3 起跳！}}\n- @@Step 4（MART）@@：中劑量 ICS-formoterol。\n- @@Step 5（MART）@@：高劑量 ICS-formoterol ＋ 加用 LAMA 或轉介評估生物製劑。",
+          "head": "三大核心術語（考試必分清）",
+          "body": "- **AIR（Anti-Inflammatory Reliever，抗發炎緩解劑）**：確保每一次支氣管擴張緩解都同時吸進 ICS，含 `ICS-formoterol` 與 `ICS-SABA` 兩類。\n- **AIR-only**：輕症專用（無日常維持劑量），僅在有症狀時吸 `ICS-formoterol` 或 `ICS-SABA`。\n- **MART（Maintenance And Reliever Therapy）**：中重度專用，**!!只限 ICS-formoterol!!**（目前無 ＜ 12 歲研究），同一支吸入器包辦早晚保養＋急救緩解，能減少口服類固醇惡化（OR 0.75）、降低急診住院（OR 0.72）並降低總 ICS 劑量與患者疑慮。"
+        },
+        {
+          "head": "{{prof:Track 1 治療首選}}（以 ICS-formoterol 當緩解）",
+          "body": "- **Step 1–2（AIR-only）**：需要時低劑量 ICS-formoterol（無維持劑量）。\n- **Step 3（MART）**：低劑量維持 ICS-formoterol ＋ 需要時使用（{{prof:注意：有夜間症狀者至少從 Step 3 起跳！}}）。\n- **Step 4（MART）**：中劑量維持 ICS-formoterol ＋ 需要時使用。\n- **Step 5（MART）**：高劑量維持 ICS-formoterol ＋ LAMA **或** 生物製劑（建議轉診評估表現型）。",
           "exam": true
         },
         {
-          "head": "MART 四大優勢（但尚無 < 12 歲兒童研究）",
-          "body": "減少需口服類固醇之急性惡化（OR 0.75）、減少急診或住院（OR 0.72）、降低平均每日 ICS 劑量（減少副作用與病人疑慮），且@@一支搞定更具彈性與順從性@@。"
-        },
-        {
-          "head": "Track 2（替代治療，限無法使用 Track 1 時）",
-          "body": "Step 1 需要時 low-dose ICS-SABA → Step 2 低劑量維持 ICS → Step 3 低劑量維持 ICS-LABA → Step 4 中劑量 ICS-LABA → Step 5 高劑量 ICS-LABA ＋ LAMA 或生物製劑（緩解用 ICS-SABA 或搭配確認 ICS 順從性後之 SABA）。"
+          "head": "Track 2 替代方案（無法取得／不會使用 Track 1 時）",
+          "body": "以需要時低劑量 **ICS-SABA** 作緩解（條件不允許才用 SABA，但必須確保每天有使用 ICS 保養！）：\n- **Step 1**：需要時低劑量 ICS-SABA（AIR-only）。\n- **Step 2**：每日低劑量維持 ICS。\n- **Step 3**：每日低劑量維持 ICS-LABA。\n- **Step 4**：每日中劑量 ICS-LABA。\n- **Step 5**：高劑量 ICS-LABA ＋ LAMA 或生物製劑。"
         }
       ]
     },
     {
-      "layout": "narrative_figure",
-      "title": "輕症實證（AIR-only）、每三個月評估與 Step 5 加用 LAMA",
-      "subtitle": "為何輕度氣喘也該用 ICS-formoterol 而非 SABA？升階治療前一定要做哪些排查？",
-      "source_ref": "PPT p.18, 20–22｜共筆 p.10–11, 20–21",
+      "layout": "figure_study",
+      "title": "輕症實證（AIR-only）、@@每三個月評估一次@@與 Step 5 加用 LAMA",
+      "subtitle": "PPT p.18 與 p.20 雙星星頁！證實輕症用 ICS-formoterol 大降急診 65% 與住院 37%",
+      "source_ref": "PPT p.18, 20, 22｜共筆 p.10–11, 20–21",
       "fig_pos": "right",
       "figures": [
         {
@@ -178,91 +400,141 @@ window.PULM_LECTURES["03"] = {
           "caption": "輕度氣喘需要時使用 ICS-formoterol 實證（Cochrane 2021, n=9,565，PPT p.18 星星頁）：相較單用 SABA，急診就診與住院大幅下降 65%；相較每日 ICS＋需要時 SABA，亦再降低 37%！"
         }
       ],
-      "prose": "GINA 2026 的管理節奏是「@@Review（檢視）→ Assess（評估）→ Adjust（調整）@@」的閉環循環，{{prof:每三個月評估一次}}再決定是否升階或降階。",
+      "prose": "過去許多人覺得「輕微氣喘偶爾吸一下 SABA 就好」，但 Cochrane 2021 大型統合分析（n = 9,565）徹底改寫了全球指引：針對 GINA Step 1–2 輕度氣喘，**需要時吸 ICS-formoterol（AIR-only）** 不只勝過單用 SABA（急診／住院 **下降 65%**），甚至比每日吸 ICS 加上急救 SABA 還要減少 **37%** 急診住院風險！",
       "bullets": [
         {
-          "head": "{{prof:每三個月追蹤評估（PPT p.20 星星頁）}}",
-          "body": "升階藥物前，必須先重新排查五件事：@@確認診斷是否正確、檢查吸入器使用技巧、確認用藥順從性、移除可改變危險因子（吸菸/過敏原），以及處理共病症（如 GERD、肥胖、鼻炎）@@。"
+          "head": "{{prof:每三個月追蹤評估（PPT p.20 星星頁）}}循環",
+          "body": "氣喘治療絕非開一次藥吃一輩子，必須每 **3 個月** 執行一次 **Review → Assess → Adjust** 決定升階或降階：\n- **Review（檢視）**：症狀、急性惡化、副作用、肺功能、共病、病人與家屬滿意度。\n- **Assess（評估）**：再次確認診斷是否正確、症狀控制（如 ACT）、可改變危險因子與共病（GERD、肥胖、鼻炎）、@@吸入器操作技巧與順從性@@、病人偏好目標。\n- **Adjust（調整）**：治療危險因子／共病、非藥物治療（肺復健、排痰）、調整含 ICS 藥物與衛教訓練。",
+          "exam": true
         },
         {
-          "head": "Step 5 加用 LAMA（長效抗膽鹼劑）的定位",
-          "body": "- !!LAMA 絕不可單獨用於氣喘治療（沒有 ICS 會增加嚴重惡化風險）!!。\n- 在至少中劑量 ICS-LABA 基礎上加用 LAMA：僅小幅提升肺功能約 80 mL、降低 15% 惡化，@@對症狀與生活品質無顯著臨床效益（不可拿來單治喘）@@。\n- 蕭師點評：LAMA 屬於「生物製劑尚未核准前的過渡／權宜選擇」。"
+          "head": "Step 5 加用 LAMA 的精準定位（PPT p.22 灰字補充）",
+          "body": "在至少中劑量 ICS-LABA 仍有惡化者可考慮加上 LAMA（Tiotropium），但老師稱它是「@@沒有辦法的辦法（生物製劑核准前的過渡）@@」：\n- 絕不可單獨使用 LAMA（會增嚴重惡化風險）。\n- 統合分析（JAMA 2021）顯示僅微幅增加 FEV1 **80 mL**、降低 **15%** 惡化風險。\n- !!對改善症狀或生活品質無臨床重要效益 → 不可單純為了喘（dyspnea）開立 LAMA！!!",
+          "low_priority": true
         }
       ]
     },
     {
       "layout": "comparison_table",
-      "title": "Step 5 ≠ 嚴重氣喘！嚴格區分控制不良、難治型與嚴重氣喘",
-      "subtitle": "診斷嚴重氣喘（Severe Asthma）前，需要 3–6 個月的確認診斷、修正因子與治療優化",
-      "source_ref": "PPT p.23–27｜共筆 p.12–13, 21–22",
+      "title": "Step 5 ≠ 嚴重氣喘！控制不良、難治型與嚴重氣喘三階鑑別",
+      "subtitle": "在貼上「嚴重氣喘」標籤並申請昂貴生物製劑前，必須先花 3–6 個月排除假性難治因素！",
+      "source_ref": "PPT p.23–24｜共筆 p.12, 21–22",
       "headers": [
-        "分類",
-        "GINA 定義重點",
-        "荷蘭研究盛行率",
-        "臨床處置關鍵"
+        "分類名稱",
+        "GINA 精確定義",
+        "盛行率（荷蘭／台灣）",
+        "核心鑑別與處置重點"
       ],
       "rows": [
         [
-          "@@控制不良的氣喘@@\n（Uncontrolled）",
-          "症狀控制不佳（如 @@ACT < 20 分@@），或頻繁急性發作（≥ 2 次／年需 OCS，或 ≥ 1 次嚴重住院）",
-          "24%",
-          "啟動系統性排查，切勿直接跳診斷為嚴重氣喘"
+          "控制不良氣喘（Uncontrolled asthma）",
+          "症狀控制不佳（如 @@ACT ＜ 20 分@@，滿分 25、評估過去 4 週），或頻繁急性發作（≥ 2 次／年需口服類固醇，或 ≥ 1 次住院）",
+          "@@24%@@",
+          "最寬鬆大群體！先確認是否根本沒在規律使用基礎 ICS"
         ],
         [
-          "@@難治型氣喘@@\n（Difficult-to-treat）",
-          "已使用中高劑量 ICS-LABA（Step 4/5）仍控制不良；多數源自@@抽菸、吸入器技巧錯誤、順從性差、診斷錯誤或共病症@@",
-          "17%",
-          "花 3–6 個月修正可改變因子、衛教技巧與治療共病"
+          "難治型氣喘（Difficult-to-treat asthma）",
+          "已使用中高劑量 ICS/LABA（Step 4/5 治療）仍控制不良",
+          "@@17%@@",
+          "多數源自可修正因素：@@吸入器使用錯誤、順從性不佳、抽菸、診斷錯誤、共病症未處理@@"
         ],
         [
-          "@@嚴重氣喘@@\n（Severe asthma）",
-          "已達最佳吸入治療且排除／處理所有加重因子後，氣喘@@仍無法控制，或一降階就惡化@@（若改善技巧與順從性後好轉，即不算嚴重氣喘！）",
-          "3.7%（台灣約 5%）",
-          "評估生物標記（BEC/IgE/FeNO）與共病，申請精準生物製劑"
+          "嚴重氣喘（Severe asthma）",
+          "已給予最佳吸入治療**且完整排除／處理上述所有加劇因素**後，仍無法控制（或高劑量降階就惡化）",
+          "@@3.7%@@（台灣約 **5%**）",
+          "若改善技巧與順從性後就變好了，便@@不能@@歸類為嚴重氣喘！真正嚴重氣喘才評估生物製劑"
         ]
       ],
       "footer": {
         "kind": "tip",
-        "title": "嚴重氣喘常見共病與台灣患者特色",
-        "body": "- 蕭師點出之常見共病：@@GERD@@（酸刺激加重發炎與咳嗽）、@@慢性鼻竇炎／鼻息肉（CRSwNP，轉介鼻科）@@、@@肥胖@@（常併 GERD 與 OSA）、OSA、聲帶功能異常（VCD）、憂鬱／焦慮、過敏性鼻結膜炎、支氣管擴張症與 ABPA。\n- 嚴重氣喘醫療支出為一般氣喘的 2–2.5 倍，但生物製劑可透過減少住院、急診與長期 OCS 產生@@成本抵銷效應（cost offset）@@。（台灣嚴重氣喘細部統計數字如平均年齡 58.6 歲等未打星星，僅供參考。）"
+        "title": "嚴重氣喘確立前必經「3–6 個月優化期」（PPT p.24）與 ACT 分數解讀",
+        "body": "- **ACT（Asthma Control Test）**：共 5 題、滿分 25 分，評估過去 4 週控制狀況——@@分數越高代表控制越好@@（25 分完全控制；20–24 分控制尚可；**＜ 20 分代表控制不良**）。\n- **確立嚴重氣喘三步驟（3–6 個月）**：① 再次確認診斷（防心衰竭、COPD、VCD 誤診） → ② 系統排查並修正吸入技巧、順從性、共病、過量 SABA 與心理因素 → ③ 優化吸入處方；3–6 個月後仍失控（或降階就復發）始確診嚴重氣喘。"
       }
     },
     {
-      "layout": "figure_study",
-      "title": "{{prof:嚴重氣喘生物製劑總覽}}（PPT p.29 星星頁）：五大標靶精準打擊",
-      "subtitle": "依據「生物標記 × 共病症 × 特定分子標靶」選擇——T2-low 目前無適用生物製劑！",
-      "source_ref": "PPT p.28–33｜共筆 p.14–15, 22–23",
-      "fig_grid": true,
-      "figures": [
+      "layout": "contrast_columns",
+      "title": "嚴重氣喘常見共病症、台灣特色數據與醫療成本抵銷效應",
+      "subtitle": "控制不好的氣喘常常不是肺本身的問題！同步了解生物製劑為何能「花小錢省大錢（Cost Offset）」",
+      "source_ref": "PPT p.25–27, 31｜共筆 p.12–14",
+      "columns": [
         {
-          "image": "lec_03_fig_9.jpg",
-          "caption": "蕭逸函醫師星星頁（PPT p.29）生物製劑作用標靶圖：Omalizumab（抗 IgE）、Dupilumab（阻斷 IL-4/IL-13Rα）、Mepolizumab/Reslizumab（抗 IL-5）、Benralizumab（抗 IL-5Rα），以及上游警告素 Tezepelumab（抗 TSLP）。"
+          "title": "十大常見共病症（老師有提及處）",
+          "bullets": [
+            {
+              "head": "上呼吸道與消化道核心共病",
+              "body": "- **胃食道逆流（GERD）**：胃酸與消化酶逆流刺激氣道加劇發炎與咳嗽。\n- **慢性鼻竇炎（CRS）**：若合併@@鼻息肉（CRSwNP）@@須轉介鼻科並作為選生物製劑重要依據。\n- **過敏性鼻結膜炎（Allergic rhinoconjunctivitis）**。"
+            },
+            {
+              "head": "代謝、睡眠與結構共病",
+              "body": "- **肥胖（Obesity）**：常併發 GERD 與睡眠呼吸中止症，且往往偏 T2-low 發炎。\n- **阻塞型睡眠呼吸中止症（OSAS）**。\n- **支氣管擴張症（Bronchiectasis）**與 **ABPA（過敏性支氣管肺麴菌症）**。"
+            },
+            {
+              "head": "功能性與心理共病",
+              "body": "- **聲帶功能異常（Vocal cord dysfunction, VCD）**。\n- **呼吸功能異常（Dysfunctional breathing）**。\n- **憂鬱與焦慮症**。"
+            }
+          ]
         },
         {
-          "image": "lec_03_fig_10.jpg",
-          "caption": "各生物製劑第三期試驗比較表（Breathe 2021）：呈現適用之生物標記門檻（BEC/FeNO）、降低惡化幅度（Dupilumab 與 Tezepelumab 約 70%、抗 IL-5 約 40–50%）、減少 OCS、共病療效（如 CRSwNP/異位性皮膚炎/EGPA）與給藥頻率。"
-        }
-      ],
-      "panel_title": "生物製劑標靶配對與四大治療目標",
-      "prose": "目前台灣已有之生物製劑包括 Omalizumab、Mepolizumab、Benralizumab、Dupilumab 與 Tezepelumab（另有長效抗 IL-5 新藥 Depemokimab）。",
-      "bullets": [
-        {
-          "head": "{{prof:四大分子標靶速記}}",
-          "body": "- @@Anti-IgE@@：{{prof:Omalizumab（Xolair，喜瑞樂）}} — 第一個問世之氣喘生物製劑，由台灣人發明（高 IgE、過敏性）。\n- @@Anti-IL-4Rα（同時阻斷 IL-4/IL-13）@@：{{prof:Dupilumab（Dupixent，杜避炎）}} — 適用高 BEC 或高 FeNO，對異位性皮膚炎與鼻息肉尤強。\n- @@Anti-IL-5／IL-5Rα@@：{{prof:Mepolizumab（Nucala）}}、Reslizumab、Depemokimab（抗 IL-5）與 {{prof:Benralizumab（Fasenra）}}（抗 IL-5Rα）— 適用高嗜酸性白血球（BEC ≥ 300/μL）。\n- @@Anti-Alarmin（TSLP）@@：{{prof:Tezepelumab（Tezspire，泰莎樂）}} — 阻斷最上游 TSLP（REGN3500 為抗 IL-33 研究藥）。",
-          "exam": true
-        },
-        {
-          "head": "生物製劑四大治療目標",
-          "body": "1. 降低急性發作（至少降 40%–50%）。\n2. 減少維持性口服類固醇（OCS）依賴。\n3. 改善症狀與生活品質（ACT > 20 分）。\n4. 穩定或進步肺功能。"
+          "title": "台灣嚴重氣喘特色（N=343）與 Cost Offset（灰字補充）",
+          "bullets": [
+            {
+              "head": "台灣高於亞洲／全球之指標",
+              "body": "年紀偏高（平均 58.6 歲，≥70 歲佔 27%）、吸菸率偏高（35.8%）、起始年齡偏晚（39.9 歲），共病以過敏性鼻炎（75.7%）與異位性皮膚炎（15.5%）突出。",
+              "low_priority": true
+            },
+            {
+              "head": "治療落差與生物標記現況",
+              "body": "每年急性發作 1.41 次、長期口服類固醇（LTOCS）比例達 21.9%，僅 **18.1%** 控制良好，生物製劑使用率 **34.1%（全球 48.8%）**——顯示台灣仍有很大改善空間！平均 BEC = 280/μL（47% ＞ 300）、平均 IgE 145、平均 FeNO 25 ppb，68.4% 與嗜酸性發炎相關。",
+              "low_priority": true
+            },
+            {
+              "head": "Cost Offset（成本抵銷效應）",
+              "body": "嚴重氣喘醫療支出是一般氣喘的 **2–2.5 倍**；生物製劑雖提高初期藥費，但能大幅削減急診、住院、LTOCS 與類固醇併發症支出，整體上達到**節省總醫療費用**的效應。",
+              "low_priority": true
+            }
+          ]
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "生物製劑非氣喘適應症與「臨床緩解（Clinical Remission）」新概念",
-      "subtitle": "重塑 remission 定義：從「症狀控制」轉向「抑制疾病活動、防止不可逆損傷」",
-      "source_ref": "PPT p.33–38｜共筆 p.16–17, 23",
-      "fig_grid": true,
+      "title": "{{prof:嚴重氣喘生物製劑總覽}}（PPT p.29 星星頁）：五大標靶精準打擊",
+      "subtitle": "從最上游 Alarmin（TSLP）到下游 IgE／IL-5／IL-4&13——依生物標記與四大目標選藥！",
+      "source_ref": "PPT p.29–30, 32｜共筆 p.14–15, 22–23",
+      "fig_grid": 2,
+      "figures": [
+        {
+          "image": "lec_03_fig_9.jpg",
+          "caption": "蕭逸函醫師星星頁（PPT p.29）生物製劑作用標靶圖：Omalizumab（抗 IgE）、Dupilumab（阻斷 IL-4/IL-13Rα）、Mepolizumab/Reslizumab（抗 IL-5）、Benralizumab（抗 IL-5Rα）、Tezepelumab（抗 TSLP 上皮警告素）。"
+        },
+        {
+          "image": "lec_03_fig_10.jpg",
+          "caption": "各生物製劑第三期試驗比較表（Breathe 2021）：呈現適用之生物標記門檻（BEC/FeNO）、降低惡化幅度（Dupilumab 與 Tezepelumab 約 70%、抗 IL-5 約 40–50%）、減少 OCS 與肺功能改善情形。"
+        }
+      ],
+      "panel_title": "{{prof:四大分子標靶速記}}與四大治療目標",
+      "bullets": [
+        {
+          "head": "台灣核准五大主力生物製劑（PPT p.29 星星頁）",
+          "body": "- **{{prof:Omalizumab（IgE）}}**（Xolair，喜瑞樂）：全球首個生物製劑（由台灣人張子文博士發明！），結合游離 IgE 阻斷過敏反應。\n- **{{prof:Mepolizumab（IL-5）}}**（Nucala，舒肺樂）：中和 IL-5（同類另見 *Reslizumab* 與長效 *Depemokimab*）。\n- **{{prof:Benralizumab（IL-5R）}}**（Fasenra，肺昇朗）：直接結合嗜酸性球表面 IL-5Rα 並誘發 NK 細胞毒殺嗜酸性球。\n- **{{prof:Dupilumab（IL-4/13）}}**（Dupixent，杜避炎）：阻斷 IL-4Rα，同時抑制 **IL-4 與 IL-13** 雙路徑（降低 FeNO 與 IgE 表現佳）。\n- **{{prof:Tezepelumab（TSLP）}}**（Tezspire，泰莎樂）：阻斷最上游上皮警告素 **TSLP**（跨 T2 與部分低 T2 患者亦展現降惡化潛力；另研究中見 REGN3500 抗 IL-33）。",
+          "exam": true
+        },
+        {
+          "head": "評估生物製劑療效的四大臨床目標",
+          "body": "1. **降低急性發作率**：至少降低 **4–5 成**以上。\n2. **減少維持性口服類固醇（OCS）依賴**。\n3. **改善症狀與生活品質**：達到 **ACT ＞ 20 分**。\n4. **改善或穩定肺功能**（FEV1 維持穩定甚至進步）。"
+        },
+        {
+          "head": "精準選藥原則（T2-low 尚無對應藥！）",
+          "body": "高 IgE＋過敏原陽性 → @@Omalizumab（Xolair，喜瑞樂）@@；高 BEC（IL-5 主導）→ @@Mepolizumab（Nucala）@@／@@Benralizumab（Fasenra）@@；高 BEC 或高 FeNO（IL-13 主導）或合併息肉／異膚 → @@Dupilumab（Dupixent，杜避炎）@@；多重路徑或無明確單一標記 → @@Tezepelumab（Tezspire，泰莎樂）@@。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "生物製劑非氣喘共病適應症與「臨床緩解（Clinical Remission）」新觀念",
+      "subtitle": "一針雙治（如合併鼻息肉、EGPA、COPD 或蕁麻疹）！目標從「症狀控制」進化為「防止不可逆損傷」",
+      "source_ref": "PPT p.33–38｜共筆 p.15–17, 23",
+      "fig_grid": 2,
       "figures": [
         {
           "image": "lec_03_fig_11.jpg",
@@ -273,65 +545,71 @@ window.PULM_LECTURES["03"] = {
           "caption": "2025 Lancet Respir Med 重塑氣喘緩解概念：紅色虛線框為「At-risk phase（最佳搶救視窗，病理仍具可逆性）」，若錯過則進入右側不可逆結構與免疫重塑階段，治療反應將明顯下降。"
         }
       ],
-      "panel_title": "共病選藥速查與臨床緩解四大條件",
+      "panel_title": "Box 8-6 共病配對與臨床緩解四大定義",
       "bullets": [
         {
-          "head": "非氣喘共病適應症亮點（GINA 2026）",
-          "body": "- @@CRSwNP（鼻息肉）@@：Omalizumab、Mepolizumab、Depemokimab、Dupilumab、Tezepelumab。\n- @@EGPA@@：Mepolizumab、Benralizumab。\n- @@嗜酸性 COPD@@：Dupilumab（慢性支氣管炎表型）、Mepolizumab。\n- @@CSU（慢性蕁麻疹）@@：Omalizumab、Dupilumab。\n- @@異位性皮膚炎@@：Dupilumab。"
+          "head": "GINA 2026（Box 8-6）五大非氣喘適應症速查",
+          "body": "- **CRSwNP（慢性鼻竇炎合併鼻息肉）**：Omalizumab、Mepolizumab、Depemokimab、Dupilumab、Tezepelumab。\n- **EGPA（嗜酸性肉芽腫性多發性血管炎）**：Mepolizumab、Benralizumab。\n- **Eosinophilic COPD（慢性支氣管炎型）**：Dupilumab、Mepolizumab。\n- **CSU（慢性自發性蕁麻疹）**：Omalizumab、Dupilumab。\n- **異位性皮膚炎（AD）**：Dupilumab。"
         },
         {
-          "head": "臨床緩解（Clinical Remission）四大定義",
-          "body": "在@@持續使用藥物（生物製劑）@@下達到：症狀控制良好、肺功能進步／穩定、無急性發作、不依賴口服類固醇（!!注意：臨床緩解 ≠ 治癒!!）。"
+          "head": "嚴重氣喘「臨床緩解（Clinical Remission）」四大條件",
+          "body": "1. **症狀控制良好**（ACT 達標）。\n2. **肺功能進步或穩定**。\n3. **沒有急性發作**。\n4. **不依賴口服類固醇（OCS）**。\n*（重要概念：臨床緩解**不等於治癒**，而是指在維持用藥下穩定且生活如常人。）*"
         },
         {
-          "head": "為何只有約 4 成病人達成緩解？",
-          "body": "常見三大原因：未控制的共病症、選錯生物製劑（可依 biomarker 評估轉換），以及@@太晚介入造成不可逆氣道損傷@@（ISAR FULL BEAM 研究支持越早介入越好）。"
+          "head": "為何只有約 4 成患者能達到臨床緩解？",
+          "body": "三大主因：① **未處理共病症**；② **選錯生物製劑**（療效不佳應檢討生物標記與共病並考慮轉換，兼顧給付、花費、給藥頻率與病人偏好）；③ **太晚介入已釀成不可逆損傷**！**ISAR FULL BEAM 研究**證實越早介入緩解率越高，2025 新共識呼籲搶在 **At-risk phase**（仍可逆視窗）就抑制疾病活動度。"
         }
       ]
     },
     {
       "layout": "contrast_columns",
-      "title": "舊老師高頻考點補充區（蕭逸函醫師今年未重點講授）",
-      "subtitle": "以下觀念在 108–117 舊老師題庫反覆出現，已降級呈現供閱讀考古與國考觀念銜接",
-      "source_ref": "共筆 p.24–35（舊老師考古詳解）",
+      "title": "舊老師考點補充區（蕭逸函醫師今年未重點講授，無螢光標記）",
+      "subtitle": "以下七項皆屬舊老師歷年高頻考點（108–117），今年新老師未著重講解——完整收錄並降階標註供參考！",
+      "source_ref": "舊老師考古 108–117 彙整",
+      "low_priority": true,
       "columns": [
         {
-          "title": "特殊族群與共病（舊老師考點）",
+          "title": "特殊族群處置與共病觀念（舊老師考點）",
           "bullets": [
             {
-              "head": "懷孕氣喘（舊老師考點）",
-              "body": "治療原則與一般患者相同，吸入性類固醇（ICS）安全且建議持續使用；急性重度發作必要時仍可用全身性類固醇，因控制不良導致缺氧反而更危害胎兒。",
-              "low_priority": true
+              "head": "懷孕氣喘用藥（舊老師考點）",
+              "body": "孕婦氣喘嚴重度@@在孕期可能改變@@，必須密切監測！常用吸入型藥物（尤其 **ICS** 與 SABA）對母體與胎兒均屬安全，治療原則與一般氣喘病人無異；嚴重急性惡化必要時**仍可使用系統性類固醇**（避免母體缺氧危及胎兒）。",
+              "old_exam": "舊題常考「孕期不能用 ICS／嚴重度固定不變／不能用系統性類固醇」等錯誤選項。"
             },
             {
-              "head": "胸腹部手術前類固醇（舊老師考點）",
-              "body": "並非「一律」術前給口服類固醇！僅在控制不佳、PEFR 低或近期曾長期使用類固醇者評估短期預防。",
-              "low_priority": true
+              "head": "術前口服類固醇（舊老師考點）",
+              "body": "氣喘病患接受胸腔或腹部手術前，**並非一律**給予口服類固醇！只有控制不佳（如 PEFR 低於最佳值 80%）、近期有急性發作或過去半年曾使用系統性類固醇 ≥ 2 週者，才需短期預防性給予類固醇。",
+              "old_exam": "注意考題陷阱詞「一律應給予 oral corticosteroid」。"
             },
             {
-              "head": "Aspirin / NSAID 誘發氣喘（舊老師考點）",
-              "body": "抑制 COX 會改變花生四烯酸代謝產生大量白三烯，故對 Aspirin 過敏誘發氣喘者亦應避免其他 NSAID。",
-              "low_priority": true
+              "head": "Aspirin / NSAID 誘發氣喘（AERD，舊老師考點）",
+              "body": "Aspirin 阻斷 COX-1 會將花生四烯酸代謝導向白三烯素（leukotriene）路徑，誘發嚴重支氣管收縮；因此對此類病人**其他類型傳統 NSAID 亦應避免使用**。",
+              "old_exam": "曾列為選項概念判別。"
+            },
+            {
+              "head": "無症狀 GERD（舊老師考點）",
+              "body": "氣喘患者常合併胃食道逆流（GERD），且**接近一半**患者屬於無明顯火燒心或酸逆流症狀的「沉默型 GERD」。",
+              "old_exam": "曾考是否多數皆有典型症狀。"
             }
           ]
         },
         {
-          "title": "檢查與表現型（舊老師考點）",
+          "title": "重疊症候群、鼻炎與激發試驗（舊老師考點）",
           "bullets": [
             {
-              "head": "Methacholine 激發試驗禁忌（舊老師考點）",
-              "body": "最準確且 AHR（氣道過度反應）為最敏感特徵；但當 FEV1 < 50% 或 < 1.0 L、控制不良高血壓、近期中風/心臟病或動脈瘤時禁用，改做支氣管擴張試驗。",
-              "low_priority": true
+              "head": "ACOS（氣喘–COPD 重疊症候群，舊老師考點）",
+              "body": "同時具氣喘特徵與長期吸菸 COPD 病史者，痰液嗜酸性球與 BDR 有助評估；核心治療**絕不可只用 LABA 單藥**，必須@@包含吸入性類固醇（ICS）@@（特別是嗜酸性發炎明顯者）。",
+              "old_exam": "舊題 108-70／117-24 曾考「不須使用 ICS」為錯。"
             },
             {
-              "head": "ACOS（氣喘–COPD 重疊，舊老師考點）",
-              "body": "有抽菸史兼氣喘特徵者，絕對不可單獨用 LABA 而不用 ICS（治療主軸仍須含 ICS）；痰液嗜酸性球可輔助診斷。",
-              "low_priority": true
+              "head": "One Airway Disease（舊老師考點）",
+              "body": "過敏性鼻炎與異位性氣喘共享類似發炎機轉；**白三烯素受體拮抗劑（LTRA）對兩者皆有效**，但@@抗組織胺（Antihistamine）只對鼻炎有效、對氣喘無顯著療效@@。",
+              "old_exam": "舊題 110-22／111-29 曾考。"
             },
             {
-              "head": "One airway disease（舊老師考點）",
-              "body": "過敏性鼻炎與氣喘共享類似發炎機轉；白三烯受體拮抗劑（LTRA）對兩者皆有效，但抗組織胺僅對鼻炎有效、對氣喘無顯著療效。",
-              "low_priority": true
+              "head": "Methacholine 激發試驗（MPT）禁忌症（舊老師考點）",
+              "body": "呼吸道過度反應（AHR）是氣喘最敏感的生理特徵。當患者肺功能良好時（如 FEV1 = 85%）診斷優先選 MPT（下降 ≥ 20% 陽性）；但遇**嚴重氣流限制（FEV1 ＜ 50% 或 ＜ 1.0 L）**、近期中風／心臟病、控制不良高血壓（SBP ＞ 200／DBP ＞ 100）或主動脈瘤時為禁忌，應改做支氣管擴張試驗（BDR）！",
+              "old_exam": "舊題 110-20／111-27／114-10／115-33 頻繁測驗。"
             }
           ]
         }
@@ -340,41 +618,24 @@ window.PULM_LECTURES["03"] = {
     {
       "layout": "clinical_takeaways",
       "title": "考前檢核表與記憶錨點：蕭逸函氣喘單元四大 Take-home Messages",
-      "subtitle": "考前 5 分鐘速刷八大星星頁核心：完全對應 PPT p.39 總結與 GINA 2026 最新重點",
-      "source_ref": "PPT p.3, 8, 10, 15, 18, 20, 29, 39｜共筆 p.18–23",
+      "subtitle": "完全對齊 PPT p.39 星星頁——掌握新老師出題精髓，不被舊考古文字誤導！",
+      "source_ref": "PPT p.39｜共筆 p.17–23",
       "take_homes": [
-        {
-          "head": "氣喘診斷兩大支柱",
-          "body": "必須同時有隨時間變化的呼吸症狀＋客觀可變動呼氣氣流受阻；BDR(+) 標準為 ≥ 12% 且 ≥ 200 mL（或 > 10% 預測值），但陰性不能排除氣喘。",
-          "exam": true
-        },
-        {
-          "head": "所有成人與青少年皆須含 ICS",
-          "body": "SABA 只治標不治本且增加惡化與死亡率，絕對不可單獨使用 SABA！GINA 2026 首選 Track 1 為 ICS-formoterol（AIR-only／MART，有夜間症狀從 Step 3 起跳）。",
-          "exam": true
-        },
-        {
-          "head": "每三個月評估與升階前排查",
-          "body": "依 Review–Assess–Adjust 每三個月追蹤；升階前先查診斷、吸入器技巧、順從性、危險因子與共病症。LAMA 不可單用且不單治喘。",
-          "exam": true
-        },
-        {
-          "head": "區分控制不良／難治型／嚴重氣喘",
-          "body": "Step 5 ≠ 嚴重氣喘！須經 3–6 個月優化與排除可改變因子後仍無法控制（或降階惡化）才確診嚴重氣喘。",
-          "exam": true
-        },
-        {
-          "head": "生物製劑精準選藥",
-          "body": "依 T2 標記（IgE↔IL-4、BEC↔IL-5、FeNO↔IL-13）與共病挑選：Omalizumab（IgE）、Mepolizumab/Benralizumab（IL-5/R）、Dupilumab（IL-4Rα）、Tezepelumab（TSLP）。",
-          "exam": true
-        },
-        {
-          "head": "臨床緩解 ≠ 治癒",
-          "body": "使用生物製劑維持無症狀、穩定肺功能、無惡化且不依賴 OCS；強調早期於 at-risk phase 介入以防止不可逆氣道重塑。"
-        }
+        "氣喘診斷必須同時具備「隨時間變化的呼吸症狀」與客觀證據支持之「可變動呼氣氣流受阻」（BDR baseline ≥ 12% 且 ≥ 200 mL，或 2022 預測值 ≥ 10%；BDR 陰性不可排除氣喘）。",
+        "無法執行肺量計時，GINA 2026 允許以 Type 2 生物標記（ICS-naïve FeNO > 50 ppb 或 BEC ≥ 150 cells/μL）輔助並嘗試 ICS 治療。",
+        "所有成人與青少年氣喘患者皆應接受含 ICS 之治療；絕對不可單獨使用 SABA（惡性循環、耐受性、惡化與死亡率上升）。",
+        "GINA 2026 Track 1 首選 ICS-formoterol（Step 1–2 AIR-only 降急診 65%、住院 37%；Step 3–5 MART，有夜間症狀從 Step 3 起跳），每 3 個月循環 Review–Assess–Adjust。",
+        "在將治療升階之前，務必先重新評估診斷、吸入器操作技巧、用藥順從性、風險因子與共病症（Step 5 ≠ 嚴重氣喘！需 3–6 個月優化排除難治型假象）。",
+        "嚴重氣喘五大生物製劑依生物標記與共病精準選藥：Omalizumab（IgE）、Mepolizumab（IL-5）、Benralizumab（IL-5Rα）、Dupilumab（IL-4/13）、Tezepelumab（TSLP）。",
+        "臨床緩解（Clinical remission）四大條件：症狀良好控制、肺功能穩定/進步、無急性發作、不依賴 OCS；不等於治癒，需及早介入（At-risk phase）預防不可逆重塑。"
       ],
-      "mnemonic_title": "高頻記憶錨點與口訣",
-      "mnemonics": "- ==T2 三軸配對==：「4-IgE（Omalizumab）、5-EOS（Mepo/Benra）、13-FeNO（Dupilumab 雙殺 4+13）、TSLP 上游（Tezepelumab）」\n- ==AIR vs MART==：「輕症（Step 1–2）AIR-only 需要時噴；中重症（Step 3–5）MART 保養＋救援同一支 ICS-formoterol」\n- ==輕症換藥效益==：AIR-only ICS-formoterol 比單用 SABA 降急診住院 ==65%==、比每日 ICS＋SABA 再降 ==37%==\n- ==BDR 數字錨==：baseline ≥ 12% 且 ≥ 200 mL；新標準 > 10% 預測值；隨機陽性率僅 14.2%"
+      "mnemonic_title": "蕭醫師新制秒殺口訣",
+      "mnemonics": [
+        "「4-IgE、5-EOS、13-NO」：IL-4 配 IgE、IL-5 配嗜酸性球（BEC）、IL-13 配 FeNO，一次貫穿機轉與生物製劑選擇！",
+        "「夜咳直接 Step 3、輕症 AIR 降 65/37」：Track 1 ICS-formoterol 一支搞定保養與急救。",
+        "「24-17-3.7」：控制不良 24%、難治型 17%、真正嚴重氣喘 3.7%（台灣約 5%），中間必隔 3–6 個月排查！",
+        "「四維緩解」：好症狀、穩肺功、零發作、脫口服（OCS）。"
+      ]
     }
   ],
   "quizzes": [

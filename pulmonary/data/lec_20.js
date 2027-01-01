@@ -14,177 +14,350 @@ window.PULM_LECTURES["20"] = {
   "sections": [
     {
       "layout": "editorial_lead",
-      "title": "課程總覽與零基礎導讀：核醫肺臟功能影像「V/Q 配對 × 臨床定位 × 腫瘤 PET」",
-      "subtitle": "全新課程無考古題——緊抓老師五大教學目標與口頭提示重點即可穩拿高分",
-      "source_ref": "PPT p.1–35｜共筆 p.1–17",
+      "title": "課程總覽與零基礎導讀：核子醫學在肺臟功能與胸腔疾病的應用",
+      "subtitle": "胡蓮欣醫師｜117 級全新開設課程（無考古題！）——零黃底螢光，緊跟五大目標輕鬆滿分",
+      "source_ref": "PPT p.1–35｜共筆 p.1–19",
       "paragraphs": [
-        "核子醫學不同於解剖影像（CT 看結構），它的靈魂是@@觀察器官生理功能與病理狀態@@。在呼吸系統裡，最核心的工具就是 {{prof:V/Q scan}}（通氣／灌注掃描），用來判斷空氣（Ventilation, V）有沒有送到肺泡，以及血液（Perfusion, Q）有沒有流經微血管進行氣體交換。",
-        "零基礎同學請依照一條簡單動線理解本堂課：@@正常肺段與重力梯度（West zones） → Matched vs Mismatched 機轉 → 顯影劑物理基礎（MAA 粒徑與劑量限制） → 五大臨床應用（術前定量、PE、CTEPH、HPS、肺癌/腫瘤 PET） → V/Q 形態與判讀標準演進@@。"
+        "核醫的核心精神在於「**看生理功能與病理變化**」，而不只是看靜態解剖影像。本堂為 **117 級全新開設課程，無任何歷屆考古題**，因此內文 **嚴格零黃底螢光筆**，所有老師強調與口頭提示重點皆以 **紅色螢光筆／紅字** 標示！胡蓮欣醫師明確表示第一次開課會盡量考簡單，緊扣五大教學目標。",
+        "零基礎抓緊五條主軸：① @@支氣管肺段地圖、West zones（肺尖 3.3／肺底 0.6）與 V/Q coupling 五型態@@；② @@Tc-99m MAA 粒徑物理（10–30 μm）、五大必減量族群與三種通氣示蹤劑@@；③ @@術前 ppoFEV1 灌注定量、Wells/D-dimer 流程、V/Q vs CTPA（懷孕與 CTEPH 壓倒性優勢）@@；④ @@HPS 腦肺分流公式、Y-90 LSF 與胸腔腫瘤 PET（FDG vs SSTR 及 Sarcoidosis 模仿者）@@；⑤ @@V/Q 五步驟判讀、Stripe/Fissure sign 與四大準則演進（PIOPED → Mod PIOPED II → EANM SPECT → PISA-PED）@@。"
       ],
       "bullets": [
         {
-          "head": "核心判讀靈魂",
-          "body": "{{prof:V/Q coupling}}：氣道／肺實質病變（COPD、肺炎）造成 Matched defect；肺栓塞（PE）造成 @@V 正常、Q 缺損@@ 的 Mismatched defect。",
+          "head": "West Zones 與 V/Q Coupling",
+          "body": "直立時 {{prof:Zone 1 肺尖 V/Q ≈ 3.3}}（PA > Pa > Pv）、Zone 2 ≈ 1、{{prof:Zone 3 肺底 V/Q ≈ 0.6}}（Pa > Pv > PA）；**PE ＝ Mismatched defect**，COPD/肺炎因 **{{prof:缺氧性血管收縮}}** 呈 Matched！",
           "exam": true
         },
         {
-          "head": "老師提示易考細節",
-          "body": "{{prof:West zones}} 壓力關係、{{prof:MAA}} 減量五大族群、{{prof:V/Q scan}} vs {{prof:CTPA}}（輻射劑量與 CTEPH 篩檢敏感度 96–97% vs 51%）。",
+          "head": "MAA 粒徑與五大減量族群",
+          "body": "製劑 5–100 μm（多數 **{{prof:10–30 μm}}**），卡住 0.1–0.3% 前微血管；**減量族群**：肺高壓、右向左分流、**懷孕（≥10 萬顆）**、<5 歲兒童、新生兒（~1 萬）。",
           "exam": true
         },
         {
-          "head": "腫瘤 PET 選對示蹤劑",
-          "body": "大多數胸腔腫瘤用 {{prof:FDG}}；唯獨神經內分泌瘤（Typical carcinoid）易假陰性，須改用 {{prof:SSTR PET}}（Ga-68 DOTATATE）。",
+          "head": "V/Q vs CTPA 兩大王牌適應症",
+          "body": "優先 V/Q：**CXR 正常、年輕女性（降乳房劑量）、懷孕、腎功能不全、顯影劑過敏**；篩檢 {{prof:CTEPH}}：**V/Q 敏感度 96–97% 完勝 CTPA（51%）**！",
+          "exam": true
+        },
+        {
+          "head": "PET 選藥與模仿者 Sarcoidosis",
+          "body": "SPN（FDG NPV > 97%）、NSCLC 分期降低無謂開胸；**Typical carcinoid 選 {{prof:SSTR PET}}**（Ga-68 DOTATATE）；**Sarcoidosis** 偽陽性見 **λ sign ＋ Panda sign**。",
           "exam": true
         }
       ],
-      "exam_focus": "胡蓮欣老師五大教學目標與課堂口頭提示（無考古題，以此為最高優先）：\n1. {{prof:V/Q coupling}} 與 {{prof:hypoxic vasoconstriction}} 如何造成 matched 或 mismatched defect，以及 {{prof:West zones}} 重力梯度。\n2. 肺灌注定量（ppoFEV1、GM 公式）、{{prof:V/Q scan}} 製劑（特別是 {{prof:MAA 10–30 μm}} 與須減少顆粒數族群）、MAA shunt study（HPS brain shunt > 6%）之適應症與做法。\n3. 比較 {{prof:V/Q scan}} 與 {{prof:CTPA}} 在 PE、懷孕、腎功能不全／顯影劑過敏、年輕女性與 {{prof:CTEPH}} 中的角色（老師最在乎）。\n4. 判讀標準演進與形態學：Segmental vs Nonsegmental（Stripe sign、Fissure sign）、{{prof:PIOPED}} → {{prof:modified PIOPED II}} → {{prof:EANM}} SPECT → {{prof:PISA-PED}}（perfusion-only）。\n5. {{prof:FDG}} 與 {{prof:SSTR PET}} 在肺癌（SPN、減少 futile thoracotomy）與其他胸腔腫瘤的用途，並辨識最常見假陽性模仿者 {{prof:Sarcoidosis}}（λ sign、panda sign）。",
-      "skip_scope": "以下內容老師課堂明確跳過或註明僅供參考（下方以淺灰標示）：\n1. Lung shunt fraction（Y-90 治療前 LSF，PPT p.18）— 老師直接跳過。\n2. Case 1 與 Case 2 實戰演練（PPT p.30–31）— 共筆註記 Case 部分老師跳過。\n3. 為何選用 Perfusion 而非 Ventilation 預測 ppoFEV1（PPT p.12）— 老師說僅供參考、不會考。\n4. Venolung scintigraphy 的研究數字細節（κ 值、NPV）— 簡報有但老師未多提。",
-      "study_route": "先讀 p.3 建立肺段地圖與 West zones 重力觀念 → p.4 徹底搞懂 V/Q coupling 與四種 defect → p.5–6 熟記 MAA 粒徑、減量族群與三種 V 製劑圖譜 → p.7–8 掌握術前 ppoFEV1 與肺高壓／HPS 分流 → p.9–10 比較 V/Q vs CTPA 完整優缺 → p.11–12 抓牢 FDG / SSTR PET 與 Sarcoidosis → p.13–14 掌握判讀五步驟與四大 criteria → p.15 略讀跳過之病例 → p.16 考前總整理。"
+      "exam_focus": "1. **解剖與生理（目標 1）**：右 10 / 左 8–10 肺段、defect 大小（<25% / 25–75% / >75%）、West zones 1–3 與仰臥注射降梯度、雙重循環、Matched vs Mismatched vs Reverse mismatch vs Triple match。\n2. **製劑與定量（目標 2）**：MAA 粒徑 10–30 μm、不可回抽血、5 大減量族群；3 種通氣劑（DTPA / Xe-133 / Technegas）；`ppoFEV1 = preop × (1 − 切除側分率)`；HPS 腦分流 **> 6% 異常**。\n3. **V/Q vs CTPA（目標 3）**：Wells/Geneva + D-dimer、懷孕三步法、**CTEPH（96–97% vs 51%）**、SPECT 非診斷率 **< 3%**、輻射劑量 V/Q ≤ 1/3 CTPA。\n4. **四大判讀準則（目標 4）**：PIOPED vs Modified PIOPED II（臨床常規、≥2 large mismatch）vs EANM SPECT（≥1 seg 或 2 subseg）vs PISA-PED（Q+CXR，0% 無法下結論）；**Stripe sign / Fissure sign 非 PE**。\n5. **胸腔腫瘤 PET（目標 5）**：SPN（TB/肉芽腫偽陽性）、Typical carcinoid 改 SSTR、Sarcoidosis（λ + Panda sign）。",
+      "skip_scope": "以下為投影片收錄但課堂略讀或標示補充之項目，本講義仍完整教學並標灰：\n- **為何定量優先選 Perfusion 而非 Ventilation**（技術限制細節）。\n- **Venolung Scintigraphy**（下肢足背一次注射同時看 DVT＋PE）。\n- **Y-90 放射栓塞前 LSF** 減量表與 **Case 1 / Case 2 影像練習**（課堂跳過略讀）。",
+      "study_route": "依序精讀 p.3–5 掌握肺段地圖、West zones、雙循環與 V/Q coupling 五型態 → p.6–7 攻克 MAA 粒徑物理、減量族群與三種通氣劑 → p.8–10 熟背 ppoFEV1 定量、Wells 流程、V/Q vs CTPA（含懷孕、CTEPH 與 Venolung） → p.11–13 學透 HPS 分流公式、Y-90 LSF 與胸腔腫瘤 PET／Sarcoidosis → p.14–16 打通五步驟判讀、Stripe/Fissure sign、四大準則演進、不完美上帝 PAG 與兩個病例練習 → p.17 考前終極檢核表。"
     },
     {
-      "layout": "narrative_figure",
-      "title": "解剖基礎：Bronchopulmonary Segments 與重力 West Zones",
-      "subtitle": "為何肺栓塞缺損呈靠胸膜的楔形？為何正常掃描「肺底比肺尖濃」？",
-      "source_ref": "PPT p.3–5｜共筆 p.3–4",
-      "fig_pos": "right",
+      "layout": "figure_study",
+      "title": "支氣管肺段解剖地圖（Bronchopulmonary Segments）與 Defect 量化",
+      "subtitle": "判讀 V/Q 缺損大小與位置的統一語言：右肺 10 段、左肺 8–10 段，Planar 重疊促成 SPECT 誕生！",
+      "source_ref": "PPT p.4, 9｜共筆 p.2–3",
+      "fig_grid": true,
       "figures": [
         {
           "image": "lec_20_fig_1.jpg",
           "caption": "Bronchopulmonary segments（支氣管肺段）解剖地圖（六視角）：判讀 V/Q 缺損位置與大小比例的標準基準（右肺 10 段、左肺 8–10 段）。"
-        }
-      ],
-      "prose": "肺動脈（攜帶減氧血）與支氣管伴行至各個肺段進行氣體交換，而肺組織營養則由支氣管動脈（bronchial artery）供應——因此 @@PE 塞住肺動脈時很少造成肺梗塞（infarction/necrosis）@@。",
-      "bullets": [
-        {
-          "head": "Segment 是量化缺損的尺",
-          "body": "右肺 10 段；左肺 8–10 段（左上 1&2、左下 7&8 常合併；lingula = 11、12）。單段缺損大小分類：@@Large > 75%、Moderate 25–75%、Small < 25%@@。因平面影像（planar）肺段重疊，目測大小不可靠，是推動 @@SPECT 斷層影像@@的關鍵原因。"
         },
         {
-          "head": "老師提示易考：{{prof:West zones}} 重力梯度",
-          "body": "直立時 V 與 Q 皆受重力影響，但 @@Q（血流）的重力梯度比 V（氣體）更陡@@，造成肺尖 V/Q 高、肺底 V/Q 低：\n- @@Zone 1（肺尖）@@：PA > Pa > Pv，V/Q ≈ 3.3。\n- @@Zone 2（中段，理想狀態）@@：Pa > PA > Pv，V/Q ≈ 1。\n- @@Zone 3（肺底）@@：Pa > Pv > PA，V/Q ≈ 0.6。\n臨床意義：正常影像肺底較肺尖濃，故注射 MAA 時病人須@@平躺（仰臥）@@以減少重力造成的梯度偏差。",
-          "exam": true
+          "image": "lec_20_fig_2.jpg",
+          "caption": "正常 Ventilation（通氣）六視角影像（POST、LPO、L LAT、ANT、R LAT、RPO）：示蹤劑均勻分布於雙側肺野。"
+        }
+      ],
+      "panel_title": "六視角判讀地圖與缺損大小量化基準",
+      "bullets": [
+        {
+          "head": "肺段數量與血管伴行（PE 為何呈楔形？）",
+          "body": "- **右肺 10 段**（上 3、中 2、下 5）、**左肺 8–10 段**（左上葉 1&2、左下葉 7&8 常合併；lingula ＝ 11、12）。\n- **肺動脈含減氧血與 segmental bronchus 伴行** 至各肺段做氣體交換，因此 PE 堵住分支會形成 **{{prof:緊貼肋膜、楔形}}（pleura-based, wedge）** 的肺段缺損（segmental defect）！"
+        },
+        {
+          "head": "Defect 大小三級量化基準（以單一肺段比例為母數）",
+          "body": "- **Large（大）**：**> 75%** of a segment。\n- **Moderate（中）**：**25%–75%** of a segment。\n- **Small（小）**：**< 25%** of a segment。"
+        },
+        {
+          "head": "Planar 局限 → SPECT 三維斷層誕生",
+          "body": "傳統平面（Planar）六視角（POST、LPO、L LAT、ANT、R LAT、RPO）中各肺段前後重疊，連專家目測缺損大小也不可靠（Morrell 1993）——這就是現代強烈推動 **V/Q SPECT** 斷面造影的核心原因！"
         }
       ]
     },
     {
       "layout": "comparison_table",
-      "title": "核心病理生理：{{prof:V/Q coupling}}（Matched vs Mismatched）",
-      "subtitle": "教學目標 1：一次搞懂缺氧性血管收縮如何造就四大配對型態",
-      "source_ref": "PPT p.6｜共筆 p.4, 13",
-      "headers": ["影像型態", "V（通氣）", "Q（灌注）", "常見疾病與關鍵機轉"],
+      "title": "{{prof:重力與 West Zones（1–3）}}＋雙重血流保護",
+      "subtitle": "為何直立正常影像「肺底比肺尖濃」？為何肺栓塞（PE）其實很少造成肺梗塞（infarction）？",
+      "source_ref": "PPT p.5｜共筆 p.3–4",
+      "headers": [
+        "West 分區（直立位）",
+        "三壓力大小排序",
+        "典型 V/Q 比值",
+        "核醫影像與生理意義"
+      ],
       "rows": [
-        ["@@Normal@@\n正常", "正常", "正常", "正常肺：通氣與灌注互相配合（coupled）。"],
-        ["@@Matched defect@@\n匹配型缺損", "↓", "↓", "COPD、氣喘、肺炎、mucus plug。\n機轉：局部通氣先下降 → 身體啟動 {{prof:hypoxic vasoconstriction}}（缺氧性血管收縮）減少該區血流 → V 與 Q 同步下降。"],
-        ["@@Mismatched defect@@\n不匹配型缺損", "正常", "↓", "@@肺栓塞（Pulmonary Embolism, PE）@@。\n機轉：血管被血栓塞住使 Q 下降（呈靠胸膜楔形缺損），但通氣（尤其 24 小時內）維持正常！"],
-        ["@@Reverse mismatch@@\n反向不匹配", "↓（較明顯）", "↓（較輕微）或正常", "急性 pneumonia、mucus plug：通氣受阻但血流還來不及調整減少。非典型 PE。"],
-        ["@@Triple match@@\n三重匹配", "↓", "↓", "V、Q 與同區 CXR/CT 皆異常（實質化、浸潤、肺氣腫）。整體 PE 機率偏低（但@@下肺野@@較可疑，約 33%）。"]
+        [
+          "**{{prof:Zone 1（Apex 肺尖）}}**",
+          "**PA > Pa > Pv**",
+          "**V/Q ≈ 3.3**",
+          "氣體較輕、肺泡壓高、血壓受重力影響最少 → **影像偏淡**！"
+        ],
+        [
+          "**Zone 2（Middle 中肺）**",
+          "**Pa > PA > Pv**",
+          "**V/Q ≈ 1.0**",
+          "理想狀態，通氣與灌注最為平衡。"
+        ],
+        [
+          "**{{prof:Zone 3（Base 肺底）}}**",
+          "**Pa > Pv > PA**",
+          "**V/Q ≈ 0.6**",
+          "重力使灌注梯度比通氣更陡，微血管全開 → **影像最濃！**"
+        ]
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "三大必懂核醫生理延伸（PA=肺泡氣壓、Pa=肺動脈壓、Pv=肺靜脈壓）",
+        "body": "1. **為何 MAA 必須「平躺（supine）」注射？**：消除直立重力造成的灌注梯度，讓上下肺野均勻顯影，以免把正常肺尖偏淡誤判為 PE！\n2. **雙重血流保護**：**Pulmonary artery** 負責氣體交換（塞住減氧血通常不會立刻壞死，表現為喘／胸痛／積水）；**Bronchial artery** 供養肺組織本身 → **PE 很少造成真正的肺梗塞（infarction/necrosis）**！\n3. **歷史與新知**：West zones 原始研究（1964）就是靠放射性示蹤劑測出；但高解析度研究發現 **重力只解釋約 28% 的灌注變異**！"
+      }
+    },
+    {
+      "layout": "comparison_table",
+      "title": "{{prof:V/Q Coupling 五大耦合型態}}與缺氧性血管收縮",
+      "subtitle": "掌握這張表就懂 80% 核醫 V/Q 判讀——核心就是區辨「血流有沒有跟著通氣一起縮」！",
+      "source_ref": "PPT p.6, 23｜共筆 p.4, 13, 15",
+      "headers": [
+        "耦合型態",
+        "通氣（V）",
+        "灌注（Q）",
+        "病生理機轉與代表疾病"
+      ],
+      "rows": [
+        [
+          "**Normal（正常）**",
+          "正常",
+          "正常",
+          "通氣與灌注完全一致（Coupled），肺中段最理想。"
+        ],
+        [
+          "**Matched defect**\n（匹配缺損）",
+          "下降 ↓",
+          "等量下降 ↓",
+          "COPD、氣喘、肺炎、黏液栓塞 → **V 先降 → 長期局部缺氧引發 {{prof:缺氧性血管收縮}}（HPV） → Q 跟著降！**"
+        ],
+        [
+          "**{{prof:Mismatched defect}}**\n（不匹配缺損 → **PE**）",
+          "**正常**（尤 24h 內）",
+          "**明顯下降 ↓**",
+          "**肺栓塞（PE）**！血管堵住像「被啃掉一塊」（類 MI），但支氣管與通氣依然正常！"
+        ],
+        [
+          "**Reverse mismatch**\n（反向不匹配）",
+          "**缺損比 Q 更大**",
+          "輕微↓或正常",
+          "多為急性 **pneumonia、mucus plug**，血流尚未及時調整 → **非 PE**！"
+        ],
+        [
+          "**Triple match**\n（三匹配）",
+          "下降 ↓",
+          "下降 ↓",
+          "V、Q 缺損且 **同區 CXR/CT 也異常**（實質化/浸潤/肺氣腫）；PE 機率：**上肺 11%、中肺 12%、下肺 33%**！"
+        ]
       ]
     },
     {
       "layout": "figure_study",
-      "title": "V/Q 顯影劑基礎：{{prof:MAA}} 粒徑、減量族群與三種 V 製劑",
-      "subtitle": "為何 MAA 只需阻塞 0.1–0.3% 的小動脈就能反映全肺血流？哪些人必須減量？",
-      "source_ref": "PPT p.7, 9–10｜共筆 p.4–5, 13–14",
-      "fig_grid": true,
+      "title": "{{prof:Tc-99m MAA 粒徑物理}}、必減量族群與正常灌注影像",
+      "subtitle": "MAA 多數 10–30 μm，像「抽樣」一樣只堵 0.1–0.3% 前微血管；五大族群必減粒子數！",
+      "source_ref": "PPT p.7, 9｜共筆 p.4–5, 13",
+      "fig_pos": "right",
       "figures": [
-        {
-          "image": "lec_20_fig_2.jpg",
-          "caption": "正常 Ventilation（通氣）六視角影像（POST、LPO、L LAT、ANT、R LAT、RPO）：示蹤劑均勻分布於雙側肺野。"
-        },
         {
           "image": "lec_20_fig_3.jpg",
           "caption": "正常 Tc-99m MAA Perfusion（灌注）六視角影像：無楔形缺損，與通氣影像一致分布。"
         }
       ],
-      "panel_title": "灌注（Q）與通氣（V）製劑精要",
+      "panel_title": "微球安全比例、粒徑尺度、注射禁忌與五大減量族群",
       "bullets": [
         {
-          "head": "灌注製劑：Tc-99m MAA（Macroaggregated Albumin）",
-          "body": "- 原始粒徑 5–100 μm，過濾後多數為 {{prof:MAA 10–30 μm}}（RBC ~7.5 μm、microvascular capillary 7–10 μm），首次通過即卡在 precapillary arteriole（~35 μm）。\n- 標準顆粒數：@@200k–500k particles@@（肺約有 3 億條小動脈，僅阻塞 0.1–0.3% 即可「抽樣」成像，不影響功能）。\n- 注射原則：仰臥緩慢靜脈注射，!!切勿回抽血液（易形成血塊產生假熱點 hot spot）!!。"
+          "head": "粒徑尺度對照（PPT p.7 核心數字）",
+          "body": "- 紅血球（RBC）：**~7.5 μm**；肺微血管：**7–10 μm**；前微血管小動脈（Precapillary arteriole）：**~35 μm**。\n- **Tc-99m MAA**：因屬聚合白蛋白（aggregate），製劑總範圍 **5–100 μm**；過濾後 **60%–80% 落在 {{prof:10–30 μm}}** → 第一次通過肺循環就剛剛好卡在微血管入口！\n- **抽樣安全概念**：標準劑量 **200,000–500,000 顆**；肺部有多達 **3 億條** 前微血管小動脈，**僅阻塞 0.1%–0.3%**，完全不影響肺功能！\n- **注射鐵律**：**仰臥位、配合數個呼吸週期緩慢注射，絕不可回抽血液**（血液會在針筒內結成小血塊，打進去形成假 **hot spot**！）。"
         },
         {
-          "head": "老師提示必背：須{{prof:減少顆粒數}}的五大族群",
-          "body": "1. @@Pulmonary hypertension（肺高壓）@@（100k–250k）\n2. @@Right-to-left shunt（右至左分流）@@（100k–150k）\n3. @@Pregnancy（懷孕）@@（≥ 100k，最少可用量）\n4. @@Children < 5 歲@@（50k–150k）\n5. @@Neonates（新生兒）@@（~10k）",
-          "exam": true
-        },
-        {
-          "head": "三種通氣（V）製劑比較",
-          "body": "- @@Xe-133 gas@@：真實氣體，washout 最能偵測 air trapping；缺點為能量低（81 keV）解析度差、供應有限。\n- @@Tc-99m DTPA aerosol@@：目前臨床最常用（理想 0.1–0.5 μm）；缺點是 > 1–2 μm 易沉積大氣道（central deposition，COPD 易有 artifact）且會跨膜 washout。\n- @@Tc-99m Technegas@@：0.005–0.2 μm 碳奈米粒子，行為像氣體、不易 washout、可做 SPECT（美國 FDA 2023 核准，台灣尚未核准）。"
+          "head": "{{prof:必須減少 MAA 粒子數的五大族群}}",
+          "body": "1. **Pulmonary hypertension（肺高壓）**：**100,000–250,000 顆**（血管床已變窄！）。\n2. **Right-to-left shunt（右向左分流）**：**100,000–150,000 顆**（避免大量微球直奔腦腎栓塞！）。\n3. **Pregnancy（懷孕）**：**≥ 100,000 顆（最少原則）**。\n4. **Children < 5 歲**：**50,000–150,000 顆**。\n5. **Neonates（新生兒）**：**~10,000 顆**。"
         }
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "三種通氣（Ventilation）示蹤劑與輻射劑量總比較",
+      "subtitle": "臨床最常用 DTPA；Technegas 最理想可做 SPECT（美國 FDA 2023 核准，台灣尚未核准！）",
+      "source_ref": "PPT p.7, 9｜共筆 p.5, 13–14",
+      "headers": [
+        "製劑名稱（粒徑／性質）",
+        "建議活度",
+        "優勢與關鍵特性",
+        "缺點／注意事項"
       ],
-      "callout": {
-        "kind": "tip",
-        "title": "輻射劑量概念（先有底！）",
-        "body": "V/Q 有效劑量僅約 @@1.4–2 mSv@@，約為 CTPA（投影片引 2.2–6 mSv；老師強調實務上多 > 7 mSv）的 @@1/3 以下@@，且對年輕女性與孕婦的@@乳房輻射劑量明顯更低@@。"
-      }
+      "rows": [
+        [
+          "**Xe-133 gas**\n（惰性真實氣體）",
+          "10–20 mCi",
+          "理論最真實反映通氣（**Single breath → Equilibrium → Washout**）；**Washout 最能抓 air trapping**！",
+          "γ 能量極低（**~81 keV**），影像解析度差、多僅拍 posterior，且供應有限。"
+        ],
+        [
+          "**Tc-99m DTPA aerosol**\n（理想 0.1–0.5 μm）",
+          "30 mCi 入霧化器\n（吸入 **0.5–1 mCi**）",
+          "**目前臨床最常使用！** 取得普遍；務必 **先做 V 再做 Q** 免散射干擾。",
+          "**>1–2 μm 沉積大氣道**（COPD 易見 central deposition artifact），會跨肺泡膜造成 **washout**；吞入干擾左下肺。"
+        ],
+        [
+          "**Tc-99m Technegas**\n（0.005–0.2 μm 碳奈米）",
+          "吸入 **0.5–0.8 mCi**",
+          "吸入時行為像氣體，抵達後附著肺泡表面 **不會 washout**，**極適合 SPECT**！美國 FDA 2023 核准。",
+          "需專屬產生器，**台灣尚未核准**！"
+        ],
+        [
+          "**有效輻射劑量比較**",
+          "V/Q：**1.4–2 mSv**",
+          "**V/Q 輻射劑量約為 CTPA 的 1/3 以下**（尤其 **乳房劑量低非常多**！）。",
+          "CTPA 投影片寫 2.2–6.0 mSv，但胡師指出實務大多 **7 mSv 以上**！且須防氣體外漏污染。"
+        ]
+      ]
     },
     {
       "layout": "figure_study",
-      "title": "臨床應用（一）：術前肺灌注定量（ppoFEV1）與肺高壓／HPS 分流",
-      "subtitle": "教學目標 2：學會幾何平均（GM）公式、HPS brain shunt > 6% 判讀",
-      "source_ref": "PPT p.11–12, 16–18｜共筆 p.6–9",
-      "fig_grid": true,
+      "title": "臨床應用（一）：術前肺灌注定量（ppoFEV1）與 ACCP 門檻",
+      "subtitle": "利用前後位幾何平均（GM）算出左右／肺葉血流比例，預估開刀完還夠不夠喘！",
+      "source_ref": "PPT p.11–12｜共筆 p.6–7, 14",
+      "fig_pos": "right",
       "figures": [
         {
           "image": "lec_20_fig_4.jpg",
           "caption": "術前肺灌注定量（ROI）：注射 MAA 後拍攝前位（Anterior）與後位（Posterior），計算各肺區幾何平均（GM）得出左右與各肺葉灌注分率，以預測切除後肺功能 ppoFEV1。"
+        }
+      ],
+      "panel_title": "幾何平均公式、ACCP 三級門檻與「為何選 Q 不選 V？」",
+      "bullets": [
+        {
+          "head": "定量公式與範例（右圖前後位 ROI）",
+          "body": "- **幾何平均**：`GM = √(Counts_ant × Counts_post)`（消除前後組織衰減偏差！）。\n- **預測術後 FEV1**：`ppoFEV1 = preop FEV1 × (1 − 切除側灌注分率)`。\n- 例：術前 FEV1 = 80%、欲全切左肺且左肺佔總灌注 40% → `ppoFEV1 = 80% × (1 − 0.40) = 48%`（落入中風險需步行測試！）。\n- **補充**：全肺切除（pneumonectomy）用灌注掃描；肺葉切除（lobectomy）多用 **19-segment counting method**（SPECT/CT 亦同樣準確）；亦可用於肺氣腫瓣膜選靶葉與先天心臟病左右灌注比。"
         },
+        {
+          "head": "ACCP 2013 術前評估三級門檻（ppoFEV1 與 ppoDLCO）",
+          "body": "- **≥ 60%**：低風險，**可直接開刀**。\n- **30%–60%**：中風險，加做 **爬樓梯或 shuttle walk test**。\n- **< 30%**：高風險，須加做 **CPET（測 peak VO2）**！"
+        },
+        {
+          "head": "為何用 Perfusion（Q）而非 Ventilation（V）預測？（補充不考）",
+          "body": "ERS/ESTS 2009 認為 V 與 Q 都能預測，偏好 **MAA 灌注** 純因技術實務：首次通過即固定數小時、計數高、免配合吸入、同一分率可同時算 ppoFEV1 與 ppoDLCO！（**陷阱**：若腫瘤只壓扁肺動脈而支氣管暢通，依灌注算的 ppoFEV1 會偏樂觀！）。",
+          "low_priority": true
+        }
+      ]
+    },
+    {
+      "layout": "pathway_steps",
+      "title": "臨床應用（二）：懷疑肺栓塞（PE）標準評估流程",
+      "subtitle": "2019 ESC / ASH 簡化流程：先判血行動力穩定度 → Wells/Geneva → D-dimer → 選影像！",
+      "source_ref": "PPT p.13｜共筆 p.7",
+      "prose": "當臨床懷疑急性肺栓塞（PE）時，並非每個病人都直接衝去做 CTPA，而是先依風險分層精準篩檢：",
+      "steps": [
+        {
+          "step_label": "Step 1",
+          "title": "血行動力學穩定度評估",
+          "detail": "**血行動力學不穩定（休克）** → 立刻床邊心臟超音波或直接 CTPA（本堂不細討論）；**血行動力學穩定** → 進入 Step 2。"
+        },
+        {
+          "step_label": "Step 2",
+          "title": "計算臨床機率（Wells / Geneva Model）",
+          "detail": "依危險因子評分（凝血異常、近 3 個月重大手術、惡性腫瘤、近 1 個月長途飛行等）：\n- **High（PE likely）** → **直接安排影像檢查**！\n- **Low–intermediate** → 先抽 **age-adjusted D-dimer**：若 **陰性** 直接排除不需影像；若 **陽性** 再安排影像！"
+        },
+        {
+          "step_label": "Step 3",
+          "title": "選擇 V/Q scan 或 CTPA（依病人特性決定）",
+          "detail": "- **優先選 V/Q scan**：**CXR 正常、年輕女性（降乳房劑量）、懷孕、腎功能不全、顯影劑過敏**。\n- **優先選 CTPA**：**年長者** 或 **已有慢性肺病（CXR 異常者）**。"
+        }
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "{{prof:V/Q scan vs CTPA}}（PE、懷孕與 CTEPH 大對決）",
+      "subtitle": "胡醫師核心觀念：理論上 V/Q 不輸甚至優於 CTPA！CTEPH 篩檢更是 96–97% 完勝 51%！",
+      "source_ref": "PPT p.14–16, 28–29｜共筆 p.8, 12, 16",
+      "headers": [
+        "比較項目",
+        "{{prof:V/Q Scan}}（功能性影像）",
+        "CTPA（解剖性影像）"
+      ],
+      "rows": [
+        [
+          "**看什麼／典型表現**",
+          "通氣與灌注 **功能**；緊貼肋膜楔形 **mismatch**",
+          "血管內顯影劑 **filling defect（血栓）**"
+        ],
+        [
+          "**小血管／小 PE**",
+          "看整體肺灌注功能，細小灌注異常較易偵測！",
+          "肉眼難辨極細血管，**small PE 容易漏掉！**"
+        ],
+        [
+          "**診斷表現**",
+          "High prob **特異度 97%**（PIOPED）；**SPECT 非診斷率 < 3%**",
+          "敏感 83%、特異 96%（PIOPED II）；非診斷率 ~6%（懷孕可達 12%）"
+        ],
+        [
+          "**無法下結論比例**",
+          "Planar 約 **50%**；**SPECT < 3%**",
+          "約 **6%**（懷孕 12% vs V/Q 14%）"
+        ],
+        [
+          "**輻射與顯影劑**",
+          "**~2 mSv（CTPA 的 1/3 以下，乳房劑量極低！）**、**免顯影劑**",
+          "投影片 2.2–6 mSv（胡師認實務 **≥ 7 mSv**）、**需含碘顯影劑**"
+        ],
+        [
+          "**能否看其他診斷**",
+          "不能",
+          "**可以**（肺炎、主動脈剝離、積水等）"
+        ],
+        [
+          "**{{prof:CTEPH 篩檢敏感度}}**",
+          "**96%–97%**（Planar 94.2% / SPECT 97.1%）——**首選！**",
+          "僅 **51%**（但特異度 99%）——**會漏掉將近一半！**"
+        ]
+      ],
+      "footer": {
+        "kind": "basic",
+        "title": "懷孕三步法、CTEPH 與 Venolung Scintigraphy（略讀補充）",
+        "body": "- **懷孕疑 PE（ATS/STR 2011）**：① **先照 CXR** → ② 正常 → **V/Q 首選（先做低劑量 Q：1–2 mCi、≥10 萬顆）** → ③ 不確定才做 CTPA（Meta-analysis 兩者偽陰性皆 **0%**！）。\n- **CTEPH（Group 4 肺高壓）**：定義 **mPAP > 20 mmHg**（pre-capillary 再加 PVR > 2 WU）；急性 PE 後 **3–6 個月仍喘** 必先做 **V/Q** 篩檢可手術（PEA）或球囊（BPA）根治之 CTEPH；確診仍靠 **右心導管＋肺動脈攝影**（MAA 減至 10–25 萬顆）。\n- **Venolung（略讀）**：踝上綁止血帶、雙側足背靜脈一次注射 MAA 動態看下肢 DVT（NPV 97.5%）＋順拍肺灌注（現行 DVT 標準仍是壓迫超音波）。"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "臨床應用（三）：分流定量——肝肺症候群（HPS）與 Y-90 LSF",
+      "subtitle": "正常肺會擋光 MAA！若腦部與腎臟「發亮」，代表存在異常肺內右向左分流！",
+      "source_ref": "PPT p.17–18｜共筆 p.9, 14",
+      "fig_pos": "right",
+      "figures": [
         {
           "image": "lec_20_fig_5.jpg",
           "caption": "肝肺症候群（Hepatopulmonary Syndrome, HPS）MAA 全身掃描：肺內血管擴張造成類似右至左分流，可見本應卡在肺部的 MAA 跑進腦部（箭頭）與腎臟顯影。"
         }
       ],
-      "panel_title": "三大定量與分流應用",
+      "panel_title": "HPS 腦肺分流公式與 Y-90 放射栓塞把關",
       "bullets": [
         {
-          "head": "術前肺功能預測（ppoFEV1）",
-          "body": "- 公式：@@GM = √(Counts_ant × Counts_post)@@；@@ppoFEV1 = preop FEV1 × (1 − 切除側灌注分率)@@。\n- ACCP 風險分層：≥ 60% 低風險直接開刀；30–60% 加做爬樓梯／walk test；@@< 30% 需進一步做 CPET（peak VO2）@@。"
+          "head": "肝肺症候群（Hepatopulmonary Syndrome, HPS）",
+          "body": "- **機轉**：肝硬化／門脈高壓導致血管調節失衡（ACE/angiotensin），引發 **肺內血管擴張（IPVD）**，血液來不及換氣就繞過肺泡（類 R→L shunt → 低血氧！），MAA 穿透肺卡進 **腦與腎顯影（右圖箭頭）**！（註：游離 pertechnetate 不過血腦障壁 BBB，故 **腦顯影＝真正的 R→L shunt！**）。\n- **公式**：`Shunt (%) = (GM_brain ÷ 0.13) ÷ [(GM_brain ÷ 0.13) + GM_lung] × 100`（0.13 ＝ 腦血流佔心輸出量 13%；**> 6% 為異常**！）。\n- **HPS 診斷三要件（ILTS 2016）**：肝病／門脈高壓 ＋ 氧合異常（A-a ≥15 mmHg；>64 歲 ≥20）＋ IPVD（contrast echo 或 MAA）。"
         },
         {
-          "head": "{{prof:CTEPH}} 篩檢（慢性血栓栓塞性肺高壓）",
-          "body": "不明原因肺高壓（PH，ESC 定義 mPAP > 20 mmHg）或急性 PE 後 3–6 個月仍喘，@@首選 V/Q scan 篩檢@@！V/Q 敏感度高達 @@96–97%@@（遠勝 CTPA 的 @@51%@@），正常 V/Q 幾乎可排除 CTEPH（確診仍須右心導管＋肺動脈攝影）。"
-        },
-        {
-          "head": "肝肺症候群（HPS）MAA 分流定量",
-          "body": "因肝硬化導致肺內血管擴張（intrapulmonary vascular dilatation），MAA 穿過肺部跑到腦、腎顯影（註：free pertechnetate 不過 BBB，腦部亮起即代表真正 R→L shunt）。\n- 公式：@@Shunt (%) = (GM_brain ÷ 0.13) ÷ [(GM_brain ÷ 0.13) + GM_lung] × 100@@。\n- @@> 6% 為異常@@（0.13 為假設腦血流占心輸出比例）。"
+          "head": "Y-90 肝癌放射栓塞前 LSF（老師跳過略讀）",
+          "body": "肝動脈注入 MAA 算 `LSF = Lung ÷ (Lung + Liver) × 100`（**Planar 會高估**：中位 6.8% vs SPECT/CT 1.9%！）。Resin 微球減量：<10% 不減、10–15% 減 20%、15–20% 減 40%、>20% 不治療；現行改以肺吸收劑量把關（單次 ≤30 Gy、累積 ≤50 Gy）。",
+          "low_priority": true
         }
-      ],
-      "callout": {
-        "kind": "info",
-        "title": "本節老師跳過／不考項目（僅供參考）",
-        "body": "1. 為何選用灌注而非通氣來算 ppoFEV1（實務上 MAA 卡在微血管不重分布、計數高、不需吸入配合）。\n2. Y-90 治療前 Lung Shunt Fraction（LSF）：老師直接跳過（簡要知悉 planar 會高估 LSF、現行上限單次肺劑量 ≤ 30 Gy / 累積 ≤ 50 Gy）。\n3. Venolung scintigraphy（足背打 MAA 同時看腿與肺）：現行 DVT 標準工具仍是壓迫式超音波（compression US）。",
-        "low_priority": true
-      }
-    },
-    {
-      "layout": "comparison_table",
-      "title": "老師最在乎的比較：{{prof:V/Q scan}} vs {{prof:CTPA}}",
-      "subtitle": "教學目標 3：掌握兩者在 PE、懷孕、年輕女性、腎衰與 CTEPH 中的角色取捨",
-      "source_ref": "PPT p.13–14, 16, 28–29｜共筆 p.7–8, 16–17",
-      "headers": ["比較面向", "{{prof:V/Q scan}}（核醫功能影像）", "{{prof:CTPA}}（CT 解剖影像）"],
-      "rows": [
-        ["核心原理與影像本質", "看通氣與灌注「功能」是否匹配（PE = segmental mismatch）", "打含碘顯影劑看肺動脈「解剖」是否有 filling defect"],
-        ["細小血管／小 PE", "看整體灌注功能，細小灌注異常反而較易偵測", "肉眼難辨細小血管，small PE 可能漏掉"],
-        ["診斷準確度", "High probability 特異度 97%；整體敏感／特異度不差於甚至優於 CTPA", "Sens 83%、Spec 96%（PIOPED II）；臨床普及度最高"],
-        ["無法下結論率\n（Nondiagnostic）", "Planar 約 50%；但 @@SPECT 可降至 < 3%@@", "約 6%（懷孕時可上升至約 12%）"],
-        ["有效輻射劑量", "@@約 2 mSv@@（約為 CTPA 的 1/3 以下），乳房劑量低", "投影片引 2.2–6 mSv（老師認為多數 > 7 mSv），@@乳房劑量明顯偏高@@"],
-        ["顯影劑與其他診斷", "免顯影劑（適合@@腎衰、過敏@@）；無法看肺炎／主動脈剝離", "需含碘顯影劑；優勢是@@可同時排除其他胸腔疾病@@"],
-        ["首選適用情境", "@@CXR 正常、年輕女性、懷孕、腎功能不全、顯影劑過敏@@", "年長、已有明顯肺實質病變（易致 matched defect 干擾判讀）"],
-        ["@@CTEPH 篩檢@@", "@@首選篩檢工具@@（Sens 96–97%），正常幾乎排除", "Sens 僅 @@51%@@，不可取代 V/Q 篩檢"],
-        ["血行動力學不穩定 PE", "非第一步", "可直接做 CTPA 或先床邊心臟超音波（bedside echo）"]
-      ],
-      "footer": {
-        "kind": "tip",
-        "title": "PE 診斷流程與懷孕策略（ATS/STR 2011）",
-        "body": "血行動力學穩定懷疑 PE → 先用 @@Wells / Geneva score@@ 評估臨床機率：High 直接做影像；Low–intermediate 先驗 age-adjusted D-dimer（陰性排除，陽性才影像）。@@懷孕者@@：先照 CXR → 正常則首選 V/Q（低劑量 Q-only 先做，必要時補 V 或 CTPA）。"
-      }
+      ]
     },
     {
       "layout": "figure_study",
-      "title": "臨床應用（二）：{{prof:FDG}} 與 {{prof:SSTR PET}} 在肺癌與胸腔腫瘤",
-      "subtitle": "教學目標 5：減少白開刀（futile thoracotomy），記熟 Carcinoid 與 Sarcoidosis 模仿者",
-      "source_ref": "PPT p.19–21｜共筆 p.9–10, 15",
+      "title": "臨床應用（四）：{{prof:FDG PET 在 SPN 與 NSCLC 分期}}",
+      "subtitle": "SPN 敏感度 95–96%、陰性預測值 > 97%！分期加做 PET/CT 大幅降低無謂開胸（白開刀）！",
+      "source_ref": "PPT p.19–20｜共筆 p.9–10, 14",
       "fig_grid": true,
       "figures": [
         {
@@ -196,23 +369,22 @@ window.PULM_LECTURES["20"] = {
           "caption": "NSCLC 分期加值：大小在 CT 上仍屬正常的氣管旁（paratracheal）淋巴結，在 FDG PET 上明顯亮起，切片證實轉移！加做 PET/CT 可顯著降低 futile thoracotomy 比例。"
         }
       ],
-      "panel_title": "胸腔腫瘤 PET 示蹤劑選擇",
+      "panel_title": "兩大肺癌核心應用與偽陽性／偽陰性陷阱",
       "bullets": [
         {
-          "head": "肺癌 SPN 與分期（{{prof:FDG}} PET/CT）",
-          "body": "- 評估孤立肺結節：Sens 95–96%、Spec 77–81%、@@NPV > 97%@@（SUVmax > 2.5 僅供參考，須搭配 CT 型態）。\n- 假陰性：< 8–10 mm、呼吸移動、AIS/MIA、@@Typical carcinoid@@。\n- 假陽性：肉芽腫、@@台灣盛行的結核（TB）@@、黴菌與發炎。\n- 分期價值：顯著降低@@白開刀（futile thoracotomy）@@（PLUS 41%→21%、Fischer 52%→35%），抓出 CT 漏掉的縱膈淋巴（Sens 91% vs 63–76%）與 6–20% 意外遠端轉移。"
+          "head": "孤立肺結節（SPN，左圖）",
+          "body": "- 表現：**敏感度 95%–96%、特異度 77%–81%、{{prof:NPV > 97%}}**（**不亮幾乎就是良性！**）。\n- **假陰性（漏診）**：**< 8–10 mm 小結節**（解析度約 7–8 mm）、呼吸模糊、原位／微侵襲腺癌（AIS/MIA）、**Typical carcinoid**。\n- **假陽性（誤報）**：肉芽腫、**結核病（TB，台灣盛行務必小心！）**、黴菌、發炎。`SUVmax > 2.5` 僅供參考，須搭配 CT 型態與臨床風險。"
         },
         {
-          "head": "老師提示可能考：選對 Tracer（Carcinoid 用 SSTR）",
-          "body": "- {{prof:Typical carcinoid}}：屬神經內分泌瘤，FDG 常低攝取易假陰性 → 首選 {{prof:SSTR PET}}（@@Ga-68 DOTATATE@@）。\n- @@Atypical carcinoid@@：@@SSTR ± FDG@@ 雙示蹤劑評估腫瘤異質性。\n- 其他胸腔腫瘤（胸腺瘤、間皮瘤、縱膈淋巴瘤、SCLC）：全部使用 {{prof:FDG}}（注意 talc pleurodesis 後易假陽性）。",
-          "exam": true
+          "head": "NSCLC 分期加值（右圖）",
+          "body": "- **縱隔淋巴結**：PET 敏感度 **~91%** vs CT 僅 **63%–76%**（大小仍正常也能抓出轉移！但 PET 陽性仍須 **EBUS／縱隔鏡** 確認）。\n- **意外遠端轉移**：額外找出 **6%–20%**（腎上腺、骨、腹膜後淋巴）。\n- **大幅減少白開刀（futile thoracotomy）**：PLUS 2002（41%→21%）、Fischer 2009（52%→35%）！採用 **IASLC 第 9 版（N2a/N2b、M1c1/M1c2）**。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "最常見的 PET 假陽性模仿者：{{prof:Sarcoidosis}}（類肉瘤病）",
-      "subtitle": "發炎也會吃葡萄糖發亮！必認經典雙徵象 λ sign 與 Panda sign",
+      "title": "其他胸腔腫瘤 PET 選藥與經典模仿者 Sarcoidosis",
+      "subtitle": "胡醫師提醒：「只有 Carcinoid 用 SSTR，其他大多用 FDG！」Sarcoidosis 雙徵象最易假陽性！",
       "source_ref": "PPT p.21｜共筆 p.10, 15",
       "fig_grid": true,
       "figures": [
@@ -225,23 +397,22 @@ window.PULM_LECTURES["20"] = {
           "caption": "Sarcoidosis 經典 Panda sign（熊貓眼徵象）：雙側淚腺與腮腺對稱性攝取增加，宛如熊貓臉。"
         }
       ],
-      "panel_title": "鑑別診斷要點",
-      "prose": "PET 看到胸腔熱點不一定是癌症！發炎性疾病會導致巨噬細胞與淋巴球大量攝取葡萄糖，形成「模仿者（mimicker）」。",
+      "panel_title": "選對示蹤劑速查 ＆ Sarcoidosis 兩大經典徵象",
       "bullets": [
         {
-          "head": "λ sign（肺門＋縱膈淋巴結）",
-          "body": "雙側肺門（hilar）與右氣管旁（paratracheal）淋巴結呈現希臘字母 λ 形狀攝取。"
+          "head": "胸腔其他腫瘤 PET 示蹤劑",
+          "body": "- **{{prof:Typical carcinoid}}（典型類癌）**：屬神經內分泌腫瘤、FDG 常低攝取假陰性 → **首選 {{prof:SSTR PET}}（Ga-68 DOTATATE）**！\n- **Atypical carcinoid**：**SSTR ± FDG** 雙示蹤劑觀察腫瘤異質性。\n- **胸腺上皮腫瘤**：FDG（SUVmax：低風險 < 高風險胸腺瘤 < 胸腺癌）。\n- **肋膜間皮瘤**：FDG（小心 **滑石粉沾黏術 talc pleurodesis 後假陽性**！）。\n- **縱隔淋巴癌**：FDG（Lugano / Deauville 5 分法）；**SCLC**：FDG 分 Limited vs Extensive。"
         },
         {
-          "head": "Panda sign（淚腺＋腮腺）",
-          "body": "雙側淚腺（lacrimal）與腮腺（parotid）對稱性攝取增加，為 {{prof:Sarcoidosis}} 經典影像特徵。"
+          "head": "最常見模仿者（Mimicker）：Sarcoidosis（類肉瘤病）",
+          "body": "屬良性發炎性疾病，卻會讓淋巴結與腺體在 FDG PET 亮起來，極易誤認癌症轉移！兩大經典徵象：\n- **λ sign（Lambda sign，左圖）**：**雙側肺門＋縱隔氣管旁淋巴結** 對稱性攝取。\n- **Panda sign（熊貓眼，右圖）**：**雙側淚腺與腮腺** 對稱性攝取。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "V/Q 判讀五步驟與形態學：Segmental vs Nonsegmental",
-      "subtitle": "只要看到 Stripe sign 或 Fissure sign，通常都不是肺栓塞！",
+      "title": "V/Q 五步驟判讀與兩大「非 PE」徵象（Stripe / Fissure sign）",
+      "subtitle": "PE 是緊貼肋膜的楔形肺段缺損；若與胸膜之間留有一條灌注帶＝Stripe sign（非 PE）！",
       "source_ref": "PPT p.23–24｜共筆 p.11, 15",
       "fig_grid": true,
       "figures": [
@@ -254,41 +425,70 @@ window.PULM_LECTURES["20"] = {
           "caption": "Fissure sign（箭頭）：沿著葉間裂出現的線狀灌注缺損 → 常見於肋膜積液（pleural effusion）或葉間裂纖維化。"
         }
       ],
-      "panel_title": "判讀五步驟與關鍵型態",
+      "panel_title": "五步系統判讀流程 ＆ Segmental vs Nonsegmental",
       "bullets": [
         {
-          "head": "標準判讀五步驟",
-          "body": "1. 先看 @@CXR（24 小時內）@@有無浸潤、積液、心擴大。\n2. 看 Perfusion（位置、形狀、segmental 否、大小）。\n3. 看 Ventilation（match / mismatch / reverse mismatch）。\n4. 對照 CXR（是否 triple match？Q defect 比 CXR 大或小？）。\n5. 套用 criteria ＋ 臨床機率下結論。"
+          "head": "判讀 V/Q 掃描五步驟",
+          "body": "1. **先看 24 小時內的 CXR**（浸潤、積液、心擴大、肺塌陷？）。\n2. **看 Perfusion（Q）**：位置、形狀、segmental vs nonsegmental、大小。\n3. **看 Ventilation（V）**：matched／mismatch／reverse mismatch。\n4. **回頭對照 CXR**：是否 triple match？Q 缺損比 CXR 異常大還是小？\n5. **套 criteria＋臨床機率**：輸出 **PE present / absent / nondiagnostic**。"
         },
         {
-          "head": "Segmental vs Nonsegmental",
-          "body": "- @@Segmental（血管性）@@：符合肺段解剖、@@緊貼胸膜（pleura-based）的楔形缺損@@ → 典型 PE（也見於敗血性／脂肪／氣體栓塞、血管炎）。\n- @@Nonsegmental@@：不符合肺段解剖（心擴大、肺門淋巴、主動脈擴張、積液、氣腫大泡）。\n- @@Stripe sign@@：缺損與胸膜之間尚有一條灌注帶 → 非 PE。\n- @@Fissure sign@@：沿葉間裂線狀缺損 → 積液或纖維化。"
+          "head": "兩大經典「非 PE」徵象（右兩圖）",
+          "body": "- **{{prof:Stripe sign}}（左圖）**：灌注缺損與胸膜之間 **仍留有一條完整灌注帶** → **不是 PE**（可能是發炎等）！\n- **{{prof:Fissure sign}}（右圖）**：沿著葉間裂出現線狀缺損 → **肋膜積液或纖維化**。"
+        },
+        {
+          "head": "Segmental vs Nonsegmental 與單側整肺下降",
+          "body": "- **Segmental（血管性）**：PE、敗血／脂肪／空氣栓塞、肺動脈發育不全、血管炎、腫瘤壓迫血管。\n- **Nonsegmental**：心擴大、肺門淋巴結、主動脈擴張、積液、節律器、肺氣泡、肺炎。\n- **單側整肺灌注下降**：全肺切除、中央肺癌、縱隔纖維化、Swyer-James、大量積液（**鞍狀栓塞 saddle embolus 極少見！**）。"
         }
       ]
     },
     {
       "layout": "comparison_table",
-      "title": "教學目標 4：V/Q 判讀準則演進（PIOPED → EANM → PISA-PED）",
-      "subtitle": "從「讓人困惑的機率分級」走向「明確二元判讀與低非診斷率」",
-      "source_ref": "PPT p.25–27, 32–33｜共筆 p.11–12, 16",
-      "headers": ["判讀準則", "年份與使用影像", "核心分類語言", "關鍵診斷切點與表現"],
+      "title": "{{prof:V/Q 四大判讀準則演進}}與「不完美的上帝」PAG",
+      "subtitle": "痛腳在於沒人聽懂 Intermediate！演進趨勢＝「機率分級 → 明確二元；Planar → SPECT」！",
+      "source_ref": "PPT p.25–29, 32–33｜共筆 p.11–12, 16",
+      "headers": [
+        "判讀準則（年份）",
+        "影像模式",
+        "核心 PE present 門檻",
+        "診斷表現與非診斷率"
+      ],
       "rows": [
-        ["{{prof:PIOPED}} / Revised PIOPED", "1990 / 1993\nPlanar V/Q + CXR", "High (>80%) / Intermediate (20–80%) / Low (<20%) / Normal", "高機率：@@≥ 2 large mismatched segmental defects@@（Spec 97%）。痛腳：約 6–7 成落在難下結論的 Intermediate。"],
-        ["{{prof:Modified PIOPED II}}\n（現行平面常用）", "2008\nPlanar V/Q + CXR", "二元化：@@PE present / PE absent / Nondiagnostic@@", "簡化分類使無法下結論率大幅降至約 2–3 成（73.5% 可下結論；Sens 77.4%、Spec 97.7%）。"],
-        ["{{prof:EANM}} V/Q SPECT", "2009 / 2019\nV/Q SPECT (± LDCT)", "Holistic 整體判讀（同時辨識 COPD、肺炎、心衰）", "PE present：@@≥ 1 segment 或 ≥ 2 subsegments mismatch@@。無法下結論率降至 @@< 3%@@；搭 LDCT 達 Sens 97% / Spec 100%。"],
-        ["{{prof:PISA-PED}}\n（Perfusion-only）", "1996\n@@僅 Q + 近期 CXR@@", "Normal / Near-normal / Compatible with PE（wedge-shaped） / Not compatible", "適用於懷孕、氣霧傳播風險（如 COVID-19）或無法吸入者。PIOPED II 資料驗證：無法下結論率 0%、Sens 80.4%、Spec 96.6%。"]
+        [
+          "**PIOPED / Revised**\n（1990 / 1993）",
+          "V + Q + CXR\n（Planar）",
+          "**High (>80%)**：**≥ 2 large** mismatched segmental defects（CXR 正常）。",
+          "High prob 敏感 41%、特異 97%；**痛點：6–7 成落在 Intermediate！**"
+        ],
+        [
+          "**Modified PIOPED II**\n（2008，**臨床常規**）",
+          "V + Q + CXR\n（Planar）",
+          "**PE present**：**≥ 2 large** mismatched segmental defects（三分類：present/absent/nondiagnostic）。",
+          "敏感 **77.4%**、特異 **97.7%**，**僅 2–3 成 Nondiagnostic**（73.5% 可下結論！）。"
+        ],
+        [
+          "**EANM V/Q SPECT**\n（2009 / 2019 Holistic）",
+          "V + Q **SPECT**\n（± low-dose CT）",
+          "**PE present**：符合血管解剖之 mismatch **≥ 1 segment 或 2 subsegments**！",
+          "非診斷率 **< 3%**；+LDCT 達 **敏感 97% / 特異 100%**！"
+        ],
+        [
+          "**PISA-PED**\n（1996, Q-only）",
+          "僅 **Q + 近期 CXR**\n（免吸通氣！）",
+          "見 **楔形（wedge-shaped）** 缺損即 Compatible with PE（適用懷孕、COVID 氣霧風險、無法配合吸入）。",
+          "PIOPED II 資料：敏感 80.4%、特異 96.6%、**無法下結論 0%**！（陷阱：**Q-SPECT+LDCT 特異度掉至 51%**！）"
+        ]
       ],
       "footer": {
-        "kind": "trap",
-        "title": "Perfusion-only 判讀必備前提與陷阱",
-        "body": "只做 Q-scan 時@@必須對照非常近期（3 天至 1 週內）的 CXR 或 CT@@！且注意：Q-SPECT + LDCT 的特異度會大幅掉到 @@51%@@（遠不如 V/Q SPECT + LDCT 的 100%），所以能做 Ventilation 就盡量做。"
+        "kind": "basic",
+        "title": "「不完美的上帝」：侵入性肺動脈攝影（PAG）",
+        "body": "傳統黃金標準 **Pulmonary Angiography（PAG）** 其實本身也不完美，敏感度僅約 **87%**！這解釋了為何早期研究拿 V/Q 跟 PAG 比似乎不夠準，但實證上 **V/Q 的偵測力並不差於甚至優於 CTPA**！"
       }
     },
     {
       "layout": "figure_study",
-      "title": "參考病例影像（課堂跳過 Case 1 與 Case 2，僅供視覺理解）",
-      "subtitle": "共筆註記老師跳過實戰 Case——以下用來加深 Mismatched vs Matched 的直覺印象",
-      "source_ref": "PPT p.30–31｜共筆 p.2",
+      "title": "兩個 V/Q 病例練習（Case 1 陽性 PE vs Case 2 氣道病變）",
+      "subtitle": "對照實戰影像一眼認出 Mismatched（PE present）vs Matched＋Air trapping（Low prob）！",
+      "source_ref": "PPT p.30–31｜共筆 p.2, 17",
       "low_priority": true,
       "fig_grid": true,
       "figures": [
@@ -301,43 +501,59 @@ window.PULM_LECTURES["20"] = {
           "caption": "Case 2（略讀）Tc-99m MAA 灌注影像：左下肺葉灌注下降，但 Xe-133 washout 同區有 air trapping（matched defect）且 CXR 正常 → 屬氣道病變（Low probability），非 PE。"
         }
       ],
-      "panel_title": "視覺記憶輔助（略讀即可）",
-      "prose": "對照 PPT p.31 補充數據：當出現 Triple match（V、Q、CXR 同區異常）時，為 PE 的比例依肺野位置不同：上肺野 11%、中肺野 12%、@@下肺野 33%@@（較需警覺）。"
+      "panel_title": "兩則略讀練習病例解說（課堂跳過）",
+      "bullets": [
+        {
+          "head": "Case 1（左圖）：High Probability / PE present",
+          "body": "Tc-99m MAA 灌注呈現 **雙側多發、large、緊貼肋膜（pleura-based）缺損**，而 Xe-133 通氣影像完全正常（無 air trapping） → 典型 **Mismatched defects**！",
+          "low_priority": true
+        },
+        {
+          "head": "Case 2（右圖）：Low Probability（非 PE）",
+          "body": "左下肺葉灌注下降，但 Xe-133 **washout 期雙下肺出現明顯 air trapping**（Matched defect）且 CXR 正常 → 屬 **氣道病變** 而非肺栓塞！",
+          "low_priority": true
+        }
+      ]
     },
     {
       "layout": "clinical_takeaways",
-      "title": "考前總整理：核醫肺臟影像必背檢核表",
-      "subtitle": "獨立最終頁，全新課程無考古題——收齊老師五大教學目標與全部提示考點",
-      "source_ref": "PPT p.1–35｜共筆 p.13–17",
+      "title": "考前終極檢核表與記憶錨點：核醫肺臟學（Take-Home Messages）",
+      "subtitle": "胡蓮欣醫師 117 級全新開課六大必背重點（無舊考古，緊跟老師紅字標記！）",
+      "source_ref": "PPT p.34｜共筆 p.19",
       "take_homes": [
         {
-          "head": "West Zones 與 V/Q Coupling",
-          "body": "直立時 Q 重力梯度陡於 V：Zone 1 肺尖 PA>Pa>Pv（V/Q ≈ 3.3）、Zone 2 Pa>PA>Pv（≈ 1）、Zone 3 肺底 Pa>Pv>PA（≈ 0.6）。氣道病變經 {{prof:hypoxic vasoconstriction}} 致 Matched defect；PE 致 Mismatched defect（V 正常 Q 缺）。",
+          "head": "1. West Zones 與 V/Q Coupling",
+          "body": "直立 **肺尖 Zone 1 ≈ 3.3、肺底 Zone 3 ≈ 0.6**（仰臥注 MAA 降梯度）；**PE ＝ Mismatched**（Q↓ V 正常）；COPD/肺炎缺氧血管收縮呈 **Matched**。",
           "exam": true
         },
         {
-          "head": "MAA 粒徑與五大減量族群",
-          "body": "過濾後主體 {{prof:MAA 10–30 μm}}（標準 200k–500k 顆粒，僅阻塞 0.1–0.3%）。需減量：肺高壓、R→L shunt、懷孕、新生兒、< 5 歲兒童。",
+          "head": "2. MAA 粒徑與五大減量族群",
+          "body": "多數 **10–30 μm**（20–50 萬顆僅堵 0.1–0.3%）；必減量：**PH、右向左分流、懷孕（≥10 萬）、<5 歲、新生兒（~1 萬）**；絕不可回抽血。",
           "exam": true
         },
         {
-          "head": "V/Q 定量與分流",
-          "body": "ppoFEV1 用 GM 算左右分率（< 30% 做 CPET）；HPS 看 MAA 跑至腦腎，brain shunt > 6% 異常。",
-          "exam": false
-        },
-        {
-          "head": "V/Q vs CTPA 與 CTEPH",
-          "body": "V/Q 劑量約 2 mSv（≤ CTPA 之 1/3、乳房劑量低），首選於 CXR 正常、年輕女性、懷孕、腎衰／過敏；SPECT 非診斷率 < 3%。CTEPH 篩檢首選 V/Q（Sens 96–97% vs CTPA 51%）。",
+          "head": "3. V/Q 首選情境與 CTEPH 壓倒性優勢",
+          "body": "CXR 正常、年輕女、**懷孕**、腎差／過敏首選 V/Q；**CTEPH 篩檢敏感度 V/Q 96–97% vs CTPA 51%**；SPECT 非診斷率 **< 3%**。",
           "exam": true
         },
         {
-          "head": "判讀標準與腫瘤 PET",
-          "body": "Stripe sign / Fissure sign 非 PE；PIOPED 走向二元（Modified PIOPED II / EANM SPECT / PISA-PED）。FDG 減少肺癌 futile thoracotomy；Typical carcinoid 用 {{prof:SSTR PET}}；最常見假陽性模仿者 {{prof:Sarcoidosis}}（λ sign、panda sign）。",
+          "head": "4. 定量三大應用（ppoFEV1 / HPS / LSF）",
+          "body": "`ppoFEV1 = preop × (1 − 切除側分率)`（≥60 低風險 / <30 做 CPET）；**HPS 腦分流 > 6% 異常**；Y-90 Planar 會高估 LSF。",
+          "exam": true
+        },
+        {
+          "head": "5. 判讀準則與非 PE 徵象",
+          "body": "**Stripe sign** 與 **Fissure sign** 非 PE；Mod PIOPED II（≥2 large mismatch）、EANM SPECT（**≥1 seg 或 2 subseg**）、PISA-PED（Q+CXR，0% 非診斷）。",
+          "exam": true
+        },
+        {
+          "head": "6. 胸腔腫瘤 PET 選對示蹤劑",
+          "body": "SPN（FDG NPV > 97%，小心 TB 偽陽性）；**Typical carcinoid 選 SSTR PET**；**Sarcoidosis** 偽陽性見 **λ sign ＋ Panda sign**。",
           "exam": true
         }
       ],
-      "mnemonic_title": "高頻記憶錨點與口訣",
-      "mnemonics": "- @@West Zones 由上到下@@：「A-a-v → a-A-v → a-v-A」（大寫 A 代表 PA 位置一路往下降：Zone 1 > Zone 2 > Zone 3）\n- @@MAA 減量五族@@：「**高壓、分流、孕、新、小**」→ 肺高壓、R→L shunt、懷孕、新生兒、< 5 歲\n- @@V/Q 優先五族@@：「**正常、女、孕、腎、過敏**」→ CXR 正常、年輕女性、懷孕、腎衰、顯影劑過敏\n- @@Sarcoidosis 雙徽章@@：「**胸前 λ、臉上熊貓**」→ λ sign（肺門＋縱膈）、Panda sign（淚腺＋腮腺）"
+      "mnemonic_title": "核醫肺臟學秒殺口訣",
+      "mnemonics": "- **肺尖 3.3 淡、肺底 0.6 濃**（仰臥注藥消除梯度）\n- **Mismatch 想 PE、Matched 想 COPD/肺炎、Stripe/Fissure 非 PE**\n- **懷孕、年輕女、CTEPH → 優先選 V/Q（97% vs 51%）**\n- **類癌（Carcinoid）吃體抑素（SSTR）；類肉瘤（Sarcoidosis）λ 熊貓眼**"
     }
   ],
   "quizzes": []

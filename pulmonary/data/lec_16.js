@@ -14,268 +14,294 @@ window.PULM_LECTURES["16"] = {
   "sections": [
     {
       "layout": "editorial_lead",
-      "title": "課程總覽與零基礎導讀：胸腔外傷「紅字即考點」完全攻略",
-      "subtitle": "三大「最常見」、三大氣胸致命陷阱與主動脈／氣管破裂黃金定位",
+      "title": "課程總覽與零基礎導讀：胸部外傷急救與手術處置（ATLS 核心）",
+      "subtitle": "劉鎮旗醫師｜「PPT 紅字＝必考！」一次打通三大最常見、連枷胸、張力 vs 開放氣胸、血胸與主動脈破裂",
       "source_ref": "PPT p.1–38｜共筆 p.1–22",
       "paragraphs": [
-        "胸部外傷是外傷死亡的第二大主因（佔 25%，僅次於頭部外傷），在台灣有超過 95% 屬於鈍挫傷（多為機車車禍）。這堂課最核心的生理急迫性在於「時間是關鍵」——無法有效呼吸時會迅速走入@@Hypoxia（缺氧）→ Hypercarbia（高碳酸血症）→ Acidosis（酸中毒）@@，或因大量出血造成低血容性休克。",
-        "劉鎮旗醫師把重點都直接標成 PPT 紅字（本講義以紅底標示），再搭配近三年幾乎一字不改的完全考古題（黃底），零基礎同學只需掌握「三個最常見」與「張力性／開放性氣胸急救順序」，就能用最高效率滿分通關！"
+        "胸部外傷是外傷死亡的第二大主因（佔 **25%**，僅次於頭部外傷），在台灣 **≥ 95% 為鈍挫傷**（機車車禍居首）。劉鎮旗醫師近三年（115–117）**完全考古**，更直白提醒「**PPT 紅字就是會考的地方**」——永遠記住老師名言：**「拍到張力性氣胸 X 光片是醫師不合格！有懷疑要先救人，絕不可等 CXR！」**",
+        "學習軸線：① @@流行病學、外傷死亡三高峰、三大最常見與病理三部曲（Hypoxia → Hypercarbia → Acidosis）@@；② @@肋骨骨折分區、連枷胸奇異運動方向與肺挫傷時序／鑑別（vs 肺炎、肺水腫）@@；③ @@氣胸家族（自發 vs 外傷、皮下氣腫、張力性減壓與三瓶系統、開放性氣胸另處放胸管）@@；④ @@血胸／大量血胸 vs 張力氣胸對照、穿刺胸傷台美差異、橫膈破裂、氣管支氣管（carina 2.5 cm）、心臟損傷／填塞、主動脈破裂（isthmus / TEVAR）與 ATLS 雙清單＋EDT（灰字）@@。"
       ],
       "bullets": [
         {
-          "head": "三個「最常見」必背冠軍",
-          "body": "最常見胸部外傷＝{{prof:肋骨骨折}}；最常見肺部損傷＝{{prof:肺挫傷}}；最常見胸外傷手術處置＝{{prof:插胸管（tube thoracostomy）}}。",
+          "head": "三大「最常見」秒殺題（116/117 連考）",
+          "body": "① 最常見胸部外傷＝{{past:Rib fracture}}；② 最常見原發肺傷＝{{past:Pulmonary contusion}}；③ 最常見胸外傷手術＝{{past:Tube thoracostomy}}。",
           "exam": true
         },
         {
-          "head": "氣胸急救絕不可犯的兩大錯",
-          "body": "疑似{{past:張力性氣胸}}!!絕不可先等 CXR!!（{{prof:先扎針洩壓→插胸管→最後 CXR}}）；{{past:開放性氣胸}}!!絕不可從原傷口直接放胸管!!（須另處乾淨置放再縫合傷口）。",
+          "head": "連枷胸奇異運動（連考 5 年）",
+          "body": "連續 **≥3 根肋骨各自斷 ≥2 處**；{{past:吸氣向內吸塌、呼氣向外推出}}（考題最愛把吸吐方向寫反騙人！）。",
           "exam": true
         },
         {
-          "head": "兩個解剖位置黃金數字",
-          "body": "{{past:氣管支氣管損傷}} 80% 在 {{prof:carina 周圍 2.5 cm}} 內；{{past:創傷性主動脈破裂}} 最常位於 {{prof:aortic isthmus}}（ligamentum arteriosum 處）。",
+          "head": "張力性 vs 開放性氣胸鐵律",
+          "body": "**張力性氣胸**：**臨床診斷，先扎針洩壓（成人第 5 肋間 AAL）→ 胸管 → 最後才 {{past:CXR}}**！**開放性氣胸**：**三邊敷料＋{{past:另處放胸管}}**。",
+          "exam": true
+        },
+        {
+          "head": "兩大解剖熱區數字",
+          "body": "**氣管支氣管破裂**：**80% 在 {{past:carina 周圍 2.5 cm}} 內**；**主動脈破裂**：**{{past:Aortic isthmus}}**（動脈韌帶處）、CXR 見 **widened mediastinum**。",
           "exam": true
         }
       ],
-      "exam_focus": "==PPT 紅字＋114–117 連年完全考古三大題組核心==：\n1. {{prof:病理機轉與流行病學}}：{{past:Hypoxia/Hypercarbia}} → {{past:Acidosis}}；胸部外傷佔外傷死因第 2 名（25%）、鈍挫傷 ≥ 95%；右／左低位肋骨骨折分別小心{{past:肝臟／脾臟}}損傷。\n2. {{prof:連枷胸（Flail chest）}}：連續 3 根以上各斷 2 處以上，出現 {{prof:paradoxical movement}}（!!吸氣向內塌、呼氣向外突!!，考題最愛把方向寫反）。\n3. {{prof:張力性氣胸}}（Tension pneumothorax）：臨床診斷非靠 CXR！處置順序為{{past:大號針頭洩壓}}（ATLS 11th 成人 5th ICS 前腋線／小兒 2nd ICS 鎖骨中線）→ {{past:插胸管}} → ==最後才照 {{past:CXR}} 確認位置==。\n4. {{prof:開放性氣胸（Open pneumothorax）}}：現場先貼三邊封閉敷料（occlusive dressing）；到院!!不可直接從傷口放胸管!!，須另處放置胸管並縫合開放性傷口。\n5. {{prof:氣管支氣管與主動脈破裂}}：80% 氣管支氣管傷在 {{prof:carina 2.5 cm 內}}；主動脈破裂多在 {{prof:aortic isthmus}}，CXR 常見 {{prof:Widened mediastinum}}。",
-      "skip_scope": "!!以下內容老師今年未細講或已略過（以灰字呈現，考前斟酌略讀）!!：\n1. 緊急開胸手術（EDT, Emergency Department Thoracotomy）之適應症與有無脈搏對照表（107–114 舊題有考，但共筆明確註記今年沒教／不會考）。\n2. 心臟鈍挫傷（Cardiac contusion）之 EKG 與酵素細部判讀（老師表示急診嚴重胸部外傷課會教）。\n3. 創傷性主動脈破裂 12 項完整 CXR 徵象列表（老師今年未逐條念，重點抓 widened mediastinum）。\n4. 肺挫傷與肺炎／肺水腫之細部鑑別、以及心包膜填塞治療細節。",
-      "study_route": "先讀 p.3 掌握外傷機轉與肋骨骨折鄰近器官傷害 → p.4 搞懂連枷胸奇異運動方向與肺挫傷 → p.5–6 拿下張力性氣胸（扎針＋三瓶）與開放性氣胸兩大流程 → p.7 比較張力性氣胸 vs 大量血胸 → p.8 熟悉血胸影像與橫膈破裂 → p.9 記住氣管支氣管（carina 2.5 cm） → p.10 主動脈破裂（aortic isthmus）與心臟損傷 → p.11 ATLS 分類與 EDT（灰字） → p.12–13 魔法題目與總結檢核表驗收。"
+      "exam_focus": "1. **115–117 三大必考原題**：① 開放性氣胸不可從原傷口插胸管、左第 9–12 肋斷小心脾臟、carina 2.5 cm、主動脈寬縱膈；② 張力性氣胸 **CXR 列最後才做**；③ 三大最常見＋**連枷胸奇異運動方向（吸內吐外）**。\n2. **病理三部曲**：`Hypoxia → Hypercarbia → Acidosis`（＋Hypovolemia、Myocardial failure）。\n3. **ATLS 11th 針刺減壓位置**：成人＝**第 5 肋間、前腋線（AAL）乳下皺褶（IMF）**（平躺空氣往上積）；小兒＝**第 2 肋間、鎖骨中線（MCL）**。\n4. **大量血胸開胸門檻**：初引流 **> 1,500 mL**、持續 **> 200 mL/hr × 2–4 hr**、或持續須輸血維持血壓。\n5. **心包填塞 Beck's Triad**：CVP↑、BP↓、muffled heart sound（穿刺傷最常傷 **右心室 RV**）。",
+      "skip_scope": "以下為投影片簡帶或屬舊題補充（共筆註明今年沒教），本講義仍完整教學並標灰：\n- **急診開胸手術（Emergency Department Thoracotomy, EDT）適應症與禁忌矩陣**（107–114 舊題曾考，今年沒教不會考）。\n- **皮下氣腫沾粘成因細節**與 **肺挫傷鑑別肺炎／肺葉水腫**。\n- **心臟鈍挫傷**（師曰急診嚴重胸部外傷會詳教）與 **112 老師整理之中英對照快問清單**。",
+      "study_route": "依序精讀 p.3–4 外傷演變、死亡三高峰、病理三部曲與肋骨骨折／連枷胸 → p.5–7 肺挫傷、皮下氣腫、張力性減壓／三瓶系統與開放性氣胸 → p.8–9 血胸、大量血胸門檻與「張力 vs 大量血胸」對照 → p.10–11 橫膈破裂、氣管支氣管（carina 2.5 cm）、主動脈破裂（TEVAR）與心包填塞 → p.12 ATLS 雙清單、氣縱隔 CT 與 EDT → p.13 考前檢核表＋12 題考古驗收。"
     },
     {
-      "layout": "narrative_figure",
-      "title": "流行病學、病生理機轉與{{prof:肋骨骨折（最常見胸部外傷）}}",
-      "subtitle": "記住三個「部位對應臟器」：高位看主動脈、中位看氣胸與連枷胸、低位右肝左脾！",
-      "source_ref": "PPT p.3–8｜共筆 p.3–4, 12–13",
-      "fig_pos": "right",
-      "figures": [
+      "layout": "contrast_columns",
+      "title": "台灣事故演變、外傷死亡三高峰與核心病生理",
+      "subtitle": "胸外傷佔外傷死因第 2 名（25%）；記死 95% 鈍挫傷與「低氧→高碳酸→酸中毒」！",
+      "source_ref": "PPT p.3–7｜共筆 p.2–3, 13",
+      "columns": [
         {
-          "image": "lec_16_fig_1.jpg",
-          "caption": "肋骨骨折分區與常見合併傷害：高位第 1–2 肋（受保護區，需極大能量）須警覺主動脈／大血管與氣管支氣管破裂；中段易見連枷胸與肺挫傷；低位第 9–12 肋右側小心肝臟、左側小心脾臟破裂。"
-        }
-      ],
-      "prose": "意外事故在民國 114 年為台灣十大死因第 7 名（運輸事故佔最多）。胸部外傷佔所有外傷死亡的 25%（僅次於頭部外傷），在台灣 ≥ 95% 為鈍挫傷（機車事故最多）、< 5% 為穿刺傷。致命三大機轉依序為 {{prof:Hypoxia → Hypercarbia}} → {{prof:Acidosis}}（缺氧→高碳酸→酸中毒）、出血低血容與心臟損傷。",
-      "bullets": [
-        {
-          "head": "{{prof:肋骨骨折}}——最常見胸部外傷（Rib fractures）",
-          "body": "- 症狀：局部疼痛、壓痛、呼吸時可感覺骨頭摩擦聲（crepitus），單純肋骨骨折不易直接致死。\n- 診斷：CXR 或 Rib detail X-ray。\n- 治療：止痛（analgesia）為主，必要時行肋骨固定手術（ORIF）。",
-          "exam": true
+          "title": "流行病學與外傷死亡三高峰",
+          "bullets": [
+            {
+              "head": "台灣十大死因演變（預防政策成效顯著）",
+              "body": "- **民國 87 年前**：高居台灣十大死因 **第 3 位**。\n- 推動 **強制戴安全帽、繫安全帶、酒駕入刑法與公共危險罪** 後明顯下降 → **民國 114 年降至第 7 位**（近年持平，其中 **運輸事故佔 42.3%** 最多！）。"
+            },
+            {
+              "head": "外傷病人死亡「三個高峰期」（Trimodal peaks）",
+              "body": "1. **事故現場**（數秒至數分鐘內致命大血管／腦幹傷）。\n2. **急診室**（事故後數小時內，黃金搶救關鍵！）。\n3. **加護病房（ICU）**（晚期併發症如感染／多重器官衰竭）。"
+            },
+            {
+              "head": "胸部外傷佔比與機轉",
+              "body": "- **外傷死亡第 2 大主因（佔 25%）**（僅次於頭部外傷）。\n- **鈍挫傷（Blunt trauma）≥ 95%**：最常見原因為 **機車車禍（motorcycle accident）**。\n- **穿刺傷（Penetrating trauma）< 5%**：國外槍械多、台灣較少（刀刺／槍傷）。"
+            }
+          ]
         },
         {
-          "head": "{{prof:低位肋骨骨折鄰近器官傷害（紅字必考）}}",
-          "body": "- {{past:右側第 9–12 肋骨骨折}} → 小心合併 {{prof:肝臟破裂（Liver injury）}}。\n- {{past:左側第 9–12 肋骨骨折}} → 小心合併 {{prof:脾臟破裂（Spleen injury）}}。\n- 第一、二肋骨骨折（需極大撞擊力）→ 小心合併大血管／主動脈或氣管支氣管傷害。"
+          "title": "嚴重病理三部曲與三大「最常見」",
+          "bullets": [
+            {
+              "head": "{{prof:嚴重病理後果三部曲}}（紅字必考）",
+              "body": "胸部外傷變化又急又猛，**時間（Time）** 是決定生死的關鍵！三大軸線：\n1. **{{past:Hypoxia → Hypercarbia → Acidosis}}**（無法換氣 → 低血氧 → CO2 堆積高碳酸 → 酸中毒！）。\n2. **Hypovolemia（低血容／出血性休克）**。\n3. **Myocardial failure（心肌衰竭／心包填塞壓迫）**。",
+              "exam": true
+            },
+            {
+              "head": "三大「最常見」總複習（年年必考）",
+              "body": "- 最常見胸部外傷（Thoracic injury）：**{{past:Rib fracture（肋骨骨折）}}**\n- 最常見原發肺損傷（Lung injury）：**{{past:Pulmonary contusion（肺挫傷）}}**\n- 最常見胸外傷手術（Surgical procedure）：**{{past:Tube thoracostomy（插胸管）}}**",
+              "exam": true
+            }
+          ]
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "{{prof:連枷胸（Flail Chest）}}與{{prof:肺挫傷（Pulmonary Contusion）}}",
-      "subtitle": "考題年年愛把 Paradoxical movement 方向寫反！牢記：吸氣負壓向內縮、呼氣正壓向外凸",
-      "source_ref": "PPT p.9–11｜共筆 p.4, 13",
+      "title": "肋骨骨折分區與{{prof:連枷胸（Flail Chest）}}奇異運動",
+      "subtitle": "左第 9–12 肋斷 → 查脾臟！右 → 查肝臟！連枷胸奇異運動：吸氣向內塌、呼氣向外凸！",
+      "source_ref": "PPT p.8–10｜共筆 p.3–4, 13, 17–21",
       "fig_grid": true,
       "figures": [
         {
+          "image": "lec_16_fig_1.jpg",
+          "caption": "肋骨骨折分區與常見合併傷害：高位第 1–2 肋（受保護區，需極大能量）須警覺主動脈／大血管與氣管支氣管破裂；中段易見連枷胸與肺挫傷；低位第 9–12 肋右側小心肝臟、左側小心脾臟破裂。"
+        },
+        {
           "image": "lec_16_fig_2.jpg",
           "caption": "連枷胸奇異運動（Paradoxical movement）：連續 ≥ 3 根肋骨各自斷裂 ≥ 2 處形成游離胸壁（flail segment）。吸氣（Inspiration）時胸內負壓把游離段「向內吸塌」；呼氣（Expiration）時胸內正壓把游離段「向外推出」。"
+        }
+      ],
+      "panel_title": "骨折分區內臟警訊與連枷胸治療新觀念",
+      "bullets": [
+        {
+          "head": "肋骨骨折（Rib fractures，最常見胸部外傷）",
+          "body": "症狀為局部劇痛、壓痛（tenderness）、呼吸時可摸到骨摩擦音（crepitus）；診斷採 **CXR / Rib detail X-ray**，原則 **足夠止痛（analgesia）** 不用開刀，少數嚴重移位可做肋骨固定術。\n- **分區合併內臟損傷（左圖必背！）**：\n  - **高位第 1–2 肋**：受肩鎖骨厚重保護，斷裂代表能量恐怖！警覺 **主動脈／大血管與氣管支氣管損傷**（113-60）。\n  - **中段肋骨**：常見氣胸、連枷胸、肺挫傷。\n  - **低位第 9–12 肋**：**{{past:右側 → 肝臟破裂（Liver）}}；{{past:左側 → 脾臟破裂（Spleen）}}**（117-37/116-45）。"
         },
+        {
+          "head": "{{prof:連枷胸（Flail Chest）}}（五連考必背）",
+          "body": "- **定義**：**連續 ≥ 3 根肋骨，各自斷裂 ≥ 2 處（segmental）** 形成漂浮胸壁（flail segment）。\n- **{{past:奇異運動}}（Paradoxical movement，右圖）**：\n  - **吸氣（Inspiration）**：胸內變負壓 → 游離段被 **向內吸塌（moves IN）**！\n  - **呼氣（Expiration）**：胸內變正壓 → 游離段被 **向外推出（moves OUT）**！\n- **現代關鍵觀念**：過去以為連枷胸本身直接致死，現在發現其實它減少呼吸功沒有那麼誇張——**真正致死的原因通常是合併的「肺挫傷、氣胸或血胸」！** 病人自主呼吸困難常因劇痛所致。\n- **治療**：**止痛＋呼吸器正壓通氣（IPPB / ventilator）**，必要時行肋骨固定手術（舊題 B 選項宣稱呼吸器無改善一定要開刀是錯的！）。",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "肺挫傷（Pulmonary Contusion）時序鑑別與皮下氣腫",
+      "subtitle": "鈍挫傷後最常見原發肺傷（30–70%）——出現快（6h 內）、消失也快（3–5 天）！",
+      "source_ref": "PPT p.11–12｜共筆 p.4–6, 13, 21",
+      "fig_pos": "right",
+      "figures": [
         {
           "image": "lec_16_fig_3.jpg",
           "caption": "肺挫傷（Pulmonary contusion）CXR：可見左側周邊肺實質化浸潤（肺部瘀血）。出現快（傷後 6 小時內）、消退也快（48 小時至 3–5 天）。"
         }
       ],
-      "panel_title": "連枷胸與肺挫傷重點辨析",
+      "prose": "胸部承受鈍挫衝擊後，肺組織發生肺泡與間質出血水腫（「肺部瘀血」），在 CT 上常呈分布於 **撞擊側周邊** 的不均勻實質化與浸潤（與感染或積水從縱膈往外擴散不同！）。",
       "bullets": [
         {
-          "head": "{{prof:連枷胸（Flail chest）定義與死因觀念}}",
-          "body": "- 定義：連續 {{prof:3 根以上}} 肋骨，每根各斷 {{prof:2 處以上（segmental fracture）}}。\n- 診斷：主要靠臨床觀察 {{prof:Paradoxical movement}}（{{past:吸氣向內塌、呼氣向外突}}）。!!切記：考題寫「in during expiration and out during inspiration」是錯的！!!\n- 死因新觀念：單純連枷胸本身較少直接致死，真正的致命主因是@@合併的肺挫傷、氣胸或血胸@@！\n- 治療：正壓呼吸器輔助、充足止痛、視情況行肋骨固定手術。",
-          "exam": true
+          "head": "典型時序與三大鑑別診斷（補充）",
+          "body": "- **出現極快**：通常入院第一張 X 光即可見，最遲 **傷後 6 小時內** 顯現。\n- **消退也快**：多於 **48 小時（3–5 天）** 內自行吸收消退；症狀為喘、缺氧、呼吸困難。\n- **鑑別肺炎（Pneumonia）**：肺炎出現較慢、消退也慢——**若車禍後第 3 天還整片白，就不是單純肺挫傷！**\n- **鑑別肺葉水腫（Lobar edema）**：水腫分泌物較 **均勻**；肺挫傷出血則 **不均勻且偏向周邊**。",
+          "low_priority": true
         },
         {
-          "head": "{{prof:肺挫傷}}——最常見肺部損傷（Pulmonary contusion）",
-          "body": "胸部鈍挫傷後@@約 30–70%@@ 會發生肺泡與間質出血，為 {{prof:鈍挫傷最常見的肺損傷}}。典型表現為喘、缺氧，影像常見周邊撞擊側不均勻白影（出現快 < 6 小時、消退快 3–5 天）。\n（註：與肺炎及肺葉水腫的細部鑑別今年老師未細講，灰字供參：肺炎出現與消退皆較慢，肺水腫則較均勻由中心擴散。）"
-        }
-      ]
-    },
-    {
-      "layout": "narrative_figure",
-      "title": "氣胸、皮下氣腫與{{prof:張力性氣胸}}（Tension Pneumothorax）",
-      "subtitle": "【師曰】拍到張力性氣胸的 X 光片代表醫師不合格！懷疑就要立刻扎針洩壓",
-      "source_ref": "PPT p.12–16｜共筆 p.5–7, 14, 16",
-      "fig_pos": "right",
-      "figures": [
-        {
-          "image": "lec_16_fig_4.jpg",
-          "caption": "張力性氣胸緊急針刺減壓（Needle decompression）位置（ATLS 11th ed.）：成人（左胸橘星）為前腋線（AAL）與乳下皺褶（IMF）交界之第 5 肋間（5th ICS）；小兒（右胸橘星）為鎖骨中線（MCL）第 2 肋間。"
-        }
-      ],
-      "prose": "當空氣進入肋膜腔（pleural cavity）即為氣胸；若外傷性氣胸只進不出導致肋膜內壓 @@> 25 mmHg@@，便會壓迫上下腔靜脈回流並推移縱隔腔，瞬間引發休克，稱為 ==張力性氣胸（Tension pneumothorax）==。",
-      "bullets": [
-        {
-          "head": "張力性氣胸臨床診斷（不可等 CXR！）",
-          "body": "嚴重呼吸窘迫＋低血壓／休克＋單側呼吸音減弱＋{{prof:叩診鼓音（hyper-resonant）}}＋{{prof:胸壁膨出無法移動}}（expanded / immobile）＋頸靜脈怒張＋氣管偏移至健側；發紺（cyanosis）屬晚期徵象。"
+          "head": "一般氣胸分類與臥床 CXR 判讀陷阱",
+          "body": "- **自發性氣胸**：肺小泡 bleb 破掉漏氣至內外壓力平衡即停（故 **20%–25% 以內** 可觀察不用抽）。\n- **外傷性氣胸**：穿刺或斷肋扎破肺葉，**會持續惡化**，多半看到就要引流（極罕見雙側外傷氣胸須雙側放胸管！）。\n- **臥床 CXR 陷阱**：創傷病人躺著照，**氣體浮在腹側、血液沉在背側**，很難靠 X 光定量（**CT 比 CXR 敏感得多！**）。"
         },
         {
-          "head": "{{prof:緊急處置黃金順序（115–117 連考！）}}",
-          "body": "1. {{past:扎針洩壓}}（Needle decompression）：!!Before CXR! 以 14G 大號針頭插入!!（ATLS 11th：成人 {{prof:5th ICS 前腋線}}；小兒 2nd ICS 鎖骨中線；註：舊考古 113-61 曾寫成人 5th ICS 鎖骨中線）。\n2. {{past:插胸管（Tube thoracostomy）}}：於第 5–7 肋間前或中腋線放置（胸部外傷{{prof:最常見處置}}）。\n3. ==最後才照 {{prof:CXR}}== 確認胸管位置！",
-          "exam": true
-        },
-        {
-          "head": "皮下氣腫（Subcutaneous emphysema）",
-          "body": "氣體跑至肋膜腔外之皮下組織，觸診如@@壓泡泡紙（crepitus）@@。治療原則同氣胸，量多放胸管、量少給氧觀察。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "三瓶胸腔引流系統與{{prof:開放性氣胸（Open Pneumothorax）}}",
-      "subtitle": "開放性傷口絕不可直接塞胸管！現場貼三邊閥門，到院另開乾淨處放胸管＋縫合傷口",
-      "source_ref": "PPT p.17–20｜共筆 p.7, 14",
-      "fig_grid": true,
-      "figures": [
-        {
-          "image": "lec_16_fig_5.jpg",
-          "caption": "胸腔引流三瓶系統（Three-bottle collection system）：由右至左（病人端→負壓端）依序為收集瓶（Collection bottle）、水封瓶（Water-seal bottle，防止空氣逆流）與抽吸控制瓶（Suction control bottle）。"
-        },
-        {
-          "image": "lec_16_fig_6.jpg",
-          "caption": "開放性氣胸緊急處置——三邊封閉敷料（Three-sided occlusive dressing）：以塑膠片蓋住吸吮性胸壁傷口並僅貼合三邊，形成單向閥門（只出不進），避免惡化為張力性氣胸。"
-        }
-      ],
-      "panel_title": "開放性氣胸必殺考點",
-      "bullets": [
-        {
-          "head": "吸吮性胸壁傷口（Sucking chest wound）",
-          "body": "胸壁破洞使肋膜腔直通外界，呼吸時空氣自由進出導致肺塌陷與縱隔擺動；若未處理會惡化為@@張力性氣胸@@。"
-        },
-        {
-          "head": "{{prof:開放性氣胸標準治療（115–117 必考！）}}",
-          "body": "- 現場／救護車：貼@@三邊封閉敷料（occlusive dressing）@@形成單向瓣膜（呼氣排出、吸氣擋住）。\n- 醫院處置：{{prof:先於非傷口之乾淨部位放置胸管}} ＋ {{prof:縫合胸部開放性傷口}} → 再照 CXR 確認。\n- !!絕殺陷阱：不可從原本的開放性傷口直接塞入胸管!!（因為傷口髒污且尺寸不合會持續漏氣！）。",
-          "exam": true
-        }
-      ]
-    },
-    {
-      "layout": "contrast_columns",
-      "title": "張力性氣胸 vs 大量血胸：理學檢查與緊急手術門檻",
-      "subtitle": "兩者都會喘＋低血壓休克！靠叩診音、頸靜脈與胸壁活動一秒鑑別",
-      "source_ref": "PPT p.14, 21–23｜共筆 p.6, 8, 14",
-      "columns": [
-        {
-          "title": "張力性氣胸（Tension Pneumothorax）",
-          "bullets": [
-            {
-              "head": "核心機轉",
-              "body": "空氣只進不出（壓力 > 25 mmHg），壓迫腔靜脈回流造成阻塞性休克。"
-            },
-            {
-              "head": "叩診音",
-              "body": "{{prof:鼓音（Hyper-resonant）}}。"
-            },
-            {
-              "head": "胸壁與頸靜脈",
-              "body": "{{prof:胸壁膨出不可移動}}（Expanded / Immobile）；頸靜脈@@怒張（Distended）@@。"
-            },
-            {
-              "head": "氣管與處置",
-              "body": "氣管偏向健側；立刻針刺減壓 → 插胸管 → CXR。"
-            }
-          ]
-        },
-        {
-          "title": "大量血胸（Massive Hemothorax）",
-          "bullets": [
-            {
-              "head": "核心機轉",
-              "body": "胸腔迅速積血 @@> 1,500 mL@@（> 1/3 總血量），造成@@低血容性休克@@（常源於肋間血管斷裂）。"
-            },
-            {
-              "head": "叩診音",
-              "body": "{{prof:濁音（Dullness）}}（與氣胸最大差異）。"
-            },
-            {
-              "head": "胸壁與頸靜脈",
-              "body": "{{prof:胸壁仍可移動（Mobile）}}；頸靜脈@@塌陷（Collapsed，缺血容）@@。"
-            },
-            {
-              "head": "氣管與處置",
-              "body": "氣管居中（midline）；輸液復甦＋插 32 Fr 大口徑胸管。"
-            }
-          ]
-        }
-      ],
-      "footer": {
-        "kind": "exam",
-        "title": "大量血胸需要緊急開胸手術（Urgent Thoracotomy）三大標準",
-        "body": "1. 插上胸管當下出血量 @@> 1,500 mL@@。\n2. 持續出血 @@> 200 mL/hr 且持續 2–4 小時@@。\n3. 必須持續輸血才能維持生命徵象。\n（註：左側大量血胸須額外警覺創傷性主動脈破裂！）"
-      }
-    },
-    {
-      "layout": "figure_study",
-      "title": "其他胸腔外傷（一）：大量血胸影像與橫膈膜破裂",
-      "subtitle": "橫膈膜破裂好發於「左側」（右側有肝臟保護），遲發性會造成腸胃疝氣扭轉壞死",
-      "source_ref": "PPT p.22, 26–28｜共筆 p.8–9, 14",
-      "fig_grid": true,
-      "figures": [
-        {
-          "image": "lec_16_fig_7.jpg",
-          "caption": "大量血胸胸部 X 光：整個左側胸腔呈現均勻白影（white-out），有時易與全肺塌陷混淆，須搭配低血容徵象與叩診濁音綜合判斷。"
-        },
-        {
-          "image": "lec_16_fig_8.jpg",
-          "caption": "創傷性橫膈膜破裂（CT scout 定位像）：左側橫膈破損，胃腸在胸腔負壓吸引下向上疝氣進入左胸，壓迫心臟與左肺。"
-        }
-      ],
-      "panel_title": "橫膈膜受傷（Diaphragmatic Injury）修補路徑",
-      "bullets": [
-        {
-          "head": "為何左側遠多於右側？",
-          "body": "右側橫膈下方有厚實的@@肝臟@@頂住緩衝；左側下方為空腔胃腸，一旦破裂易被負壓吸入胸腔。"
-        },
-        {
-          "head": "修補手術路徑口訣（共筆紅字補充）",
-          "body": "- @@急性期（早期發現／多為鈍挫傷）@@：常合併肝脾腹腔傷害，優先由@@開腹（Laparotomy）@@修補。\n- @@慢性期／遲發性（穿刺傷或橫膈疝氣）@@：腸胃已與肺組織沾黏或發生阻塞扭轉，優先由@@開胸（Thoracotomy）@@分離沾黏並修補。"
-        }
-      ]
-    },
-    {
-      "layout": "figure_study",
-      "title": "其他胸腔外傷（二）：{{prof:氣管與支氣管損傷（carina 2.5 cm 內）}}",
-      "subtitle": "少見但致命！診斷黃金標準是支氣管鏡，CT 則可見氣胸與氣縱隔",
-      "source_ref": "PPT p.29–30｜共筆 p.9–10, 15",
-      "fig_grid": true,
-      "figures": [
-        {
-          "image": "lec_16_fig_9.jpg",
-          "caption": "氣管支氣管損傷解剖分布圖：80% 發生於氣管分岔（carina）周圍 2.5 cm（1 吋）以內，以左主支氣管（40%）與右主支氣管（39%）佔絕大多數，氣管本體約 15%。"
-        },
-        {
-          "image": "lec_16_fig_10.jpg",
-          "caption": "氣管支氣管破裂之胸部 CT：可見大量氣體溢漏進入縱隔腔形成氣縱隔（pneumomediastinum）並擴散至前胸皮下氣腫（subcutaneous emphysema）。"
-        }
-      ],
-      "panel_title": "Tracheobronchial Injury 考點精要",
-      "bullets": [
-        {
-          "head": "{{prof:好發位置（老師口頭預告會考！）}}",
-          "body": "發生率低但相對致命，80% 發生在 {{prof:carina 周圍 2.5 cm 內}}（1 inch），以左右主支氣管最常見。",
-          "exam": true
-        },
-        {
-          "head": "診斷工具比較",
-          "body": "- @@Chest CT scan@@：可看到氣胸與@@氣縱隔（pneumomediastinum）@@（幫助與單純氣胸鑑別）。\n- @@支氣管鏡（Bronchoscopy）@@：==確診之黃金標準（Gold standard）==，可立刻判斷破裂位置並決定開胸方向（左或右）。"
-        },
-        {
-          "head": "受傷機轉（灰字簡要）",
-          "body": "胸腔強烈前後壓迫、氣道內壓驟升或急減速剪力（shearing force）。",
+          "head": "皮下氣腫（Subcutaneous emphysema，灰字補充）",
+          "body": "氣體積在肋膜腔內為氣胸，竄出至肋膜腔外皮膚下即為皮下氣腫（通常代表肋膜腔可能有 **嚴重沾粘**，氣不易排出只好往皮下竄！）。觸診像 **壓泡泡紙般的爆裂感（crepitus）**；治療本質同氣胸（量少給氧、量多插胸管）。",
           "low_priority": true
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "其他胸腔外傷（三）：{{prof:創傷性主動脈破裂（Aortic Rupture）}}",
-      "subtitle": "90% 當場數分鐘內死亡！好發於動脈韌帶處（aortic isthmus），CXR 先看縱隔腔變寬",
-      "source_ref": "PPT p.32–35｜共筆 p.10–11, 15",
+      "title": "{{prof:張力性氣胸急救鐵律}}與胸管三瓶系統",
+      "subtitle": "拍到張力性氣胸 X 光片就是醫師不合格！成人改扎「第 5 肋間前腋線（AAL）」！",
+      "source_ref": "PPT p.13–17｜共筆 p.6–7, 14, 17–18",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_16_fig_4.jpg",
+          "caption": "張力性氣胸緊急針刺減壓（Needle decompression）位置（ATLS 11th ed.）：成人（左胸橘星）為前腋線（AAL）與乳下皺褶（IMF）交界之第 5 肋間（5th ICS）；小兒（右胸橘星）為鎖骨中線（MCL）第 2 肋間。"
+        },
+        {
+          "image": "lec_16_fig_5.jpg",
+          "caption": "胸腔引流三瓶系統（Three-bottle collection system）：由右至左（病人端→負壓端）依序為收集瓶（Collection bottle）、水封瓶（Water-seal bottle，防止空氣逆流）與抽吸控制瓶（Suction control bottle）。"
+        }
+      ],
+      "panel_title": "單向閥危急機轉、ATLS 11th 位置與三瓶系統順序",
+      "bullets": [
+        {
+          "head": "張力性氣胸（Tension PTX，117-38/116-46/115-50）",
+          "body": "- **機轉**：單向閥門使氣只進不出 → **肋膜壓 > 25 mmHg** → 壓扁上下腔靜脈阻斷回流＋縱膈心臟偏移 → **阻塞性休克＋嚴重呼吸窘迫**！\n- **六大臨床徵象（絕不可等 X 光！）**：患側呼吸音↓、**叩診鼓音（hyper-resonant）**、**胸壁撐大不動（expanded/immobile）**、**外頸靜脈怒張**（瘦者明顯）、氣管偏健側、發紺（**晚期 sign**！）。\n- **鐵律順序：扎針洩壓 → 插胸管 → 最後才照 {{past:CXR}} 確認管路！**\n  - **成人（ATLS 11th 最新）**：大號針頭（14G）扎 **第 5 肋間（5th ICS）、前腋線（AAL）乳下皺褶（IMF）**（平躺最高處、氣體向上積且挑薄處進針；接點水看泡泡確認成功！）。\n  - **小兒**：鎖骨下 **第 2 肋間、鎖骨中線（MCL）**。\n  - **放胸管位置**：前或中腋線第 5–7 肋間皆可，避免插進肺葉裂（fissure）！",
+          "exam": true
+        },
+        {
+          "head": "胸腔引流三瓶系統順序（右圖：病人 → 負壓端）",
+          "body": "不論氣胸、血胸或膿胸，劉醫師皆建議接三瓶系統：① **收集瓶（Collection bottle）**接血水 → ② **水封瓶（Water-seal bottle）**只出不進防空氣逆流 → ③ **抽吸瓶（Suction bottle）**調控負壓。"
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "開放性氣胸（Open PTX）與三邊封閉敷料（單向閥）",
+      "subtitle": "胸管「絕不可」從原本髒的開放傷口插進去！和割喉不同，胸部一定要另開乾淨處！",
+      "source_ref": "PPT p.18–20｜共筆 p.7, 14, 17, 21",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_16_fig_6.jpg",
+          "caption": "開放性氣胸緊急處置——三邊封閉敷料（Three-sided occlusive dressing）：以塑膠片蓋住吸吮性胸壁傷口並僅貼合三邊，形成單向閥門（只出不進），避免惡化為張力性氣胸。"
+        }
+      ],
+      "prose": "胸壁出現開放破洞直通外界與肋膜腔（**sucking chest wound 吸吮性胸傷**），因胸腔為負壓空氣會不斷湧入，造成肺塌陷與每次呼吸的縱膈陣發擺盪（paroxysmal shifting）；若未處理會惡化為張力性氣胸。",
+      "bullets": [
+        {
+          "head": "現場緊急處置：Three-sided occlusive dressing",
+          "body": "拿一塊防水塑膠片（紗布包裝袋、塑膠袋或保鮮膜）蓋住傷口，**只貼合其中三邊（留一邊不貼）** 形成 **只出不進的單向瓣膜（one-way chest valve）**：吸氣貼緊擋外氣進入、呼氣張開排內氣出去！（若四邊全貼死會立刻惡化成 **張力性氣胸**！）。"
+        },
+        {
+          "head": "確定治療鐵律（117-37/116-45/115-49 年年必考！）",
+          "body": "**{{past:另開乾淨處置放胸管}} ＋ 縫合關閉原本的開放性傷口 → 最後才照 X 光！**\n- **為什麼絕不能從原傷口直接插胸管？**（對比「割喉」可從破口先插管救命，但胸部絕對不行！）：① 原外傷傷口 **非常骯髒易感染**；② 傷口大小形狀不規則 **無法緊密貼合胸管** 會持續漏氣！",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "血胸（Hemothorax）、大量血胸開胸門檻與穿刺傷差異",
+      "subtitle": "大量血胸 > 1,500 mL（> 1/3 全身血量）！小心遲發性血胸與左側大量血胸藏主動脈破裂！",
+      "source_ref": "PPT p.21–25｜共筆 p.8, 14",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_16_fig_7.jpg",
+          "caption": "大量血胸胸部 X 光：整個左側胸腔呈現均勻白影（white-out），有時易與全肺塌陷混淆，須搭配低血容徵象與叩診濁音綜合判斷。"
+        }
+      ],
+      "panel_title": "出血來源、緊急開胸三大標準與穿刺傷台美差異",
+      "bullets": [
+        {
+          "head": "血胸（Hemothorax）核心特徵",
+          "body": "多源自 **肋間血管斷裂**（常伴肋骨骨折，少數為肋骨刺破肺部）；CXR 呈整片患側均勻白影（有時易誤認為全肺塌陷！）。務必警戒 **遲發性血胸（delayed hemothorax）**（慢慢滲血，發現時已累積極大量！）以及 **左側大量血胸小心合併主動脈峽部破裂**。"
+        },
+        {
+          "head": "大量血胸（Massive Hemothorax）定義與開胸三大門檻",
+          "body": "血液快速堆積 **> 1,500 mL**（> 1/3 全身血量）造成低血容性休克＋呼吸窘迫。初步以輸液復甦＋ **32 Fr 大管徑胸管** 引流，遇到以下任一條件須 **緊急開胸手術（Urgent Thoracotomy）**：\n1. 胸管插下去瞬間流出 **> 1,500 mL**。\n2. 持續出血 **> 200 mL/hr 連續 2–4 小時**。\n3. 血壓 **必須持續靠大量輸血維持**。",
+          "exam": true
+        },
+        {
+          "head": "胸部穿刺傷：台灣 vs 國外處理態度差異（補充）",
+          "body": "國外槍傷個案太多傾向保守能不開就不開；**台灣槍傷極少見，大多會直接開刀徹底探查修補**！（穿刺胸部外傷最常受傷的心臟腔室為 **右心室 Right Ventricle**，因位於前胸最前方！）。",
+          "low_priority": true
+        }
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "床邊生死對照表：「張力性氣胸」vs「大量血胸」",
+      "subtitle": "兩者都是「喘＋低血壓休克＋患側呼吸音消失」——憑叩診、頸靜脈與氣管三秒分辨！",
+      "source_ref": "PPT p.14, 22｜共筆 p.6, 8",
+      "headers": [
+        "床邊檢查項目",
+        "張力性氣胸（Tension PTX）",
+        "大量血胸（Massive Hemothorax）"
+      ],
+      "rows": [
+        [
+          "**休克機轉**",
+          "胸壓 > 25 mmHg 阻斷回心血流（阻塞性休克）",
+          "大量失血 > 1,500 mL（低血容性休克）"
+        ],
+        [
+          "**叩診音（Percussion）**",
+          "**Hyper-resonant（鼓音／過度共鳴）**",
+          "**Dullness（濁音）**——最大差別！"
+        ],
+        [
+          "**胸壁活動度（Chest wall）**",
+          "**Expanded / Immobile（脹大不動）**",
+          "**Mobile（仍可隨呼吸移動）**"
+        ],
+        [
+          "**頸靜脈（Neck veins）**",
+          "**Distended（怒張鼓起）**",
+          "**Collapsed（塌陷扁平）**"
+        ],
+        [
+          "**氣管位置（Trachea）**",
+          "**偏離向健側**",
+          "**維持中線（Midline）**"
+        ]
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "橫膈膜破裂與{{prof:氣管支氣管損傷}}（Carina 2.5 cm）",
+      "subtitle": "橫膈鈍傷偏左開腹、慢性開胸；氣管支氣管 80% 斷在分岔周圍 1 吋（2.5 cm）內！",
+      "source_ref": "PPT p.26–30｜共筆 p.9–10, 14–15, 17",
+      "fig_grid": true,
+      "figures": [
+        {
+          "image": "lec_16_fig_8.jpg",
+          "caption": "創傷性橫膈膜破裂（CT scout 定位像）：左側橫膈破損，胃腸在胸腔負壓吸引下向上疝氣進入左胸，壓迫心臟與左肺。"
+        },
+        {
+          "image": "lec_16_fig_9.jpg",
+          "caption": "氣管支氣管損傷解剖分布圖：80% 發生於氣管分岔（carina）周圍 2.5 cm（1 吋）以內，以左主支氣管（40%）與右主支氣管（39%）佔絕大多數，氣管本體約 15%。"
+        }
+      ],
+      "panel_title": "兩大致命構造傷害的辨識與黃金診斷標準",
+      "bullets": [
+        {
+          "head": "創傷性橫膈膜破裂（Diaphragmatic Injury，左圖）",
+          "body": "- **早期（鈍傷為主，左側佔大多數）**：右側有肝頂住緩衝；剛撞擊常合併肝／脾破裂重傷 → **優先剖腹（Laparotomy）** 一併處理！（穿刺或晚期延遲形成慢性疝氣且胃腸與肺沾黏者 → **優先剖胸（Thoracotomy）** 剝離沾黏）。"
+        },
+        {
+          "head": "{{prof:氣管支氣管損傷}}（Tracheobronchial Injury）",
+          "body": "- 罕見但極致命；常見機轉為氣道膜部（membranous part）撕裂：氣道內壓驟升、急減速 **剪力（shearing force）**、強烈前後胸壓迫。\n- **必背解剖數字（紅字！）**：**80% 發生在 {{past:carina 周圍 2.5 cm}}（1 吋）內**（左主支氣管 40%、右主支氣管 39%、氣管本體 15%！）。\n- **臨床警訊**：喘、皮下氣腫（crepitus）、**插胸管接呼吸器仍大量持續漏氣**！\n- **診斷**：**CT** 可見氣胸與大量 **氣縱隔（pneumomediastinum）**；**確診黃金標準＝支氣管鏡（Bronchoscopy）**（確認左右側破口決定手術開哪邊！）。治療：緊急 **開胸修補**！",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "創傷性主動脈破裂（Aortic isthmus / TEVAR）與心臟外傷",
+      "subtitle": "90% 幾分鐘內現場死亡！最好發動脈韌帶處，首選覆膜支架 TEVAR；填塞背 Beck's Triad！",
+      "source_ref": "PPT p.31–36｜共筆 p.10–11, 15, 17–20",
       "fig_grid": true,
       "figures": [
         {
@@ -287,127 +313,88 @@ window.PULM_LECTURES["16"] = {
           "caption": "胸主動脈血管內支架修復術（TEVAR）：透過導管由股動脈送入覆膜支架覆蓋撕裂破口，大幅提升過往傳統開胸的存活率。"
         }
       ],
-      "panel_title": "主動脈破裂與其他心臟損傷重點",
+      "panel_title": "主動脈 CXR 12 徵象、TEVAR 與兩大心臟外傷",
       "bullets": [
         {
-          "head": "{{prof:好發位置與 CXR 首要警訊}}",
-          "body": "常見於急減速鈍挫傷（如車禍安全帶、高處墜落），{{prof:90% 當場死亡}}。最常撕裂處位於{{past:ligamentum arteriosum}}（動脈韌帶）固定處，即 {{prof:aortic isthmus（主動脈峽部）}}！\nCXR 最具指標性線索：{{prof:Widened mediastinum}}（縱隔腔變寬）；確診首選 @@CT angiography（CT 血管攝影）@@；現代治療首選 @@TEVAR（血管內主動脈支架）@@。",
+          "head": "{{prof:創傷性主動脈破裂}}（Aortic Rupture）",
+          "body": "- 劇烈減速鈍挫傷（安全帶急煞／高處墜落），**90% 現場數分鐘內死亡**；能送到醫院者多暫時止血或處於將破未破的假性動脈瘤狀態！\n- **最好發位置**：**{{past:Aortic isthmus}}（動脈韌帶 ligamentum arteriosum 處）**（關起來的 PDA 韌帶拉扯撕裂！）；臨床可見 **上肢低血壓與股動脈脈搏減弱**。\n- **診斷**：**CT angiography（CTA，黃金標準）**、TEE 或主動脈造影；**治療**：首選 **TEVAR 覆膜支架（右圖）**（昔日存活僅 1/3–1/4，支架普及後大幅提升！），不適合才傳統開胸！\n- **CXR 12 大線索（左圖）**：**{{past:Widened mediastinum}}（縱膈腔變寬）**、主動脈結模糊、AP window 消失、氣管與食道（NG）右偏、左主支氣管下壓、右主支氣管抬高、paratracheal/paraspinal 條帶變寬、apical cap、左血胸、1–2 肋或肩胛骨骨折！",
           "exam": true
         },
         {
-          "head": "心包膜填塞（Cardiac tamponade）與穿刺傷心室",
-          "body": "- 穿刺傷較鈍挫傷常見；典型 @@Beck's triad@@＝@@CVP↑（頸靜脈怒張）、BP↓（低血壓）、心音低沉（muffled heart sound）@@。\n- 穿刺胸部外傷最常受損之心臟腔室為@@右心室（Right Ventricle）@@（位於最前方）。\n- 診斷最快工具為床邊心臟超音波。"
+          "head": "心包膜填塞（Cardiac Tamponade）",
+          "body": "穿刺傷 ＞ 鈍傷，血液塞滿心包膜壓迫心臟。**{{prof:Beck's Triad}}**：**CVP↑（頸靜脈怒張）、BP↓（低血壓／脈搏壓變窄）、心音模糊（muffled heart sound）**（可併奇脈）；**最快速診斷＝超音波**！",
+          "exam": true
         },
         {
-          "head": "心臟鈍挫傷（Cardiac contusion，老師未細講）",
-          "body": "車禍撞擊後可能出現心律不整（PVC、AV block）或 Troponin-I / CK 上升，通常不需特殊治療但須留院密切監測。（老師表示急診外傷課會再教。）",
+          "head": "心臟鈍挫傷（Cardiac Contusion，灰字補充）",
+          "body": "車禍撞擊胸前導致休克／血壓反應差、EKG 異常（**PVC、AV block**，但不一定會出現！）與 **Troponin-I / CK 上升**；通常不需特殊治療，以密切留觀監測為主。",
           "low_priority": true
         }
       ]
     },
     {
-      "layout": "contrast_columns",
-      "title": "ATLS 分類：立即致命 vs 潛在致命胸腔外傷 ＋ EDT（今年未教）",
-      "subtitle": "明確區分「五分鐘內要命」與「密切觀察會惡化」兩大群；EDT 舊考點已標灰字",
-      "source_ref": "PPT p.37｜共筆 p.11–12, 16",
-      "columns": [
+      "layout": "narrative_figure",
+      "title": "ATLS「立即致命 vs 潛在致命」雙清單、氣縱隔 CT 與 EDT",
+      "subtitle": "必背分類：Flail chest 屬潛在致命！EDT 禁忌＝鈍傷合併無生命跡象或無目擊心跳停止！",
+      "source_ref": "PPT p.30, 37｜共筆 p.11–12, 16, 18–22",
+      "fig_pos": "right",
+      "figures": [
         {
-          "title": "{{prof:立即危害生命（Life-threatening）}}",
-          "bullets": [
-            {
-              "head": "氣道與呼吸急症",
-              "body": "{{prof:Airway obstruction}}（呼吸道阻塞）、Tracheobronchial tree injury（氣管支氣管損傷）。"
-            },
-            {
-              "head": "兩大致命氣胸",
-              "body": "{{prof:Tension pneumothorax}}（張力性氣胸）、{{prof:Open pneumothorax}}（開放性氣胸）。"
-            },
-            {
-              "head": "兩大出血與填塞",
-              "body": "{{prof:Massive hemothorax}}（大量血胸）、{{prof:Cardiac tamponade}}（心包膜填塞）。"
-            }
-          ]
+          "image": "lec_16_fig_10.jpg",
+          "caption": "氣管支氣管破裂之胸部 CT：可見大量氣體溢漏進入縱隔腔形成氣縱隔（pneumomediastinum）並擴散至前胸皮下氣腫（subcutaneous emphysema）。"
+        }
+      ],
+      "prose": "依照 ATLS 規範，初級評估（Primary survey）必須立刻揪出 **6 項立即致命** 胸外傷；次級評估則逐一排查 **8 項潛在致命** 傷害：",
+      "bullets": [
+        {
+          "head": "立即致命 6 大傷害（Life-threatening）",
+          "body": "1. **Airway obstruction（呼吸道阻塞）**；2. **Tracheobronchial tree injury（氣管支氣管損傷）**；3. **Tension PTX（張力性氣胸）**；4. **Open PTX（開放性氣胸）**；5. **Massive hemothorax（大量血胸）**；6. **Cardiac tamponade（心包膜填塞）**。"
         },
         {
-          "title": "潛在危害生命（Potential life-threatening）",
-          "bullets": [
-            {
-              "head": "胸壁與肺實質",
-              "body": "{{prof:Flail chest}}（連枷胸）、Pulmonary contusion（肺挫傷）、Simple pneumothorax、Hemothorax。"
-            },
-            {
-              "head": "縱隔大血管與器官",
-              "body": "Blunt cardiac injury（心肌挫傷）、Traumatic aortic disruption（主動脈破裂）、Diaphragmatic injury（橫膈破裂）、Blunt esophageal rupture（食道破裂）。"
-            },
-            {
-              "head": "緊急開胸手術（EDT，今年沒教／不考）",
-              "body": "（舊老師考點，僅供參考）適用於有目擊者之穿刺傷合併心包填塞或大血管／心臟出血；若為「鈍挫傷且無目擊者之到院前心跳停止」，則不應執行 EDT。",
-              "low_priority": true
-            }
-          ]
+          "head": "潛在致命 8 大傷害（Potential life-threatening）",
+          "body": "Simple PTX、Hemothorax、**Flail chest（連枷胸）**、Pulmonary contusion、Blunt cardiac injury、Traumatic aortic disruption、Traumatic diaphragmatic injury、Blunt esophageal rupture。"
+        },
+        {
+          "head": "急診開胸手術 EDT 矩陣（107–114 舊題，今年沒教不考）",
+          "body": "- **四大功用**：解心包填塞、控胸腔心臟大血管出血、心臟按摩、**暫時夾阻降胸主動脈以控腹腔內出血**（空氣栓塞國內多直接上葉克膜）。\n- **強烈建議開胸**：有外傷＋有生命跡象＋無脈搏（特別是胸部 **穿刺傷**）。\n- **絕對禁忌（不應開胸）**：**胸部鈍挫傷合併無生命跡象或「無目擊者」之心跳停止**（不知道倒多久救不回！114-6/113-62/112-24）。",
+          "low_priority": true
         }
       ]
     },
     {
-      "layout": "magic_drill",
-      "title": "魔法題目特訓（114–117 完全考古三大必勝題組）",
-      "subtitle": "共筆名言：「趕時間的賭徒寫完 p.17 前三題就好」——把陷阱字眼一次背死！",
-      "source_ref": "共筆 p.17",
-      "year": "114–117 完全考古",
-      "stem": "以下三題連續出現在 115、116、117 級考卷中，請直接鎖定正解陷阱：",
-      "points": [
-        {
-          "head": "必考 1｜診斷與處置何者為非（115-49 / 116-45 / 117-37）",
-          "body": "Carina 旁破裂、Flail chest 呼吸衰竭給正壓呼吸器、左第 9–12 肋骨折小心脾臟破裂、主動脈破裂見 widened mediastinum 全都對；錯誤選項 → ==Open pneumothorax 可直接從開放性傷口置放胸管==！",
-          "exam": true
-        },
-        {
-          "head": "必考 2｜張力性氣胸最後才做的步驟（115-50 / 116-46 / 117-38）",
-          "body": "先聽診敲診、立刻扎大號針頭洩壓（成人 5th ICS 前腋線）、接著插胸管；最後才做 → ==胸部放射線攝影（Chest X-ray）==！",
-          "exam": true
-        },
-        {
-          "head": "必考 3｜Chest trauma 何者為非（116-47 / 117-39 / 113-63 / 114-8）",
-          "body": "最常見胸外傷＝rib fracture、主動脈傷在 ligamentum arteriosum（isthmus）、最常見手術＝tube thoracostomy、生理結果＝hypoxia/hypercarbia/acidosis 全對；錯誤選項 → ==flail segment moves IN during expiration and OUT during inspiration==（方向寫反了！）。",
-          "exam": true
-        }
-      ],
-      "takeaway": "記住這三句話：① 開放性氣胸不可原洞放胸管；② 張力性氣胸最後才拍 CXR；③ 連枷胸是吸氣縮、呼氣突！"
-    },
-    {
       "layout": "clinical_takeaways",
-      "title": "臨床總結與考前最後檢核表",
-      "subtitle": "完整統整胸腔外傷高頻必背數字與急救原則",
-      "source_ref": "PPT p.1–38｜共筆 p.13–22",
+      "title": "考前終極檢核表與高頻記憶錨點：胸部外傷必考精華",
+      "subtitle": "劉鎮旗醫師 115–117 完全考古重點 1 分鐘總驗收",
+      "source_ref": "PPT p.1–38｜共筆 p.16–22",
       "take_homes": [
         {
-          "head": "胸腔外傷黃金統計總覽",
-          "body": "死因排名第 2（25%）、機轉鈍挫傷 ≥ 95%、最常見胸外傷＝{{prof:肋骨骨折}}、最常見肺損傷＝{{prof:肺挫傷}}、最常見手術＝{{prof:插胸管}}、穿刺傷最常傷右心室。",
+          "head": "1. 三大「最常見」＋病理三部曲",
+          "body": "最常見胸外傷＝**Rib fracture**、最常見肺傷＝**Pulmonary contusion**、最常見手術＝**Tube thoracostomy**；三部曲：**Hypoxia → Hypercarbia → Acidosis**。",
           "exam": true
         },
         {
-          "head": "生理惡化鏈與連枷胸方向",
-          "body": "{{prof:Hypoxia → Hypercarbia}} → {{prof:Acidosis}}；連枷胸游離段隨呼吸呈奇異運動：@@吸氣向內塌、呼氣向外突@@。",
+          "head": "2. 肋骨分區與連枷胸方向",
+          "body": "1–2 肋防主動脈/氣管、右 9–12 防肝、左 9–12 防脾；**連枷胸**（≥3 肋各斷 ≥2 處）奇異運動：**吸氣向內塌、呼氣向外凸**。",
           "exam": true
         },
         {
-          "head": "張力性 vs 開放性氣胸處置紅線",
-          "body": "張力性氣胸：{{past:扎針洩壓}}（成人 5th ICS 前腋線／小兒 2nd ICS 鎖骨中線）→ {{past:插胸管}} → ==最後才 CXR==。開放性氣胸：現場貼三邊敷料，到院@@另處放胸管＋縫合原傷口@@。",
+          "head": "3. 張力性 vs 開放性氣胸",
+          "body": "**張力性**＝臨床診斷→**成人第 5 肋間 AAL 扎針減壓**（小兒 2nd ICS MCL）→胸管→**最後 CXR**！**開放性**＝三邊敷料→**另處放胸管＋縫合原傷口**。",
           "exam": true
         },
         {
-          "head": "大量血胸開胸門檻",
-          "body": "插管立即 > 1,500 mL、持續 > 200 mL/hr × 2–4 hr、或需持續輸血維持血壓。叩診濁音＋頸靜脈塌陷。",
-          "exam": false
+          "head": "4. 大量血胸門檻與鑑別",
+          "body": "叩診 **Dull**、頸靜脈塌、氣管中線；初出 **> 1,500 mL** 或持續 **> 200 mL/hr × 2–4 hr** 須緊急開胸。",
+          "exam": true
         },
         {
-          "head": "兩大解剖熱點位置",
-          "body": "氣管支氣管損傷：80% 在 {{prof:carina 周圍 2.5 cm 內}}（支氣管鏡確診）。創傷性主動脈破裂：{{prof:aortic isthmus（動脈韌帶）}}（CXR 見 widened mediastinum，TEVAR 治療）。",
+          "head": "5. 兩大解剖熱區與 Beck's Triad",
+          "body": "氣管損傷 80% 在 **carina 周圍 2.5 cm**；主動脈破裂在 **aortic isthmus**（widened mediastinum，首選 TEVAR）；填塞＝**CVP↑、BP↓、心音模糊**。",
           "exam": true
         }
       ],
-      "mnemonic_title": "秒殺口訣錨點",
-      "mnemonics": "- 連枷胸呼吸方向：==吸（內負壓）縮、呼（內正壓）突==（題目寫反立刻選！）。\n- 張力性氣胸三部曲：==針（洩壓）→ 管（胸管）→ 片（CXR 確認）==。\n- 低位肋骨骨折鄰居：==右肝左脾==（9–12 肋）。\n- 兩大熱點距離：==氣管看 Carina 2.5 cm；主動脈看韌帶 Isthmus==。"
+      "mnemonic_title": "劉鎮旗單元秒殺口訣",
+      "mnemonics": "- **連枷胸＝吸內吐外**（負壓吸塌、正壓推出）\n- **張力氣胸 CXR 放最後**；**開放氣胸胸管放別處**\n- **脹氣頸怒鼓（張力性）、淹血頸塌濁（大量血胸）**\n- **氣管 2.5 公分、主動脈韌帶處、左低肋怕脾臟**"
     }
   ],
   "quizzes": [

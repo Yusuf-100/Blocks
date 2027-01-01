@@ -15,420 +15,704 @@ window.PULM_LECTURES["02"] = {
     {
       "layout": "editorial_lead",
       "title": "課程總覽與零基礎導讀：肺癌治療的「分期 × 驅動基因 × 圍術期新格局」",
-      "subtitle": "肺癌治療日新月異——只要抓緊「有沒有開刀機會」與「有沒有基因突變」兩條軸線，就能秒懂所有藥物選擇",
+      "subtitle": "陳育民醫師 45 頁投影片全展開——從 1980 化療高原期走到 2026 標靶／ADC／BiTE 精準醫療",
       "source_ref": "PPT p.1–45｜共筆 p.1–15",
       "paragraphs": [
-        "面對琳瑯滿目的肺癌藥物，零基礎同學只需先建立兩條決策軸：第一軸看@@「期別與能否開刀」@@（Stage I 單獨手術；Stage IB 高風險／II／可開刀 III 手術＋輔助或圍術期治療；不可開刀 III 採 CCRT＋維持治療；Stage IV 全身藥物治療）。第二軸看@@「有無驅動基因突變（Driver Mutation）」@@（有突變 → 標靶治療；無突變 → 免疫治療 ± 化療）。",
-        "東亞（台灣）肺腺癌最大的特色是 @@EGFR 突變高達 40%–55%@@（遠高於歐美的 5%–15%），其次為 @@ALK 融合約 3%–6%@@。小細胞肺癌（SCLC）則與吸菸高度相關、缺乏標靶，以化療＋免疫治療（IMpower133、CASPIAN、ADRIATIC）與新型雙特異性抗體 {{past:Tarlatamab}} 為主。"
+        "面對非小細胞肺癌（NSCLC）的治療選擇，陳育民醫師強調@@「變化太快，把握大原則才是重點」@@。解題與臨床決策只要掌握兩個軸心：第一軸是@@分期（Stage I–IV）@@決定能不能開刀或需不需要 CCRT；第二軸是@@驅動基因突變（Driver mutations）@@決定給標靶還是免疫治療。",
+        "小細胞肺癌（SCLC）雖只佔少數，但近年迎來兩大突破：侷限期（LS-SCLC）有 @@ADRIATIC（CCRT 後 Durvalumab）@@，擴展期（ES-SCLC）除一線化免（IMpower133／CASPIAN）與 IMforte 維持療法外，惡化後二線新增雙特異性 T 細胞接合抗體 {{past:Tarlatamab}} 與化療新藥 {{past:Lurbinectedin}}，是 117 年最新考點！"
       ],
       "bullets": [
         {
-          "head": "標靶三大經典考點",
-          "body": "一二代 EGFR-TKI 抗藥最常見為 {{past:T790M}}（用第三代 {{past:Osimertinib}}）；二代 ALK-TKI 抗藥常見為 {{past:G1202R}}（用第三代 {{past:Lorlatinib}}）；第四期 EGFR 古典突變一線首選三組合為 FLAURA、FLAURA-2、MARIPOSA。",
+          "head": "分期決定骨架",
+          "body": "{{past:Stage I}} 開刀（最常見 {{past:lobectomy}}）；Stage IB 高風險／{{past:Stage II}} 開刀＋輔助治療；Stage III 依可否切除走圍術期或 CCRT＋維持治療；Stage IV 全身系統治療。",
           "exam": true
         },
         {
-          "head": "圍術期四天王必分清",
-          "body": "可開刀：@@ADAURA@@（EGFR，Osimertinib 吃 3 年）、@@ALINA@@（ALK，Alectinib 吃 2 年）。不可開刀 CCRT 後：@@LAURA@@（EGFR，Osimertinib 吃到惡化／一直吃）、@@PACIFIC@@（無突變，{{past:Durvalumab}} 吃 1 年）。",
+          "head": "EGFR 與 ALK 標靶雙核心",
+          "body": "台灣肺腺癌 EGFR 佔 50%–60%（一線三組合 FLAURA／FLAURA-2／MARIPOSA，抗藥 {{past:T790M}} 與 C797S）；ALK 佔 4%–6%（{{past:Alectinib}}／{{past:Lorlatinib}} 克制 {{past:G1202R}}）。",
           "exam": true
         },
         {
-          "head": "免疫與 SCLC 核心",
-          "body": "NSCLC 免疫治療最主要生物標記為 {{past:tumor PD-L1 表現}}；{{past:Durvalumab}} 為 CCRT 後維持治療關鍵藥；ES-SCLC 二線三大標準藥為 Topotecan、{{past:Lurbinectedin}} 與 {{past:Tarlatamab}}（留意 CRS 與 ICANS 副作用）。",
+          "head": "圍術期四大試驗支柱",
+          "body": "牢記「可否開刀 × 有無突變」四象限：ADAURA（EGFR 3 年）、ALINA（ALK 2 年）、LAURA（EGFR 終身）與 PACIFIC（無突變 {{past:Durvalumab}} 1 年）。",
           "exam": true
         },
         {
-          "head": "2025–2026 最新進展速覽",
-          "body": "含 FLAURA-2 與 MARIPOSA 的 OS 顯著改善、HER2 突變新藥 Zongertinib、EGFR exon 20 嵌入新藥 Sunvozertinib、ADC 藥物 Sacituzumab Tirumotecan 與 IMforte 維持療法。"
+          "head": "SCLC 與 2025–2026 新星",
+          "body": "二線三強為 {{past:Topotecan}}、{{past:Lurbinectedin}}、{{past:Tarlatamab}}（注意 CRS／ICANS 毒性）；另認識 Zongertinib、Sunvozertinib、T-DXd 與 Sac-TMT 等最新 ADC／標靶。"
         }
       ],
-      "exam_focus": "陳師親點與歷年高頻命題區塊：\n1. ==NSCLC 分期治療總覽==（PPT p.4）：Stage I–IV 對應手術／CCRT／標靶／免疫原則。\n2. ==EGFR 與 ALK 標靶與抗藥性==：{{past:T790M}}、{{past:G1202R}}、{{past:Osimertinib}}、{{past:Alectinib}}、{{past:Lorlatinib}}，以及一線優先三組合（FLAURA／FLAURA-2／MARIPOSA）。\n3. ==圍術期與維持治療==：ADAURA（3 年）、ALINA（2 年）、LAURA（一直吃）、PACIFIC（{{past:Durvalumab}} 1 年）。注意 LAURA 發表後，114–115 年舊考題（Osimertinib 適應症）答案已更新！\n4. ==免疫指標與 SCLC 二線==：{{past:tumor PD-L1}}；ES-SCLC 二線三藥（Topotecan、{{past:Lurbinectedin}}、{{past:Tarlatamab}}）。",
-      "skip_scope": "老師明示不會考或快速帶過（了解概念即可）：\n1. 台灣肺癌流行病學細部數字、氡氣與診斷工具清單（共筆 p.3 灰字註「老師說區段不會考」，但舊題與胸外題偶有涉及，仍簡要整理於 p.3）。\n2. 1980–2000 化療發展史（Efficacy plateau，E4599／PARAMOUNT）。\n3. 第一、二代 EGFR-TKI 細節（臨床已幾乎不用，但考古仍考 T790M 與 Afatinib 比較）。\n4. IMforte 試驗副作用與高昂藥價細節（老師暗示不細考）；其他罕見標靶詳細試驗數據（僅作最新趨勢認識）。",
-      "study_route": "先讀 p.3 掌握流行病學與 NSCLC 分期治療地圖 → p.4–6 攻克 EGFR/ALK 標靶家族、FLAURA2/MARIPOSA 與抗藥性機轉 → p.7 速覽 2025–2026 新標靶與 ADC → p.8 弄懂免疫治療機轉與 PD-L1 分層 → p.9–10 澈底背熟圍術期四天王（ADAURA/ALINA/LAURA/PACIFIC）與術前化免（CheckMate 816）→ p.11–12 掌握 SCLC 治療與一線曲線對照 → 最後用 p.13 考前檢核表搭配 31 題考古題驗收。"
+      "exam_focus": "本堂課四大核心考區（歷年考古高度集中於標靶藥物、抗藥機轉與 Durvalumab）：\n1. ==EGFR-TKI 與一線三組合==：{{past:exon 19 deletion}}／{{past:L858R}} vs {{past:exon 20 insertion}}；一線三強（{{past:Osimertinib}}、{{past:Osimertinib＋化療}}、{{past:Lazertinib＋Amivantamab}}）；一二代抗藥首因為 {{past:T790M}}。\n2. ==ALK-TKI 三代演進==：{{past:Alectinib}}（副作用低、入腦佳）vs {{past:Lorlatinib}}（克制 {{past:ALK G1202R}}，留意高血脂與認知精神副作用）。\n3. ==免疫檢查點與圍術期==：生物標記看 {{past:tumor PD-L1}}；{{past:Durvalumab}} 稱霸 Stage III CCRT 後維持治療（PACIFIC／LAURA／ADAURA／ALINA 比較）。\n4. ==SCLC 突破==：ES-SCLC 二線三大標準藥（{{past:Tarlatamab}}、{{past:Lurbinectedin}}、{{past:Topotecan}}）。",
+      "skip_scope": "以下內容老師表示課堂較少直接命題或屬最新趨勢背景，本講義完整呈現並適度標註供理解全局：\n1. 1980–2014 癌症化療高原期發展史（共筆 p.4 灰字）。\n2. 早期非小細胞肺癌 E4599／PARAMOUNT 等歷史化療試驗數據。\n3. 免疫檢查點各亞型完整列表與部分 2025–2026 新標靶／ADC 細部臨床數據（IMforte 老師亦表示較偏且藥貴，不強調背細節）。",
+      "study_route": "依序閱讀流行病學與 NSCLC 分期表 → 化療演進史與驅動基因全景 → EGFR 一至三代／一線升級與抗藥機轉 → ALK 三代比較 → 2025–2026 新標靶與 ADC → 免疫檢查點與 PD-L1 分層 → 圍術期九大試驗 → SCLC 侷限／擴展期與二線新藥 → 最後以獨立總結表搭配 31 題考古題驗收。"
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "肺癌流行病學、台灣特色與手術評估原則",
+      "subtitle": "發生率躍居第一且女性／非吸菸者比例上升；低劑量 CT（LDCT）改變早期肺癌版圖",
+      "source_ref": "PPT p.1–3｜共筆 p.3, 12, 16, 19–20",
+      "columns": [
+        {
+          "title": "台灣肺癌流病特色與危險因子",
+          "bullets": [
+            {
+              "head": "發生人數與男女趨勢（109-17）",
+              "body": "民國 110 年起肺癌發生人數躍居台灣癌症第一名！隨著@@低劑量胸部電腦斷層（LDCT）@@普及，肺癌整體發生率攀升但@@死亡率逐步下降@@。目前男女比例約 1.2：1，男性吸菸率雖下降但男性與女性肺癌罹患人數近年@@皆呈增加趨勢@@（女性吸菸率大致持平，但肺腺癌病例明顯增加）。"
+            },
+            {
+              "head": "組織型態分布（108-38／117-35）",
+              "body": "無論台灣男性或女性，最常見的肺癌組織型態皆為@@肺腺癌（Adenocarcinoma，約佔 50%–60%）@@，其次為鱗狀上皮癌（Squamous cell carcinoma，20%–30%）與小細胞肺癌；相較之下@@肉瘤樣癌（Sarcomatoid carcinoma）@@屬於最罕見的組織型態。"
+            },
+            {
+              "head": "五大危險因子（108-39／113-48）",
+              "body": "1. @@吸菸（Tobacco exposure）@@：仍是最重要單一原因，增加所有肺癌風險，與小細胞癌（SCLC）及鱗狀癌關聯最強。\n2. @@空氣污染與廚房油煙@@：在台灣不吸菸肺腺癌族群角色日益吃重。\n3. @@氡氣暴露（Radon）@@：放射性天然氣體，非吸菸者重要成因。\n4. @@職業暴露@@（如石綿 asbestos）與廢氣。\n5. @@家族史／遺傳易感性@@與性別差異。"
+            }
+          ]
+        },
+        {
+          "title": "診斷工具與胸腔外科切除評估",
+          "bullets": [
+            {
+              "head": "標準診斷與分期工具",
+              "body": "① 影像：CXR、Chest CT、Brain MRI（排查腦轉移）；② 痰液細胞學檢驗；③ 病理切片：支氣管鏡、支氣管內超音波（EBUS）、電腦斷層導引切片；④ 正子攝影（PET）評估遠端轉移；⑤ 外科手術切片介入。"
+            },
+            {
+              "head": "標準手術術式（109-18）",
+              "body": "早期 NSCLC 的標準根除性手術切除方式為 @@肺葉切除術（{{past:lobectomy}}）@@（併行縱膈腔淋巴結廓清），而非單純肺楔狀切除（wedge resection）。"
+            },
+            {
+              "head": "術前手術可行性評估五大因素（116-40／117-36）",
+              "body": "評估病人能否承受肺部切除手術，必須綜合考量：① @@年齡（Age）@@、② @@肺功能（Pulmonary function，如 FEV1/DLCO）@@、③ @@心臟狀況（Heart condition）@@、④ @@抽菸史（Smoking history）@@；!!性別（Sex）並非手術評估考量因素！!!"
+            }
+          ]
+        }
+      ]
     },
     {
       "layout": "comparison_table",
-      "title": "肺癌流行病學基礎與 NSCLC 第 I–IV 期治療總覽（最重要一張表）",
-      "subtitle": "陳師親點：「這張是最重要的，把握大原則！」先看能否開刀，再看有無驅動基因突變",
-      "source_ref": "PPT p.4–7｜共筆 p.3–4, 12",
+      "title": "NSCLC 第 I–IV 期完整治療決策樹（老師強調最重要一張！）",
+      "subtitle": "第一到三期以根除性局部治療（開刀或 CCRT）為核心並搭配突變檢測；第四期全靠全身性標靶／免疫／化療",
+      "source_ref": "PPT p.4｜共筆 p.4, 12",
       "headers": [
-        "NSCLC 期別",
-        "核心局部處置",
-        "輔助／圍術期／維持治療",
-        "重要概念與代表試驗"
+        "臨床分期（NSCLC）",
+        "核心局部治療骨幹",
+        "驅動基因有突變（如 EGFR／ALK）",
+        "無驅動基因突變（Wild-type）"
       ],
       "rows": [
         [
-          "{{past:Stage I}}（早期）",
-          "@@單獨手術切除@@（最常見為 {{past:lobectomy}} 肺葉切除）",
-          "低風險通常不需輔助；高風險 Stage IB 可考慮輔助治療",
-          "胸外評估切除條件：年齡、肺功能、心臟狀況、吸菸史（不含性別）"
+          "{{past:Stage I}}（IA／低風險 IB）",
+          "@@單純手術切除（Surgery alone）@@（首選 {{past:lobectomy}}）",
+          "多不需術後全身輔助治療（高風險 IB 見下行）",
+          "單純手術切除追蹤"
         ],
         [
-          "Stage IB（高風險）與 {{past:Stage II}}",
-          "@@手術切除@@",
-          "輔助化療，並依突變加給 @@Osimertinib（EGFR）@@ 或 @@Alectinib（ALK）@@，或採圍術期化免（neoadjuvant chemo-IO → 手術 → adjuvant）",
-          "ADAURA、ALINA、IMpower010、CheckMate 816、KEYNOTE-671"
+          "高風險 Stage IB 及 {{past:Stage II}}",
+          "手術切除 ＋ @@輔助性化療@@（或採圍術期策略）",
+          "EGFR 突變 → 術後 {{past:Osimertinib}} 3 年（ADAURA）；ALK 突變 → 術後 {{past:Alectinib}} 2 年（ALINA）",
+          "術前新輔助化免（CheckMate 816／KEYNOTE-671）或術後輔助化療＋免疫（IMpower010）"
         ],
         [
-          "Stage III（可開刀）",
-          "@@手術切除@@（需多專科團隊 MDT 評估）",
-          "術後輔助化療＋免疫或標靶（EGFR／ALK）；或術前化免（CheckMate 816）→ 手術 → 術後維持",
-          "!!不可因有 EGFR 突變就放棄手術或放療而只吃標靶!!（108 考點）"
+          "Stage III（可切除）",
+          "多專科團隊（MDT）規劃手術 ＋ 圍術期治療",
+          "術後輔助標靶（EGFR／ALK）；部分可銜接新輔助試驗（如 NeoADAURA）",
+          "術前化療＋免疫（3–4 週期）→ 手術 → 術後視狀況維持免疫"
         ],
         [
-          "Stage III（不可開刀）",
+          "Stage III（不可切除）",
           "@@同步化放療（CCRT）@@",
-          "- @@無突變@@ → 維持性免疫治療 {{past:Durvalumab}}（1 年）\n- @@有 EGFR 突變@@ → 維持性標靶 {{past:Osimertinib}}（一直吃）",
-          "PACIFIC（無突變）、LAURA（EGFR 突變）"
+          "EGFR 突變 → CCRT 後終身維持 {{past:Osimertinib}}（LAURA）",
+          "CCRT 後維持 @@{{past:Durvalumab}} 1 年@@（PACIFIC）"
         ],
         [
-          "Stage IV（晚期轉移）",
-          "全身性藥物治療為主（必要時局部放療緩解）",
-          "- @@有驅動基因突變@@ → 標靶治療（± 化療／雙抗）\n- @@無突變@@ → 免疫治療 ± 化療（依 PD-L1 分層）",
-          "FLAURA／FLAURA-2／MARIPOSA、KEYNOTE-189/407"
+          "Stage IV（轉移期）",
+          "以全身治療為主（遠端轉移必要時加局部放療減症）",
+          "@@標靶治療（T/T）@@為主，必要時併用化療或雙特異性抗體",
+          "依 {{past:tumor PD-L1}} 分層：@@免疫單用（I/O）@@、@@化療＋免疫（I/O＋C/T）@@ 或化療（C/T）"
         ]
       ],
       "footer": {
-        "kind": "tip",
-        "title": "流行病學與組織型態快覽（舊題／胸外題備忘，老師稱區段不細考）",
-        "body": "- 台灣肺癌發生人數高居第一，以@@肺腺癌（adenocarcinoma）@@最常見（無論男女）；@@吸菸@@仍是致癌最重要因子（與小細胞癌關聯性最強），近年低劑量 CT（LDCT）篩檢普及，非吸菸者與女性比例增加，空氣污染、氡氣、石綿與家族史皆為危險因子。\n- 較罕見的組織型態為@@肉瘤樣癌（sarcomatoid carcinoma，117-35 考點）@@。\n- 傳統化學治療（1980–2000）面臨 efficacy plateau（各含鉑組合療效相近，僅副作用不同）；E4599（Bevacizumab＋CP，OS 12.3 vs 10.3 月）與 PARAMOUNT（Pemetrexed 維持，OS 17 vs 14 月）為非鱗狀 NSCLC 歷史里程碑，老師僅快速帶過。"
+        "kind": "exam",
+        "title": "考古陷阱（108／107）：第三期有 EGFR 突變可以只吃標靶不開刀不放療嗎？",
+        "body": "!!**絕對不行！**!! 第 I–III 期屬於局部可治癒階段，核心鐵律是「先做手術或 CCRT 控制局部病灶」，再視基因突變結果加上標靶或免疫鞏固預防復發；絕不能在第三期放棄局部根除治療而只單吃標靶藥。"
       }
     },
     {
+      "layout": "pathway_steps",
+      "title": "肺癌治療演進史（1980–2026）：從化療高原期走向精準醫療",
+      "subtitle": "理解為何單靠化學治療無法再突破存活曲線，以及 E4599／PARAMOUNT 等奠基概念（老師表示此段歷史不考）",
+      "source_ref": "PPT p.5–7｜共筆 p.4",
+      "low_priority": true,
+      "steps": [
+        {
+          "title": "1980–2000｜One-Size-Fits-All 化療時代",
+          "body": "所有肺癌病人幾乎使用同一套含鉑雙藥化療組合（Cisplatin／Carboplatin 為主）。1993–1995 年多項統合分析證實順鉑化療相較最佳支持療法（BSC）可顯著降低死亡率（BMJ 1995：HR 0.73），但中位存活期仍侷限於 8–10 個月。"
+        },
+        {
+          "title": "2000–2002｜化療「療效高原期（Efficacy Plateau）」",
+          "body": "比較不同含鉑雙藥配對（如 Paclitaxel、Gemcitabine、Docetaxel、Vinorelbine）的臨床試驗發現，療效與存活率幾乎持平，單憑更換化療藥無法再拉長存活期；臨床選藥重心一度由療效轉向副作用耐受度。"
+        },
+        {
+          "title": "2006–2013｜抗血管新生與維持治療微幅推進",
+          "body": "E4599 試驗（NEJM 2006）顯示非鱗狀 NSCLC 在化療基礎上加入抗 VEGF 抗體 Bevacizumab 可將 mOS 由 10.3 延長至 12.3 個月（HR 0.79）；PARAMOUNT 試驗（JCO 2013）確立 Pemetrexed 持續維持治療可達 mOS 17.0 vs 14.0 個月（HR 0.78）。"
+        },
+        {
+          "title": "2004–2012｜標靶治療時代揭幕",
+          "body": "發現 EGFR 驅動突變後，醫師了解到標靶藥物並非人人有效，而是必須先進行基因篩檢（precision medicine）；台灣肺腺癌高 EGFR 突變率使患者大幅受惠於口服 TKI。"
+        },
+        {
+          "title": "2014–2026｜免疫、圍術期與 ADC／BiTE 黃金十年",
+          "body": "PD-1／PD-L1 免疫檢查點抑制劑於 2014 年後全面普及，隨後拓展至早期手術前後（圍術期）；2025–2026 年更進入雙抗（Amivantamab）、ADC（T-DXd、Sac-TMT）與 BiTE（Tarlatamab）新世代。"
+        }
+      ]
+    },
+    {
       "layout": "figure_study",
-      "title": "肺腺癌驅動基因分布與標靶藥物全景圖",
-      "subtitle": "東亞人為何一定要測 EGFR 與 ALK？九大可治療標靶一覽",
-      "source_ref": "PPT p.8–9, 15｜共筆 p.5, 13",
-      "fig_grid": true,
+      "title": "台灣肺腺癌驅動基因全景：東亞 vs 歐美分布與九大可治療標靶",
+      "subtitle": "東亞 EGFR 高達 50%–60%，晚期 NSCLC 開始治療前必做次世代基因定序（NGS）",
+      "source_ref": "PPT p.8–9, 37｜共筆 p.5, 13",
+      "fig_grid": 2,
       "figures": [
         {
           "image": "lec_02_fig_1.jpg",
-          "caption": "東亞 vs 歐美肺腺癌驅動基因比較（Kohno 2015 / Jordan 2017）：東亞 EGFR 突變高達 40%–55%（歐美僅 5%–15%），KRAS 則在歐美最高（20%–30% vs 東亞 8%–10%）；ALK 融合兩地皆約 3%–6%。"
+          "caption": "東亞 vs 歐美肺腺癌驅動基因比較（Kohno 2015／Jordan 2017）：東亞 EGFR 突變高達 40%–55%（歐美僅 5%–15%），KRAS 則在歐美最高（20%–30% vs 東亞 8%–10%）；ALK 融合兩地皆約 4%–6%。"
         },
         {
           "image": "lec_02_fig_2.jpg",
           "caption": "NSCLC 九大已有核准標靶藥物之驅動基因演進圖（ESMO 2022）：EGFR、ALK、ROS1、RET、BRAF、NTRK、KRAS、MET、HER2，強調晚期肺癌治療前分子檢測（NGS）的必要性。"
         }
       ],
-      "panel_title": "東西方差異與組織型態基因譜",
-      "prose": "標靶治療的原理是精準阻斷腫瘤生存所依賴的 @@driver oncogene（驅動致癌基因）@@，讓癌細胞失去增殖與存活訊號。目前已有 @@9 個驅動基因@@具備核准標靶藥物。",
+      "panel_title": "關鍵統計差異與分子檢測原則",
       "bullets": [
         {
-          "head": "台灣兩大核心標靶基因",
-          "body": "- @@EGFR 突變@@：東亞肺腺癌高達 @@50%–60%@@（古典突變為 {{past:exon 19 deletion}} 與 {{past:L858R}}［exon 21］；對一二代藥效果最差的則是 {{past:exon 20 insertion}}）。\n- @@ALK 融合@@：約佔台灣肺腺癌 @@4%–6%@@，較常發生於不抽菸的年輕患者。",
-          "exam": true
+          "head": "東亞 vs 歐美兩大反轉指標",
+          "body": "- **EGFR**：東亞肺腺癌高達 @@40%–55%（台灣共筆常記 50%–60%）@@，歐美僅 5%–15%——台灣不抽菸女性肺腺癌族群更是超高比例！\n- **KRAS**：歐美最高（20%–30%），東亞僅 8%–10%，與抽菸關聯密切。\n- **ALK 融合**：東西方皆約 **4%–6%**，特別好發於@@不抽菸、年輕族群@@。"
         },
         {
-          "head": "為何肺腺癌要測基因，鱗狀上皮癌較少？",
-          "body": "肺腺癌具大量單一可成藥驅動突變（EGFR/ALK/ROS1/RET/MET/HER2/BRAF/KRAS/NTRK）；鱗狀上皮癌（SCC）則以 PTEN/FGFR1/PIK3CA 等較難直接標靶的變化為主，故臨床主力仍為化療＋免疫治療。"
+          "head": "治療前必做綜合分子檢測（NGS）",
+          "body": "晚期非鱗狀 NSCLC 診斷確立後，應透過組織切片或液態切片（liquid biopsy）執行整合式 NGS，一次排查九大已核准標靶基因（EGFR、ALK、ROS1、BRAF、MET exon14、RET、KRAS G12C、HER2、NTRK1/2/3），因為@@有突變者優先用標靶而非免疫@@！"
+        }
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "肺腺癌九大驅動基因比例與對應標靶藥物全表",
+      "subtitle": "依據 PPT p.37（ESMO／ASCO 個人化治療藍圖）完整整理各基因臨床特色與代表藥物",
+      "source_ref": "PPT p.37｜共筆 p.5, 13",
+      "headers": [
+        "驅動基因",
+        "台灣肺腺癌約略比例",
+        "臨床常見族群特色",
+        "主要對應核准標靶藥物"
+      ],
+      "rows": [
+        [
+          "EGFR（古典／罕見／Exon20ins）",
+          "@@50%–60%@@（東亞最高）",
+          "亞洲、女性、非吸菸、肺腺癌",
+          "{{past:Osimertinib}}、{{past:Lazertinib}}、{{past:Afatinib}}、{{past:Erlotinib}}／Gefitinib；Exon20ins：Amivantamab、Sunvozertinib"
+        ],
+        [
+          "ALK fusion",
+          "@@4%–6%@@",
+          "年輕、非吸菸、易合併腦轉移",
+          "Crizotinib（1G）、{{past:Alectinib}}／Ceritinib／Brigatinib（2G）、{{past:Lorlatinib}}（3G）"
+        ],
+        [
+          "HER2（ERBB2）mutation",
+          "約 2%–4%",
+          "非吸菸、肺腺癌",
+          "Trastuzumab deruxtecan（T-DXd，ADC）、Zongertinib（新口服 TKI）"
+        ],
+        [
+          "KRAS G12C",
+          "東亞 8%–10%（G12C 約占 1/3）",
+          "吸菸者居多（歐美最高 20%–30%）",
+          "Sotorasib（Adagrasib）"
+        ],
+        [
+          "ROS1 fusion",
+          "約 1%–2%",
+          "年輕、非吸菸、形態似 ALK",
+          "Crizotinib、Entrectinib、Repotrectinib"
+        ],
+        [
+          "MET exon 14 skipping / amp",
+          "約 2%–4%",
+          "較高齡或吸菸者、肉瘤樣癌亦可見",
+          "Capmatinib、Tepotinib、Savolitinib"
+        ],
+        [
+          "RET fusion",
+          "約 1%–2%",
+          "年輕、非吸菸、腦轉移風險高",
+          "Selpercatinib、Pralsetinib"
+        ],
+        [
+          "BRAF V600E",
+          "約 1%–2%",
+          "男女及吸菸狀況皆可發生",
+          "Dabrafenib ＋ Trametinib（雙標靶阻斷 MAPK 路徑）"
+        ],
+        [
+          "NTRK 1/2/3 fusion",
+          "＜ 1%（極罕見）",
+          "不限腫瘤類型（tissue-agnostic）",
+          "Larotrectinib、Entrectinib"
+        ]
+      ],
+      "footer": {
+        "kind": "tip",
+        "title": "記憶技巧：前兩名佔了台灣肺腺癌超過六成！",
+        "body": "在考場上遇到其他七個較少見基因（ROS1／RET／MET／BRAF／KRAS／HER2／NTRK），重點掌握「配對藥物名稱」即可：例如 BRAF 配 `Dabra＋Trametinib`、RET 配 `Selpercatinib`、MET 配 `Tepotinib／Capmatinib`、NTRK 配 `Larotrectinib／Entrectinib`。"
+      }
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "EGFR-TKI 一至三代演進：古典、罕見與 Exon 20 Insertion 突變",
+      "subtitle": "為何現在一線幾乎全面改用第三代 Osimertinib？一次分清各突變對不同代藥物的敏感度差異",
+      "source_ref": "PPT p.10｜共筆 p.5, 13, 17–18",
+      "columns": [
+        {
+          "title": "EGFR-TKI 三代藥物比較",
+          "bullets": [
+            {
+              "head": "第一代（可逆性抑制）",
+              "body": "代表藥：Gefitinib、{{past:Erlotinib}}。有效控制古典突變，但對 {{past:T790M}} 無效，易產生皮膚紅疹、腹瀉與肝功能異常（現在臨床幾乎不再首選）。"
+            },
+            {
+              "head": "第二代（不可逆性 pan-HER 抑制）",
+              "body": "代表藥：{{past:Afatinib}}、Dacomitinib。對部分@@罕見突變（G719X、L861Q、S768I）@@療效不錯，但同時抑制野生型 EGFR 較強，皮疹與甲溝炎／腹瀉副作用較重。"
+            },
+            {
+              "head": "第三代（不可逆、高選擇性、入腦強）",
+              "body": "代表藥：{{past:Osimertinib}}、{{past:Lazertinib}}。專一抑制古典突變＋{{past:T790M}}，對野生型 EGFR 毒性最低、@@血腦障壁穿透力強@@，副作用最輕微。**FLAURA 試驗（NEJM 2017）**證明一線 Osimertinib mPFS **18.9 vs 10.2 個月**（HR 0.46），大幅勝過一代表！"
+            }
+          ]
+        },
+        {
+          "title": "EGFR 突變三大族群與藥敏分層",
+          "bullets": [
+            {
+              "head": "古典突變（Classical，約 85%–90%）",
+              "body": "包含 {{past:exon 19 deletion}}（佔最大宗，預後較佳）與 exon 21 {{past:L858R}} 點突變。對一、二、三代 EGFR-TKI 皆敏感，但一線優先選第三代或組合療法。",
+              "exam": true
+            },
+            {
+              "head": "罕見突變（Uncommon，如 G719X／L861Q／S768I）",
+              "body": "多數對第二代 Afatinib 或第三代 Osimertinib 有一定反應（較一代差），選藥前須詳查個別突變亞型敏感度。"
+            },
+            {
+              "head": "{{past:exon 20 insertion}}（難纏特殊亞型，109-19）",
+              "body": "!!對傳統一、二代 EGFR-TKI 效果極差！!! 過去只能靠化療，近年改用 EGFR×MET 雙抗 **Amivantamab** 或新型專一口服 TKI **Sunvozertinib**。"
+            },
+            {
+              "head": "獲得性抗藥突變（{{past:EGFR T790M 突變}}）",
+              "body": "一、二代 TKI 治療約 10–12 個月後抗藥的頭號元兇（佔 40%–55%），屬於 exon 20 的 gatekeeper 突變，阻礙舊藥結合但仍可被@@第三代 Osimertinib@@ 克服。"
+            }
+          ]
         }
       ]
     },
     {
       "layout": "figure_study",
       "title": "{{prof:EGFR-TKI 三代演進與一線治療三大首選組合}}",
-      "subtitle": "紅星重點頁！FLAURA、FLAURA-2 與 MARIPOSA 兩大「三代＋組合」最新 2025 OS 突破",
-      "source_ref": "PPT p.10–11｜共筆 p.5–6, 13–14",
-      "fig_grid": true,
+      "subtitle": "NEJM 2025 公布 OS 突破：FLAURA-2（mOS 47.5 月）與 MARIPOSA 雙雙超越單用 Osimertinib",
+      "source_ref": "PPT p.11｜共筆 p.5–6, 14, 18",
+      "fig_grid": 2,
       "figures": [
         {
           "image": "lec_02_fig_3.jpg",
-          "caption": "EGFR 古典突變一線升級雙試驗（FLAURA-2 vs MARIPOSA）：FLAURA-2（Osimertinib＋鉑類/Pemetrexed）mPFS 25.5 vs 16.7 月（HR 0.62）；MARIPOSA（Amivantamab＋Lazertinib）mPFS 23.7 vs 16.6 月（HR 0.70）。"
+          "caption": "EGFR 古典突變一線升級雙試驗（FLAURA-2 vs MARIPOSA）：FLAURA-2（Osimertinib＋鉑類／Pemetrexed）mPFS 25.5 vs 16.7 月（HR 0.62）；MARIPOSA（Amivantamab＋Lazertinib）mPFS 23.7 vs 16.6 月（HR 0.70）。"
         },
         {
           "image": "lec_02_fig_14.jpg",
           "caption": "陳育民醫師紅星標記重點：第一／二代 EGFR-TKI 產生獲得性抗藥性的突變分布圓餅圖，其中 EGFR T790M 高達 40%–55%（紅框標示），是最常見原因。"
         }
       ],
-      "panel_title": "EGFR-TKI 世代對照與 2025 OS 新數據",
-      "prose": "目前臨床第一線幾乎已全面進入第三代 EGFR-TKI 時代，但考古仍高度重複第一／二代抗藥性（T790M）與一線首選排除題（Afatinib 不是首選）。",
+      "panel_title": "116-28／117-28 必背一線三大首選組合與毒性代價",
       "bullets": [
         {
-          "head": "EGFR-TKI 三代藥物總覽",
-          "body": "- 第 1 代（舊，臨床少用）：Gefitinib、{{past:Erlotinib}}。\n- 第 2 代（舊，臨床少用）：{{past:Afatinib}}、Dacomitinib（副作用較大）。\n- 第 3 代（現役主流）：{{past:Osimertinib}}、{{past:Lazertinib}}（能入腦、副作用低、克服 T790M）。"
-        },
-        {
-          "head": "第四期 EGFR 古典突變一線首選三組合（116-28、117-28 必考）",
-          "body": "1. @@FLAURA（單藥）@@：Osimertinib vs 1G TKI（mPFS 18.9 vs 10.2 月，HR 0.46）。\n2. @@FLAURA-2（＋化療）@@：{{past:Osimertinib＋化療}}（Pemetrexed＋platinum，2025 NEJM 公布 ==mOS 47.5 vs 37.6 月，HR 0.77==），代價為化療副作用。\n3. @@MARIPOSA（＋雙抗）@@：{{past:Lazertinib＋Amivantamab}}（EGFR×MET 雙特異性抗體，2025 NEJM 公布 ==OS HR 0.75==），代價為 EGFR/MET 皮膚黏膜副作用與靜脈血栓栓塞（VTE）風險。",
+          "head": "組合一：FLAURA（{{past:Osimertinib}} 單用）",
+          "body": "經典標準！單口服藥、副作用最輕微、生活品質佳；但 mOS 僅 37.6 個月，較適合高齡、身體較虛弱或低腫瘤負荷患者。",
           "exam": true
         },
         {
-          "head": "抗藥性考題經典陷阱",
-          "body": "一、二代 EGFR-TKI 抗藥最常見原因為 {{past:EGFR T790M 突變}}（40%–55%），需改用第三代 Osimertinib；而原生對一、二代藥最沒效的突變是 {{past:exon 20 insertion}}（109-19）。"
+          "head": "組合二：FLAURA-2（{{past:Osimertinib＋化療}}）",
+          "body": "Osimertinib 加上 Platinum＋Pemetrexed（Pemetrexed 限非鱗狀 NSCLC）。**NEJM 2025 最新 OS 數據**：mOS 高達 @@47.5 vs 37.6 個月@@（HR **0.77**, P = 0.02）！代價為須承受化療骨髓抑制與腸胃副作用。"
+        },
+        {
+          "head": "組合三：MARIPOSA（{{past:Lazertinib＋Amivantamab}}）",
+          "body": "第三代口服 TKI（{{past:Lazertinib}}）加上同時鎖定 EGFR 與 MET 的雙特異性抗體 Amivantamab。**NEJM 2025 OS 結果**：死亡風險大幅下降（HR **0.75**, P = 0.005）！代價為@@MET 相關水腫、更明顯的 EGFR 皮膚毒性，以及靜脈血栓栓塞（VTE）風險上升@@（常需預防性抗凝）。"
+        },
+        {
+          "head": "考題秒殺判別（116-28／117-28）",
+          "body": "題目問「第四期 EGFR 古典突變一線**不是**優先建議者」→ 看到 {{past:Afatinib}}（第二代）直接選它！上述三組才是老師紅星標記的優先選擇。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "Osimertinib 抗藥性機轉、惡化型態與 ALK-TKI 三代比較",
-      "subtitle": "為何第三代 EGFR 抗藥最常見繞道（MET）？為何 ALK 治療第二、三代都在用？",
-      "source_ref": "PPT p.12–17｜共筆 p.6, 13",
-      "fig_grid": true,
+      "title": "Osimertinib 抗藥性四大機轉與三種惡化型態處理",
+      "subtitle": "第三代抗藥與一二代不同！MET 擴增躍居 Bypass 榜首，另須警惕小細胞轉型與 C797S",
+      "source_ref": "PPT p.12–14｜共筆 p.6, 13",
+      "fig_grid": 2,
       "figures": [
         {
           "image": "lec_02_fig_4.jpg",
-          "caption": "第三代 Osimertinib 異質性抗藥機轉（ASCO 2024）：On-target 突變（~13%，如 C797X）、Bypass 繞道活化（~26%，以 MET amplification 15% 最常見）、組織學轉型（~15%，轉為 SCLC 5–15% 或 SCC 15%），以及約 48% 未知機轉。"
+          "caption": "第三代 Osimertinib 異質性抗藥機轉（ASCO 2024）：On-target 突變（~13%，如 C797X）、Bypass 繞道活化（~26%，以 MET amplification 15% 最常見）、組織學轉型（~15%，轉為 SCLC 或鱗狀上皮）與未知／細胞週期異常。"
         },
         {
           "image": "lec_02_fig_5.jpg",
           "caption": "NSCLC 組織型態與驅動基因示意圖（Lancet 2016）：肺腺癌佔 50%–60% 且具多樣驅動突變（含 ALK 藍圈標示），鱗狀上皮癌佔 20%–30%。"
         }
       ],
-      "panel_title": "第三代抗藥應對策略與 ALK-TKI 重點",
-      "prose": "臨床遇疾病惡化（Progression）時會先區分型態：@@General progression@@（廣泛快速惡化 → 換全身藥）、@@Oligoprogression@@（少數單一病灶長大 → 續用原標靶＋局部放療/切除）、@@Smouldering disease@@（緩慢增長 → 觀察評估）。",
+      "panel_title": "{{prof:Osimertinib 抗藥四大類與應對}}及惡化型態",
       "bullets": [
         {
-          "head": "{{prof:Osimertinib 抗藥四大類與應對}}",
-          "body": "1. @@On-target 突變@@（~13%）：如 C797S（標靶點再突變，目前仍待第四代藥）。\n2. @@Bypass pathway 活化@@（~26%）：第三代最常見為 ==MET amplification（15%）== → 加用 MET 抑制劑（Tepotinib／Savolitinib）；少見 RET fusion → 加 RET 抑制劑。\n3. @@組織學轉型@@（~15%）：轉變成小細胞癌（SCLC）或鱗狀上皮癌（SCC）→ 改用對應化療。\n4. @@未知機轉@@（~48%）：多與細胞週期相關，以化療為主。"
-        },
-        {
-          "head": "ALK-TKI 三代藥物與腦轉移優勢",
-          "body": "- 第 1 代：Crizotinib（入腦較差，優於化療但不如後代）。\n- 第 2 代：{{past:Alectinib}}（ALEX 試驗，副作用小、入腦佳，臨床主力）、Ceritinib、Brigatinib（ALTA-1L）。\n- 第 3 代：{{past:Lorlatinib}}（CROWN 試驗，3 年 mPFS 仍未達標，HR 0.27 vs Crizotinib；入腦最強且克服抗藥突變 {{past:ALK G1202R}}，但需留意@@高血脂與認知／情緒副作用@@！）。",
+          "head": "Osimertinib 抗藥四大機轉（務必重做切片＋NGS！）",
+          "body": "1. **Bypass pathway 旁路活化（~26%）**：最常見是 @@MET amplification（約 15%）@@ → 原 TKI 可搭配 MET 抑制劑（如 *Tepotinib*、*Savolitinib* 或 Amivantamab）；若見罕見 RET fusion → 加上 RET 抑制劑。\n2. **On-target 標靶位置突變（~13%）**：如 @@C797S／C797X@@，直接阻斷 Osimertinib 共價結合 → 目前只能等待第四代 EGFR-TKI 或轉用化療／ADC。\n3. **Histologic transformation（~15%）**：癌細胞轉型成 @@小細胞肺癌（SCLC）或鱗狀上皮癌@@ → 須改採 SCLC 含鉑化療（無法單靠切片以外的液態切片抓出，故強調組織重切片！）。\n4. **未知機轉／細胞週期變異**：多轉以含鉑化療或新型 ADC（如 Sac-TMT）接手。",
           "exam": true
         },
         {
-          "head": "比較小技巧：EGFR vs ALK",
-          "body": "EGFR 臨床幾乎只用@@第 3 代@@；ALK 則是@@第 2 代（Alectinib 等）與第 3 代（Lorlatinib）兩代並行@@於一線（皆可入腦）。"
+          "head": "三種疾病惡化型態（PPT p.12 臨床處置差異）",
+          "body": "- **Oligoprogression（寡惡化）**：僅單一或少數病灶新生／變大 → 可@@續用原標靶藥@@，對惡化病灶施予局部放療或手術。\n- **Smouldering disease（緩慢陰燃惡化）**：多處緩慢變大且無症狀 → 可密切追蹤或評估續用。\n- **General progression（廣泛快速惡化）**：合併症狀且快速進展 → 立即停止單用，重切片釐清機轉並切換全身療法。"
         }
       ]
     },
     {
       "layout": "comparison_table",
-      "title": "2025–2026 新興標靶與 ADC 進展總覽（掌握大趨勢）",
-      "subtitle": "HER2 突變、EGFR Exon 20 嵌入與抗藥後 ADC——陳師今年大幅更新的 NEJM／ASCO 前線新藥",
-      "source_ref": "PPT p.18–19, 37–40｜共筆 p.6",
+      "title": "ALK-TKI 三代演進比較：Alectinib、Brigatinib 與 Lorlatinib（克制 G1202R）",
+      "subtitle": "ALK 佔台灣肺腺癌 4%–6%（年輕不抽菸）；與 EGFR 只用第三代不同，ALK 第二與第三代皆為一線主力！",
+      "source_ref": "PPT p.15–17｜共筆 p.6, 13, 17–18",
       "headers": [
-        "藥物名稱與機轉",
-        "適用族群 / 臨床試驗",
-        "核心療效亮點",
-        "重點副作用 / 備註"
+        "世代與藥物",
+        "代表性關鍵試驗與療效亮點",
+        "血腦障壁穿透與 G1202R 覆蓋",
+        "特殊副作用與臨床定位"
       ],
       "rows": [
         [
-          "@@Zongertinib@@\n（HER2 口服 TKI）",
-          "HER2 突變 NSCLC（NEJM 2025 & 2026）",
-          "已治 TKD 突變 ORR 71%、mPFS 12.4 月；@@一線未治 ORR 76%、mPFS 14.4 月@@；主動腦轉移顱內反應 47%",
-          "低級數不良反應為主，全組別@@未見藥物相關間質性肺病（ILD）@@"
+          "第一代：Crizotinib",
+          "早期證實優於化療（Pemetrexed／Docetaxel）；mPFS 約 9.3–11 個月",
+          "入腦力弱、極易出現 CNS 復發；對抗藥突變覆蓋差",
+          "視覺障礙、水腫、肝指數上升（已非首選，但仍用於 ROS1）"
         ],
         [
-          "@@T-DXd（Enhertu）@@\n（HER2 標靶 ADC）",
-          "HER2 突變 NSCLC 二線（DESTINY-Lung02）",
-          "ORR 49%–50%、DCR 93.1%、mPFS 9.9–10.0 月、mOS 19.0–19.5 月",
-          "常見噁心、疲倦、血球低下（需注意 ADC 相關 ILD 風險）"
+          "第二代：{{past:Alectinib}}／Ceritinib",
+          "**ALEX 試驗**：Alectinib 顯著優於 Crizotinib（mPFS 近 35 個月）",
+          "@@入腦效果極佳@@；但對 {{past:ALK G1202R}} 突變仍容易產生抗藥",
+          "Alectinib 副作用@@最小、耐受度極高@@（台灣臨床最常用）；Ceritinib 腸胃毒性較重"
         ],
         [
-          "@@Sunvozertinib@@\n（EGFR Ex20ins TKI）",
-          "EGFR exon 20 insertion 一線（WU-KONG28, NEJM 2026）",
-          "mPFS 優於傳統化療（@@10.3 vs 7.5 月@@，HR 0.65，P < 0.001）",
-          "突破過往 exon 20 insertion 對一二代 TKI 幾乎無效的僵局"
+          "第二代（廣譜）：Brigatinib",
+          "**ALTA-1L 試驗**：一線顯著勝過 Crizotinib",
+          "入腦力強，對部分二代抗藥突變具活性",
+          "須留意罕見早期肺部毒性（肺浸潤／間質肺炎）"
         ],
         [
-          "@@Sacituzumab Tirumotecan@@\n（TROP2 ADC）",
-          "EGFR-TKI 抗藥後 EGFR 突變 NSCLC（NEJM 2025）",
-          "mPFS 8.3 vs 4.3 月（HR 0.49）；@@OS 顯著優於化療（HR 0.60）@@",
-          "ASCO Living Guideline 2026.3.0 納入抗藥後重要新選項"
+          "第三代：{{past:Lorlatinib}}",
+          "**CROWN 試驗（100 mg QD）**：3 年追蹤 mPFS 仍未達到（NR vs 9.3 月，@@HR 0.27@@！）",
+          "@@最強入腦力＋唯一能有效克服 {{past:G1202R}} 突變@@！",
+          "!!特殊副作用：高血脂（膽固醇／三酸甘油酯）、體重增加、以及認知／情緒與心理障礙!!（使用前須與家屬詳談）"
+        ]
+      ],
+      "footer": {
+        "kind": "exam",
+        "title": "考古雙必殺（111-25／114-26／116-27）",
+        "body": "- 問「**副作用較小且對腦部轉移效果好**的 ALK 抑制劑」→ 選 {{past:Alectinib}}！\n- 問「二代 ALK-TKI 產生 **{{past:ALK G1202R}}** 抗藥突變後用哪顆」→ 秒選 {{past:Lorlatinib}}！"
+      }
+    },
+    {
+      "layout": "comparison_table",
+      "title": "2025–2026 新興標靶與 ADC 進展總覽（掌握 NEJM 前沿趨勢）",
+      "subtitle": "陳育民醫師 2026 講義新增四篇重量級 NEJM 論文：HER2、EGFR Exon20ins 與 TKI 抗藥後 ADC",
+      "source_ref": "PPT p.18–19, 39–40",
+      "headers": [
+        "藥物名稱與類型",
+        "適應症與標靶族群",
+        "關鍵試驗與 2025–2026 NEJM 數據",
+        "安全性與臨床特色"
+      ],
+      "rows": [
+        [
+          "Zongertinib（口服小分子 HER2 TKI）",
+          "HER2（ERBB2）突變 NSCLC（含經治療與初治）",
+          "**NEJM 2025/2026**：曾治療 TKD 突變 Cohort 1 ORR **71%**、mPFS **12.4 月**；初治 Cohort 2 ORR **76%**、mPFS **14.4 月**；腦轉移 Cohort 4 顱內 ORR **47%**",
+          "最大亮點：@@三大世代皆零例藥物相關間質性肺病（ILD）@@，不良反應多為低等級"
+        ],
+        [
+          "T-DXd（Enhertu，HER2 ADC）",
+          "曾治療之 HER2 突變轉移性 NSCLC（二線）",
+          "**DESTINY-Lung02（5.4 mg/kg Q3W）**：ORR **49%–50%**、DCR **93.1%**、mPFS **9.9–10.0 月**、mOS **19.0–19.5 月**",
+          "常見噁心、嗜中性球低下與疲倦；臨床須特別警惕 @@ADC 相關 ILD／pneumonitis@@"
+        ],
+        [
+          "Sunvozertinib（口服 EGFR Exon20ins TKI）",
+          "一線 EGFR {{past:exon 20 insertion}} 晚期 NSCLC",
+          "**WU-KONG28（NEJM May 2026）**：mPFS **10.3 vs 7.5 月**（化療），HR **0.65**（P ＜ 0.001）",
+          "突破傳統一、二代 TKI 對 exon 20 insertion 無效的歷史難題，優於含鉑化療"
+        ],
+        [
+          "Sacituzumab Tirumotecan（sac-TMT，TROP2 ADC）",
+          "EGFR-TKI 抗藥後之 EGFR 突變晚期 NSCLC",
+          "**NEJM Oct 2025**：mPFS **8.3 vs 4.3 月**（HR **0.49**），OS 亦顯著延長（HR **0.60**, P = 0.001）",
+          "成為第三代 EGFR-TKI 抗藥後、化療之外極具突破性的後線抗體藥物複合體（ADC）"
         ]
       ],
       "footer": {
         "kind": "tip",
-        "title": "閱讀策略提醒",
-        "body": "上述 2025–2026 新藥屬於陳師更新的最新醫學進展（僅需認得藥物對應的靶點與大致角色：Zongertinib/T-DXd → HER2、Sunvozertinib → EGFR exon 20 insertion、Sac-TMT → EGFR-TKI 抗藥後），不必死背每個試驗的 CI 區間。"
+        "title": "零基礎認識 ADC（Antibody-Drug Conjugate，抗體藥物複合體）",
+        "body": "ADC 就像「裝上 GPS 導航的化療飛彈」：由專一辨識腫瘤表面抗原（如 HER2、TROP2）的單株抗體，透過連接子（linker）掛載高毒性化療藥物，精準送進癌細胞內部釋放，大幅提升抗癌效力並減少全身無差別傷害。"
       }
     },
     {
       "layout": "figure_study",
       "title": "免疫檢查點抑制劑（ICI）：作用機轉、藥物表與 PD-L1 分層",
-      "subtitle": "解除癌細胞對 T 細胞的「煞車」——先確定無驅動基因突變，再用 PD-L1 決定單用或併化療",
-      "source_ref": "PPT p.20–25｜共筆 p.7, 14",
+      "subtitle": "解除癌細胞對 T 細胞踩下的煞車！先確認無驅動突變，再依 tumor PD-L1 決定單用或化免組合",
+      "source_ref": "PPT p.20–21｜共筆 p.7, 14, 19",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_02_fig_6.jpg",
-          "caption": "PD-1 / PD-L1 免疫檢查點路徑（Pardoll 2012）：正常情況下 T 細胞表面的 PD-1/CTLA-4 與抗原呈現細胞配體結合會抑制過度免疫；癌細胞藉表現 PD-L1 啟動這個煞車躲避追殺，ICI 單株抗體則阻斷此結合以重新活化 T 細胞。"
+          "caption": "PD-1 / PD-L1 免疫檢查點路徑（Pardoll 2012）：正常情況下 T 細胞表面的 PD-1/CTLA-4 與抗原呈現細胞配體結合會抑制過度免疫；癌細胞藉表現 PD-L1 逃脫攻擊，單株抗體阻斷此路徑即可重啟 T 細胞殺傷力。"
         }
       ],
-      "panel_title": "免疫治療三大核心原則",
-      "prose": "共筆註記今年老師對免疫藥物細節講得較快（以掌握大原則為主），但 {{past:tumor PD-L1 表現}} 與 {{past:Durvalumab}} 仍是歷年高頻核心！",
+      "prose": "正常免疫系統在 T 細胞上設置 **CTLA-4** 與 **PD-1** 煞車開關，避免過度攻擊自體組織引起自體免疫疾病。聰明的癌細胞會大量表現配體 **PD-L1** 按住煞車讓 T 細胞失能或凋亡；免疫檢查點抑制劑（ICI，結尾多為 `-umab`）便是阻斷這組結合、讓免疫系統重新辨識並撲殺癌細胞。",
       "bullets": [
         {
-          "head": "核心生物標記與使用前提",
-          "body": "- NSCLC 評估免疫治療成效最重要的指標是 {{past:tumor PD-L1 表現}}（110-12、112-21）。\n- NSCLC 使用免疫前須先確認@@沒有驅動基因突變@@（EGFR/ALK 突變者免疫療效差，優先用標靶）。\n- 第一線大原則：PD-L1 高表現（≥ 50%）可考慮單用免疫或免疫＋化療；低表現（< 50%）多採@@免疫＋化療@@。"
+          "head": "核心生物標記：{{past:tumor PD-L1}}（110-12／112-21）",
+          "body": "NSCLC 評估免疫治療成效最重要的指標是@@腫瘤細胞的 PD-L1 表現量（{{past:tumor PD-L1}}）@@（!!非免疫細胞 PD-L1 或 TMB！!!）。注意：使用前必須先排除有標靶突變（如 EGFR／ALK），因為有驅動突變者單用免疫療效極差。"
         },
         {
-          "head": "三大靶點代表藥物（-umab 結尾）",
-          "body": "- @@PD-1@@：Nivolumab、Pembrolizumab。\n- @@PD-L1@@：Atezolizumab、{{past:Durvalumab}}（CCRT 後維持治療關鍵答案！）、Avelumab。\n- @@CTLA-4@@：Ipilimumab、Tremelimumab（雙免疫組合）。"
+          "head": "三大標靶與常用藥物（NSCLC 四大主力）",
+          "body": "- **Anti-PD-1**：*Nivolumab*、*Pembrolizumab*。\n- **Anti-PD-L1**：*Atezolizumab*、**{{past:Durvalumab}}**（考點常客！唯一核准用於 NSCLC CCRT 後維持治療）、*Avelumab*。\n- **Anti-CTLA-4**：*Ipilimumab*、*Tremelimumab*（多作為雙免疫合併用藥）。"
         },
         {
-          "head": "關鍵晚期 NSCLC 免疫組合試驗（僅識大意）",
-          "body": "KEYNOTE-189（非鱗狀＋Pembro）、KEYNOTE-407（鱗狀＋Pembro）、IMpower150（非鱗狀 Atezo＋Bev＋CP）、CheckMate 227（Nivo＋Ipi）、CheckMate 9LA（Nivo＋Ipi＋2 週期化療，5 年 OS 18% vs 11%）。"
+          "head": "晚期 NSCLC 無突變一線 PD-L1 分層",
+          "body": "- **PD-L1 ≥ 50%**：可單用免疫治療（I/O alone），或選化療＋免疫（I/O＋C/T）。\n- **PD-L1 1%–49%**：原則建議化療＋免疫（部分低腫瘤負荷者可評估單免）。\n- **PD-L1 ＜ 1%**：@@必須併用化療＋免疫@@（或雙免疫＋短期化療如 CheckMate 9LA），不建議單用 ICI。"
         }
       ]
     },
     {
+      "layout": "comparison_table",
+      "title": "無驅動突變晚期 NSCLC 一線免疫組合關鍵試驗（PPT p.22–25）",
+      "subtitle": "掌握非鱗狀 vs 鱗狀上皮癌化療骨架差異，以及雙免疫合併短期化療之長期存活亮點",
+      "source_ref": "PPT p.22–25｜共筆 p.7",
+      "headers": [
+        "臨床試驗名稱",
+        "適用組織型態",
+        "實驗組治療方案",
+        "核心療效數據（HR／OS）"
+      ],
+      "rows": [
+        [
+          "KEYNOTE-189",
+          "非鱗狀（Non-squamous）",
+          "Platinum ＋ **Pemetrexed** ＋ Pembrolizumab",
+          "顯著延長 OS（@@HR 0.56@@，95% CI 0.45–0.70）"
+        ],
+        [
+          "KEYNOTE-407",
+          "鱗狀（Squamous）",
+          "Carboplatin ＋ (nab)-Paclitaxel ＋ Pembrolizumab",
+          "顯著延長 OS（@@HR 0.64@@，95% CI 0.49–0.85）"
+        ],
+        [
+          "IMpower150",
+          "非鱗狀（含 WT 族群）",
+          "Atezolizumab ＋ **Bevacizumab** ＋ Carboplatin/Paclitaxel",
+          "mOS **19.5 vs 14.7 個月**（HR **0.80**, P = 0.01）"
+        ],
+        [
+          "CheckMate 227",
+          "不限型態（PD-L1 ≥ 1% 主族群）",
+          "Nivolumab ＋ Ipilimumab（雙免疫免化療）",
+          "4 年追蹤 OS 仍顯著優於化療（HR 0.79；特定族群 HR 0.69）"
+        ],
+        [
+          "CheckMate 9LA",
+          "不限型態與 PD-L1 表現",
+          "Nivolumab ＋ Ipilimumab ＋ **僅 2 週期化療**",
+          "5 年 OS **18% vs 11%**（HR **0.73**）；對基準期腦轉移者亦有長期獲益（20% vs 6%）"
+        ]
+      ],
+      "footer": {
+        "kind": "tip",
+        "title": "化療配對基礎常識：Pemetrexed（Alimta）只用在非鱗狀 NSCLC！",
+        "body": "同樣的，抗血管新生抗體 Bevacizumab（如 IMpower150）也主要限於**非鱗狀** NSCLC，因為鱗狀上皮癌多位於中央氣道，使用抗血管新生藥物容易引發致命大咳血。"
+      }
+    },
+    {
       "layout": "figure_study",
-      "title": "{{prof:圍術期治療四天王}}：ADAURA、ALINA、LAURA、PACIFIC",
-      "subtitle": "陳師強調「這邊會出題」——看準「能不能開刀」×「有沒有突變」就能一秒對應藥物與療程！",
+      "title": "{{prof:圍術期治療四天王}}：ADAURA、ALINA、LAURA、PACIFIC 終極矩陣",
+      "subtitle": "陳育民醫師結語必背四象限——用「可否開刀 × 有無基因突變」3 秒答對所有早期與第三期試驗！",
       "source_ref": "PPT p.26–35｜共筆 p.8–10, 12",
-      "fig_grid": true,
+      "fig_grid": 2,
       "figures": [
         {
           "image": "lec_02_fig_7.jpg",
-          "caption": "ADAURA 試驗（NEJM 2020/2023）：已手術切除之 Stage IB–IIIA EGFR 古典突變 NSCLC，術後輔助 Osimertinib 3 年顯著改善 DFS（HR 0.17）與 5 年 OS（85% vs 73%，HR 0.49），且顯著降低腦部復發。"
+          "caption": "ADAURA 試驗（NEJM 2020/2023）：已手術切除之 Stage IB–IIIA EGFR 古典突變 NSCLC，術後輔助 Osimertinib 3 年顯著改善 DFS 與 OS，並大幅降低腦轉移復發。"
         },
         {
           "image": "lec_02_fig_10.jpg",
           "caption": "早期至局部晚期標靶圍術期三大支柱總覽：ADAURA（可開刀 EGFR → 術後 Osimertinib）、LAURA（不可開刀 Stage III EGFR CCRT 後 → 維持 Osimertinib）、ALINA（可開刀 ALK → 術後 Alectinib）。"
         }
       ],
-      "panel_title": "四天王決策矩陣（搭配口訣秒記）",
-      "prose": "這張矩陣是整堂課含金量最高的考前必背表，請務必分清楚「@@ADAURA 吃 3 年 vs LAURA 吃永遠@@」！",
+      "panel_title": "四大天王精準對照（ADAURA 吃 3 年、LAURA 吃永遠！）",
       "bullets": [
         {
-          "head": "可開刀族群（術後輔助標靶）",
-          "body": "- ==ADAURA（EGFR 突變）==：Stage IB/II/III 開完刀 → {{past:Osimertinib}} 吃 @@3 年@@（DFS/OS 皆顯著提高、降低腦轉移）。\n- ==ALINA（ALK 突變）==：Stage IB/II/III 開完刀 → {{past:Alectinib}} 吃 @@2 年@@（DFS 顯著提高）。\n- 新動向（2026）：@@ELEVATE@@（術後 ALK 改 Ensartinib）、@@LIBRETTO-432@@（術後 RET 融合用 Selpercatinib）。",
+          "head": "ADAURA｜可開刀 ＋ EGFR 突變",
+          "body": "Stage IB–IIIA 開完刀後給予 {{past:Osimertinib}} **3 年**。不僅顯著改善無疾病存活期（DFS）與整體存活期（OS），更能強力**預防腦部（CNS）復發**！",
           "exam": true
         },
         {
-          "head": "不可開刀 Stage III（CCRT 後維持治療）",
-          "body": "- ==LAURA（EGFR 突變）==：CCRT 後 → {{past:Osimertinib}} @@持續吃直到惡化（沒有停！）@@。\n- ==PACIFIC（無突變）==：CCRT 後 → {{past:Durvalumab}} 吃 @@1 年@@（延緩復發並延長 OS）。",
+          "head": "ALINA｜可開刀 ＋ ALK 突變",
+          "body": "開完刀確認為 ALK 融合者，給予 {{past:Alectinib}} **2 年**，顯著延長 DFS。*臨床結論：只要開完刀，一律要驗基因決定術後標靶！*"
+        },
+        {
+          "head": "LAURA｜不可開刀 Stage III ＋ EGFR 突變",
+          "body": "先完成同步化放療（CCRT）後，再給予 {{past:Osimertinib}} 持續維持治療@@直到疾病惡化（無固定停藥年限：「吃永遠」）@@。*(注意：早期考古 114-27／115-28 尚未納 LAURA 前曾以 C 選項為「不包含」，考場應留意題幹年代與選項上下文！)*",
           "exam": true
+        },
+        {
+          "head": "PACIFIC｜不可開刀 Stage III ＋ 無突變",
+          "body": "完成同步化放療（CCRT）後，給予 {{past:Durvalumab}} 維持治療 **1 年**（見下頁存活曲線）。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "術前新輔助化免（CheckMate 816）與 PACIFIC 試驗實證",
-      "subtitle": "為何越來越多 Stage II–III 無突變 NSCLC 會在開刀前先做「化療＋免疫」？",
-      "source_ref": "PPT p.28, 31–34｜共筆 p.8–9",
-      "fig_grid": true,
+      "title": "新輔助化免與 2025–2026 圍術期新試驗群（CheckMate 816／KN-671／NeoADAURA）",
+      "subtitle": "術前先縮小腫瘤並清除微轉移！5 年 OS 實證揭曉，ELEVATE 與 LIBRETTO-432 擴展至 ALK 與 RET",
+      "source_ref": "PPT p.28–35｜共筆 p.8–9",
+      "fig_grid": 2,
       "figures": [
         {
           "image": "lec_02_fig_8.jpg",
-          "caption": "CheckMate 816 試驗設計（NEJM 2022/2025）：針對無已知 EGFR/ALK 突變之可切除 Stage IB–IIIA NSCLC，術前先給予 3 週期 Nivolumab＋化療再進行手術，顯著提高 pCR 與 5 年 OS（65.4% vs 55.0%）。"
+          "caption": "CheckMate 816 試驗設計（NEJM 2022/2025）：針對無已知 EGFR/ALK 突變之可切除 Stage IB–IIIA NSCLC，術前先給予 3 週期 Nivolumab＋含鉑化療再手術，顯著提高 pCR、EFS 與 5 年 OS。"
         },
         {
           "image": "lec_02_fig_9.jpg",
-          "caption": "PACIFIC 試驗 OS 曲線（WCLC 2018）：不可切除之 Stage III NSCLC 完成同步化放療（CCRT）後給予 1 年 Durvalumab 維持治療，顯著改善總存活率（HR 0.68，P = 0.00251）。"
+          "caption": "PACIFIC 試驗 OS 曲線（WCLC 2018）：不可切除之 Stage III NSCLC 完成同步化放療（CCRT）後給予 1 年 Durvalumab 維持治療，顯著改善 PFS 與 OS。"
         }
       ],
-      "panel_title": "術前／術後免疫治療重點補充",
+      "panel_title": "五大延伸圍術期試驗核心設計與結果",
       "bullets": [
         {
-          "head": "無突變可開刀：CheckMate 816 / KEYNOTE-671 / IMpower010",
-          "body": "- @@IMpower010（純術後輔助）@@：開刀前未治、術後確認 Stage II–III 無突變 → 輔助 Atezolizumab。\n- @@CheckMate 816（術前新輔助）@@：術前 3 週期 Nivolumab＋化療 → 手術；2025 NEJM 公布 5 年 OS 為 @@65.4% vs 55.0%@@，達病理完全緩解（pCR）者 5 年 OS 高達 95.3%。\n- @@KEYNOTE-671（夾心圍術期）@@：術前化療＋Pembro → 手術 → 術後 Pembro；5 年 EFS 49.9% vs 26.5%、OS 64.6% vs 53.6%。"
+          "head": "CheckMate 816（NEJM 2025 五年更新）",
+          "body": "無突變可切除者，術前做 **3 週期 Nivolumab＋化療**。5 年 OS 達 @@65.4% vs 55.0%@@；達到病理完全緩解（pCR）者 5 年 OS 更驚人達 **95.3%**（未達 pCR 55.7%）；術前清除循環腫瘤 DNA（ctDNA）者亦達 **75.0% vs 52.6%**！"
         },
         {
-          "head": "EGFR 突變術前新探索：NeoADAURA（JCO 2025）",
-          "body": "可切除 Stage II–IIIB EGFR 突變 NSCLC 術前使用 Osimertinib（± 化療），主要病理緩解率（MPR）達 25%–26%，遠高於單純化療的 2%。"
-        }
-      ],
-      "callout": {
-        "kind": "exam",
-        "title": "考古重大更新提醒（114-27、115-28 Osimertinib 適應症）",
-        "body": "!!過去兩年考古題（114-27、115-28）曾將「第三期 CCRT 後維持性治療」視為 Osimertinib 不適應症!!；但隨 ==LAURA 試驗==發表且今年陳師明確納入課堂表格，@@Osimertinib 現已正式用於 Stage III 不可切除 EGFR 突變患者 CCRT 後的維持治療（一直吃）@@！請務必以最新指引觀念應對。"
-      }
-    },
-    {
-      "layout": "figure_study",
-      "title": "小細胞肺癌（SCLC）：化療＋免疫一線進展與二線新藥三強",
-      "subtitle": "從 IMpower133／CASPIAN／ADRIATIC 到最新雙特異性抗體 Tarlatamab 與副作用警訊",
-      "source_ref": "PPT p.36, 41–44｜共筆 p.10–11, 14–15",
-      "fig_grid": true,
-      "figures": [
-        {
-          "image": "lec_02_fig_11.jpg",
-          "caption": "ADRIATIC 試驗設計（ASCO 2024）：侷限期（Stage I–III LS-SCLC）完成 CCRT 後未惡化者，給予 Durvalumab 維持治療最多 24 個月——可視為 SCLC 版的 PACIFIC 試驗。"
+          "head": "KEYNOTE-671（夾心圍術期化免）",
+          "body": "術前 Pembrolizumab＋化療 → 手術 → 術後維持 Pembrolizumab。5 年 EFS **49.9% vs 26.5%**（HR 0.58）；5 年 OS **64.6% vs 53.6%**（HR 0.74）。"
         },
         {
-          "image": "lec_02_fig_15.jpg",
-          "caption": "陳育民醫師紅星標記之擴展期小細胞肺癌（ES-SCLC）治療流程：一線採 IMpower133 或 CASPIAN 化療＋免疫；惡化後二線三大標準藥物為 Lurbinectedin、Topotecan 與 Tarlatamab-dlle。"
-        }
-      ],
-      "panel_title": "ES-SCLC 一線、維持與二線重點",
-      "bullets": [
-        {
-          "head": "侷限期 LS-SCLC：ADRIATIC 試驗",
-          "body": "完成 CCRT 後使用免疫治療 @@Durvalumab@@ 維持（類似 NSCLC 的 PACIFIC 邏輯）。"
+          "head": "IMpower010（單純術後輔助免疫）",
+          "body": "術前未治療、術後確認 Stage II–III 且無突變者，完成輔助化療後加上 Atezolizumab 免疫維持。"
         },
         {
-          "head": "擴展期 ES-SCLC 一線：化療＋免疫雙支柱",
-          "body": "- @@IMpower133@@：Carboplatin＋Etoposide＋@@Atezolizumab@@（mOS 12.3 vs 10.3 月）。\n- @@CASPIAN@@：Platinum＋Etoposide＋@@Durvalumab@@（mOS 12.9 vs 10.5 月）。\n- （新維持療法 @@IMforte@@，Lancet 2025：Lurbinectedin＋Atezolizumab 延長 PFS/OS，但老師稱藥貴且副作用大、不細考。）"
+          "head": "NeoADAURA（JCO July 2025｜術前 EGFR）",
+          "body": "可切除 Stage II–IIIB EGFR 突變者，術前給 Osimertinib（± 化療）vs 單化療：主要病理緩解率（MPR）高達 **26%（＋化療）與 25%（單用）vs 2%（單化療）**。"
         },
         {
-          "head": "{{prof:ES-SCLC 二線三大標準藥（117-29 考點！）}}",
-          "body": "一線化療＋免疫失敗後，美國 ASCO 建議之二線標準藥物僅此三種（!!不含 Paclitaxel!!）：\n1. {{past:Topotecan}}（傳統化療）。\n2. {{past:Lurbinectedin}}（新興化療）。\n3. {{past:Tarlatamab}}（新型雙特異性抗體，NEJM 2025，國考潛在考點；藥價極高，約 60 萬／月）。",
-          "exam": true
-        },
-        {
-          "head": "Tarlatamab 兩大必記特殊副作用",
-          "body": "- @@CRS（細胞激素釋放症候群）@@：約 12 小時後出現發燒、低血氧、腦水腫。\n- @@ICANS（免疫效應細胞相關神經毒性）@@：神智不清、腦水腫。"
+          "head": "ELEVATE（NEJM 2026）＆ LIBRETTO-432（NEJM May 2026）",
+          "body": "精準輔助版圖持續擴張：**ELEVATE** 證實術後 **Ensartinib** 用於 ALK+ NSCLC；**LIBRETTO-432** 證實術後 **Selpercatinib** 顯著延長 Stage II–IIIA RET 融合陽性 NSCLC 的無事件存活期（EFS）。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "ES-SCLC 一線實證曲線對照：IMpower133 vs CASPIAN",
-      "subtitle": "小細胞肺癌兩大基石試驗的存活曲線速讀（僅供數據視覺理解）",
+      "title": "小細胞肺癌（SCLC）：LS-SCLC ADRIATIC 與 ES-SCLC 二線新藥三強",
+      "subtitle": "SCLC 與抽菸關聯最大、惡性度極高；認清二線新星 Tarlatamab（BiTE）的獨特免疫毒性",
+      "source_ref": "PPT p.36, 41–44｜共筆 p.11, 14, 20",
+      "fig_grid": 2,
+      "figures": [
+        {
+          "image": "lec_02_fig_11.jpg",
+          "caption": "ADRIATIC 試驗設計（ASCO 2024）：侷限期（Stage I–III LS-SCLC）完成 CCRT 後未惡化者，給予 Durvalumab 維持治療最多 24 個月——SCLC 版的 PACIFIC！"
+        },
+        {
+          "image": "lec_02_fig_15.jpg",
+          "caption": "陳育民醫師紅星標記之擴展期小細胞肺癌（ES-SCLC）治療流程：一線採 IMpower133 或 CASPIAN 化療＋免疫；惡化後二線三大標準藥物為 Lurbinectedin、Topotecan 與 Tarlatamab。"
+        }
+      ],
+      "panel_title": "侷限期／擴展期新突破與 {{prof:ES-SCLC 二線三大標準藥}}",
+      "bullets": [
+        {
+          "head": "侷限期（LS-SCLC）：ADRIATIC 試驗",
+          "body": "Stage I–III LS-SCLC 完成同步化放療（CCRT）且未惡化後，給予 {{past:Durvalumab}} 維持治療最多 **24 個月**，大幅改善存活（可記為「小細胞版本的 PACIFIC」）。"
+        },
+        {
+          "head": "IMforte 一線維持升級（Lancet 2025，老師未重點考）",
+          "body": "ES-SCLC 誘導化免後，改採 **{{past:Lurbinectedin}} ＋ Atezolizumab** 維持治療，顯著優於單用 Atezolizumab（PFS HR **0.54**, OS HR **0.73**, P = 0.017），但副作用較大且費用高昂。",
+          "low_priority": true
+        },
+        {
+          "head": "ES-SCLC 一線惡化後二線三大標準藥（117-29 考點！）",
+          "body": "1. **{{past:Topotecan}}**：傳統二線化療藥物（唯一舊選擇）。\n2. **{{past:Lurbinectedin}}**：新型轉錄／DNA 損傷化療藥物。\n3. **{{past:Tarlatamab}}**（DLL3×CD3 BiTE 雙特異性 T 細胞接合抗體）：NEJM June 2025 證實顯著勝過傳統二線化療！\n*（考題問「哪一項**不是** ASCO 建議的二線標準藥」→ 選 Paclitaxel！）*",
+          "exam": true
+        },
+        {
+          "head": "Tarlatamab 兩大必知免疫副作用（國考熱點！）",
+          "body": "- **!!CRS（細胞激素釋放症候群）!!**：多於給藥 **12 小時後**發作，易出現發燒、低血氧、低血壓甚至腦水腫。\n- **!!ICANS（免疫效應細胞相關神經毒性）!!**：神智不清、語言困難、意識改變與腦水腫。\n- 現實限制：藥價極昂貴（一個月約 60 萬新台幣）。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "ES-SCLC 一線化免雙雄實證對照：IMpower133 vs CASPIAN",
+      "subtitle": "含鉑＋Etoposide 加上 PD-L1 抑制劑，雙雙將擴展期小細胞肺癌中位存活期推過 12 個月",
       "source_ref": "PPT p.42–43｜共筆 p.11",
-      "fig_grid": true,
+      "fig_grid": 2,
       "figures": [
         {
           "image": "lec_02_fig_12.jpg",
-          "caption": "IMpower133 更新存活曲線：在 Carboplatin＋Etoposide 基礎上加入 Atezolizumab，mOS 由 10.3 個月提升至 12.3 個月（HR 0.76，P = 0.0154），18 個月存活率由 21% 升至 34%。"
+          "caption": "IMpower133 更新存活曲線：在 Carboplatin＋Etoposide 基礎上加入 Atezolizumab，mOS 由 10.3 個月提升至 12.3 個月（HR 0.76）。"
         },
         {
           "image": "lec_02_fig_13.jpg",
           "caption": "CASPIAN 存活曲線：在 Platinum＋Etoposide 基礎上加入 Durvalumab，mOS 由 10.5 個月提升至 12.9 個月（HR 0.75，P = 0.0032）。"
         }
       ],
-      "panel_title": "兩大試驗一句話總結",
-      "prose": "相較於 NSCLC 擁有豐富標靶，SCLC 長年缺乏有效藥物；@@IMpower133（Atezolizumab）@@ 與 @@CASPIAN（Durvalumab）@@ 兩大試驗雙雙將擴展期 SCLC 中位存活推升約 2–2.4 個月，確立「化療＋PD-L1 抑制劑」為現行標準一線。",
+      "panel_title": "兩大試驗核心差異與記憶配對",
       "bullets": [
         {
-          "head": "速記配對",
-          "body": "- @@IMpower133@@ ↔ Atezolizumab（IMpower 系列都配 Atezo！）\n- @@CASPIAN@@ ↔ Durvalumab（PACIFIC、ADRIATIC、CASPIAN 都配 Durva！）"
+          "head": "IMpower133 配對",
+          "body": "化療骨架為 Carboplatin ＋ Etoposide，搭配 **Anti-PD-L1：Atezolizumab**（mOS **12.3 vs 10.3 個月**，HR 0.76）。"
+        },
+        {
+          "head": "CASPIAN 配對",
+          "body": "化療骨架可選 Cisplatin 或 Carboplatin ＋ Etoposide，搭配 **Anti-PD-L1：{{past:Durvalumab}}**（mOS **12.9 vs 10.5 個月**，HR 0.75）。"
+        },
+        {
+          "head": "為何 ES-SCLC 也走向「化療＋免疫」而非標靶？",
+          "body": "與肺腺癌不同，SCLC 多與重度吸菸相關、腫瘤突變負荷高但缺乏可成藥的單一驅動激酶突變（如 EGFR／ALK），因此治療骨幹仍仰賴含鉑化療＋免疫檢查點抑制劑；待惡化後再銜接 {{past:Tarlatamab}} 等新機轉藥物。"
         }
       ]
     },
     {
       "layout": "clinical_takeaways",
       "title": "考前檢核表與高頻記憶錨點：陳育民肺癌單元必勝總結",
-      "subtitle": "考前 5 分鐘速刷：確認 EGFR/ALK 抗藥性、一線三組合、圍術期四天王與 SCLC 二線三藥",
-      "source_ref": "PPT p.1–45｜共筆 p.12–21",
+      "subtitle": "串聯分期決策、EGFR/ALK 標靶抗藥、圍術期四天王與 SCLC 二線三強",
+      "source_ref": "共筆 p.12–21｜PPT p.1–44",
       "take_homes": [
-        {
-          "head": "NSCLC 分期總原則",
-          "body": "Stage I 單獨手術；IB 高風險/II/可開刀 III 手術＋輔助或圍術期治療；不可開刀 III 採 CCRT＋維持；Stage IV 有突變用標靶、無突變用免疫 ± 化療。",
-          "exam": true
-        },
-        {
-          "head": "EGFR 標靶與抗藥性",
-          "body": "東亞肺腺癌 EGFR 突變 50–60%；一二代抗藥最常見 T790M（用 3G Osimertinib）；exon 20 insertion 對 1/2 代最差；3 代抗藥最常見 MET amplification。",
-          "exam": true
-        },
-        {
-          "head": "第四期 EGFR 古典突變一線三首選",
-          "body": "FLAURA（Osimertinib）、FLAURA-2（Osimertinib＋鉑類/Pemetrexed）、MARIPOSA（Lazertinib＋Amivantamab）；Afatinib 不是優先首選！",
-          "exam": true
-        },
-        {
-          "head": "ALK 標靶與抗藥性",
-          "body": "2 代 Alectinib 副作用小且入腦佳；G1202R 抗藥突變改用 3 代 Lorlatinib（注意高血脂與認知/心理副作用）。",
-          "exam": true
-        },
-        {
-          "head": "圍術期四天王＋免疫指標",
-          "body": "ADAURA（開刀 EGFR → Osi 3 年）、ALINA（開刀 ALK → Alec 2 年）、LAURA（不開刀 EGFR CCRT → Osi 一直吃）、PACIFIC（不開刀無突變 CCRT → Durvalumab 1 年）。",
-          "exam": true
-        },
-        {
-          "head": "SCLC 二線三藥與副作用",
-          "body": "Topotecan、Lurbinectedin、Tarlatamab（雙特異抗體，注意 CRS 與 ICANS）；Paclitaxel 不是標準二線。"
-        }
+        "台灣最常見肺癌為肺腺癌（男性與女性罹病數皆上升，肉瘤樣癌最少見）；早期 NSCLC 手術首選為 lobectomy，術前評估不含性別。",
+        "NSCLC 分期原則：Stage I 開刀；高風險 IB–II 開刀＋輔助（或圍術期）；Stage III 開刀＋輔助／圍術期，不可開刀者 CCRT＋維持治療；Stage IV 依驅動突變給標靶，無突變依 PD-L1 給免疫（± 化療）。",
+        "台灣肺腺癌 EGFR 佔 50%–60%（一線三首選：Osimertinib、FLAURA-2、MARIPOSA，Afatinib 非優先）；古典突變為 exon 19 del 與 L858R，exon 20 insertion 對一二代 TKI 無效。",
+        "一、二代 EGFR-TKI 抗藥最常見為 T790M（40%–55%，用 Osimertinib）；第三代抗藥機轉包含 Bypass（MET 擴增 15%）、On-target（C797S）、SCLC 轉型與未知／細胞週期異常。",
+        "ALK 融合佔 4%–6%（年輕不抽菸）；Alectinib 入腦強且副作用小；第三代 Lorlatinib（CROWN HR 0.27）克服 G1202R，但須警覺高血脂與認知／情緒副作用。",
+        "免疫治療核心生物標記為 tumor PD-L1；看到 Durvalumab 優先想到 Stage III CCRT 後維持治療（PACIFIC 與 SCLC 的 ADRIATIC）。",
+        "圍術期四天王：ADAURA（可開刀 EGFR → Osimertinib 3 年）、ALINA（可開刀 ALK → Alectinib 2 年）、LAURA（不可開刀 EGFR → CCRT 後 Osimertinib 終身）、PACIFIC（不可開刀無突變 → Durvalumab 1 年）。",
+        "ES-SCLC 一線採化免（IMpower133 Atezo／CASPIAN Durva）；惡化後二線三大標準藥為 Topotecan、Lurbinectedin 與 Tarlatamab（BiTE，留意 CRS 12h 與 ICANS 腦水腫毒性）。"
       ],
-      "mnemonic_title": "高頻記憶錨點與口訣",
-      "mnemonics": "- ==圍術期四天王==：「A-A 能開刀（ADAURA-EGFR 3 年、ALINA-ALK 2 年）；L-P 不能開刀 CCRT 後（LAURA-EGFR 一直吃、PACIFIC-無突變 Durva 1 年）」\n- ==Durvalumab 三冠王==：PACIFIC（NSCLC III CCRT 後）、ADRIATIC（LS-SCLC CCRT 後）、CASPIAN（ES-SCLC 一線）\n- ==兩大抗藥密碼==：「EGFR 一二代 → T790M → Osi；ALK 二代 → G1202R → Lorla」\n- ==ES-SCLC 二線三藥==：「Topo、Lurbi、Tarla」（Tarlatamab 留意 CRS / ICANS）"
+      "mnemonic_title": "考場秒殺記憶口訣",
+      "mnemonics": [
+        "「EGFR 3-3-19-21-790」：三代首選、一線三組合、古典 19del/L858R、一二代抗藥 T790M。",
+        "「ALK 腦好選艾樂、G1202R 找勞拉」：Alectinib 耐受佳入腦強；Lorlatinib 剋 G1202R（防高血脂＋精神認知副作用）。",
+        "「ADAURA 3 年、ALINA 2 年、PACIFIC 1 年、LAURA 永遠」：圍術期四天王停藥時限一次記。",
+        "「TLT」：ES-SCLC 二線三大標準藥＝Topotecan、Lurbinectedin、Tarlatamab（Paclitaxel 不是！）。"
+      ]
     }
   ],
   "quizzes": [

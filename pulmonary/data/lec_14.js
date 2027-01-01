@@ -14,88 +14,44 @@ window.PULM_LECTURES["14"] = {
   "sections": [
     {
       "layout": "editorial_lead",
-      "title": "課程總覽與零基礎導讀：胸腔科五大診斷工具一次打通",
-      "subtitle": "從平面 X 光的視角魔法、核醫造影陷阱，到內視鏡與肺功能公式判讀",
+      "title": "課程總覽與零基礎導讀：胸腔疾病診斷工具全地圖",
+      "subtitle": "羅永鴻醫師｜一次打通 CXR 五視角、超音波、核醫三寶、支氣管／肋膜腔鏡與肺功能三大支柱",
       "source_ref": "PPT p.1–43｜共筆 p.1–29",
       "paragraphs": [
-        "胸腔內科的檢查工具可以清楚拆成三大板塊：@@影像學（CXR、胸部超音波、核醫 V/Q / Bone scan / PET）@@、@@內視鏡（支氣管鏡 Bronchoscopy、肋膜腔鏡 Pleuroscopy）@@，以及@@肺功能檢查（Spirometry、Lung volume、Diffusing capacity）@@。",
-        "羅永鴻醫師親口提示的五大考試核心，恰好百分之百對應 113–117 年連年重出的四大魔法題！只要徹底弄懂「為什麼要換視角拍 CXR」、「Bone scan 與 PET 的真正成像原理」，以及「TLC 測法與 DLCO 影響因子」，就能輕鬆拿滿本堂課分數。"
+        "診斷胸腔疾病的工具橫跨「影像、核醫、內視鏡與肺功能」四大領域。羅永鴻醫師自 114 級接手後語速快但條理清晰，**113–117 四大核心考古題幾乎年年原題重出**！死守老師親點的五大考點（{{prof:CXR 視角、Bone scan、PET、肺容積測量、Diffusing capacity}}），再完整學透胸部超音波操作與氣胸徵象、支氣管鏡三大通道與治療性應用、肋膜腔鏡及真實肺功能報告判讀，就能穩拿滿分並銜接未來臨床。",
+        "學習軸線：① @@CXR 優缺點、盲點清單與五種視角（含左側躺 vs 右側躺水量判斷與乳頭迴紋針）@@；② @@胸部超音波導引穿刺、切片、真空瓶防氣胸與 lung point@@；③ @@核醫三寶（V/Q、Bone scan Flare-up、FDG-PET 與 SSTR/Acetate/F-MISO 替代示蹤劑）@@；④ @@支氣管鏡（剛性 vs 軟式、三通道、自體螢光、EBUS、洗肺 PAP）與肋膜腔鏡@@；⑤ @@肺功能三件套（Spirometry、Flow-Volume Loop、TLC 四法、DLCO 公式與榮總真實報告雙例）@@。"
       ],
       "bullets": [
         {
-          "head": "CXR 多視角判讀",
-          "body": "區分 {{prof:PA / AP / Lateral}} 與 {{prof:Lordotic / Decubitus}} 的臨床用途，特別鎖定「心臟旁陰影先照 {{past:lateral view}}」。",
+          "head": "CXR 視角秒殺（113–116 連考）",
+          "body": "**心臟後方 1 cm 陰影** → {{past:Lateral view}}（補 25% 盲點）；**肺尖被鎖骨擋** → **Lordotic**；**CP angle 變鈍查積水** → **Decubitus**；**臥床** → Supine AP（放大心臟）。",
           "exam": true
         },
         {
-          "head": "核醫兩大陷阱",
-          "body": "{{prof:Bone scan}} 是 {{past:Tc-99m MDP}} 嵌入骨基質（!!非成骨細胞吸收!!），留意偽陰性與 {{past:Flare-up}} 偽陽性；{{prof:PET}} 記住 18F-FDG 代謝滯留原理。",
+          "head": "核醫兩大陷阱（113–117 連考）",
+          "body": "**Tc-99m MDP** 嵌入 {{past:bone matrix}}（**非 osteoblast 吸收！**）；純破骨偽陰性、療效極佳 **Flare-up 偽陽性**。**18F-FDG** 停於 **FDG-6-P**；高血糖偽陰性。",
           "exam": true
         },
         {
-          "head": "肺功能兩大考點",
-          "body": "{{prof:肺容積（TLC）}}四種測法排除 {{past:Carbon monoxide washout}}；{{prof:DLCO}} 看間質通透性與 Hb，!!不受白血球／血小板總數影響!!。",
+          "head": "測量 TLC 全肺容積四法",
+          "body": "① **Body box**（略高估）；② **Helium dilution**（略低估）；③ **Nitrogen washout**；④ **Imaging (CXR/CT/MRI)**。無 {{past:Carbon monoxide washout}}（117-6 連考！）。",
+          "exam": true
+        },
+        {
+          "head": "DLCO 與 DLCO/VA 雙例判讀",
+          "body": "`1/DLCO = 1/DM + 1/(θVc)`：受 **膜通透性、Hb、血容量、肺容積** 影響；無關 {{past:WBC / PLT / BUN}}（117-8 連考！）。肺切除後看 **DLCO/VA** 校正！",
           "exam": true
         }
       ],
-      "exam_focus": "==老師親點＋113–117 連年重出四大考題==：\n1. {{prof:CXR 視角選擇}}：心臟旁／後方陰影優先加照 {{past:lateral view}}；肺尖被鎖骨遮蔽照 {{past:lordotic view}}；CP angle blunting 辨別積水或增厚照 {{past:decubitus view}}。\n2. {{prof:肺容積（TLC）測量方法}}：正確四法為 {{past:Body plethysmography}}、{{past:Helium dilution}}、Nitrogen washout、{{past:Imaging（CXR/CT/MRI）}}；無「{{past:Carbon monoxide washout}}」。\n3. {{prof:Diffusing capacity（DLCO）}}：用 CO 測肺泡微血管交換；影響因素為 {{past:membrane conductivity}}、血容量、血紅素（Hb）與 CO–Hb 反應率；!!與白血球或血小板總數無關!!（117-8 選項改為血小板總數，仍是錯的）。\n4. {{prof:Bone scan 與 PET}}：{{past:Tc-99m MDP}} 嵌入 bone matrix（!!不是 osteoblast 主動吸收!!）；pure osteoclastic 會偽陰性；藥物有效成骨修復會出現 {{past:flare-up phenomenon}} 偽陽性。",
-      "skip_scope": "!!以下內容老師今年未細講或明示不考（考前斟酌略讀）!!：\n1. Helium dilution 與 DLCO 的詳細代數計算公式（老師明示不考公式推導，只需認得變數）。\n2. Nitrogen washout 的操作步驟（老師今年沒解釋）。\n3. 支氣管鏡的適應症背誦清單與經皮細針切片距離比較（112 以前舊老師考題，這兩年都沒講）。\n4. 胸部超音波穿刺細節（手往前伸開肩胛骨、肋骨上方進針等，共筆標灰字）。\n5. Warburg effect 糖解代謝轉化細節（108 級舊老師考題）。",
-      "study_route": "先讀 p.3 掌握 CXR 五大視角比較表 → p.4–5 看懂各視角影像對照 → p.6 理解胸部超音波與氣胸 lung point → p.7 攻克 V/Q scan 與 Bone scan 兩大陷阱（必考） → p.8 搞懂 FDG-PET 原理與特殊 tracer → p.9 速覽支氣管鏡、EBUS 與肋膜腔鏡 → p.10–11 掌握肺容積（TLC）四法與 DLCO 判讀（必考） → p.12–13 用魔法題目特訓與總結檢核表驗收。"
-    },
-    {
-      "layout": "comparison_table",
-      "title": "{{prof:CXR 限制與五大視角}}（Views）總比較",
-      "subtitle": "2D 影像易產生重疊盲點且看不到 < 1 cm 病灶；克服兩法：照不同角度＋比對舊片！",
-      "source_ref": "PPT p.4–10｜共筆 p.3–6, 21",
-      "headers": [
-        "照射視角（View）",
-        "病人姿勢與射線方向",
-        "解決什麼問題／臨床用途",
-        "判讀重點與考點陷阱"
-      ],
-      "rows": [
-        [
-          "@@PA view（標準 CXR）@@",
-          "站立，成像板在胸前，射線由後往前（P→A）",
-          "臨床最標準、最清晰的胸部 X 光",
-          "心臟貼近成像板，@@放大程度最小@@"
-        ],
-        [
-          "@@Supine / AP view@@",
-          "平躺或坐著，成像板在背後，射線由前往後（A→P）",
-          "用於長期臥床、ICU 或無法站立者",
-          "心臟遠離成像板，==會明顯放大心臟，切勿誤判心臟擴大=="
-        ],
-        [
-          "{{past:Lateral view}}（側面）",
-          "側面站立（常左側貼片），搭配 PA 建立 3D 概念",
-          "觀察@@前三角（胸骨後區）與後三角（心後間隙）@@及鎖骨後肺尖",
-          "==僅看 PA 會漏掉 25% 病灶！心臟旁陰影優先加照此視角=="
-        ],
-        [
-          "{{past:Lordotic view}}（前凸位）",
-          "AP 位並使病人往後仰拍攝",
-          "讓@@鎖骨上移@@，避開肺尖重疊，觀察上肺葉／肺尖病灶",
-          "用於確認肺尖結節是否被鎖骨遮住"
-        ],
-        [
-          "{{past:Decubitus view}}（側躺）",
-          "左側躺或右側躺拍攝",
-          "鑑別 @@CP angle blunting@@ 為自由流動之@@肋膜積液（effusion）@@或肋膜增厚",
-          "積水多→躺患側看 air-fluid level；積水少→躺健側看患側 CP angle 是否重新變尖"
-        ]
-      ],
-      "footer": {
-        "kind": "tip",
-        "title": "CXR 兩大克服 blind spots 的黃金原則",
-        "body": "CXR 優點是快速、便宜、方便；缺點是解析度有限（看不到 < 1 cm 病灶）且器官重疊處容易產生盲點（apex、hilum、心臟後方、橫膈後方、脊椎）。除了@@加照不同 view@@ 外，@@與舊片比對（comparing with previous films）@@也是評估良惡性與新病灶極為重要的一步！"
-      }
+      "exam_focus": "1. **CXR 各種 view（老師親點）**：PA vs AP（放大心臟）、Lateral（補 25% 盲點／前三角後三角）、Lordotic（上移鎖骨露肺尖）、Decubitus（左側積水視水量決定左躺或右躺！）、乳頭迴紋針（108s-72）。\n2. **Bone scan & PET（老師親點）**：Tc-99m MDP 嵌入 **bone matrix**（非成骨細胞或癌細胞吸收！）、純 osteoclastic 偽陰性、Flare-up 偽陽性；18F-FDG 經 Hexokinase 轉 FDG-6-P；Carcinoid（低代謝改 SSTR）／腦肝（高背景改 Acetate）。\n3. **肺容積測量四法（老師親點）**：Body box（略高估）、Helium dilution（略低估）、Nitrogen washout、Imaging；排除 **Carbon monoxide washout**。\n4. **Diffusing capacity（老師親點）**：影響因子為 **DM、Hb、Vc、肺容積**；排除 WBC、PLT、BUN、血糖；**DLCO vs DLCO/VA** 鑑別實質病變 vs 肺切除。",
+      "skip_scope": "以下內容近年老師快速帶過或屬 112 以前舊老師補充，本講義仍完整收錄並標灰：\n- **超音波導引穿刺詳細步驟**（擺位打開肩胛骨、真空瓶防醫源性氣胸、肋骨上方進針）與氣胸替代角色。\n- **支氣管鏡三大通道、自體螢光（loss of fluorescence）、治療性應用（PAP 洗肺/支架/雷射/冷凍）與 108–110 舊題適應症**。\n- **Pleuroscopy（肋膜腔鏡）** 半硬式 vs 軟式器械與胸壁開孔流程。",
+      "study_route": "依序精讀 p.3–5 CXR 優缺點、盲點與五種視角 → p.6–7 胸部超音波穿刺、US-guided biopsy 與氣胸 lung point → p.8–10 核醫三寶（V/Q、Bone scan 陷阱、FDG-PET 與替代示蹤劑） → p.11–12 支氣管鏡（剛性 vs 軟式、EBUS、洗肺 PAP）與肋膜腔鏡 → p.13–15 肺功能三件套（Spirometry、TLC 四法、DLCO/VA 與榮總報告雙例） → p.16 考前檢核表＋23 題考古驗收。"
     },
     {
       "layout": "figure_study",
-      "title": "圖解 CXR 五大視角：盲點顯影、側躺積水與 AP 心臟放大",
-      "subtitle": "把抽象的投影幾何變成一眼就懂的影像對照",
-      "source_ref": "PPT p.6–10｜共筆 p.4–6",
+      "title": "胸部 X 光（CXR）優缺點、系統閱讀與 Lateral view 價值",
+      "subtitle": "便宜方便的第一線工具，但看不到 < 1 cm 且漏掉 25% 死角——一定要有順序地看且比舊片！",
+      "source_ref": "PPT p.4–7｜共筆 p.2–4, 21",
       "fig_grid": true,
       "figures": [
         {
@@ -107,27 +63,27 @@ window.PULM_LECTURES["14"] = {
           "caption": "側面 Lateral view：能清楚展開藍圈「前三角（retrosternal space）」與紅圈「後三角（retrocardiac space）」，補齊 PA 視角遺漏的 25% 病灶。"
         }
       ],
-      "panel_title": "其餘三大視角影像特徵",
+      "panel_title": "CXR 兩大限制、盲點清單與前／後三角解鎖",
       "bullets": [
         {
-          "head": "Lordotic view（肺尖救星）",
-          "body": "病人後仰讓鎖骨向上投影至肺野之外，原本藏在鎖骨後方的上肺葉結核或腫瘤得以現形。"
+          "head": "優點、兩大先天限制與克服雙工具",
+          "body": "- **優點**：快速、便宜、易操作、方便，是胸腔科最常用的第一線工具。\n- **兩大限制**：① **解析度差**（**看不到 < 1 cm 的病灶**）；② **2D 重疊盲點（blind spots）**——肺內肺外都容易藏東西：鎖骨後肺尖（apex）、肺門（hilum）、橫膈、肋骨、氣管、心臟、胃與 **脊椎（小心後側脊椎結核 TB spine！）**。\n- **克服雙法**：① **加照不同拍攝視角（different views）**；② **與病人舊片比較（previous films）**——透過病灶隨時間變化判斷良惡性或有無新病灶，師曰非常重要！閱讀時須 **按順序（如由外而內）系統化掃視**。"
         },
         {
-          "head": "Decubitus view（肋膜積液鑑別）",
-          "body": "站立時左側 CP angle 變鈍（blunting）；左側躺後若白色陰影沿胸壁攤平並形成清楚水平面，代表可自由流動之肋膜積水。"
+          "head": "Lateral view（側面照，補齊 25% 遺漏病灶！）",
+          "body": "若只照正面 PA view 沒有側面照，有高達 **25% 機率遺漏病灶**！側面照可完整展開正面被縱膈心臟遮住的兩個應該全黑的空間：\n- **前三角（胸骨後間隙 Retrosternal space，藍圈）**\n- **後三角（心後間隙 Retrocardiac space，紅圈）**\n- **四連考原題（116-4/115-62/114-65/113-5）**：正面 CXR 發現 **左下側心臟旁 1 cm 陰影** → 最優先加照 {{past:Lateral view}}（左側站立側面照）！"
         },
         {
-          "head": "Supine AP vs Erect PA（避免假性心擴大）",
-          "body": "同一病人以 AP view 拍攝時心影明顯比 PA view 大，解讀 ICU 床邊片時必須先確認投照方式。"
+          "head": "乳頭假影防呆技巧（108s-72 舊題補充）",
+          "body": "右下肺野若見 **下緣清晰平滑、上緣模糊** 的約 1.5 cm 結節，高度懷疑乳頭假影——最優先處置是 **在乳頭貼金屬標記（例如迴紋針）再照一張 CXR**，而非立刻安排 CT！"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "Lordotic、Decubitus 與 AP/PA 經典對照影像",
-      "subtitle": "搭配圖表強化視角差異記憶（考試偶有延伸情境判讀）",
-      "source_ref": "PPT p.8–10｜共筆 p.4–6",
+      "title": "CXR 特殊擺位：Lordotic view（肺尖）與 Decubitus view（積水）",
+      "subtitle": "側躺到底要躺哪一邊？原來取決於「積水水量多或少」！",
+      "source_ref": "PPT p.8–9｜共筆 p.4–5, 21",
       "fig_grid": true,
       "figures": [
         {
@@ -139,86 +95,163 @@ window.PULM_LECTURES["14"] = {
           "caption": "左側肋膜積液：左圖 PA view 見左側 CP angle 變鈍（黑箭頭）；右圖左側躺 decubitus view 見液體沿側胸壁自由攤平流動（雙箭頭）。"
         }
       ],
-      "panel_title": "Supine AP 與 Erect PA 對照補充",
-      "prose": "下頁另附 AP/PA 同人對照與定位積水 CT，若考題問「左側 CP angle 變鈍懷疑微量積液，要往哪邊躺？」——若積水夠多往左躺看液面；若微量積水則往右躺讓水流走、看左側 CP angle 是否重現銳角！（注意舊題 111-4、109-19 均問右側躺／左側躺以鑑別微量積液。）",
+      "panel_title": "鎖骨上移看肺尖 ＆ 肋膈角（CP angle）變鈍辨別",
       "bullets": [
         {
-          "head": "舊老師乳頭假影補充（108s-72）",
-          "body": "（舊老師考點）右下肺野約 1.5 cm 平滑結節若懷疑是乳頭陰影（nipple shadow），最優先處置是在乳頭貼金屬標記（如迴紋針）重照 CXR。",
-          "low_priority": true
+          "head": "Lordotic view（前凸位，左圖）",
+          "body": "成像板置於病人身後（AP），請病人 **直立向後仰** 拍攝，讓兩側鎖骨往上移位、避開重疊，完整暴露 **雙側肺尖（apex）與上肺葉**（112-31：發現右上肺尖陰影時，Decubitus view 幫助最小！）。"
+        },
+        {
+          "head": "Decubitus view（側臥位，右圖）辨別 CP angle blunting",
+          "body": "正常 **CP angle（costophrenic angle，肋膈角）** 呈現偏黑的 **尖銳銳角**。一旦變鈍消失（blunting），需釐清是 **可流動的肋膜積液（pleural effusion）** 還是固定的 **肋膜增厚（pleural thickening）**！\n- **躺哪一邊的臨床心法（假設疑似左側積水）**：\n  - **水量夠多 → 往左側躺（患側在下）**：若白色擴散攤平沿側胸壁形成清楚 **氣體—液體界面（air-fluid level）**，證實是流動積液！\n  - **水量很少 → 反其道往右側躺（患側在上）**：觀察左側原本變鈍的 CP angle **是否因水流走而重新變尖顯露**，間接證明是微量積水（111-4、109-19）！"
         }
       ]
     },
     {
       "layout": "narrative_figure",
-      "title": "胸部超音波（Chest Ultrasound）：胸腔穿刺與氣胸輔助",
-      "subtitle": "無輻射、即時（real-time）且最適合看積水；但最大天敵是「空氣」！",
-      "source_ref": "PPT p.11–15｜共筆 p.6–8, 21",
+      "title": "站立 PA view vs 臥床 Supine AP view（心臟放大效應！）",
+      "subtitle": "鐵律：離成像板越近，幾何放大越小！判斷心臟擴大前先看片子左上角標記！",
+      "source_ref": "PPT p.10｜共筆 p.6, 21",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_14_fig_5.jpg",
           "caption": "同一病人之 AP view（左）與 PA view（右）：Supine portable AP view 心臟明顯被放大且橫膈偏高，判讀心臟大小必須以站立 PA view 為準。"
-        },
-        {
-          "image": "lec_14_fig_6.jpg",
-          "caption": "困難胸腔穿刺之胸腔 CT 範例：左側為局限性未自由流動的肋膜積液（loculated pleural effusion），傳統敲診難以定位，須仰賴超音波即時導引下針。"
         }
       ],
-      "prose": "超音波在胸腔科的核心優勢是@@無輻射、非侵入性、床邊即時（real-time）@@，尤其擅長辨認低回音（anechoic）的液體與貼近胸壁的軟組織病灶；最大限制是@@空氣阻隔音波傳導@@。",
+      "prose": "右圖為「同一位病人」分別拍攝臥床 AP view（左）與站立 PA view（右），左側心臟影明顯胖了一圈且橫膈偏高——如果沒確認拍攝角度，極容易誤診成心臟擴大或心衰竭！",
       "bullets": [
         {
-          "head": "胸腔穿刺（Thoracentesis）與困難定位",
-          "body": "傳統敲診（清音→濁音）不易區分積水與肝脾，易刺傷器官出血。使用超音波導引特別適用於三大困難情境：@@積水量很少、局限性積液（loculated effusion）、積水偏腹側（有胸肌阻擋）@@。抽吸導管須接@@真空瓶@@避免空氣逆流造成醫源性氣胸。"
+          "head": "站立 PA view（標準 CXR，最清晰準確）",
+          "body": "病人站立、前胸貼緊成像板，X 光從 **背部往前胸（P→A）** 照射。由於心臟位於胸腔偏前方、最貼近片子，**心臟放大程度最小**，是臨床判讀標準。"
         },
         {
-          "head": "US-guided biopsy（軟組織結節切片）",
-          "body": "正常含氣肺在超音波下白茫茫模糊一片；但若肺部腫瘤／結節是@@軟組織密度且緊貼肋膜（subpleural）@@，反而在超音波下清楚可見，可即時導引切片。"
-        },
-        {
-          "head": "輔助診斷：氣胸與肺水腫",
-          "body": "- @@氣胸（Pneumothorax）@@：正常肺有隨呼吸滑動之 @@lung sliding@@，氣胸處滑動消失；出現與消失的交界點稱為 @@lung point@@，可精準協助抽氣。!!但氣胸首選診斷工具仍是 CXR!!，超音波僅為床邊無法移動時的輔助／排除工具。\n- @@肺水腫（Pulmonary edema）@@：含水量增加會出現明顯彗尾徵（comet-tail sign / B-lines）。"
+          "head": "臥床／坐姿 Supine AP view（重症替代）",
+          "body": "專用於 **長期臥床、加護病房（ICU）或雙腳不便無法站立者**。成像板壓在病人身後，放射源從 **前胸往背部（A→P）** 照射；心臟離片子較遠而被 **明顯放大**，且平躺亦使腹腔脹氣上頂、橫膈位置偏高。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "核醫造影（一）：V/Q scan 與 {{prof:Bone scan}} 原理及陷阱",
-      "subtitle": "Tc-99m MDP 是嵌入骨基質而非成骨細胞吸收！記熟偽陰性與 Flare-up 偽陽性",
-      "source_ref": "PPT p.17–19｜共筆 p.9–10, 21",
-      "fig_grid": true,
+      "title": "胸部超音波（一）：胸腔穿刺、困難定位與怕空氣鐵律",
+      "subtitle": "無輻射、即時床邊（real-time），抽肋膜積液必接「真空瓶」防空氣衝入釀氣胸！",
+      "source_ref": "PPT p.11–13｜共筆 p.6–7, 21",
+      "fig_pos": "right",
       "figures": [
         {
-          "image": "lec_14_fig_7.jpg",
-          "caption": "V/Q scan：上方為靜脈注射 Tc-99m MAA 的灌流掃描（Perfusion, Q），下方為吸入 Xe-133 氣體的通氣掃描（Ventilation, V）。有通氣卻無灌流（V/Q mismatch）提示肺栓塞。"
-        },
-        {
-          "image": "lec_14_fig_8.jpg",
-          "caption": "Bone scan 偽陽性經典案例（Flare-up phenomenon）：肺癌骨轉移病人接受標靶藥物 Gefitinib 治療 1 個月後，頭骨與脊椎出現更多亮點（箭頭），看似惡化實為腫瘤受控後正常骨頭強烈修復新生；3–5 個月後亮點逐漸消退。"
+          "image": "lec_14_fig_6.jpg",
+          "caption": "困難胸腔穿刺之胸腔 CT 範例：左側為局限性未自由流動的肋膜積液（loculated pleural effusion），傳統敲診難以定位，須仰賴超音波即時導引下針。"
         }
       ],
-      "panel_title": "V/Q Scan 與 Bone Scan 核心考點",
+      "panel_title": "傳統敲診風險、困難穿刺三大情境與安全操作細節",
       "bullets": [
         {
-          "head": "V/Q scan（通氣／灌流掃描）",
-          "body": "- @@V（通氣）@@：吸入放射性氣體 @@Xenon-133（Xe-133）@@。\n- @@Q（灌流）@@：靜脈注射 @@Tc-99m MAA（macro-aggregated albumin）@@。\n- @@V/Q mismatch（V 正常、Q 下降）@@提示肺栓塞（PE）。但前提是原本 V 正常（若為 COPD 病人，通氣原本就不均則難以判讀）。現代診斷 PE 的首選工具已改為快速清晰的 @@CT angiogram（CTPA）@@。"
+          "head": "優缺點與適應症（112-32：排除不明慢性咳嗽！）",
+          "body": "- **優點**：**無輻射、非侵入性、床邊即時（real-time）**，看液體與貼壁軟組織極清楚。\n- **致命缺點**：**怕空氣！** 空氣是超音波極差介質，無法穿透正常充氣肺泡。\n- 原本只用來掃軟組織，後來引入胸腔科輔助 **胸腔穿刺（Thoracentesis）**：傳統敲診分清音（resonance）轉濁音（dullness），但 **肝臟與脾臟敲起來也是濁音**，盲目下針極易刺破臟器大出血！"
         },
         {
-          "head": "{{prof:Bone scan（骨骼掃描）原理——必考陷阱！}}",
-          "body": "靜脈注射 {{past:Tc-99m MDP}}（methylene diphosphonate），其原理是顯影劑隨血流到達血流增加且有成骨作用處，並{{past:嵌入骨骼基質（bone matrix）}}中。!!考題常騙說「成骨細胞（osteoblast）大量吸收」或「癌細胞吞噬」，這些都是錯的！!!",
-          "exam": true
+          "head": "困難胸腔穿刺三大必用超音波情境（右圖）",
+          "body": "1. **積水量非常少**；2. **局限性未自由流動積液（loculated pleural effusion，呈低回音／無回音 anechoic 區域）**；3. **積液偏腹側**（被厚胸肌擋住難以敲診定位）。"
         },
         {
-          "head": "{{prof:Bone scan 兩大陷阱（特異性不高）}}",
-          "body": "- ==偽陰性（False-negative）==：{{past:pure osteoclastic}} bone metastasis（純蝕骨性轉移，只破壞骨頭、沒有新生骨質），看不到顯影蓄積，但仍可能嚴重到即將骨折，需以 X 光或 MRI 確認。\n- ==偽陽性（False-positive）==：標靶或抗癌藥物非常有效殺死癌細胞後，正常骨頭進行修復與成骨作用而更亮，稱為 {{past:Flare-up phenomenon}}（復燃現象），@@不代表疾病惡化@@。",
-          "exam": true
+          "head": "安全操作細節（舊共筆補充，老師今年未細講）",
+          "body": "請病人 **背對坐姿、雙手向前擺放拉開肩胛骨（scapula）** 避開骨頭遮擋 → 掃到積水標記 → 從 **肋骨上方進針** 避開下緣血管神經束 → **導管務必接真空瓶**（因胸腔為負壓，用一般瓶子手一鬆空氣就會吸進去釀醫源性氣胸！）。",
+          "low_priority": true
+        }
+      ]
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "胸部超音波（二）：US-guided Biopsy 與氣胸／肺水腫辨識",
+      "subtitle": "貼壁軟組織結節在超音波下現形；氣胸消失 Lung sliding 並出現關鍵 Lung point！",
+      "source_ref": "PPT p.14–15｜共筆 p.7–8",
+      "columns": [
+        {
+          "title": "US-guided Biopsy（超音波導引切片）",
+          "bullets": [
+            {
+              "head": "貼壁病灶才能「即時切片」",
+              "body": "正常充氣肺野在超音波下呈一片模糊白影；但若有一顆 **緊貼肋膜／胸壁的周邊軟組織結節（subpleural nodule）**（距離胸壁不可超過 0.5–1 cm 氣牆），超音波反而能看得一清二楚，直接邊掃邊執行 **即時（real-time）經皮穿刺切片**！"
+            },
+            {
+              "head": "併發症比較（108–110 舊題補充）",
+              "body": "中央型病灶適合用 **支氣管鏡** 切片；周邊型貼壁病灶適合 **超音波／CT 導引經皮切片**，但 **經皮切片比支氣管鏡更容易併發氣胸**！",
+              "low_priority": true
+            }
+          ]
+        },
+        {
+          "title": "診斷輔助：氣胸 vs 肺水腫（PPT p.15）",
+          "bullets": [
+            {
+              "head": "正常肺 vs 氣胸（Lung sliding & Lung point）",
+              "body": "- **正常肺**：可見隨呼吸來回滑動的肋膜徵象 **Lung sliding** 與 **Comet-tail sign（彗尾徵）**。\n- **氣胸（Pneumothorax）**：空氣阻隔導致 **Lung sliding 與彗尾徵雙雙消失**！\n- **Lung point（肺點）**：Lung sliding **出現與消失的交界點**，高度確診氣胸並指引抽氣位置！（註：**診斷氣胸首選仍是 CXR**，超音波作為緊急或無法移動病患之輔助替代方案）。"
+            },
+            {
+              "head": "肺水腫（Pulmonary edema）",
+              "body": "肺泡充滿液體取代空氣，超音波白影型態改變（B-lines 增多），協助床邊快速鑑別急性喘原因。"
+            }
+          ]
         }
       ]
     },
     {
       "layout": "narrative_figure",
-      "title": "核醫造影（二）：{{prof:正子掃描（FDG-PET）與特殊追蹤劑}}",
-      "subtitle": "為何氟-18 去氧葡萄糖會被「困在」癌細胞？哪些腫瘤或器官不適用 FDG-PET？",
+      "title": "核醫造影（一）：V/Q scan 通氣—灌流掃描原理與限制",
+      "subtitle": "血管阻塞造成 V/Q mismatch；但若病人合併 COPD，假設前提即失效（CTPA 成主力）！",
+      "source_ref": "PPT p.17｜共筆 p.9, 21",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_14_fig_7.jpg",
+          "caption": "V/Q scan：上方為靜脈注射 Tc-99m MAA 的灌流掃描（Perfusion, Q），下方為吸入 Xe-133 氣體的通氣掃描（Ventilation, V）。有通氣卻無灌流（V/Q mismatch）提示肺栓塞。"
+        }
+      ],
+      "prose": "V/Q scan 透過雙核醫示蹤劑同時描繪肺泡的「氣體通氣（V）」與「微血管血流灌注（Q）」，主要用來評估是否出現 **肺栓塞（Pulmonary embolism, PE）**。",
+      "bullets": [
+        {
+          "head": "兩種核醫示蹤劑",
+          "body": "- **Ventilation（V，通氣）**：吸入具輻射之惰性氣體，如 **Xenon-133（Xe-133）**。\n- **Perfusion（Q，灌流）**：靜脈注射 **Tc-99m MAA（macro-aggregated albumin）**，微粒卡在肺微血管顯示血流。"
+        },
+        {
+          "head": "判讀假設與局限（CTPA 優勢）",
+          "body": "- **正常**：V 與 Q 匹配；**PE**：有通氣卻無灌流 → **V/Q mismatch**。\n- **關鍵前提限制**：假設原本通氣正常。若病患有 **COPD** 等氣道疾病，本來通氣就不均勻，即難以靠 V/Q mismatch 確診！\n- **羅師提醒**：臨床急性疑 PE 常首選 **CTPA**（一次閉氣掃描僅 **20 秒**，解析度高且可看血管結構）。\n- **投影片口訣**：PPT p.17 註明 High specificity, low sensitivity（口訣：**「說沒有，通常就是沒有！」**；詳細最新核醫敏感度比較請對照第 20 堂）。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "核醫造影（二）：{{prof:Bone scan}} 原理與兩大誤判陷阱",
+      "subtitle": "113–117 年年必考！Tc-99m MDP 嵌入「bone matrix」，絕不是被成骨細胞吸收！",
+      "source_ref": "PPT p.18–19｜共筆 p.9–10, 21, 23",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_14_fig_8.jpg",
+          "caption": "Bone scan 偽陽性經典案例（Flare-up phenomenon）：肺癌骨轉移病人接受標靶藥物 Gefitinib 治療 1 個月後，頭骨與脊椎出現更多亮點（箭頭），看似惡化實為腫瘤受控後正常骨頭強烈修復新生；3–5 個月後亮點逐漸消退。"
+        }
+      ],
+      "panel_title": "成像兩大假設、純破骨偽陰性與 Flare-up 偽陽性",
+      "bullets": [
+        {
+          "head": "藥劑與真正成像機轉（連考 5 年必殺！）",
+          "body": "- **藥劑**：靜脈注射 **{{past:Tc-99m MDP}}**（methylene diphosphonate 磷酸鹽類）。\n- **真正機轉**：隨血流到達 **血流增加且成骨活動（osteogenic activity）旺盛** 之處，**嵌入骨基質（bone matrix）** 中顯影！\n- **年年必考錯項（117-7/116-5/115-63/114-67/113-8）**：選項寫「**成骨細胞（osteoblast）或癌細胞會大量吸收／吞噬**」**一律是錯的！**"
+        },
+        {
+          "head": "適應症、兩大假設與低特異性",
+          "body": "主要偵測 **癌症骨轉移（bone metastasis）**；前提假設：① 骨轉移伴隨 **血流增加**；② 伴隨 **骨質破壞與新生**。缺點是 **特異性低（non-specific，比 FDG-PET 差！）**——骨折、發炎、退化或良性病灶一樣會發亮！"
+        },
+        {
+          "head": "兩大致命判讀陷阱（Pitfalls）",
+          "body": "- **偽陰性（False negative）**：發生在 **{{past:Pure osteoclastic bone mets}}**（純破骨性轉移，只破壞不造骨，即使快骨折了也不會亮！須加做 X 光或 MRI 確認）。\n- **偽陽性（False positive）＝ {{past:Flare-up phenomenon}}**（右圖經典！）：標靶藥（如 Gefitinib）**效果極佳**，癌細胞大量壞死崩解後正常骨頭瘋狂修復新生，結果治療 **1 個月後頭骨脊椎亮點反而暴增**（常於 **3–5 個月後慢慢消退**）！千萬別誤以為惡化而停掉救命神藥！",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "核醫造影（三）：{{prof:FDG-PET}} 原理、Warburg 效應與替代示蹤劑",
+      "subtitle": "18F 標記去氧葡萄糖困於細胞內；類癌低代謝用 SSTR、腦部高背景用 Acetate！",
       "source_ref": "PPT p.20–23｜共筆 p.10–11, 21–22",
       "fig_pos": "right",
       "figures": [
@@ -227,57 +260,94 @@ window.PULM_LECTURES["14"] = {
           "caption": "其他 PET tracers 應用對照：左圖肺部類癌（Lung carcinoid）葡萄糖利用率低，FDG-PET 不明顯，改用 SSTR-PET（體抑素受體）則清楚顯影；右圖大腦背景 FDG 攝取過高難以辨識病灶，改用 Lipid 類 Acetate-PET 可克服高背景問題。"
         }
       ],
-      "prose": "正子斷層攝影（PET）結合高解析度 CT（@@PET/CT@@，肺部檢查最常用）或 MRI（PET/MRI），能同時提供功能代謝與解剖定位資訊。",
+      "panel_title": "18F-FDG 代謝陷阱、其他四大類 Tracer 與 PET/CT",
       "bullets": [
         {
-          "head": "{{prof:18F-FDG 顯影原理}}",
-          "body": "大部分癌細胞對葡萄糖需求量高，會大量攝入放射性同位素標記之 {{past:18F-FDG}}（2-deoxy-2-18Fluoro-D-glucose，注意是@@氟 18@@，非氧 18；是@@去氧葡萄糖@@，非過氧化葡萄糖）。\n- FDG 進入細胞後會被 @@Hexokinase@@ 磷酸化成 @@FDG-6-P@@。\n- 但後續酵素 @@Phosphoglucose isomerase@@ 無法繼續代謝去氧結構的 FDG-6-P，因此被@@困在（trapped）癌細胞內@@蓄積形成 hot spot！",
-          "exam": true
+          "head": "成像原理（2-deoxy-2-18F-D-glucose）",
+          "body": "- 核種為 **氟-18（18F，絕非氧-18！）**，修飾成 **去氧葡萄糖（絕非過氧化葡萄糖！）**。\n- 癌細胞大量攝取 → 經 **Hexokinase（己糖激酶）** 磷酸化變 **FDG-6-P** → 但因缺氧原子，**無法被 Phosphoglucose isomerase 繼續代謝**，遂大量卡在癌細胞裡發亮顯影！\n- **Warburg effect（108 舊題）**：癌細胞 **並非粒線體壞掉**，而是 **刻意走糖解作用** 酸化微環境並將中間產物轉化成 **脂肪酸與核苷酸** 供高速分裂！\n- **血糖過高陷阱（112-34）**：血中正常葡萄糖與 FDG 搶受體 → 造成 **偽陰性**！"
         },
         {
-          "head": "不適合 FDG-PET 的兩大情況",
-          "body": "1. @@腫瘤葡萄糖利用率過低@@：如 @@Lung carcinoid（肺類癌／神經內分泌腫瘤）@@，需改用標記體抑素受體的 @@SSTR2-PET@@。\n2. @@正常組織背景值過高@@：如@@大腦（Brain）@@本身大量消耗葡萄糖，不適合用 FDG 看腦瘤，需改用脂質類（Acetate、Choline）或胺基酸類（MET、FET、PA）tracers。\n（補充：腫瘤缺氧偵測可用 F-MISO；舊老師考題提醒：血糖過高時也會競爭抑制 FDG 攝取造成偽陰性。）"
+          "head": "替代 PET Tracers 四大應用方向（右圖必看！）",
+          "body": "1. **非糖解路徑（低糖利用率）**：**{{past:肺部類癌（Lung carcinoid）}}** 幾乎不吃 FDG → 改用 **SSTR2-PET（體抑素受體）** 超級亮！\n2. **高正常背景區域**：正常 **大腦與肝臟** 本身狂吃葡萄糖 → 腦瘤改用 **Lipid 類（Acetate, Choline）** 或 **胺基酸類（MET, FET, PA）**！\n3. **腫瘤缺氧（Tumor hypoxia）**：使用 **F-MISO**。\n4. **實驗性**：核種標記標靶藥物、免疫檢查點抑制劑。"
+        },
+        {
+          "head": "PET/CT 與 PET/MRI 結合優勢",
+          "body": "單純 PET 為功能影像但 **解剖解析度差**；臨床肺部檢查最常結合高解析度 CT（**PET/CT**）精準對位病灶！"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "支氣管鏡（Bronchoscopy）與肋膜腔鏡（Pleuroscopy）",
-      "subtitle": "認識軟硬式支氣管鏡、三大通道、EBUS 縱隔淋巴結採樣與肺泡蛋白質沉著症「洗肺」",
-      "source_ref": "PPT p.24–34｜共筆 p.12–16, 22",
-      "fig_pos": "left",
+      "title": "支氣管鏡（Bronchoscopy）：剛性 vs 軟式、三通道與 EBUS",
+      "subtitle": "鏡子伸進氣管看不到管壁外——前端加裝超音波 EBUS 就能精準穿刺縱隔淋巴結！",
+      "source_ref": "PPT p.24–30｜共筆 p.12–14, 22",
+      "fig_pos": "right",
       "figures": [
         {
           "image": "lec_14_fig_10.jpg",
           "caption": "EBUS（支氣管內超音波）示意圖：在軟式支氣管鏡前端加裝超音波探頭，能穿透氣管壁即時看見並精準針吸採樣氣管旁的縱隔腔腫大淋巴結。"
         }
       ],
-      "panel_title": "內視鏡檢查與治療應用精要",
+      "panel_title": "兩類管鏡、三大通道與四大診斷延伸技術",
       "bullets": [
         {
-          "head": "硬式 vs 軟式支氣管鏡",
-          "body": "- @@Rigid（硬式）@@：管徑大、需@@全身麻醉@@與頸部伸展，耗人力但方便止血、取大異物與處置氣道。\n- @@Flexible（軟式）@@：不需全身麻醉，一般檢查室即可執行，具三大通道：@@light source（光源）、camera（攝影）、working channel（工作通道）@@——可伸入夾子（forceps）、刷子（brush）、針（needle）與灌洗沖水。"
+          "head": "剛性（Rigid）vs 軟式（Flexible）支氣管鏡",
+          "body": "- **Rigid（硬式）**：管徑粗、操作難度高、病人頸部需伸展且 **必須全身麻醉**；耗時耗力但方便醫師處置大異物、大量咳血或放支架。\n- **Flexible（軟式）**：細且可彎曲、**不需全身麻醉**（一般檢查室即可進行，清醒鎮靜即可）。"
         },
         {
-          "head": "進階定位與治療性應用（Therapeutic Bronchoscopy）",
-          "body": "- @@Autofluorescence（自體螢光）@@：腫瘤組織與正常黏膜波長不同，會出現 loss of fluorescence。\n- @@EBUS@@：解決支氣管鏡看不到氣管外的盲點，針對縱隔腔淋巴結與周邊小病灶精準定位取樣。\n- @@治療應用@@：夾取異物、氣道腫瘤雷射／電燒／冷凍／放置支架，以及為 @@肺泡蛋白質沉著症（PAP）@@ 執行全肺灌洗（洗肺）。"
+          "head": "三大內部通道（Channels）與四大取樣器械",
+          "body": "多從口腔（或鼻腔）進入，事先必看 CT 確認病灶位置。三大通道：**① Light source（光照）、② Camera（攝影）、③ Working channel（工作通道）**。四大操作：**A 夾子（biopsy）、B 刷子（cytology 刷檢）、C 針（TBNA 穿刺）、D 沖水回收（BAL 灌洗）**。"
         },
         {
-          "head": "肋膜腔鏡（Pleuroscopy）",
-          "body": "於胸壁開小洞進入肋膜腔進行切片、引流與肋膜沾黏術；臨床偏好近端硬、遠端可彎曲的 @@Semi-rigid pleuroscope（半硬式）@@（軟式支氣管鏡在肋膜腔不易操控且易損壞）。"
+          "head": "三大進階診斷延伸技術（右圖為 EBUS）",
+          "body": "- **Autofluorescence bronchoscopy（自體螢光）**：異常／癌前組織螢光波長改變，呈現紫紅或 **loss of fluorescence**（老師未細講）。\n- **導引切片（Real-time X-ray / 超音波輔助）**：克服末端細支氣管太細鏡頭進不去的限制。\n- **EBUS（支氣管內超音波，右圖）**：前端加裝超音波探頭，穿透氣管壁即時定位並針吸採樣 **縱隔腔／氣道旁腫大淋巴結與周邊小病灶**！"
+        }
+      ]
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "治療性支氣管鏡（洗肺 PAP）與肋膜腔鏡（Pleuroscopy）",
+      "subtitle": "從夾異物、支架、雷射到「洗肺」；肋膜腔鏡胸壁打洞直視切片與沾黏術！",
+      "source_ref": "PPT p.31–34｜共筆 p.14–16, 22, 27–28",
+      "low_priority": true,
+      "columns": [
+        {
+          "title": "治療性支氣管鏡 ＆ 傳統適應症（舊題補充）",
+          "bullets": [
+            {
+              "head": "四大治療性介入（PPT p.31）",
+              "body": "1. **移除異物**（夾子／網子）。\n2. **洗肺（全肺灌洗）**：治療 **肺泡蛋白沉著症（PAP）**，沖洗出堆積如表面張力素的白色蛋白物質（抽出液越洗越清澈！）。\n3. **暢通氣道腫瘤狹窄**：雷射、電燒、冷凍治療、氣球擴張。\n4. **置放氣道支架**：防止氣道再度塌陷堵塞。",
+              "low_priority": true
+            },
+            {
+              "head": "傳統適應症（108–110 舊題，近年未提）",
+              "body": "**慢性咳嗽（>8 週）、不明咳血、局部 wheezing、同部位反覆肺炎、持續肺塌陷、氣管食道／支氣管肋膜瘻管（TEF/BPF）**、肺或縱隔採樣。**排除**：單純氣胸、肺栓塞、雙側瀰漫 rales/wheezing！",
+              "low_priority": true
+            }
+          ]
         },
         {
-          "head": "舊老師常考適應症與切片比較（這兩年未提）",
-          "body": "（舊老師考點，僅供參考）支氣管鏡適應症包含慢性咳嗽（> 8 週）、不明原因咳血、局部喘鳴（localized wheezing）、同部位反覆肺炎、局部肺塌陷等（不含氣胸與雙側喘鳴）。中央病灶適合支氣管鏡切片；周邊病灶須緊貼肋膜（無空氣阻擋）才可用超音波導引經皮切片，且經皮切片比支氣管鏡更容易併發氣胸。",
-          "low_priority": true
+          "title": "Pleuroscopy（肋膜腔鏡，PPT p.32–34）",
+          "bullets": [
+            {
+              "head": "器械差異：半硬式 vs 軟式",
+              "body": "- **Semi-rigid pleuroscope（半硬式，主流）**：近端硬好施力、遠端軟可轉彎探查。\n- **Flexible bronchoscope（軟式借用）**：在寬大肋膜腔不易控制且易損壞，並非每家醫院常用。",
+              "low_priority": true
+            },
+            {
+              "head": "檢查方式與功能",
+              "body": "在 **胸壁開小洞** 置入導管後伸進腔鏡，可直接 **目視肋膜結節／凹凸不平（如懷疑間皮瘤 mesothelioma！）** 並執行 **精準切片、肋膜沾黏術（pleurodesis）及積液引流**。",
+              "low_priority": true
+            }
+          ]
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "肺功能（一）：Spirometry 與{{prof:肺容積（TLC）}}測量",
-      "subtitle": "兩個以上的 volume 加起來叫 capacity；記熟四種 TLC 測法，一秒排除假選項！",
-      "source_ref": "PPT p.35–40｜共筆 p.17–19, 22",
+      "title": "肺功能檢查（一）：靜態肺容積、Spirometry 與 Flow-Volume Loop",
+      "subtitle": "普通肺量計測不到「殘氣量 RV」！FEV1/FVC < 70% 定義阻塞性氣道疾病！",
+      "source_ref": "PPT p.35–37｜共筆 p.16–18, 20, 22",
       "fig_grid": true,
       "figures": [
         {
@@ -289,24 +359,65 @@ window.PULM_LECTURES["14"] = {
           "caption": "Flow-Volume Loop 流速容積圖：上方為吐氣（正）、下方為吸氣（負）。紅色虛線為正常；黑色實線為阻塞型病患，出現尖峰流速（PEFR）下降、曲線向內凹陷，且 FEV1/FVC < 70%。"
         }
       ],
-      "panel_title": "肺量計定義與四大 TLC 測量方法（必背考點）",
+      "panel_title": "三大肺功能架構、容積定義與阻塞型凹陷曲線",
       "bullets": [
         {
-          "head": "Spirometry（測流速 flow）",
-          "body": "請病人吸飽氣後盡全力吐出，氣道阻塞（airway obstruction）之定義為 @@FEV1 / FVC < 70%@@，嚴重度再看 FEV1 佔預測值百分比（%PRED）。"
+          "head": "Pulmonary Function Test 三大項目",
+          "body": "① **Spirometry（測氣流 flow）**；② **Lung volume measurement（測靜態全肺容積 TLC）**；③ **Diffusing capacity（測擴散交換 DLCO）**。"
         },
         {
-          "head": "{{prof:測量肺容積（TLC）四大方法}}（113–117 必考）",
-          "body": "1. {{past:Body plethysmography}}（全人體體箱計 / Body Box）：利用 Boyle's law（P1V1 = P2V2）推算；因體內胃腸亦含少許氣體，可能@@些微高估@@肺容積。\n2. {{past:Helium dilution}}（氦氣稀釋法）：吸入氦氣測稀釋濃度推算 FRC；因前提是通氣均勻，遇 trapped lung 氣體進不去時會@@低估@@肺容積。\n3. @@Nitrogen washout（氮氣沖洗法）@@：老師僅列名詞，未細講。\n4. {{past:Imaging-based}}（CXR / CT / MRI）：現代常用 CT 影像積分推算。\n!!考題唯一假選項為「{{past:Carbon monoxide washout}}」——CO 是用來測 DLCO 擴散能力，不是用來測肺容積！!!",
-          "exam": true
+          "head": "靜態肺容積與容量（左圖）",
+          "body": "兩個以上的 **volume** 相加稱為 **capacity**：\n- **RV（Residual volume，殘氣量）**：用力吐氣到底仍留在肺內的氣體（**一般肺量計無法直接測得！**）。\n- **FRC（功能肺餘容量）** ＝ `ERV + RV`。\n- **TLC（全肺容量）** ＝ `IVC + RV`（IVC ＝ 用力吸氣＋吐氣容積）。"
+        },
+        {
+          "head": "Spirometry 與 Flow-Volume Loop（右圖）",
+          "body": "請病人吸飽氣再用盡全力快吐到底。圖上方（正值）為 **吐氣**、下方（負值）為 **吸氣**。\n- **Airway obstruction 定義**：`FEV1 / FVC < 70%`（第一秒吐不出七成，代表氣道變窄！）；阻塞 **嚴重程度** 則看 **FEV1 占預測值百分比（%pred）**。\n- **阻塞型特徵（黑實線 vs 紅虛線正常）**：① **尖峰流速（PEFR）下降**（吐不到最快速度）；② **吐氣曲線向內凹陷（scooping）**（尾巴拉很長吐不完！）。"
         }
       ]
     },
     {
-      "layout": "narrative_figure",
-      "title": "肺功能（二）：{{prof:Diffusing Capacity}} 與報告判讀",
-      "subtitle": "為何要測 DLCO / VA？肺切除後 DLCO 下降，但校正肺泡容積後其實正常！",
-      "source_ref": "PPT p.41–42｜共筆 p.19–20, 22",
+      "layout": "comparison_table",
+      "title": "肺功能檢查（二）：{{prof:測量 TLC 全肺容積四大方法}}",
+      "subtitle": "117-6、115-60、114-66、113-6 四連考！看到「Carbon monoxide washout」直接秒選！",
+      "source_ref": "PPT p.38–40｜共筆 p.18–19, 22–23",
+      "headers": [
+        "測量方法",
+        "核心物理原理／公式",
+        "誤差方向與原因",
+        "考試重點"
+      ],
+      "rows": [
+        [
+          "**1. Body plethysmography**\n（全人體體箱計 / Body Box）",
+          "密閉箱內藉壓力容積變化，套 **波以耳定律 `P1V1 = P2V2`** 反推肺容積。",
+          "**略為高估（overestimate）**\n誤把 **胃腸道腹腔氣體** 也一起算進去了！",
+          "假設所有氣體都在肺內；不連通肺泡也測得到。"
+        ],
+        [
+          "**2. Helium dilution**\n（氦氣稀釋法）",
+          "肺內無氦氣，吸入已知濃度（~7%）氦氧氣體，藉稀釋前後濃度差算 FRC：\n`FRC = (%He初−%He末)/%He末 × Vsys`（公式不考）",
+          "**略為低估（underestimate）**\n嚴重阻塞或 **trapped lung（滯留氣體）** 氦氣進不去而漏算！",
+          "假設前提：ventilation 必須正常相通。"
+        ],
+        [
+          "**3. Nitrogen washout**\n（氮氣沖洗法）",
+          "吸入純氧逐步洗出肺內氮氣以推算總肺容積（老師未細講）。",
+          "受氣體滯留影響亦可能略低估。",
+          "無 {{past:Carbon monoxide washout}}（117-6）！"
+        ],
+        [
+          "**4. Imaging-based**\n（影像計算法）",
+          "利用 **CXR、CT（積分計算）、MRI** 三維重建估算 TLC。",
+          "依掃描切厚與吸氣配合度。",
+          "不必強制進體箱吹氣！"
+        ]
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "肺功能檢查（三）：{{prof:Diffusing Capacity（DLCO）}} 與榮總報告雙例",
+      "subtitle": "117-8、116-6、115-52、114-67、113-7 五連考！背兩項分母絕不被 WBC/PLT/BUN 騙倒！",
+      "source_ref": "PPT p.41–42｜共筆 p.19–20, 22–23",
       "fig_pos": "right",
       "figures": [
         {
@@ -314,84 +425,53 @@ window.PULM_LECTURES["14"] = {
           "caption": "台北榮總真實肺功能 DLCO 報告範例：病人因曾接受肺切除，整體 DLCO 僅達預測值 61%（偏低），但除以肺泡容積後的 DLCO/VA 達 82%（正常），證實「剩餘肺組織」本身的氣體交換功能依然良好。"
         }
       ],
-      "prose": "Diffusing capacity 使用一氧化碳（CO，通透性與 Hb 親和力極佳）來評估氧氣從肺泡穿過間質進入微血管的氣體交換效率，臨床標記為 {{past:DLCO}}。",
+      "panel_title": "公式物理意義與真實肺功能報告雙案例判讀",
+      "prose": "檢測時請受測者吸入微量 **一氧化碳（CO，通透性與 Hb 親和力極佳）** 後 **閉氣 10 秒再吐出**，機器計算被吸收掉的 CO 量作為 **肺泡—微血管氣體交換總能力（DLCO）** 的指標（差值越大代表交換越好！）。",
       "bullets": [
         {
-          "head": "{{prof:DLCO 公式變數（不考推導，必背變數！）}}",
-          "body": "公式：1/DLCO = (1/DM) ＋ (1/θVc)。影響 DLCO 的三大關鍵要素：\n- @@DM（{{past:membrane conductivity}}，間質薄膜通透性）@@：評估肺泡與微血管間質有無增厚或纖維化（如間質性肺病 ILD）。\n- @@θ（CO–Hb 化學反應速率）@@。\n- @@Vc（微血管內血紅素體積／血容量與 {{past:Hb}} 濃度）@@：貧血時 DLCO 會下降。\n- 其他：肺容積（肺切掉一葉，總交換面積減少，DLCO 下降）。\n!!絕對陷阱（113–117 連年考）：DLCO 不受「白血球總數」或「血小板總數」或「BUN」影響！!!",
-          "exam": true
+          "head": "核心公式：`1 / DLCO = (1 / DM) + (1 / θVc)`（不背公式、必背變數！）",
+          "body": "- **DM（Membrane conductivity，間質膜通透性）**：最主要想知道末端肺泡間質是否變厚阻礙交換（如 **ILD**）。\n- **θ（CO–Hb 化學反應速率）** 與 **Vc（肺泡微血管血容量）** 及 **Hb（血紅素濃度）**：**貧血時 DLCO 會顯著下降**！\n- **五連考錯項**：DLCO **絕不受 {{past:白血球（WBC）、血小板（PLT）、BUN、血糖}} 影響**！"
         },
         {
-          "head": "DLCO vs DLCO/VA 臨床判讀",
-          "body": "- {{past:DLCO/VA}}：代表@@單位體積肺泡（VA, alveolar volume）的氣體交換效率@@。\n- 若病人切除左肺但右肺健康：總 @@DLCO 下降@@，但校正肺泡面積後的 @@DLCO/VA 正常@@！\n- 若病人為瀰漫性間質纖維化或肺氣腫：@@DLCO 與 DLCO/VA 兩者皆明顯下降@@。"
+          "head": "榮總真實報告雙例：學會看 DLCO vs DLCO/VA！",
+          "body": "- **案例 A（嚴重 COPD／間質受損）**：`FEV1/FVC = 58%`（阻塞）、`DLCO = 32%`（極低）、**`DLCO/VA = 37%`（一樣極低！）** → 證實 **單位面積肺泡本身的氣體交換功能已嚴重受損**！\n- **案例 B（右圖，左肺腫瘤全切除術後）**：總 `DLCO = 61%`（偏低），但除以實際肺泡容積後的 **`DLCO/VA = 82%`（正常！）** → 證明 **剩餘的右肺本身完全健康，只是總肺面積變小了**！"
         }
       ]
     },
     {
-      "layout": "magic_drill",
-      "title": "魔法題目特訓（113–117 幾乎原題重出四大題）",
-      "subtitle": "羅永鴻醫師考點精準對應 PPT 內容，考前兩分鐘複習直接鎖定 4 題全對！",
-      "source_ref": "共筆 p.23",
-      "year": "113–117 完全考古",
-      "stem": "下列四大必出題幹，請記住「正確原理」與「每年固定挖的錯誤陷阱字眼」：",
-      "points": [
-        {
-          "head": "題型 1｜心臟旁 1 公分陰影（113-5 / 114-65 / 115-62 / 116-4）",
-          "body": "正面 CXR 發現左下側心臟旁約 1 cm 陰影，最優先處置 → 選 ==左側站立再照一張 lateral view==（檢查心臟後方盲點）。",
-          "exam": true
-        },
-        {
-          "head": "題型 2｜測量肺容積除外（113-6 / 114-66 / 115-60 / 117-6）",
-          "body": "Body plethysmography、CT 等 imaging、Helium dilution 皆可測肺容積；唯一除外 → 選 ==Carbon monoxide washout==（CO 是測 DLCO）。",
-          "exam": true
-        },
-        {
-          "head": "題型 3｜Diffusing capacity 有誤（113-7 / 114-67 / 115-52 / 116-6 / 117-8）",
-          "body": "DLCO 代表整體擴散量、DLCO/VA 代表單位體積肺泡擴散量、與 membrane conductivity 有關皆對；錯誤 → 選 ==受白血球總數／血小板總數影響==（117 年將選項改為血小板總數，依然是正解！）。",
-          "exam": true
-        },
-        {
-          "head": "題型 4｜Bone scan 與 PET 有誤（113-8 / 114-67 / 115-63 / 116-5 / 117-7）",
-          "body": "FDG 被癌細胞大量吸收、pure osteoclastic 可偽陰性、治療效果好可偽陽性（flare-up）皆對；錯誤 → 選 ==Tc-99m MDP 由成骨細胞（osteoblast）大量吸收==（正解是物理化學嵌入 bone matrix！）。",
-          "exam": true
-        }
-      ],
-      "takeaway": "羅老師出題最穩，這四題把「lateral view、CO washout、白血球／血小板總數、bone matrix（非 osteoblast 吸收）」背熟就穩穩拿分！"
-    },
-    {
       "layout": "clinical_takeaways",
-      "title": "臨床總結與考前最後檢核表",
-      "subtitle": "完整統整五大診斷工具核心重點與必殺陷阱對照",
+      "title": "考前終極檢核表與高頻記憶錨點：胸腔診斷工具必考五支柱",
+      "subtitle": "羅永鴻醫師 113–117 四大原題連考區 1 分鐘總驗收",
       "source_ref": "PPT p.1–43｜共筆 p.21–29",
       "take_homes": [
         {
-          "head": "CXR 五大視角用途",
-          "body": "PA 心影最小（標準）、AP 放大心臟；{{past:Lateral view}} 補齊心後與胸骨後 25% 盲點；Lordotic 上移鎖骨看肺尖；Decubitus 鑑別肋膜積水 vs 增厚。",
+          "head": "1. CXR 五種視角各司其職",
+          "body": "心後 1 cm → **Lateral**（補 25% 盲點）；肺尖 → **Lordotic**；CP angle 變鈍 → **Decubitus**（水多躺患側、水少躺健側）；臥床 → **Supine AP（放大心臟）**；乳頭假影 → 迴紋針。",
           "exam": true
         },
         {
-          "head": "胸部超音波核心限制",
-          "body": "無輻射即時最適合導引困難胸腔穿刺與貼壁結節切片，最大天敵是@@空氣@@；氣胸診斷首選仍是 CXR（US 僅看 lung point 輔助）。",
-          "exam": false
-        },
-        {
-          "head": "Bone Scan 原理與雙偽",
-          "body": "{{past:Tc-99m MDP}} 是嵌入 @@bone matrix@@（非成骨細胞吸收）。Pure osteoclastic → 偽陰性；標靶治療有效修復 → {{past:Flare-up}} 偽陽性。",
+          "head": "2. 超音波怕空氣",
+          "body": "無輻射即時看水與貼壁病灶，穿刺接 **真空瓶** 防氣胸；**氣胸首選 CXR**，US 見 **Lung point** 確診。",
           "exam": true
         },
         {
-          "head": "FDG-PET 滯留與特例",
-          "body": "18F-FDG 被 Hexokinase 轉為 FDG-6-P 後無法進一步代謝而滯留。低代謝（Carcinoid）改用 SSTR-PET；高背景（大腦）改用 Acetate/胺基酸 PET。",
+          "head": "3. Bone scan ＆ FDG-PET 必考陷阱",
+          "body": "**Tc-99m MDP** 嵌入 **bone matrix**（**非 osteoblast 吸收**！）；純破骨偽陰性、療效好 **Flare-up 偽陽性**。**18F-FDG** 停於 FDG-6-P；高血糖偽陰性；類癌改 **SSTR-PET**、腦改 **Acetate-PET**。",
           "exam": true
         },
         {
-          "head": "肺容積四法與 DLCO 變數",
-          "body": "TLC 四法＝Body Box（略高估）、Helium dilution（略低估）、N2 washout、影像法（無 CO washout）。DLCO 看間質通透性、血容量、Hb，!!無關白血球／血小板／BUN!!。",
+          "head": "4. TLC 測量四法（排除 CO washout！）",
+          "body": "① **Body box**（略高估）；② **Helium dilution**（略低估）；③ **Nitrogen washout**；④ **Imaging (CXR/CT/MRI)**。絕無 Carbon monoxide washout！",
+          "exam": true
+        },
+        {
+          "head": "5. DLCO 與 DLCO/VA",
+          "body": "`1/DLCO = 1/DM + 1/(θVc)`，受膜通透性、Hb、Vc、肺容積影響；**無關 WBC/PLT/BUN/血糖**。肺切除看 **DLCO/VA 正常**；實質受損則兩者皆低。",
           "exam": true
         }
       ],
-      "mnemonic_title": "秒殺口訣錨點",
-      "mnemonics": "- CXR 視角秒記：==心旁看側（Lateral）、肺尖仰頭（Lordotic）、鈍角側躺（Decubitus）、躺拍變大（AP）==。\n- 骨掃描禁忌語：==嵌入基質（Matrix），不是細胞吃（Osteoblast）==！\n- 肺容積四法：==體箱、氦氣、氮沖、影像（沒有一氧化碳 CO）==。\n- DLCO 公式三寶：==DM（間質薄膜）＋ θ（結合率）＋ Vc（紅血球血容／Hb）==；白血球、血小板、BUN 全出局。"
+      "mnemonic_title": "羅永鴻單元秒殺口訣",
+      "mnemonics": "- **心後找 Lateral、肺尖找 Lordotic、積水找 Decubitus**\n- **Bone scan 住進基質（Matrix），不是給細胞吃（Osteoblast）**\n- **TLC 沒有 CO washout**（只有 **N2** washout ＋ **He** dilution！）\n- **Body box 算進肚氣易高估、He 碰不到死氣易低估**"
     }
   ],
   "quizzes": [

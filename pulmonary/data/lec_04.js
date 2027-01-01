@@ -15,42 +15,43 @@ window.PULM_LECTURES["04"] = {
     {
       "layout": "editorial_lead",
       "title": "課程總覽與零基礎導讀：200 種 ILD 的「已知／未知 × UIP／非 UIP × 發炎／纖維化」",
-      "subtitle": "不要被龐大的英文縮寫嚇到——先拆成「找得到原因 vs 找不到原因」，再抓緊 UIP 與 NSIP 兩大對決",
+      "subtitle": "林芳綺醫師｜把最龐雜縮寫最多的間質性肺病拆成三條清晰軸線，從肺間質生理一路打通 IPF 與 2022 PPF",
       "source_ref": "PPT p.1–40｜共筆 p.1–23",
       "paragraphs": [
-        "瀰漫性浸潤性肺病（Diffuse Infiltrative Lung Disease），最常稱作 @@間質性肺病（Interstitial Lung Disease, ILD）@@，是超過 200 種肺部疾病的統稱，共同特色是@@雙側瀰漫性侵犯肺泡上皮與微血管內皮之間的間質（alveolar-capillary membrane）@@，導致發炎或纖維化。因為氧氣擴散受阻最先發生，病人最早出現的警訊就是@@運動時呼吸困難（dyspnea on exertion）@@。",
-        "零基礎掌握本課只需記住三組核心對決：第一是「已知病因（職業、過敏、藥物、抽菸、CTD）vs 未知病因（IIP）」；第二是「{{past:UIP}}（最常見、預後差、{{past:temporal heterogeneity}}）vs {{past:NSIP}}（第二常見、多與 CTD 相關、temporal homogeneity）」；第三是「發炎為主（類固醇有效、預後佳）vs 纖維化為主（抗纖維化藥物{{past:只延緩不逆轉}}）」。"
+        "瀰漫性浸潤性肺病（Diffuse Infiltrative Lung Disease, DILD）最常稱作@@間質性肺病（Interstitial Lung Disease, ILD）@@，並不是單一疾病，而是超過 200 種病因不同但臨床、影像、生理與病理表現「相似（≠ 相同）」的肺部疾病集合。它們共同侵犯氣體交換的核心界面——@@肺泡—微血管膜（alveolar-capillary membrane）@@，導致病人最早出現活動性呼吸困難（DOE）與氧氣交換障礙。",
+        "零基礎學習本單元不必死背 200 個病名，只需牢記三條主軸：① @@先排除已知病因@@（職業/環境、藥物、抽菸、結締組織疾病 CTD）；② @@未知病因中抓出 UIP 與非 UIP@@（只有「未知原因＋典型 UIP」才能稱為特發性肺纖維化 IPF）；③ @@依「發炎 vs 纖維化」光譜決定用藥與預後@@（發炎為主用類固醇與免疫抑制劑，纖維化為主用抗纖維化藥物）。"
       ],
       "bullets": [
         {
-          "head": "抽菸相關 ILD 必分兩組",
-          "body": "與抽菸「強烈相關」三病：{{past:RB-ILD}}、DIP（新名 AMP）、{{past:PLCH}}；抽菸僅為「危險因子」四病：{{past:IPF}}、CPFE、AEP、Goodpasture 相關 DAH。",
+          "head": "核心觀念一：UIP ≠ IPF",
+          "body": "UIP（尋常性間質性肺炎）是一種==病理與 HRCT 型態==，可由 CTD、慢性 HP、藥物或石綿引起；{{past:IPF}} 一定是 {{past:UIP}}，但找不到任何原因的 UIP 才能叫 IPF。",
           "exam": true
         },
         {
-          "head": "IPF ＝ 未知原因 ＋ UIP",
-          "body": "{{prof:IPF 病理一定是 UIP，但 UIP 不等於 IPF}}（CTD、藥物、慢性過敏性肺炎也能表現 UIP）；在所有 IIP 中僅 {{past:IPF}} 與 {{past:AIP}} 不必靠外科切片即可診斷。",
+          "head": "核心觀念二：抽菸相關三寶 vs 四大風險",
+          "body": "強烈相關（Smoking-related ILD）：@@RB-ILD、DIP（現名 AMP）、PLCH@@；僅為危險因子：@@IPF、CPFE、AEP、Goodpasture 相關 DAH@@。",
           "exam": true
         },
         {
-          "head": "HRCT 與 Honeycombing（必考）",
-          "body": "HRCT 最佳切片厚度為 @@1–1.5 mm@@；UIP 四大特徵強調胸膜下且{{prof:下肺葉為主}}（apico-basilar gradient）的 {{past:honeycombing}}、網狀變化與牽拉性支氣管擴張。",
+          "head": "核心觀念三：HRCT 看 UIP 與 Honeycombing",
+          "body": "{{prof:HRCT 最佳切厚 1–1.5 mm}}，UIP 必背{{prof:胸膜下＋下肺葉遞增}}（apico-basilar gradient）的 {{past:honeycombing}}、網狀變化與牽拉性支氣管擴張。",
           "exam": true
         },
         {
-          "head": "IPF/PPF 抗纖維化藥物",
-          "body": "{{past:Pirfenidone}}（抑 TGF-β）與 {{past:Nintedanib}} 療效相當，能減緩 FVC 下降並降低 {{past:IPF-AE}}，但!!絕無法逆轉纖維化或中止病程!!。"
+          "head": "核心觀念四：治療光譜與抗纖維化目標",
+          "body": "發炎為主（OP、HP、Cellular NSIP）用類固醇效果好；纖維化為主（IPF、Non-IPF PPF）用 Pirfenidone／Nintedanib，==只能延緩惡化、絕不能逆轉或中止進程==。",
+          "exam": true
         }
       ],
-      "exam_focus": "林芳綺醫師自 110 級以來高頻核心考點：\n1. ==抽菸相關 ILD==：強烈相關（{{past:PLCH}}、{{past:RB-ILD}}、DIP/AMP）vs 僅風險因子（{{past:IPF}}、CPFE、AEP、DAH）。\n2. ==各種 IIP 預後與特徵==：致死率最高為 {{past:AIP}}（表現 DAD）；預後最佳為 {{past:OP}}（類固醇反應佳）；{{past:女性 LIP}} 配 {{past:Sjögren's syndrome}}。\n3. ==UIP vs NSIP vs IPF==：IPF 必為 {{past:UIP}}（非 NSIP）、無肺外症狀、病程難預測、{{past:temporal heterogeneity}}；NSIP 預後較佳且常見於 CTD。\n4. ==HRCT 與 PPF 治療==：UIP 的 {{past:honeycombing}} 以下肺葉為主（若出現明顯 GGO、mosaic、pleural effusion 則排除 UIP）；{{past:crazy-paving}} 鑑別排除 {{past:LAM}}；{{past:IPF-AE}} 不可隨意開刀切片；抗纖維化藥只延緩不逆轉。",
-      "skip_scope": "以下內容老師今年未細講或已刪減（了解大意即可）：\n1. 藥物誘發 ILD 完整長名單（往年曾考清單，今年主要強調原則與代表藥 {{past:Amiodarone}}，另如 Bleomycin、anti-CD20、Sirolimus 等僅作了解）。\n2. PAP（肺蛋白沉著症）的細部病理機轉與藥物 re-challenge 爭議。\n3. MUC5B、端粒酶突變細節與研究中新藥 PDE-4 抑制劑。\n4. 109 以前舊老師考題已於題庫標註「舊老師」供觀念延伸。",
-      "study_route": "先讀 p.3 掌握 ILD 總分類與已知病因（抽菸／CTD） → p.4–6 徹底弄懂五大 IIP 預後排行、UIP vs NSIP 病理與潛在病因 → p.7–8 攻克 HRCT 判讀（Honeycombing、牽拉性支氣管擴張、UIP 四大標準與排除條件）→ p.9–10 掌握 IPF、IPF-AE、PPF 定義與發炎／纖維化用藥光譜 → 最後用 p.11 檢核表搭配 32 題考古題實戰驗收。"
+      "exam_focus": "1. **分類與抽菸關聯**：GIP（礦工巨細胞）、HP（第四型過敏）、Drug-ILD（Amiodarone 最經典；Aspirin/Acetaminophen 極低）、Smoking 3 強相關 vs 4 危險因子。\n2. **CTD-ILD 與 IIP 預後**：CTD 最常合併 {{prof:NSIP}}（例外：女性 Sjögren 最常合併 {{past:LIP}}）；預後排序 ==OP > LIP > cNSIP > fNSIP > UIP > AIP==。\n3. **HRCT 與診斷排除**：Honeycombing 位置與牽拉性支氣管擴張、Alternative Diagnosis 排除清單、Crazy-paving 鑑別（LAM 不是）。\n4. **IPF、IPF-AE 與 PPF**：IPF-AE 死亡率 > 50% 且{{past:不可做外科切片}}；2022 Non-IPF PPF 一年三取二標準；Pirfenidone 抑制 TGF-β／TNF-α。",
+      "skip_scope": "以下內容老師課堂快速帶過或舊共筆補充，本講義仍完整講解並以灰字標示供全面學習：\n- Drug-ILD 的 **Re-challenge 爭議**與部分新型生物製劑清單（如 anti-CD20、Sirolimus）。\n- 急性快速惡化之 **anti-MDA5 皮肌炎**與 **ANCA 相關血管炎**細部免疫機轉。\n- **PAP（肺泡蛋白沉著症）**與 **MUC5B／telomerase** 分子遺傳細節。\n- 109 級以前舊老師考題已在題庫明確標註「舊老師」。",
+      "study_route": "依序精讀 p.3–4 間質生理與雙軸診斷觀念 → p.5–9 已知病因（暴露、藥物、抽菸、CTD） → p.10–15 五大 IIP、演進史與系統化診斷流程 → p.16–17 HRCT 切片厚度、Honeycombing 與 UIP 準則 → p.18–20 IPF、IPF-AE、2022 PPF 與治療光譜 → p.21–24 雙胞胎陷阱總複習、一頁速查地圖與舊老師延伸 → p.25 考前檢核表＋32 題考古驗收。"
     },
     {
       "layout": "narrative_figure",
-      "title": "ILD 總分類架構與五大「已知病因」ILD（含抽菸與 CTD 考點）",
-      "subtitle": "先排除找得到原因的 ILD，才能談「原因不明（Idiopathic）」——認識間質病變核心地圖",
-      "source_ref": "PPT p.3–11｜共筆 p.3–7, 21",
+      "title": "間質性肺病（ILD）定義、同義詞與肺間質氣體交換生理",
+      "subtitle": "為什麼肺間質纖維化時，病人最先在「運動時喘」且「氧氣比二氧化碳更早下降」？",
+      "source_ref": "PPT p.1–5｜共筆 p.3–4, 21",
       "fig_pos": "right",
       "figures": [
         {
@@ -58,110 +59,301 @@ window.PULM_LECTURES["04"] = {
           "caption": "ILD 總分類樹狀圖：先區分為左側「Etiology known（無機/有機暴露、藥物、抽菸、結締組織病 CTD）」與右側「Etiology unknown（罕見如 LAM、肉芽腫如 Sarcoidosis、以及核心的 Idiopathic interstitial pneumonias, IIP）」。"
         }
       ],
-      "prose": "ILD 中的 @@interstitium（間質）@@ 即肺泡上皮與微血管內皮之間的結締組織（alveolar-capillary membrane），正常極薄以利氣體交換。一旦發炎結疤，@@氧氣交換受損比二氧化碳更早出現@@。",
+      "prose": "臨床文獻與教科書常混用多個名詞來指涉這群瀰漫性且雙側對稱侵犯肺部的疾病。了解它們的字根與解剖位置，能幫你在讀英文考題與論文時瞬間對位。早期醫學史上還曾以兩位醫師名字合稱為 @@Hamman-Rich Syndrome@@（現今認為即為猛爆性的 AIP）。",
       "bullets": [
         {
-          "head": "職業與環境暴露（GIP vs HP）",
-          "body": "- @@GIP（巨細胞間質性肺炎）@@：吸入金屬粉塵/無機塵（如矽肺症、塵肺症），病理見 giant cell，是最早被移出「原因不明」分類的 ILD。\n- {{past:HP（過敏性肺炎）}}：吸入有機過敏原（鳥類排泄物、黴菌、乾草）引發第四型過敏反應；@@找出並遠離過敏原可治癒，急性期類固醇效果極佳@@（115-20 考點）。"
+          "head": "五大常見同義詞（Synonyms）",
+          "body": "- **Infiltrative lung disease**（浸潤性肺病）\n- @@Interstitial lung disease (ILD)@@（間質性肺病——最常用代表名）\n- **Diffuse interstitial lung disease (DILD)**（瀰漫性間質性肺病）\n- **Diffuse parenchymal lung disease (DPLD)**（瀰漫性肺實質疾病；parenchyma 指執行核心氣體交換功能的肺泡）\n- **Diffuse parenchymal and interstitial lung disease (DPILD)**（強調同時累及間質與實質）"
         },
         {
-          "head": "{{prof:藥物誘發 ILD}}（Drug-implicated ILD）",
-          "body": "代表天王級藥物為 {{past:Amiodarone}}（亦可見於 Bleomycin 等化療藥）。診斷三要件：@@用藥後才發病（時間因果）、排除其他原因（感染/自體免疫）、停藥後明顯改善@@（多數停藥即可逆，不必用類固醇；re-challenge 仍有爭議，了解即可）。"
+          "head": "Interstitium（間質／肺泡—微血管膜）微細構造",
+          "body": "即肺泡上皮細胞（alveolar epithelial cell）基底膜與微血管內皮細胞（endothelial cell）基底膜之間的結締組織空間，又稱 @@alveolar-capillary membrane@@。正常時非常薄，主要由 @@fibroblasts（纖維母細胞）與 collagen（膠原蛋白）@@ 構成，負責提供肺泡結構支撐並縮短氣體擴散距離。"
         },
         {
-          "head": "{{prof:Smoking-related ILD（年年高頻！）}}",
-          "body": "病理特徵為含焦油的@@金黃色肺泡巨噬細胞@@。務必區分兩群：\n- ==強烈流行病學相關（三病）==：{{past:RB-ILD}}、{{past:DIP}}（新名 AMP）、{{past:PLCH}}（上肺葉結節囊腫）。\n- ==抽菸僅為危險因子（四病）==：{{past:IPF}}、CPFE（纖維化合併肺氣腫）、AEP（急性嗜酸性肺炎）、Goodpasture 相關 DAH。",
-          "exam": true
+          "head": "為何氧氣先壞、二氧化碳很晚才壞？",
+          "body": "當間質發炎水腫或結疤纖維化變厚時，氣體擴散距離大幅增加。由於@@二氧化碳的擴散能力約為氧氣的 20 倍@@，氧氣擴散最先受阻，因此病人早期就會在需氧量上升的運動時出現低血氧與@@活動性呼吸困難（Dyspnea on exertion, DOE）@@，這是最重要的早期警訊；而二氧化碳滯留（hypercapnia）通常要到極末期才會出現。"
         },
         {
-          "head": "{{prof:CTD-ILD（自體免疫疾病相關）}}",
-          "body": "約 @@40%–50% 的 CTD 患者會合併 ILD@@，且肺部症狀常早於關節或皮膚表現好幾年！\n- 高發生率：全身性硬化症（SSc）、類風濕關節炎（RA）、皮肌炎/多發性肌炎（DM/PM；東亞特別注意 @@anti-MDA5 抗體相關急進性纖維化@@）。SLE 發生率相對較低。\n- 合併型態：@@一般 CTD 最常見 NSIP@@；特例 {{past:Sjögren's syndrome 最常合併 LIP}}！若 ILD 合併肋膜積水，高度提示為 CTD 所致。"
+          "head": "「間質型」vs 少見「肺泡充填型（Alveolar filling）」",
+          "body": "絕大多數 ILD 侵犯呼吸細支氣管、肺泡壁與相伴血管，表現為間質發炎或纖維化；僅少部分病灶主要堆積在肺泡腔內（alveolar filling），例如@@肺泡蛋白沉著症（Pulmonary Alveolar Proteinosis, PAP）@@或某些伺機性感染（如 PJP）。"
         }
       ]
     },
     {
-      "layout": "comparison_table",
-      "title": "五大特發性間質性肺炎（IIP）比較與預後排行榜",
-      "subtitle": "AIP 最致命、UIP 最常見、NSIP 第二常見、OP 類固醇效果最好、LIP 最罕見且配女性修格蘭氏症",
-      "source_ref": "PPT p.12–20｜共筆 p.8–12, 22",
-      "headers": [
-        "疾病名稱（縮寫）",
-        "臨床與預後定位",
-        "病理核心特徵",
-        "關鍵關聯與診斷提醒"
-      ],
-      "rows": [
-        [
-          "{{past:AIP}}\n（Hamman-Rich syndrome）",
-          "==致死率最高、預後最差==（猛爆性，類似原因不明的 ARDS）",
-          "@@Diffuse alveolar damage（DAD）@@：透明膜形成＋纖維母細胞增生",
-          "IIP 中@@不須外科切片@@即可診斷之一（可用 TBB 輔助見 DAD）"
-        ],
-        [
-          "{{past:UIP}}\n（尋常性間質性肺炎）",
-          "@@最常見@@；預後差（僅次 AIP）",
-          "厚重間質纖維化、結構破壞、{{past:temporal heterogeneity}}（正常與纖維化相鄰）",
-          "典型 HRCT 可診斷；IPF 必為 UIP，但 CTD/藥物/慢性 HP 也能呈 UIP"
-        ],
-        [
-          "{{past:NSIP}}\n（非特異性間質性肺炎）",
-          "@@第二常見@@；預後明顯優於 UIP（@@cellular ＞ fibrotic ＞ UIP@@）",
-          "@@Temporal homogeneity@@（均勻一致的發炎或纖維化）",
-          "最常見原因為 CTD；需靠@@外科肺切片（surgical lung biopsy）@@確診"
-        ],
-        [
-          "{{past:LIP}}\n（淋巴球性間質性肺炎）",
-          "@@最罕見@@；相對良性但不可逆（可見 cystic change）",
-          "淋巴球與漿細胞浸潤間質",
-          "男性多原發；{{past:女性最常見 Sjögren's syndrome}}（另含 HIV、SLE）"
-        ],
-        [
-          "{{past:BIP / COP / BOOP}}\n（器質化肺炎 OP）",
-          "==預後最佳！==（表現似肺炎但抗生素無效）",
-          "肺泡腔內未成熟纖維母細胞聚成 polypoid",
-          "對@@類固醇治療反應極佳@@；歐洲稱 COP、美國稱 BOOP"
-        ]
+      "layout": "contrast_columns",
+      "title": "ILD 的四大臨床評估維度與「臨床診斷 vs 病理診斷」雙軸觀念",
+      "subtitle": "為何同一種臨床診斷可能有不同切片結果，而同一張 UIP 切片也可能來自不同疾病？",
+      "source_ref": "PPT p.5–7, 12–13｜共筆 p.4–5, 12",
+      "columns": [
+        {
+          "title": "ILD 高度異質性的四大維度",
+          "prose": "超過 200 種 ILD 無法用單一標準概括，臨床評估必須同時從四個面向切入（且病因清單持續擴增，近乎無窮多種）：",
+          "bullets": [
+            {
+              "head": "1. 病因（Etiology）",
+              "body": "分為@@已知病因（Known cause）@@（職業環境暴露、藥物、抽菸、結締組織病 CTD）與@@未知病因（Unknown / Idiopathic）@@。"
+            },
+            {
+              "head": "2. 氣體交換障礙可逆性（Reversibility）",
+              "body": "若為發炎主導且能移除致病因子（如早期的 HP 或停用致病藥物），傷害可能@@可逆（reversible）@@；一旦進入末期纖維化與 honeycombing 則@@不可逆（irreversible）@@。"
+            },
+            {
+              "head": "3. 臨床病程（Clinical course）",
+              "body": "涵蓋急性（acute，如 AIP、AEP）、亞急性（subacute，如 COP、HP）到慢性漸進（chronic，如 IPF、fNSIP）。"
+            },
+            {
+              "head": "4. 預後差異（Prognosis）",
+              "body": "預後相對佳（fair）：@@Sarcoidosis、OP、HP@@；預後極差（poor）：@@IPF、AIP@@。"
+            }
+          ]
+        },
+        {
+          "title": "核心觀念：Pneumonia ≠ Pneumonitis ＆ 雙軸診斷",
+          "prose": "林醫師在進入各論前特別釐清兩個極易混淆的字眼，並強調「臨床 × 病理」交錯對應的核心思維：",
+          "bullets": [
+            {
+              "head": "Pneumonia vs Pneumonitis",
+              "body": "@@Pneumonia（肺炎）@@指找得到感染性病原體（細菌、病毒、黴菌）；@@Pneumonitis（間質性肺炎／非感染性肺炎）@@指非感染性原因（過敏、藥物、自體免疫、放射線）引起的肺實質／間質發炎。"
+            },
+            {
+              "head": "臨床診斷 vs 病理診斷矩陣",
+              "body": "紅框屬於須靠@@臨床病史／檢查確診@@的疾病；藍框屬於須靠@@組織病理切片確認@@的型態。兩軸是「你中有我、我中有你」的多對多關係——@@同一臨床診斷（如 RA 或硬皮症）可能出現多種病理型態（NSIP 或 UIP）；同一病理型態（如 UIP）也可能來自 IPF、CTD、cHP 或藥物@@。"
+            },
+            {
+              "head": "完整診斷格式",
+              "body": "因此，一個嚴謹的 ILD 診斷應該同時寫出@@「臨床原因 ＋ 病理／影像型態」@@，例如：`RA-associated UIP` 或 `SSc-associated NSIP`；唯有排除所有原因且符合 UIP 時，才稱作 `IPF`。",
+              "exam": true
+            }
+          ]
+        }
       ],
       "footer": {
-        "kind": "exam",
-        "title": "預後總排序（117-22、116-22 考點！）",
-        "body": "==OP（最佳） ＞ LIP ＞ cellular NSIP ＞ fibrotic NSIP ＞ UIP ＞ AIP（最致命）==\n- 提醒：!!在 IIP 中僅「IPF（典型 UIP 影像）」與「AIP」不需要常規外科肺切片（surgical biopsy）!!，其他如 NSIP、LIP、COP 皆常須仰賴外科切片（支氣管鏡切片標本太小，無法評估 temporal heterogeneity，110-33 考點）。"
+        "kind": "basic",
+        "title": "例外提醒：哪兩種 IIP 不強制依賴外科肺切片？",
+        "body": "在所有特發性間質性肺炎（IIP）中，只有 @@AIP（臨床表現類似找不到原因的 ARDS）@@ 與 @@具有典型 HRCT UIP 特徵的 IPF@@ 不必靠外科切片就能診斷；其餘大多需要足夠大的肺切片標本（SLB）才能辨識空間分布與時間異質性。"
       }
     },
     {
-      "layout": "figure_study",
-      "title": "Katzenstein 分類、{{prof:UIP vs NSIP}} 病理與臨床條件對照",
-      "subtitle": "親眼看懂「temporal heterogeneity（正常＋纖維化並存）」與「cellular vs fibrotic NSIP」差異",
-      "source_ref": "PPT p.13, 15–16, 20｜共筆 p.8–11",
-      "fig_grid": true,
+      "layout": "criteria_checklist",
+      "title": "已知病因 ILD（一）：職業／環境暴露（GIP、HP）與藥物誘發（Drug-ILD）",
+      "subtitle": "凡能找到外部暴露源的 ILD，第一要務就是「找出元兇並立即移除」",
+      "source_ref": "PPT p.8–9｜共筆 p.5–7, 21",
+      "criteria_meta": "兩大外部暴露途徑：無機／有機粉塵吸入（GIP & HP）與全身性藥物肺毒性（Drug-ILD）",
+      "bullets": [
+        {
+          "head": "職業／環境暴露 I：Giant Cell Interstitial Pneumonia（GIP）",
+          "body": "屬於@@無機粉塵／金屬粉塵暴露@@（典型如礦工、硬金屬加工業防護不足）導致的間質性肺炎。病理切片可見特徵性的@@多核巨細胞（giant cell）@@。它是 1969 年 Liebow 分類中**第一個被找出病因並踢出特發性（idiopathic）群體**的疾病；臨床上常見相關塵肺症包括矽肺症（silicosis）與煤礦工人塵肺症（CWP）。\n- 考點提醒：{{past:GIP}} 與抽菸無關，而是與@@金屬粉塵暴露@@相關（117-23、116-21 常設為干擾選項）。",
+          "exam": true
+        },
+        {
+          "head": "職業／環境暴露 II：Hypersensitivity Pneumonitis（HP，過敏性肺炎）",
+          "body": "由重複吸入環境中的@@有機抗原@@引起肺部@@第四型過敏反應（Type IV hypersensitivity）@@。可能過敏原近乎無限多（常見為鳥類排泄物與羽毛蛋白、黴菌孢子、發霉乾草等），且同一抗原對不同體質的人反應與閾值不同。\n- 預後與治療：只要及早問出暴露史並徹底遠離過敏原，搭配{{past:類固醇治療}}（特別是急性／亞急性期），病情有機會完全改善甚至治癒；反之若演變為慢性纖維化 HP（fibrotic HP），影像與預後可能非常接近 UIP/IPF。",
+          "exam": true
+        },
+        {
+          "head": "{{prof:Drug-implicated ILD（藥物誘發性間質性肺病）}}",
+          "body": "致病藥物清單持續擴增，是最常見的可逆性 ILD 之一，早期發現並停藥後往往不需類固醇即可自行改善。必須牢記@@三大診斷必要條件@@：\n1. **時間因果關係（Temporal relationship）**：肺部症狀與影像異常必須在開始用藥後才出現。\n2. **排除其他病因**：確實排除感染、心臟衰竭與自體免疫疾病。\n3. **停藥後顯著改善**：停用可疑藥物後（併用或未併用類固醇）臨床與影像好轉。"
+        },
+        {
+          "head": "高頻藥物考點對照（Amiodarone vs 低風險藥物）",
+          "body": "- **高肺毒性經典代表**：{{past:Amiodarone}}（抗心律不整天王，109–111 連考）、@@Bleomycin@@（化療藥）、Methotrexate、Nitrofurantoin。\n- **極低風險對照（舊題正解）**：{{past:Aspirin}}（111-35 申覆定案最低）與 {{past:Acetaminophen}}（110-32）；維生素 Ascorbic acid、Thiamin 亦極低。\n- 灰字補充（今年未細列）：新型標靶與免疫抑制劑如 `anti-CD20 monoclonal antibodies`（Rituximab）、`Sirolimus`（mTOR 抑制劑）同樣具有肺毒性。",
+          "exam": true
+        },
+        {
+          "head": "Re-challenge（重新投藥）的臨床爭議（今年未細講，供參考）",
+          "body": "過去原則上認為藥物一旦引起 ILD 便終生禁用，但隨著抗癌標靶與免疫療法越來越多，若該藥物屬於救命且無替代選擇，臨床上正重新討論在嚴密監測與類固醇保護下進行 re-challenge 的利弊權衡。",
+          "low_priority": true
+        }
+      ],
+      "trap": {
+        "kind": "exam",
+        "title": "考古陷阱提示（111-35 Aspirin 申覆）",
+        "body": "雖然部分教科書將廣泛類型的 NSAIDs 列於藥物肺毒性名單，但林醫師歷屆題申覆後明確判定 **Aspirin** 引發間質性肺炎的機率遠低於 Amiodarone 與 Bleomycin；作答時務必比較相對風險高低。"
+      }
+    },
+    {
+      "layout": "comparison_table",
+      "title": "已知病因 ILD（二）：抽菸相關間質性肺病（Smoking-related ILD）",
+      "subtitle": "嚴格區分「強烈流行病學相關（主因）」與「抽菸僅為危險因子（Risk Factor）」兩大族群",
+      "source_ref": "PPT p.10｜共筆 p.7, 21",
+      "headers": [
+        "類別與疾病名稱",
+        "抽菸關聯強度",
+        "病理／影像核心特徵與關鍵考點"
+      ],
+      "rows": [
+        [
+          "**RB-ILD**\nRespiratory bronchiolitis-associated ILD",
+          "{{prof:強烈相關（主因）}}",
+          "呼吸細支氣管內與周圍充滿@@含焦油的金黃色肺泡巨噬細胞（tar-laden alveolar macrophages）@@；戒菸為首要治療，預後通常良好。"
+        ],
+        [
+          "**DIP → 現改名 AMP**\nDesquamative interstitial pneumonia\n（Alveolar macrophage pneumonia）",
+          "{{prof:強烈相關（主因）}}",
+          "因病理上其實是大量@@巨噬細胞瀰漫充填肺泡腔@@而非上皮脫屑，現今已正名為 AMP；對戒菸與類固醇反應多半不錯。"
+        ],
+        [
+          "**PLCH**\nPulmonary Langerhans cell histiocytosis",
+          "{{prof:強烈相關（主因）}}",
+          "好發年輕吸菸者，以上中肺葉為主之結節進展為@@厚薄不一的奇形囊腫（bizarre cysts）@@；幾乎所有病人都有吸菸史（115-16 正解 {{past:PLCH}}）。"
+        ],
+        [
+          "**IPF**\nIdiopathic pulmonary fibrosis",
+          "{{prof:危險因子（非主因）}}",
+          "老化 >50 歲男性為主，抽菸增加罹病與惡化風險；注意若考題選項僅含 IPF 與其他無關病（如 117-23、116-21），{{past:IPF}} 即為相對最相關者！"
+        ],
+        [
+          "**CPFE**\nCombined pulmonary fibrosis and emphysema",
+          "{{prof:危險因子（非主因）}}",
+          "上肺葉呈現肺氣腫、下肺葉呈現肺纖維化；肺活量（FVC）看似正常但 **DLCO 極度下降**且常合併嚴重肺高壓。"
+        ],
+        [
+          "**AEP**\nAcute eosinophilic pneumonia",
+          "{{prof:危險因子（非主因）}}",
+          "常發生於近期剛開始抽菸或大量暴露煙塵者，表現為急性發燒、雙側浸潤與 BAL 嗜酸性球顯著升高，對類固醇反應極佳。"
+        ],
+        [
+          "**DAH in Goodpasture syndrome**\n瀰漫性肺泡出血",
+          "{{prof:危險因子（非主因）}}",
+          "抽菸會破壞肺泡基底膜微血管完整性，使抗 GBM 抗體更容易造成反覆肺泡出血。"
+        ],
+        [
+          "**易混淆非抽菸疾病（考古干擾項）**\nLAM / NSIP / Sjögren / Sarcoidosis / GIP / LIP",
+          "無強烈相關",
+          "特別注意：**LAM** 好發年輕女性且與抽菸無關；**NSIP** 多與 CTD 有關；**Sjögren**（114s-34）常伴 LIP；**GIP** 與金屬粉塵有關。"
+        ]
+      ],
+      "footer": {
+        "kind": "mnemonic",
+        "title": "秒殺判題邏輯：先看選項中有沒有「三寶」，沒有才選「四風險」",
+        "body": "① 題目若問「最相關」且選項出現 **RB-ILD / DIP (AMP) / PLCH** → 必選它們（115-16 選 PLCH）；② 若無三寶但有 **IPF**（117-23、116-21）→ 選 IPF；③ 若問「相關性比較小」（114s-33、113-67）→ 抓 **NSIP / Sjögren / LAM / LIP / GIP / Sarcoidosis**！"
+      }
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "已知病因 ILD（三）：結締組織疾病相關肺病（CTD-ILD）",
+      "subtitle": "約 40–50% 的 CTD 患者合併 ILD，且往往是導致殘障與死亡的主要原因",
+      "source_ref": "PPT p.11, 17, 20, 35｜共筆 p.7, 11, 21",
+      "columns": [
+        {
+          "title": "核心流行病學與臨床警訊",
+          "bullets": [
+            {
+              "head": "高盛行率且決定預後",
+              "body": "雖然 ILD 很少被列進風濕免疫科的診斷標準內，但高達 @@40–50% 的 CTD 病患@@在病程中會併發 ILD，更是決定發病率（morbidity）與死亡率（mortality）的最主要原因。"
+            },
+            {
+              "head": "肺部症狀可能早好幾年出現",
+              "body": "呼吸喘、乾咳等肺部表現常常是 CTD 的@@第一個臨床線索@@（甚至比關節炎、雷諾氏現象、皮膚變化早出現數年），部分患者甚至終身僅表現肺部症狀。"
+            },
+            {
+              "head": "何時要高度懷疑 CTD 而非 IPF？",
+              "body": "若 ILD 同時合併@@肺外系統症狀@@（關節炎、皮疹如皮肌炎的 **Gottron's signs / papules**、乾燥症 sicca complex）或@@肺外胸腔侵犯@@（如 **pleural effusion、pleural thickening、氣道或血管異常**），則應高度懷疑為 CTD-ILD，而非侷限於肺部的 IPF！",
+              "exam": true
+            },
+            {
+              "head": "東亞特有的急遽惡化警示（今年未細講，供參）",
+              "body": "若遇 @@ANCA-associated vasculitis@@ 合併瀰漫性肺泡出血（DAH），或東亞較常見的 @@anti-MDA5 抗體相關無肌病性皮肌炎（amyopathic DM）@@ 合併肺纖維化，疾病可能極度猛爆、迅速演變為呼吸衰竭，死亡率極高。",
+              "low_priority": true
+            }
+          ]
+        },
+        {
+          "title": "各類 CTD 最常見合併的 ILD 型態",
+          "bullets": [
+            {
+              "head": "整體最常見：NSIP",
+              "body": "絕大多數 CTD（包含全身性硬化症 **SSc**、皮肌炎／多發性肌炎 **DM/PM**、混合型結締組織病 **MCTD**）最常合併的 ILD 病理型態為 {{prof:NSIP}}。",
+              "exam": true
+            },
+            {
+              "head": "高頻特例 1：類風濕性關節炎（RA）",
+              "body": "是少數較常以 @@UIP@@ 表現的 CTD（尤其 anti-CCP 抗體效價高者），且容易進展為 PPF，預後較差。",
+              "exam": true
+            },
+            {
+              "head": "高頻特例 2：修格蘭氏症候群（Sjögren）",
+              "body": "最典型關聯型態為 {{past:LIP}}（淋巴球性間質性肺炎，114s-34 必考）；同時亦可能合併 NSIP 或 OP。",
+              "exam": true
+            },
+            {
+              "head": "全身性硬化症（SSc）與紅斑性狼瘡（SLE）",
+              "body": "- **SSc**：ILD 發生率最高族群之一（尤以 **anti-Scl-70 陽性**或 anti-centromere 陰性者易轉 PPF）。\n- **DM/PM**：常見 anti-synthetase Ab 或 anti-MDA5 Ab。\n- **SLE**：併發 ILD 比例相對較低，但偶見急性狼瘡性肺炎、DAH 或肋膜積液。"
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "kind": "exam",
+        "title": "臨床鑑別技巧：看到 ILD ＋ 肋膜積液（Pleural Effusion）",
+        "body": "單純的 UIP／IPF 極少合併肋膜積液或肋膜斑塊！一旦 HRCT 見到間質變化合併肋膜病灶，應優先排除 **CTD-ILD（如 SLE/RA）**、**藥物毒性** 或 **石綿肺症（pleural plaques）**。"
+      }
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "特發性間質性肺炎（IIP）演進史：Liebow → Katzenstein 分類",
+      "subtitle": "從 1969 年純病理分類到加入 AIP 與 NSIP，建立臨床最重要的預後排序圖",
+      "source_ref": "PPT p.12–13｜共筆 p.8, 22",
+      "fig_pos": "right",
       "figures": [
         {
           "image": "lec_04_fig_2.jpg",
           "caption": "Katzenstein 改良版 Liebow 特發性間質性肺炎分類：依病程分為急性（AIP）、亞急性（NSIP、LIP、COP、DIP/RB-ILD）與慢性（UIP）。"
+        }
+      ],
+      "prose": "當所有已知原因（暴露、藥物、抽菸、CTD）都被排除後，剩餘原因不明的 ILD 稱為 **Idiopathic Interstitial Pneumonias（IIPs）**（另有如 Sarcoidosis、LAM、PAP 屬於非 IIP 的未知原因 ILD）。理解歷史演進就能看懂各型態名稱的由來。",
+      "bullets": [
+        {
+          "head": "Liebow（1969）早期 5 分類與 GIP 除名",
+          "body": "病理學家 Liebow 最早提出 5 種 chronic（後常寫為 idiopathic）interstitial pneumonias：UIP、DIP、BIP、LIP 與 GIP。其中 **GIP（巨細胞間質性肺炎）** 最早被發現是由硬金屬／粉塵暴露所致，因此第一個被踢出特發性分類。"
         },
+        {
+          "head": "Katzenstein 現代改良分類：新增 AIP 與 NSIP",
+          "body": "後來 Katzenstein 加入兩個極關鍵的型態：猛爆致命的 @@AIP@@，以及專門收容「不像 UIP、不像 DIP、也不像 LIP」病人的第二大族群 @@NSIP@@。在所有 IIP 中，**只有 IPF 與 AIP 不須靠外科切片即可診斷**。"
+        },
+        {
+          "head": "頻率與臨床重要性速覽",
+          "body": "- **最常見**：{{prof:UIP}}（第 1 名）→ {{prof:NSIP}}（第 2 名）\n- **最致命**：{{past:AIP}}（急性發作、預後最差）\n- **最少見**：LIP（相對良性淋巴球增生）\n- **預後最佳／對類固醇最好**：{{past:COP / OP}}（Organizing pneumonia）",
+          "exam": true
+        },
+        {
+          "head": "五大 IIP 預後總排行榜（117-22、116-22、110-34 連考！）",
+          "body": "==OP (COP) > LIP > Cellular NSIP > Fibrotic NSIP > UIP (IPF) > AIP (DAD)==\n- 若題目問「死亡率最高／預後最差」：有 {{past:AIP}} 必選 AIP；沒有 AIP 時選 {{past:UIP/IPF}}。\n- 若題目問「預後最佳」：選 {{past:OP}}（117-22）。",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "narrative_figure",
+      "title": "五大 IIP 詳解（一）：猛爆致命的 AIP 與最常見的 UIP",
+      "subtitle": "AIP＝找不到原因的 ARDS；UIP 病理經典為「101 大樓旁邊有貧民窟」的時間異質性",
+      "source_ref": "PPT p.14–15, 20｜共筆 p.9–10, 22",
+      "fig_pos": "right",
+      "figures": [
         {
           "image": "lec_04_fig_3.jpg",
           "caption": "UIP 典型病理切片：清楚呈現「temporal heterogeneity（時間異質性）」——左側尚保留較正常的薄壁肺泡結構，右側則緊鄰厚重纖維化與結構破壞（師喻：101 大樓旁緊鄰貧民窟）。"
         }
       ],
-      "panel_title": "病理判讀與 UIP ≠ IPF 核心鐵律",
+      "prose": "這兩種型態分別代表 IIP 的兩個極端風險：AIP 是「幾天到幾週內急性呼吸衰竭」的最致命殺手，而 UIP 是「數年漸進纖維化且不可逆」的最常見型態。",
       "bullets": [
         {
-          "head": "UIP 病理特徵（113-69 考點）",
-          "body": "密集纖維化伴隨正常肺組織與成熟纖維化並存，即 {{past:temporal heterogeneity}}；因切片需涵蓋足夠範圍才能辨識這種異質性，故傳統上@@經支氣管鏡切片（TBB）無法確診 UIP@@。"
+          "head": "AIP（Acute Interstitial Pneumonitis，急性間質性肺炎）",
+          "body": "- **臨床定位**：猛爆型（fulminant）特發性 ILD，即昔日之 Hamman-Rich syndrome，是@@致死率最高、預後最差@@的 ILD。\n- **前驅與表現**：發病前常有類似病毒上呼吸道感染或類流感症狀，迅速進展為極像 **ARDS** 的急性呼吸衰竭（可視為找不到原因的 ARDS）。\n- **病理特徵**：@@Diffuse alveolar damage（DAD，瀰漫性肺泡損傷）@@，可見廣泛間質發炎、**透明膜（hyaline membrane）**與纖維母細胞增生（fibroblastic proliferation）。不須外科切片即可臨床＋影像／必要時 TBLB 診斷。",
+          "exam": true
         },
         {
-          "head": "{{prof:IPF 與 UIP 的單向邏輯（必考！）}}",
-          "body": "- ==IPF 一定是 UIP==（若選項寫 IPF 可能是 UIP 或 NSIP，一律打叉！）。\n- ==UIP 不一定是 IPF==（可能是 CTD-ILD［RA/SSc］、藥物毒性、慢性過敏性肺炎或石綿肺症）。",
+          "head": "UIP（Usual Interstitial Pneumonia，尋常性間質性肺炎）",
+          "body": "- **歷史轉變**：原本須靠外科肺切片診斷，現今已能透過典型 **HRCT 影像特徵**直接確立，免除切片風險。\n- **兩大病理特徵**：① 間質出現@@厚重膠原纖維化（dense fibrosis）@@並破壞正常肺泡結構；② {{past:Temporal heterogeneity（時間異質性）}}——同一張切片內緊鄰著「完全正常的薄壁肺泡」與「已嚴重結疤的末期纖維化區」（林醫師神比喻：**101 大樓旁邊緊鄰貧民窟**）。\n- **與 IPF 的關係**：{{past:IPF 病理一定是 UIP}}，但 {{past:UIP 不一定是 IPF}}（亦可見於 CTD、cHP、藥物毒性、石綿）。",
           "exam": true
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "Cellular NSIP vs Fibrotic NSIP 與 UIP 常見潛在病因",
-      "subtitle": "為何 NSIP 的預後比 UIP 好？先分辨是細胞發炎多，還是纖維化多！",
-      "source_ref": "PPT p.16, 20｜共筆 p.10–11, 22",
+      "title": "五大 IIP 詳解（二）：NSIP 兩大亞型與 UIP 潛在病因對照",
+      "subtitle": "NSIP 的關鍵在於「整片肺均勻一致（Temporal homogeneity）」，預後明顯優於 UIP",
+      "source_ref": "PPT p.16, 20｜共筆 p.10, 22",
       "fig_grid": true,
       "figures": [
         {
@@ -173,23 +365,110 @@ window.PULM_LECTURES["04"] = {
           "caption": "可表現為 UIP 病理型態的臨床疾病清單（Table 6）：除了最常見的 IPF 外，膠原血管疾病（CTD，如 RA/SSc）、藥物毒性、慢性過敏性肺炎（cHP）與石綿肺症皆可能呈現 UIP。"
         }
       ],
-      "panel_title": "一眼分辨 UIP vs NSIP",
-      "prose": "這兩者是考試最愛綁在一起比較的雙胞胎：",
+      "panel_title": "NSIP vs UIP 核心差異與潛在疾病",
+      "prose": "NSIP（Non-specific interstitial pneumonia）是@@第二常見@@的 ILD，最常見的背後原因是@@結締組織疾病／膠原血管疾病（CTD / CVD）@@，也可能是找不到原因的 idiopathic NSIP。",
       "bullets": [
         {
-          "head": "預後與對類固醇反應",
-          "body": "{{prof:cNSIP ＞ fNSIP ＞ UIP}}（cellular NSIP ＞ fibrotic NSIP ＞ UIP）。Cellular NSIP 雖少見，但對類固醇與免疫抑制劑反應極好；UIP 對類固醇反應最差。"
+          "head": "Temporal homogeneity（時間均質性）",
+          "body": "與 UIP 截然不同，NSIP 的病變在整張切片中呈@@均勻一致的變化@@——不會同一視野出現「正常肺泡＋嚴重疤痕」，而是「全部一起發炎」或「全部一起纖維化」。"
         },
         {
-          "head": "最常見的潛在原因",
-          "body": "- @@UIP 最常見原因@@：{{past:IPF}}（次為 CTD、藥物、慢性 HP）。\n- @@NSIP 最常見原因@@：@@CTD（膠原血管疾病）@@（次為 idiopathic）。"
+          "head": "兩大亞型與預後比較（★必考排序）",
+          "body": "- **Cellular NSIP（細胞型，較少見）**：以發炎細胞浸潤為主，對類固醇治療反應佳。\n- **Fibrotic NSIP（纖維化型，較常見）**：以均勻的膠原纖維化為主，預後不如細胞型，但仍勝過 UIP。\n- **預後排序**：{{prof:Cellular NSIP > Fibrotic NSIP > UIP}}。",
+          "exam": true
+        },
+        {
+          "head": "UIP 的常見潛在疾病（Table 6）",
+          "body": "包含最常見的 **IPF**，以及 **CTD（RA、SSc 等）**、**慢性過敏性肺炎（cHP）**、**藥物毒性（如 Amiodarone）** 與 **石綿肺症（Asbestosis）**；這正是 115-19 與 109-28 連年考「以上皆有可能」的核心理由。"
         }
       ]
     },
     {
+      "layout": "comparison_table",
+      "title": "五大 IIP 詳解（三）：LIP 與 BIP／COP／BOOP 完整比較",
+      "subtitle": "LIP 伴隨空洞囊腫與女性修格蘭氏症候群；OP 則是「像肺炎但抗生素無效、類固醇神效」",
+      "source_ref": "PPT p.18–19｜共筆 p.10–11, 22",
+      "headers": [
+        "比較項目",
+        "LIP（Lymphocytic IP）",
+        "BIP = COP = BOOP（Organizing Pneumonia）"
+      ],
+      "rows": [
+        [
+          "名詞解釋與地區",
+          "Lymphocytic interstitial pneumonia；最罕見但進程較慢的@@良性淋巴球增生疾病@@（非淋巴瘤 lymphoma）。",
+          "病理定義相同：**BIP**（Bronchiolitis obliterans IP）、**COP**（Cryptogenic OP，歐洲用語）、**BOOP**（Bronchiolitis Obliterans OP，美國用語）。"
+        ],
+        [
+          "病理核心特徵",
+          "肺間質廣泛浸潤成熟的@@淋巴球與漿細胞（lymphocytes & plasma cells）@@，破壞肺泡壁形成囊腫。",
+          "間質發炎＋@@肺泡腔內未成熟纖維母細胞聚集成息肉狀團塊（polypoid aggregates / Masson bodies）@@；合併細支氣管發炎阻塞（BO）。"
+        ],
+        [
+          "影像學重點",
+          "可見多發性@@空洞／囊狀變化（cystic changes）@@；屬不可逆的破壞性病變，仍會造成一定程度的肺功能損失。",
+          "常呈雙側斑塊狀 consolidation 或 GGO（易被誤認為細菌性肺炎）；少數可見 crazy-paving。"
+        ],
+        [
+          "潛在病因與族群",
+          "男女差異極大：\n- **男性**：多為 idiopathic\n- **女性**：最常見合併 {{past:Sjögren's syndrome}}（114s-34）\n- **其他**：AIDS、SLE、Amyloidosis",
+          "臨床上可分為找不到原因的 COP（idiopathic），或繼發於感染、藥物、放療、CTD 的 secondary OP。"
+        ],
+        [
+          "臨床處置與預後",
+          "進程緩慢、預後比 NSIP/UIP 好（僅次於 OP），但囊腫結構不可逆。",
+          "臨床表現酷似肺炎但@@抗生素完全無效@@，改用@@類固醇治療反應極佳@@；在五大 IIP 中預後最好（117-22 正解 {{past:OP}}）。"
+        ]
+      ],
+      "footer": {
+        "kind": "exam",
+        "title": "快速記憶：三大「名字像腫瘤或感染」但其實是 ILD 的陷阱",
+        "body": "- **LIP** 不是惡性淋巴瘤（benign lymphoproliferative），但會留囊腫且女性找 Sjögren。\n- **OP / COP** 臨床像細菌性肺炎，但抗生素沒效、要給類固醇。\n- **AIP** 臨床像 ARDS，但找不到誘因且致死率最高。"
+      }
+    },
+    {
+      "layout": "pathway_steps",
+      "title": "ILD 系統化臨床診斷流程：排除一切已知原因才能診斷 IPF！",
+      "subtitle": "從病史、HRCT、支氣管鏡到外科肺切片與 MDD 多專科會議（仍有 15–20% 無法歸類）",
+      "source_ref": "PPT p.26, 40｜共筆 p.13, 23",
+      "prose": "面對雙側瀰漫性浸潤病患時，絕不可直接靠猜測下 IPF 診斷。臨床上必須嚴格遵循三道過濾關卡，並由**跨科別多專科討論（Multidisciplinary Discussion, MDD）**共同定案：",
+      "steps": [
+        {
+          "step_label": "Step 1",
+          "title": "安排 HRCT 影像：抓取特異性診斷並排除 Non-IIP",
+          "detail": "利用 1–1.5 mm 薄切 HRCT 辨認是否具備特殊影像特徵：\n- **LAM（淋巴管平滑肌增生症）**：多發細壁圓形囊腫（育齡女性），@@可直接依影像確診@@。\n- **PAP（肺泡蛋白沉著症）**：常見 **crazy-paving pattern**（但非專屬！PCP、BAC、OP、NSIP、Sarcoidosis、Lipoid pneumonia、ARDS 與肺出血皆可能出現，惟 **LAM 不是**）。\n- **PLCH**：上肺葉奇形囊腫合併結節（抽菸史）。"
+        },
+        {
+          "step_label": "Step 2",
+          "title": "徹底追查已知病因（Known causes）：病史＋抽血檢驗",
+          "detail": "- **History taking**：家族遺傳史、用藥史（排除 Drug-ILD）、職業與居家環境暴露（無機粉塵 GIP、有機鳥糞黴菌 HP）、抽菸史。\n- **血液與自體免疫檢查**：篩檢 ANA、RF、anti-CCP、anti-Scl-70、anti-synthetase、anti-MDA5、ANCA 等，排除 @@CTD-ILD@@。"
+        },
+        {
+          "step_label": "Step 3",
+          "title": "支氣管鏡檢查（Bronchoscopy ± BAL / TBB）：排除肉芽腫與感染",
+          "detail": "可用於排除 **Sarcoidosis（非 IIP 之未知病因 ILD）**、伺機性感染（如 PJP）、**PAP**、HP、DAD（AIP 的病理特徵）與肺泡出血／惡性腫瘤。注意：經支氣管鏡切片（TBB）標本過小，**無法用來診斷 UIP 或大多數需要看 temporal heterogeneity 的 IIP**（110-33）。"
+        },
+        {
+          "step_label": "Step 4",
+          "title": "剩餘未知病因 → 分流 UIP（HRCT）vs 外科肺切片（SLB）",
+          "detail": "- 若 HRCT 具備@@典型 UIP 特徵且無已知病因@@ → 直接診斷為 **IPF**，不須冒險開刀切片！\n- 若無典型 UIP 特徵 → 須考慮@@外科肺切片（Surgical lung biopsy, SLB）@@才能確診其餘 IIP（NSIP、LIP、OP 等，112-60、111-36）。!!但 SLB 風險不可輕忽：死亡率接近肺葉切除術，且可能誘發 IPF-AE（男性、高齡、共病者風險最高）!!。"
+        },
+        {
+          "step_label": "Step 5",
+          "title": "跨科別多專科討論（MDD）整合定案",
+          "detail": "集合@@胸腔內科、放射影像科、風濕免疫科與病理科@@四方共同判讀；即使經過完整流程，臨床上仍有約 **15–20%** 的 ILD 屬於無法明確歸類（unclassifiable ILD）。"
+        }
+      ],
+      "footer": {
+        "kind": "exam",
+        "title": "秒殺整理：Crazy-paving pattern 鑑別（113-68、112-61 連考）",
+        "body": "常見於：@@PAP（經典）、PCP、BAC、OP、NSIP、Lipoid pneumonia、Sarcoidosis、ARDS、肺出血@@。**絕對不是 Crazy-paving**：**LAM**（囊腫）與 **LIP**（囊腫）。"
+      }
+    },
+    {
       "layout": "figure_study",
-      "title": "HRCT 影像判讀核心（一）：Honeycombing 與牽拉性支氣管擴張",
-      "subtitle": "林芳綺醫師反覆強調「必考、必考！」——最佳切厚 1–1.5 mm，認清蜂窩樣變化位置",
+      "title": "HRCT 影像判讀（一）：最佳切片厚度、Honeycombing 與牽拉性支氣管擴張",
+      "subtitle": "切太厚看不清小氣管與間隔，切太薄（<1 mm）反而雜訊太多——1 mm 剛剛好！",
       "source_ref": "PPT p.21–24｜共筆 p.15–16, 22–23",
       "fig_grid": true,
       "figures": [
@@ -202,32 +481,26 @@ window.PULM_LECTURES["04"] = {
           "caption": "Honeycombing 由輕至重的演進（A → B → C）：胸膜下（subpleural）出現單層乃至多層厚壁且邊界清晰的囊狀氣腔，直徑大小不一，代表不可逆的末期纖維化。"
         }
       ],
-      "panel_title": "HRCT 參數與兩大關鍵影像名詞",
+      "panel_title": "看懂 UIP 最核心的三個 HRCT 名詞",
+      "prose": "高解析度電腦斷層（HRCT）結合**薄切（1–1.5 mm）**與**高空間頻率重組演算法**，是偵測早期肺實質與小氣道變化的黃金工具。相比傳統 CT 的 5 mm 厚度更能看清小葉間隔；但若切至 **< 1 mm**，訊噪比（signal-to-noise ratio）反而惡化，影像更難判讀。",
       "bullets": [
         {
-          "head": "HRCT 最佳切片厚度",
-          "body": "傳統 CT 為 5 mm，難以看清細微間質；@@HRCT 使用 1–1.5 mm 最佳@@（< 1 mm 反而訊雜比下降、不利判讀，不是越薄越好！）。"
-        },
-        {
           "head": "{{prof:Honeycombing（蜂窩樣變化）}}",
-          "body": "密集、大小不一、厚壁且邊界清晰的囊狀氣腔，位於@@胸膜下（subpleural）@@，可為單層或多層。無論任何病因，出現 honeycombing 即代表@@末期且不可逆的纖維化@@。",
+          "body": "- **影像定義**：密集聚集的囊狀氣腔（clustered cystic airspaces），氣壁@@厚且邊界明顯（thick & well-defined walls）@@，直徑大小不一，可呈單層或多層，典型位於@@胸膜下（subpleural）@@。\n- **臨床意義**：不論背後是哪種病因，只要出現 honeycombing 即代表**不可逆的嚴重肺纖維化與末期間質性肺炎**，且通常伴有顯著肺功能損傷。",
           "exam": true
         },
         {
-          "head": "牽拉性支氣管擴張（Traction bronchiectasis）",
-          "body": "支氣管直徑大於伴行肺動脈（signet-ring）。分為「氣道本身病變」的 cystic bronchiectasis 與「@@被周圍肺實質纖維化向外拉開@@」的 irreversible traction bronchiectasis（UIP 常見後者）。"
-        },
-        {
-          "head": "其他常見影像型態（鑑別用，112-61/113-68）",
-          "body": "- {{past:Crazy-paving pattern}}（GGO＋小葉間隔增厚）：可見於 PAP、OP、PJP、lipoid pneumonia、NSIP、ARDS、肺出血，!!最不可能為 LAM（細壁囊腫）或 LIP!!。\n- @@GGO（毛玻璃樣變化）@@：病灶未完全遮住血管（遮住稱 consolidation），提示較急性、發炎性變化，非典型 UIP 主角。"
+          "head": "Bronchiectasis（支氣管擴張）的「Signet-ring」定義",
+          "body": "在 CT 橫切面上，支氣管內徑**大於**其伴行肺動脈直徑（形成如戒指寶石般的 signet-ring sign）。務必區分兩大機轉：\n1. **Cystic bronchiectasis**：病變在@@支氣管本身@@（如反覆感染破壞管壁），周圍肺實質相對正常。\n2. **Traction bronchiectasis（牽拉性）**：病變在@@肺實質纖維化@@，疤痕向四周拉扯把原本正常的支氣管硬生生撐開，屬不可逆變化，是 UIP 的重要佐證！",
+          "exam": true
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "HRCT 影像判讀核心（二）：{{prof:UIP 四大診斷標準與排除條件}}",
-      "subtitle": "Apico-basilar gradient（下肺葉比上肺葉嚴重）是關鍵！沒有 honeycombing 只能叫 probable",
-      "source_ref": "PPT p.24–26｜共筆 p.16–17, 23",
+      "title": "HRCT 影像判讀（二）：UIP 四大診斷標準、Apico-basilar Gradient 與排除表",
+      "subtitle": "老師講不到 1 分鐘但明示必考：記清楚「哪些特徵一出現就不能診斷 UIP」！",
+      "source_ref": "PPT p.25｜共筆 p.16–17, 23",
       "fig_grid": true,
       "figures": [
         {
@@ -239,24 +512,25 @@ window.PULM_LECTURES["04"] = {
           "caption": "ATS/ERS/JRS/ALAT 2018 HRCT UIP 分型表（Table 4）：清楚列出 UIP、Probable UIP、Indeterminate for UIP 與最右側「Alternative Diagnosis（排除 UIP 轉想其他疾病）」四大類。"
         }
       ],
-      "panel_title": "UIP 診斷與「非 UIP」排除捷徑",
-      "prose": "林芳綺醫師建議：「記住什麼才是 UIP 最有效率，看到不符合的徵象立刻懷疑其他疾病！」",
+      "panel_title": "2018 ATS/ERS/JRS/ALAT UIP 分型與排除清單",
+      "prose": "HRCT 依典型程度分為四大等級：**UIP**、**Probable UIP**、**Indeterminate for UIP** 與 **Alternative Diagnosis**。",
       "bullets": [
         {
-          "head": "{{prof:典型 UIP 的 HRCT 特徵}}",
-          "body": "1. @@胸膜下且下肺葉為主（Subpleural & basal predominant）@@，呈現由上到下遞增的 {{prof:apico-basilar gradient}}。\n2. 網狀不正常變化（reticular abnormality）。\n3. {{past:Honeycombing}}（最重要！若無 honeycombing 最多只能稱 Probable UIP）。\n4. 不符合右側任一 Alternative Diagnosis 特徵。",
+          "head": "典型 UIP 四大必備標準",
+          "body": "1. **分布**：@@胸膜下與下肺葉為主（subpleural & basal predominant）@@、雙側瀰漫性，呈 {{prof:apico-basilar gradient}}（由肺尖往肺底遞增嚴重）。\n2. **網狀異常**：出現細網狀變化（reticular abnormality）。\n3. **核心關鍵**：{{prof:Honeycombing}}（合併或未合併 traction bronchiectasis）。**若缺乏 honeycombing，最高只能診斷為 Probable UIP！**\n4. **無排除特徵**：未出現右側紅框任一替代診斷（Alternative diagnosis）徵象。",
           "exam": true
         },
         {
-          "head": "看到這些 → 排除典型 UIP（Alternative Dx）",
-          "body": "- 分布以上／中肺葉為主，或沿支氣管血管束分布。\n- 出現@@明顯 GGO（毛玻璃變化）@@、馬賽克衰減（mosaic attenuation）、散在結節／囊腫或實質化（consolidation）。\n- 出現@@肋膜斑塊（pleural plaques → 石綿肺症）@@、@@肋膜積水（pleural effusion → CTD 或藥物）@@或食道擴張（→ SSc）。"
+          "head": "{{prof:非 UIP 的排除特徵（Alternative Diagnosis）}}",
+          "body": "- 病灶分布以@@上、中肺葉為主@@，或沿著支氣管血管束（peribronchovascular）為主。\n- 出現顯著的@@毛玻璃樣變化（GGO）@@（定義：未能完全遮蔽血管之朦朧影，屬較急性發炎變化；UIP 為慢性纖維化）。\n- 出現顯著@@馬賽克樣衰減（mosaic attenuation）@@（提示小氣道阻塞／慢性 HP）。\n- 出現分散的微結節、囊腫或大範圍實質化（consolidation）。\n- 合併@@肋膜斑塊（pleural plaques → 石綿肺症）@@或@@肋膜積液（pleural effusion → CTD／藥物）@@。",
+          "exam": true
         }
       ]
     },
     {
-      "layout": "figure_study",
-      "title": "IPF（菜瓜布肺）臨床特徵與致死率逾 50% 的 IPF-AE",
-      "subtitle": "好發 > 50–60 歲男性、病變侷限肺部、魔鬼氈囉音；急遽惡化（IPF-AE）絕不可貿然切片！",
+      "layout": "narrative_figure",
+      "title": "IPF（菜瓜布肺）臨床全貌與高致命性 IPF 急性惡化（IPF-AE）",
+      "subtitle": "中位存活僅 3 年；急性惡化院內死亡率逾 50%，千萬不可貿然安排外科肺切片！",
       "source_ref": "PPT p.27–31｜共筆 p.18–19, 23",
       "fig_pos": "right",
       "figures": [
@@ -265,89 +539,259 @@ window.PULM_LECTURES["04"] = {
           "caption": "IPF 基準期（左）vs IPF 急性惡化 AE-IPF（右）HRCT 比較：在原本下肺葉周邊 honeycombing 的背景上，突然新出現雙側瀰漫性毛玻璃樣變化（new bilateral GGO），須先排除心臟衰竭。"
         }
       ],
-      "panel_title": "IPF 與 IPF-AE 核心必考點",
+      "prose": "特發性肺纖維化（IPF，歐洲舊稱 Cryptogenic fibrosing alveolitis, CFA）是原因不明、慢性漸進性纖維化的 UIP。它是一種**純粹侷限於肺部**的疾病，一旦合併關節炎、乾燥症或近端肌無力等肺外症狀，就應立即懷疑是 CTD-ILD 而非 IPF。",
       "bullets": [
         {
-          "head": "IPF 臨床全貌",
-          "body": "- @@族群與風險@@：老化（> 50–60 歲男性）、抽菸、基因（MUC5B/端粒酶）、粉塵暴露、GERD。\n- @@症狀與理學檢查@@：乾咳、喘、體重減輕；{{prof:病變侷限於肺部}}（!!若有關節炎、肌肉無力、乾燥症等肺外症狀，應懷疑 CTD 而非 IPF!!）。聽診聞及雙側下肺葉吸氣末@@魔鬼氈囉音（Velcro rales）@@；杵狀指（clubbing）非特異且較少見。\n- @@預後與病程@@：中位存活期約 @@3 年（2–5 年）@@，{{past:臨床病程變化大且難以預測}}。"
+          "head": "IPF 臨床特徵、風險因子與理學檢查",
+          "body": "- **族群與症狀**：好發於 @@> 50–60 歲男性@@；乾咳、活動喘、虛弱、體重減輕（耗盡熱量用來呼吸導致肌萎縮）。臨床病程{{past:變化極大且難以預測}}，中位存活僅 **3 年（2–5 年）**。\n- **風險因子**：老化、抽菸、金屬／有機粉塵暴露、病毒感染（如皰疹病毒）、胃食道逆流（GERD）；基因因素含 `MUC5B` 多型性與端粒酶（telomerase）基因突變（灰字補充：MUC5B 為肺部主要黏液蛋白）。\n- **常見共病**：第 2 型糖尿病、心血管疾病、肺癌、COPD。\n- **理學檢查**：雙側肺基底部吸氣末高音調囉音——@@Velcro rales（魔鬼氈撕開聲）@@，見於晚期 honeycombing；**杵狀指（clubbing fingers）**源自長期缺氧，不具特異性且相對較少見。"
         },
         {
-          "head": "{{prof:IPF-AE（急性惡化）四大數字與禁忌}}",
-          "body": "- @@定義@@：1 個月內呼吸症狀與肺功能急遽惡化，HRCT 見@@新出現雙側 GGO 或實質化@@（須排除心衰）。\n- @@發生率與死亡率@@：每年發生率 {{past:5%–15%}}（PPT 寫 5–10%）；院內死亡率 @@> 50%@@；惡化後中位存活僅 @@3–4 個月@@。\n- @@誘發因子@@：{{past:感染}}、藥物、嗆入（aspiration）、@@外科手術或切片檢查@@。\n- !!考點陷阱（113-70）!!：因預後極差且手術會惡化病情，!!絕不可建議 IPF-AE 病人做外科切片來確認病因!!；而 {{past:Pirfenidone / Nintedanib}} 可降低 IPF-AE 發生率。",
+          "head": "IPF-AE（急性惡化）定義與驚人死亡率",
+          "body": "- **定義**：在 **1 個月內**呼吸症狀與肺功能突然急遽惡化，且 HRCT 在原本 UIP 背景上新出現雙側 @@GGO 或 consolidation@@（必須先排除心臟衰竭／體液過負荷！）。\n- **發生率與預後**：年發生率約 {{past:5–10%（或 5–15%）}}（累積發生率 1 年 9%、2 年 13%、3 年 19%、4 年 11%）；一旦發生，@@院內死亡率 > 50%@@，中位存活驟降至 **3–4 個月**。",
           "exam": true
+        },
+        {
+          "head": "IPF-AE 誘發因子、高危因子與「絕對禁忌陷阱」",
+          "body": "- **誘發因子（Triggers）**：{{past:感染}}、{{past:吸入（aspiration）}}、藥物毒性、**外科手術與侵襲性檢查**（含肺切片！），亦有部分原因不明。\n- **高危因子（Risk factors）**：原本 FVC 或 DLCO 快速下降 ≥15%、6 分鐘走路測試最低 SpO₂ ≤88%、吸菸、合併肺氣腫或心血管病、免疫抑制劑、嗜酸性球 ≥3.21%（COVID-19 疫苗關聯仍待確認）。\n- !!致命考題陷阱（113-70）!!：因 IPF-AE 預後極差且外科手術本身即可誘發或加劇 AE，{{past:絕不建議做外科切片}}確定病因！"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "Non-IPF PPF（進展型肺纖維化）與「發炎 vs 纖維化」用藥光譜",
-      "subtitle": "林芳綺醫師標記「很重要」的壓軸概念圖：抗纖維化藥物只延緩 FVC 下降、絕不逆轉病程！",
-      "source_ref": "PPT p.32–40｜共筆 p.19–20, 23",
-      "fig_grid": true,
+      "title": "2022 Non-IPF PPF（進展型肺纖維化）準則與 CTD 高風險族群",
+      "subtitle": "不是 IPF 卻走得像 IPF！一年內「症狀／肺功能／HRCT」三取二惡化即確診",
+      "source_ref": "PPT p.32–36｜共筆 p.19–20, 23",
+      "fig_pos": "right",
       "figures": [
         {
           "image": "lec_04_fig_11.jpg",
           "caption": "2022 國際指引非 IPF 進展型肺纖維化（PPF）定義（Table 4）：除 IPF 外之纖維化 ILD，於「一年內」符合以下三項中任兩項（無其他解釋）：症狀惡化、生理惡化（FVC 絕對降 ≥ 5% 或 DLCO 絕對降 ≥ 10%）、影像纖維化惡化。"
+        }
+      ],
+      "panel_title": "PPF 臨床意義與不良預後因子",
+      "prose": "許多非 IPF 的纖維化 ILD（例如 CTD-ILD、慢性 HP、石綿肺症）在後期會走上與 IPF 相似的「共同纖維化惡化路徑」，稱為 **Progressive Pulmonary Fibrosis（PPF，舊稱 PF-ILD）**。研究顯示約 **18–32%** 的非 IPF ILD 患者會在 61–80 個月內進展為 PPF；一旦轉成 PPF，**CTD-ILD 患者的中位存活會由 8–10 年腰斬至約 4 年**！",
+      "bullets": [
+        {
+          "head": "{{prof:2022 國際指引 PPF 定義（三項中符合任兩項）}}",
+          "body": "在排除其他可解釋原因（如心衰、感染）的前提下，過去 **1 年內**出現以下三者中任兩項：\n1. **臨床症狀惡化**：喘或乾咳加劇。\n2. **生理功能惡化**：FVC 絕對下降 **≥ 5%**，或 DLCO 絕對下降 **≥ 10%**（以預測值 % 計）。\n3. **影像證據惡化**：HRCT 顯示纖維化範圍擴大、網狀病變增加或出現更多 honeycombing／traction bronchiectasis。",
+          "exam": true
         },
+        {
+          "head": "Non-IPF PPF 的不良預後因子",
+          "body": "- **病人與型態**：高齡（>60 歲）、端粒較短（short telomere）、呈 **UIP pattern**（廣泛 honeycombing 與 traction bronchiectasis）。\n- **共病症**：肺高壓（PH 伴低血氧與右心衰竭）、心血管疾病、肺氣腫、GERD。\n- **肺功能**：FVC 快速惡化、6 分鐘走路測試出現血氧下降（desaturation）。"
+        },
+        {
+          "head": "特別容易轉為 PPF 的 CTD-ILD（注意東亞特色）",
+          "body": "- **類風濕性關節炎（RA）**：尤其合併高 **anti-CCP Ab** 效價者。\n- **全身性硬化症（SSc）**：尤其 **anti-Scl-70 Ab (+)** 或 anti-centromere Ab (-) 者。\n- **p-ANCA 陽性血管炎**（東亞盛行率較高）。\n- **皮肌炎／多發性肌炎（DM/PM）**：合併 anti-synthetase Ab 或 **anti-MDA5 Ab**（東亞特有高致死群）。"
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "治療決策總綱：發炎 vs 纖維化光譜與抗纖維化藥物",
+      "subtitle": "老師再三強調「藥物只能延緩、不能逆轉！」——過早停用免疫藥也可能是陷阱",
+      "source_ref": "PPT p.36–39｜共筆 p.20, 23",
+      "fig_pos": "right",
+      "figures": [
         {
           "image": "lec_04_fig_12.jpg",
           "caption": "林芳綺醫師特別強調的 ILD 治療光譜圖：偏左側「發炎為主（如 OP、HP、Cellular NSIP）」對類固醇／免疫抑制劑反應佳；偏右側「纖維化為主（如 IPF、PPF）」預後較差，應及早使用抗纖維化藥物。"
         }
       ],
-      "panel_title": "PPF 條件、高風險 CTD 與兩大抗纖維化藥物",
+      "panel_title": "兩類核心用藥精準定位",
+      "prose": "ILD 的治療邏輯必須緊扣「發炎（可逆）vs 纖維化（不可逆）」光譜，決定何時使用免疫調節劑、何時啟動抗纖維化藥物，以及何時需要雙管齊下。",
       "bullets": [
         {
-          "head": "PPF 定義與高風險 CTD-ILD",
-          "body": "非 IPF 之 ILD 若在@@一年內@@於「症狀、肺功能（FVC 降 ≥ 5% 或 DLCO 降 ≥ 10%）、HRCT 影像」三項中@@任兩項惡化@@，即診斷 PPF。常見進展成 PPF 的 CTD-ILD：RA（高 anti-CCP）、SSc（anti-Scl-70）、p-ANCA 血管炎、DM/PM（anti-synthetase／@@anti-MDA5@@）。"
+          "head": "左側：發炎為主（Inflammation-predominant）→ 類固醇／免疫抑制劑",
+          "body": "代表疾病：@@OP（COP）、急性／亞急性 HP、Cellular NSIP、DAH@@。這群患者對類固醇反應佳，預後也顯著較好（115-20 問類固醇效果最好 → 選 HP）。\n- **關鍵警示（Eur Respir J 2023）**：在 CTD-ILD 族群中，若**過早只開抗纖維化單藥**，反而可能錯失免疫調節治療（immunomodulatory therapy）控制潛在發炎的黃金時機！"
         },
         {
-          "head": "{{prof:抗纖維化藥物雙雄（IPF & PPF 適用）}}",
-          "body": "- 兩大藥物：{{past:Pirfenidone}}（主要抑制 {{past:TGF-β}} 與 TNF-α 下游訊號）與 {{past:Nintedanib}}（多重酪胺酸激酶抑制劑），兩者療效相當無誰優誰劣。\n- 三大效益：@@減緩 FVC 下降速度、降低 IPF-AE 發生率、改善無惡化存活期／死亡率@@。\n- {{prof:最重要觀念}}：!!只能延緩、無法阻止或逆轉纖維化!!（honeycombing 不會消失）。",
+          "head": "右側：纖維化為主（Fibrosis-predominant）→ 抗纖維化藥物（Antifibrotics）",
+          "body": "適用於 **IPF** 與已符合定義的 **Non-IPF PPF**。目前核准兩大主力藥物（療效相當，無誰優於誰）：\n1. {{past:Pirfenidone}}：主要抑制 {{past:TGF-β 與 TNF-α}} 下游纖維化訊號（112-63 雙正解 B/C）。\n2. {{past:Nintedanib}}：多重酪胺酸激酶抑制劑（抑制 PDGFR、FGFR、VEGFR 等）。\n- **三大臨床實證效益**：① 減緩 FVC 下降速度；② 降低 {{past:IPF-AE}} 發生率；③ 改善無惡化存活與降低整體死亡率。\n- **!!必考鐵律!!**：兩藥皆{{past:只能延緩惡化、無法中止進程，更無法逆轉}}已形成的 honeycombing 或 traction bronchiectasis！（研究中新藥：PDE4 抑制劑）。",
           "exam": true
         },
         {
-          "head": "診斷黃金準則：跨專科討論（MDD）",
-          "body": "ILD 複雜度極高，最終確診應結合胸腔科、放射科、風濕免疫科與病理科進行@@多專科團隊討論（MDD）@@（最後仍有約 15%–20% 無法歸類）。"
+          "head": "為何 IPF 絕對不可常規使用類固醇？",
+          "body": "IPF 的核心是異常上皮修復與不可逆纖維化，而非單純急性發炎。臨床試驗證實類固醇對 IPF 反應極差（114s-36），長期使用反而增加感染與死亡風險。"
+        }
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "考前高頻陷阱橫向總複習：三大容易搞混的「雙胞胎考點」",
+      "subtitle": "把 110–117 歷屆題最愛出在一起的配對放在同張表，考場 3 秒精準分辨",
+      "source_ref": "共筆 p.21–33｜110–117 考古彙整",
+      "headers": [
+        "易混淆配對",
+        "A 者關鍵識別",
+        "B 者關鍵識別",
+        "考場防呆關鍵"
+      ],
+      "rows": [
+        [
+          "**IPF vs UIP**",
+          "臨床疾病診斷：原因不明、純肺部、好發 >60 歲男、存活 3 年。",
+          "病理／影像型態：temporal heterogeneity、honeycombing、下肺葉。",
+          "**IPF 必為 UIP；UIP 可為 RA/SSc/cHP/藥物/IPF**。"
+        ],
+        [
+          "**UIP vs NSIP**",
+          "Temporal **heterogeneity**（101 旁貧民窟）；主因 IPF；預後差。",
+          "Temporal **homogeneity**（整片均勻）；主因 CTD；類固醇有效（尤其細胞型）。",
+          "預後：**cNSIP > fNSIP > UIP**；GGO 多指向 NSIP。"
+        ],
+        [
+          "**Cystic vs Traction bronchiectasis**",
+          "病變在**支氣管本身**，周圍肺實質正常。",
+          "病變在**肺實質纖維化**牽拉撐開支氣管。",
+          "兩者皆呈現支氣管徑 > 伴行血管徑（signet ring）。"
+        ],
+        [
+          "**Smoking 3 強 vs 4 風險**",
+          "RB-ILD、DIP (AMP)、PLCH（焦油巨噬細胞）。",
+          "IPF、CPFE、AEP、Goodpasture DAH。",
+          "有 **PLCH** 選 PLCH；沒三寶有 **IPF** 選 IPF；**LAM/NSIP/GIP/Sjögren** 無強關聯。"
+        ],
+        [
+          "**TBLB vs 外科切片 SLB**",
+          "小標本可排除 Sarcoidosis、PJP、PAP、HP、DAD。",
+          "看清 temporal heterogeneity，確診 NSIP/LIP/OP 等 IIP。",
+          "IPF-AE **絕不可做 SLB**；典型 UIP 免 SLB。"
+        ]
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "全堂五大類 ILD 一頁速查地圖：病因 × 影像 × 病理 × 治療",
+      "subtitle": "考前 5 分鐘掃完這張整合表，串聯整份講義從暴露到末期纖維化的完整知識網",
+      "source_ref": "PPT p.1–40｜共筆 p.21–23",
+      "headers": [
+        "疾病",
+        "分類／常見原因",
+        "關鍵病理或 HRCT 特徵",
+        "首選治療與預後"
+      ],
+      "rows": [
+        [
+          "**GIP**",
+          "已知：無機金屬／粉塵（礦工）",
+          "多核巨細胞（giant cell）",
+          "遠離粉塵暴露；預後視纖維化程度"
+        ],
+        [
+          "**HP**",
+          "已知：有機抗原（鳥糞／羽毛／黴菌）",
+          "Type IV 過敏、小葉中心模糊結節／馬賽克",
+          "遠離抗原＋類固醇（急/亞急佳）"
+        ],
+        [
+          "**Drug-ILD**",
+          "已知：Amiodarone、Bleomycin 等",
+          "符合時間因果、排除他因、停藥改善",
+          "停藥 ± 類固醇（多半可逆）"
+        ],
+        [
+          "**RB-ILD / DIP / PLCH**",
+          "已知：強烈抽菸相關",
+          "焦油巨噬細胞；PLCH 上葉奇形囊腫",
+          "戒菸為首要（± 類固醇）"
+        ],
+        [
+          "**AIP**",
+          "未知 IIP：猛爆型、類流感後",
+          "DAD（透明膜＋纖維母細胞增生）",
+          "支持性／類固醇；**致死率最高**"
+        ],
+        [
+          "**UIP / IPF**",
+          "未知 IIP（或 CTD/cHP/藥物）",
+          "時間異質性、下肺周邊 honeycombing",
+          "抗纖維化藥（延緩非逆轉）；**3 年**"
+        ],
+        [
+          "**NSIP**",
+          "未知 IIP 或最常見於 CTD",
+          "時間均質性（cellular vs fibrotic）",
+          "類固醇／免疫抑制劑；優於 UIP"
+        ],
+        [
+          "**LIP**",
+          "未知 IIP 或女性 Sjögren／AIDS",
+          "淋巴球漿細胞浸潤＋**不可逆囊腫**",
+          "治療原發病／類固醇；預後較佳"
+        ],
+        [
+          "**OP / COP**",
+          "未知 IIP 或繼發感染／藥物",
+          "肺泡內未成熟纖維母細胞息肉（Masson）",
+          "類固醇神效（抗生素無效）；**最佳**"
+        ]
+      ]
+    },
+    {
+      "layout": "criteria_checklist",
+      "title": "舊老師／延伸補充速覽：容易忽略但曾出現於歷屆題的細節",
+      "subtitle": "以下概念在近年課堂僅帶過或屬於早年細節，完整列出供融會貫通",
+      "source_ref": "共筆 p.22–23, 26–28, 32–33",
+      "low_priority": true,
+      "criteria_meta": "僅供參考／延伸觀念補充（標灰區隔，不佔核心背誦壓力）",
+      "bullets": [
+        {
+          "head": "Pulmonary Alveolar Proteinosis（PAP，肺泡蛋白沉著症）",
+          "body": "屬於少見的 alveolar filling 疾病（巨噬細胞清除介面活性物質受損），HRCT 呈典型 **crazy-paving pattern**（GGO 合併小葉內外間隔增厚），可藉由支氣管鏡肺泡灌洗（BAL）協助診斷。",
+          "low_priority": true
+        },
+        {
+          "head": "MUC5B 與 Telomerase 基因變異（IPF 分子遺傳）",
+          "body": "MUC5B 是肺部主要的凝膠型黏液蛋白，在黏液纖毛清除中扮演關鍵角色；其啟動子多型性與端粒酶（telomerase）基因突變皆會顯著增加 IPF 與短端粒肺纖維化風險。",
+          "low_priority": true
+        },
+        {
+          "head": "111–112 年舊題藥物細節（Anti-CD20 / Sirolimus）",
+          "body": "除 Amiodarone 與 Bleomycin 外，標靶單株抗體如 **anti-CD20（Rituximab）** 與免疫抑制劑 **Sirolimus** 亦具有引發藥物性 ILD 的風險。",
+          "low_priority": true
         }
       ]
     },
     {
       "layout": "clinical_takeaways",
       "title": "考前檢核表與高頻記憶錨點：林芳綺 ILD 單元必勝總結",
-      "subtitle": "考前 5 分鐘速刷：確認抽菸三病、IIP 預後排行、UIP/IPF 邏輯、HRCT 排除條件與抗纖維化藥界線",
-      "source_ref": "PPT p.1–40｜共筆 p.21–33",
+      "subtitle": "把最後 3 分鐘留給最常考的 6 條鐵律與 4 組口訣",
+      "source_ref": "PPT p.40｜共筆 p.21–23",
       "take_homes": [
         {
-          "head": "Smoking-related ILD 兩分法",
-          "body": "強烈相關（三病）：RB-ILD、DIP（AMP）、PLCH；僅為風險因子（四病）：IPF、CPFE、AEP、DAH（Goodpasture）。",
+          "head": "1. UIP ≠ IPF（雙軸必分）",
+          "body": "IPF 的病理與影像一定是 UIP，但 UIP 可來自 IPF、CTD（RA/SSc）、cHP、藥物與石綿；排除全部已知原因＋典型 UIP 才是 IPF。",
           "exam": true
         },
         {
-          "head": "IIP 預後與類固醇反應",
-          "body": "預後：OP（最佳，類固醇佳）＞ LIP ＞ cellular NSIP ＞ fibrotic NSIP ＞ UIP ＞ AIP（最致命，DAD）。女性 LIP 最常見 Sjögren's syndrome。",
+          "head": "2. 抽菸三寶 vs 四風險",
+          "body": "強烈相關（三寶）：@@RB-ILD、DIP (AMP)、PLCH@@；危險因子（四風險）：@@IPF、CPFE、AEP、Goodpasture DAH@@。",
           "exam": true
         },
         {
-          "head": "IPF 與 UIP 單向邏輯",
-          "body": "IPF 病理必為 UIP（非 NSIP），病變侷限肺部且病程難預測；但 UIP 亦可見於 CTD、藥物與慢性過敏性肺炎（UIP ≠ IPF）。",
+          "head": "3. CTD-ILD 與 IIP 預後排行",
+          "body": "CTD 最常合併 **NSIP**，特例女性 Sjögren 合併 **LIP**；預後排序 ==OP > LIP > cNSIP > fNSIP > UIP > AIP==。",
           "exam": true
         },
         {
-          "head": "HRCT 與 UIP 判斷",
-          "body": "HRCT 最佳切厚 1–1.5 mm；UIP 強調胸膜下且下肺葉為主（apico-basilar gradient）的 honeycombing。明顯 GGO、馬賽克、肋膜積水/斑塊皆排除典型 UIP。",
+          "head": "4. HRCT 核心與 UIP 排除條件",
+          "body": "HRCT 切厚 **1–1.5 mm**；UIP 看下肺葉周邊 **honeycombing（apico-basilar gradient）**與 traction bronchiectasis；見上肺主導、顯著 GGO、馬賽克、肋膜斑塊或積液即非 UIP。",
           "exam": true
         },
         {
-          "head": "IPF-AE 與切片禁忌",
-          "body": "1 個月內惡化＋新雙側 GGO（排除心衰）；院內死亡率 > 50%；手術可誘發 IPF-AE，故不可對 IPF-AE 做外科切片。IIP 僅 IPF 與 AIP 可免常規外科切片。"
+          "head": "5. IPF-AE 死亡率逾 50%・禁外科切片",
+          "body": "一個月內惡化並見新雙側 GGO/consolidation（先排心衰）；不可建議外科切片（SLB 本身會誘發 AE）。",
+          "exam": true
         },
         {
-          "head": "抗纖維化藥物界線",
-          "body": "Pirfenidone（抑 TGF-β）與 Nintedanib 適用 IPF 與一年內惡化的 PPF；能減緩 FVC 下降與減少 IPF-AE，但無法逆轉纖維化或中止病程。"
+          "head": "6. 2022 PPF 與抗纖維化藥物鐵律",
+          "body": "一年內症狀、肺功能（FVC↓≥5%／DLCO↓≥10%）、HRCT 三取二惡化＝PPF。Pirfenidone／Nintedanib ==只能延緩、無法中止或逆轉==；發炎型 OP/HP/cNSIP 首選類固醇。",
+          "exam": true
         }
       ],
-      "mnemonic_title": "高頻記憶口訣與秒殺對照",
-      "mnemonics": "- ==抽菸強相關三寶==：「R-D-P」（RB-ILD、DIP/AMP、PLCH）\n- ==CTD 配對==：「一般 CTD 配 NSIP；女性修格蘭氏（Sjögren）配 LIP」\n- ==預後排行==：「OP 最好（類固醇神藥）→ LIP → cNSIP → fNSIP → UIP → AIP 最慘（DAD）」\n- ==UIP vs NSIP 病理==：「UIP 不均勻（heterogeneity，101 旁貧民窟）；NSIP 很均勻（homogeneity）」\n- ==抗纖維化鐵律==：「只延緩、不逆轉（honeycombing 永遠回不去）」"
+      "mnemonic_title": "秒殺記憶口訣集錦",
+      "mnemonics": "- **抽菸三寶**：**R-D-P**（RB-ILD、DIP→AMP、PLCH）\n- **預後從好到壞**：**O-L-C-F-U-A**（OP > LIP > cNSIP > fNSIP > UIP > AIP）\n- **病理時間感**：UIP＝**101 旁貧民窟**（Heterogeneity）；NSIP＝**整片都一樣**（Homogeneity）\n- **女找修格蘭、男找特發**：**LIP** 性別病因\n- **Crazy-paving 不是 LAM**：看到囊腫就想 LAM／LIP／PLCH"
     }
   ],
   "quizzes": [

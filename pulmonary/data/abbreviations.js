@@ -1687,6 +1687,338 @@ window.PULM_ABBR = {
     "XDR-TB": {
       "en": "Extensively Drug-Resistant Tuberculosis",
       "zh": "廣泛抗藥性結核病"
+    },
+    "PO2": {
+      "en": "Partial Pressure of Oxygen",
+      "zh": "氧氣分壓"
+    },
+    "PB": {
+      "en": "Barometric Pressure",
+      "zh": "大氣壓力（海平面 760 mmHg）"
+    },
+    "PH2O": {
+      "en": "Water Vapor Pressure",
+      "zh": "飽和水蒸氣壓（37°C 時 47 mmHg）"
+    },
+    "PACO2": {
+      "en": "Alveolar Partial Pressure of CO2",
+      "zh": "肺泡二氧化碳分壓"
+    },
+    "PCO2": {
+      "en": "Partial Pressure of Carbon Dioxide",
+      "zh": "二氧化碳分壓"
+    },
+    "HCO3": {
+      "en": "Bicarbonate",
+      "zh": "碳酸氫根離子"
+    },
+    "COP": {
+      "en": "Cryptogenic Organizing Pneumonia",
+      "zh": "隱源性機化性肺炎"
+    },
+    "IASLC": {
+      "en": "International Association for the Study of Lung Cancer",
+      "zh": "國際肺癌研究學會"
+    },
+    "PORT": {
+      "en": "Post-Operative Radiotherapy",
+      "zh": "術後輔助放射治療"
+    },
+    "SPN": {
+      "en": "Solitary Pulmonary Nodule",
+      "zh": "孤立性肺結節"
+    },
+    "TNM": {
+      "en": "Tumor, Node, Metastasis",
+      "zh": "惡性腫瘤臨床／病理分期系統"
+    },
+    "AAL": {
+      "en": "Anterior Axillary Line",
+      "zh": "前腋線"
+    },
+    "MCL": {
+      "en": "Mid-Clavicular Line",
+      "zh": "鎖骨中線"
+    },
+    "FQ": {
+      "en": "Fluoroquinolone",
+      "zh": "氟喹諾酮類抗生素（亦為 TB 二線藥）"
+    },
+    "NTM-LD": {
+      "en": "Nontuberculous Mycobacterial Lung Disease",
+      "zh": "非結核分枝桿菌肺病"
+    },
+    "PEFR": {
+      "en": "Peak Expiratory Flow Rate",
+      "zh": "尖峰呼氣流速"
+    },
+    "SLB": {
+      "en": "Surgical Lung Biopsy",
+      "zh": "外科肺切片"
+    },
+    "ALARA": {
+      "en": "As Low As Reasonably Achievable",
+      "zh": "輻射防護合理抑低原則"
+    },
+    "DFS": {
+      "en": "Disease-Free Survival",
+      "zh": "無病存活期"
+    },
+    "EFS": {
+      "en": "Event-Free Survival",
+      "zh": "無事件存活期"
+    },
+    "RFS": {
+      "en": "Relapse-Free / Recurrence-Free Survival",
+      "zh": "無復發存活期"
+    },
+    "ORR": {
+      "en": "Objective Response Rate",
+      "zh": "客觀緩解率"
+    },
+    "LS-SCLC": {
+      "en": "Limited-Stage Small Cell Lung Cancer",
+      "zh": "局限期小細胞肺癌"
+    },
+    "LSF": {
+      "en": "Lung Shunt Fraction",
+      "zh": "肺分流分率（Y-90 放射栓塞前評估）"
+    },
+    "OCS": {
+      "en": "Oral Corticosteroid",
+      "zh": "口服類固醇"
+    },
+    "PSP": {
+      "en": "Primary Spontaneous Pneumothorax",
+      "zh": "原發性自發性氣胸"
+    },
+    "SSP": {
+      "en": "Secondary Spontaneous Pneumothorax",
+      "zh": "次發性自發性氣胸"
+    },
+    "MPE": {
+      "en": "Malignant Pleural Effusion",
+      "zh": "惡性肋膜積液"
+    },
+    "TG": {
+      "en": "Triglyceride",
+      "zh": "三酸甘油酯"
+    },
+    "CPC": {
+      "en": "Cardiopulmonary Coupling",
+      "zh": "心肺耦合睡眠分析"
+    },
+    "NAEB": {
+      "en": "Non-Asthmatic Eosinophilic Bronchitis",
+      "zh": "非氣喘性嗜酸性球支氣管炎"
+    },
+    "DIBH": {
+      "en": "Deep-Inspiration Breath-Hold",
+      "zh": "深吸氣屏氣技術"
+    },
+    "DOPT": {
+      "en": "Directly Observed Preventive Therapy",
+      "zh": "潛伏結核預防性治療都治計畫"
+    },
+    "OER": {
+      "en": "Oxygen Enhancement Ratio",
+      "zh": "氧氣增強比（放療放射敏感度指標）"
+    },
+    "PJP": {
+      "en": "Pneumocystis jirovecii Pneumonia",
+      "zh": "肺囊蟲肺炎"
+    },
+    "NG": {
+      "en": "Nasogastric",
+      "zh": "鼻胃管"
+    },
+    "ANCA": {
+      "en": "Anti-Neutrophil Cytoplasmic Antibody",
+      "zh": "抗嗜中性球細胞質抗體"
+    },
+    "MDA5": {
+      "en": "Melanoma Differentiation-Associated Gene 5",
+      "zh": "抗 MDA5 抗體（皮肌炎急進 ILD 相關）"
+    },
+    "MUC5B": {
+      "en": "Mucin 5B",
+      "zh": "黏蛋白 5B 基因（IPF 易感多型性）"
+    },
+    "PTB": {
+      "en": "Pulmonary Tuberculosis",
+      "zh": "肺內結核病"
+    },
+    "MAC": {
+      "en": "Mycobacterium avium Complex",
+      "zh": "鳥型分枝桿菌複合群"
+    },
+    "MDT": {
+      "en": "Multidisciplinary Team",
+      "zh": "多專科醫療團隊"
+    },
+    "EBUS-TBNA": {
+      "en": "Endobronchial Ultrasound-Guided Transbronchial Needle Aspiration",
+      "zh": "支氣管內超音波導引經支氣管針吸術"
+    },
+    "ICS-SABA": {
+      "en": "Inhaled Corticosteroid + Short-Acting Beta-Agonist",
+      "zh": "吸入性類固醇合併短效乙二型促效劑"
+    },
+    "ICS-LABA": {
+      "en": "Inhaled Corticosteroid + Long-Acting Beta-Agonist",
+      "zh": "吸入性類固醇合併長效乙二型促效劑"
+    },
+    "PDE4": {
+      "en": "Phosphodiesterase-4",
+      "zh": "第四型磷酸二酯酶"
+    },
+    "WBC": {
+      "en": "White Blood Cell",
+      "zh": "白血球"
+    },
+    "ACCP": {
+      "en": "American College of Chest Physicians",
+      "zh": "美國胸腔醫學會"
+    },
+    "AIS": {
+      "en": "Adenocarcinoma in Situ",
+      "zh": "肺原位腺癌"
+    },
+    "MIA": {
+      "en": "Minimally Invasive Adenocarcinoma",
+      "zh": "微侵襲性肺腺癌"
+    },
+    "CF": {
+      "en": "Cystic Fibrosis",
+      "zh": "囊狀纖維化"
+    },
+    "DNM": {
+      "en": "Descending Necrotizing Mediastinitis",
+      "zh": "下行性壞死性縱膈腔炎"
+    },
+    "ADAURA": {
+      "en": "Adjuvant Osimertinib Trial in EGFR+ NSCLC",
+      "zh": "EGFR 突變術後輔助 Osimertinib 臨床試驗"
+    },
+    "PACIFIC": {
+      "en": "Durvalumab After Chemoradiation Trial",
+      "zh": "Stage III 同步化放療後 Durvalumab 試驗"
+    },
+    "LAURA": {
+      "en": "Osimertinib After Chemoradiation in EGFR+ Stage III",
+      "zh": "EGFR 突變第三期化放療後 Osimertinib 試驗"
+    },
+    "ALINA": {
+      "en": "Adjuvant Alectinib Trial in ALK+ NSCLC",
+      "zh": "ALK 陽性術後輔助 Alectinib 試驗"
+    },
+    "CASPIAN": {
+      "en": "Durvalumab + Chemo Trial in ES-SCLC",
+      "zh": "廣泛期小細胞肺癌免疫合併化療試驗"
+    },
+    "FLAURA-2": {
+      "en": "Osimertinib + Chemo Trial in EGFR+ NSCLC",
+      "zh": "EGFR 突變第一線 Osimertinib 合併化療試驗"
+    },
+    "MARIPOSA": {
+      "en": "Amivantamab + Lazertinib Trial in EGFR+ NSCLC",
+      "zh": "EGFR 突變雙特異抗體合併標靶試驗"
+    },
+    "ADRIATIC": {
+      "en": "Durvalumab After cCRT in LS-SCLC",
+      "zh": "局限期小細胞肺癌化放療後 Durvalumab 試驗"
+    },
+    "KEYNOTE-671": {
+      "en": "Perioperative Pembrolizumab Trial in NSCLC",
+      "zh": "早期 NSCLC 圍術期 Pembrolizumab 試驗"
+    },
+    "JCOG0804": {
+      "en": "Sublobar Resection Trial for GGO-Dominant NSCLC",
+      "zh": "毛玻璃為主早期肺癌次肺葉切除試驗"
+    },
+    "JCOG0802": {
+      "en": "Segmentectomy vs Lobectomy Trial (≤2 cm, CTR>0.5)",
+      "zh": "小型實性肺癌肺節 vs 肺葉切除試驗"
+    },
+    "CALGB": {
+      "en": "Cancer and Leukemia Group B",
+      "zh": "美國癌症與白血病研究聯盟（CALGB 140503）"
+    },
+    "IMpower010": {
+      "en": "Adjuvant Atezolizumab Trial in NSCLC",
+      "zh": "術後輔助 Atezolizumab 免疫治療試驗"
+    },
+    "CIH": {
+      "en": "Chronic Intermittent Hypoxemia",
+      "zh": "慢性間歇性缺氧"
+    },
+    "IPVD": {
+      "en": "Intrapulmonary Vascular Dilatation",
+      "zh": "肺內血管擴張（肝肺症候群機轉）"
+    },
+    "MSDS": {
+      "en": "Material Safety Data Sheet",
+      "zh": "物質安全資料表（職業暴露評估）"
+    },
+    "FQN": {
+      "en": "Fluoroquinolone",
+      "zh": "氟喹諾酮類抗生素"
+    },
+    "NGS": {
+      "en": "Next-Generation Sequencing",
+      "zh": "次世代基因定序"
+    },
+    "OSCE": {
+      "en": "Objective Structured Clinical Examination",
+      "zh": "客觀結構式臨床測驗"
+    },
+    "RET": {
+      "en": "Rearranged during Transfection",
+      "zh": "RET 基因融合（標靶驅動基因）"
+    },
+    "KRAS": {
+      "en": "Kirsten Rat Sarcoma Viral Oncogene",
+      "zh": "KRAS 致癌基因"
+    },
+    "BRAF": {
+      "en": "B-Raf Proto-Oncogene",
+      "zh": "BRAF 原致癌基因"
+    },
+    "ROS1": {
+      "en": "ROS Proto-Oncogene 1",
+      "zh": "ROS1 基因融合"
+    },
+    "NTRK": {
+      "en": "Neurotrophic Tyrosine Receptor Kinase",
+      "zh": "NTRK 神經營養酪胺酸受體激酶"
+    },
+    "C797S": {
+      "en": "EGFR C797S Resistance Mutation",
+      "zh": "Osimertinib 常見抗藥性點突變"
+    },
+    "PCV": {
+      "en": "Pneumococcal Conjugate Vaccine",
+      "zh": "肺炎鏈球菌結合型疫苗"
+    },
+    "MF59": {
+      "en": "MF59 Adjuvant",
+      "zh": "MF59 流感疫苗佐劑（增高齡免疫反應）"
+    },
+    "CTX-M": {
+      "en": "Cefotaximase-Munich (ESBL enzyme)",
+      "zh": "常見廣效性 β-內醯胺酶"
+    },
+    "NDM": {
+      "en": "New Delhi Metallo-beta-lactamase",
+      "zh": "新德里金屬 β-內醯胺酶（抗藥酶）"
+    },
+    "IMP": {
+      "en": "Imipenemase Metallo-beta-lactamase",
+      "zh": "亞胺培南金屬 β-內醯胺酶"
+    },
+    "CFU": {
+      "en": "Colony-Forming Unit",
+      "zh": "菌落形成單位"
     }
   },
   "overrides": {
@@ -1704,6 +2036,10 @@ window.PULM_ABBR = {
       "OSAS": {
         "en": "Obstructive Sleep Apnea Syndrome",
         "zh": "阻塞型睡眠呼吸中止症候群"
+      },
+      "PAS": {
+        "en": "Posterior Airway Space",
+        "zh": "後氣道空間（側顱 X 光指標）"
       }
     },
     "15": {
@@ -1750,6 +2086,10 @@ window.PULM_ABBR = {
       "PA": {
         "en": "Alveolar Pressure (West Zone)",
         "zh": "肺泡氣壓（West zones: PA vs Pa vs Pv）"
+      },
+      "HPV": {
+        "en": "Hypoxic Pulmonary Vasoconstriction",
+        "zh": "缺氧性肺血管收縮"
       }
     },
     "21": {
@@ -1766,6 +2106,10 @@ window.PULM_ABBR = {
       "PE": {
         "en": "Pulmonary Edema / Pulmonary Embolism",
         "zh": "肺水腫或肺栓塞（依影像脈絡判斷）"
+      },
+      "RADS": {
+        "en": "Lung-RADS",
+        "zh": "肺部影像報告與資料系統"
       }
     },
     "01": {
@@ -1810,6 +2154,10 @@ window.PULM_ABBR = {
       "HP": {
         "en": "Hypersensitivity Pneumonitis",
         "zh": "過敏性肺炎（有機粉塵／黴菌／鳥糞誘發之職業環境肺病）"
+      },
+      "RADS": {
+        "en": "Reactive Airways Dysfunction Syndrome",
+        "zh": "反應性氣道功能障礙症候群"
       }
     },
     "06": {
@@ -1838,6 +2186,22 @@ window.PULM_ABBR = {
       "PAP": {
         "en": "Pulmonary Artery Pressure",
         "zh": "肺動脈壓（診斷肺高壓：平均 mPAP > 20 mmHg）"
+      },
+      "HPV": {
+        "en": "Hypoxic Pulmonary Vasoconstriction",
+        "zh": "缺氧性肺血管收縮"
+      }
+    },
+    "08": {
+      "PAS": {
+        "en": "Periodic Acid-Schiff",
+        "zh": "過碘酸-雪夫染色（顯影隱球菌莢膜）"
+      }
+    },
+    "07": {
+      "HPV": {
+        "en": "Hypoxic Pulmonary Vasoconstriction",
+        "zh": "缺氧性肺血管收縮"
       }
     }
   }

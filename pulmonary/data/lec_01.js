@@ -15,142 +15,244 @@ window.PULM_LECTURES["01"] = {
     {
       "layout": "editorial_lead",
       "title": "課程總覽與零基礎導讀：肺炎的「分類邏輯 × 嚴重度 × 2026 疫苗新制」",
-      "subtitle": "看到考題永遠先做「分類」，再選「檢驗、嚴重度工具與經驗性用藥」，最後掌握 COVID-19 與流感兩大病毒",
+      "subtitle": "從解剖定義、細菌抗藥基因到 COVID-19 與流感兩大病毒——建立完整下呼吸道感染臨床思維",
       "source_ref": "PPT p.1–48｜共筆 p.1–31",
       "paragraphs": [
-        "肺炎（Pneumonia）是微生物感染導致的肺泡發炎，與非感染性的 @@Pneumonitis（肺炎症，如嗆入胃酸或化學刺激）@@ 不可混用。解題第一鐵律是@@先依發病前住院史與插管史分類@@為 {{past:CAP}}、{{past:HCAP}}、{{past:HAP}} 或 {{past:VAP}}，因為這直接決定最可能的致病菌、是否適用 {{past:CURB-65}}、以及多重抗藥性（MDR）風險與預防策略。",
-        "今年內容有四大新更新：@@CAP 穩定期抗生素療程縮短（最少 3 天）@@、@@台灣 115 年 8 月 10 日起成人公費肺鏈疫苗改為單劑 PCV20 或 PCV21@@（美國 CDC 2026 年 5 月亦更新為 50 歲以上）、@@Taiwan CDC COVID-19 指引第 30 版移除 Molnupiravir@@，以及@@公費加強型流感疫苗（MF59 佐劑型 vs 高劑量型）@@。"
+        "面對肺炎（Pneumonia）考題或床邊病人，最重要鐵律是@@永遠先做「分類」@@：依發病前住院史與插管史區分為 {{past:CAP}}、{{past:HCAP}}、{{past:HAP}} 或 {{past:VAP}}。這個分類直接決定@@最可能的致病菌光譜@@、是否適用 {{past:CURB-65}} 評分、多重抗藥性（MDR）風險，以及預防策略（例如肺鏈疫苗只針對 CAP）。",
+        "本堂課融合細菌性肺炎、COVID-19 與流感三大模組，並納入了 @@2026 年四大最新政策更新@@：CAP 穩定期抗生素療程縮短（最少 3 天）、台灣 @@115/8/10 起成人公費肺鏈疫苗改為單劑 PCV20 或 PCV21@@（美國 CDC 2026/5/8 亦擴及 50 歲以上）、Taiwan CDC COVID-19 臨床指引第 30 版移除 Molnupiravir，以及台灣首波導入 20 萬劑@@公費加強型流感疫苗（MF59 佐劑型 vs 高劑量型）@@。"
       ],
       "bullets": [
         {
           "head": "先分類再解題",
-          "body": "出院 14 天內或住院 ≥ 48 小時即屬 {{past:HAP}}（致病菌以@@綠膿桿菌等革蘭氏陰性菌@@為主），不可套用 CAP 的預防（肺鏈疫苗）或只猜肺炎鏈球菌。",
+          "body": "出院 14 天內或住院 ≥ 48 小時發病即屬 {{past:HAP}}（常見@@綠膿桿菌等革蘭氏陰性菌@@），不可套用 CAP 預防（肺鏈疫苗）或把肺炎鏈球菌當成最可能病原。",
           "exam": true
         },
         {
-          "head": "CURB-65 與診斷",
-          "body": "熟練計算 {{past:CURB-65}} 五項分數與處置（0–1 門診、2–3 住院、4–5 ICU）；牢記@@培養必於給藥前採集@@，且沒有 {{past:Mycoplasma urine antigen}}。"
+          "head": "嚴重度與診斷順序",
+          "body": "熟練計算 {{past:CURB-65}}（0–1 門診／2–3 住院／4–5 ICU）與 ATS/IDSA 標準；@@培養必於給藥前採集@@，且絕無 {{past:Mycoplasma urine antigen}}。"
         },
         {
-          "head": "抗藥基因與兩大病毒",
-          "body": "分辨 {{past:CTX-M}}（ESBL）與 {{past:carbapenemase}}（KPC、VIM、OXA-48、NDM、IMP）；區別 SARS-CoV-2（Spike–ACE2、{{past:Paxlovid}} 蛋白酶抑制劑）與流感（HA/NA、Shift/Drift、快篩 70%/90%）。",
+          "head": "抗藥基因與經驗選藥",
+          "body": "區分 {{past:CTX-M}}（ESBL）與 {{past:carbapenemase}}（KPC／VIM／OXA-48／NDM／IMP）；CAP 經驗用藥必同時涵蓋肺炎鏈球菌與@@非典型病原@@。",
           "exam": true
         },
         {
-          "head": "2026 疫苗雙焦點",
-          "body": "{{prof:PCV21 ≠ PCV20＋1}}（少 10 型、多 11 型）；{{prof:加強型流感疫苗}}分 MF59 佐劑型（15 µg）與高劑量型（60 µg），兩者在長者保護力無顯著差異。"
+          "head": "雙病毒與 2026 新疫苗",
+          "body": "釐清 SARS-CoV-2（{{past:Spike protein}}–{{past:ACE2}}、{{past:Paxlovid}} 蛋白酶抑制劑）與流感（{{past:HA/NA}}、Shift／Drift、快篩 70%／90%），並牢記 {{prof:PCV21 ≠ PCV20＋1}}。"
         }
       ],
-      "exam_focus": "馮師每年依「小卷」重點頁命題，四大高頻區塊如下：\n1. ==肺炎分類與嚴重度==：{{past:HAP}}（住院 ≥ 48h 或出院 14 天內）vs CAP vs HCAP；{{past:CURB-65}} 分數與處置；ATS/IDSA 嚴重肺炎標準。\n2. ==病原菌與抗藥性==：台灣 ICU 前四大 HAP/VAP 致病菌；{{past:90 天內曾用 IV 抗生素}}；{{past:CTX-M}} vs carbapenemase（KPC/VIM/OXA-48）。\n3. ==診斷與治療原則==：給藥前收培養；尿液抗原限{{past:肺炎鏈球菌與退伍軍人桿菌}}；{{past:不常規做 BAL}}；療程口訣「5-7-10」。\n4. ==COVID-19、流感與新疫苗==：{{past:Spike/ACE2}} vs {{past:HA/NA}}；{{past:Antigen shift}} vs {{past:drift}}；{{past:快篩敏感度 70%／特異度 90%}}；{{prof:流感藥物看風險因子不看確診}}；{{prof:PCV20/PCV21}} 與{{prof:加強型流感疫苗}}。",
-      "skip_scope": "以下內容老師今年跳過或未特別強調（了解大意即可）：\n1. Bronchitis、Bronchiolitis、Empyema、Abscess 定義及理論上組織學肺炎診斷（共筆 p.3 灰字）。\n2. 定量培養 CFU cutoff（ETA ≥ 10^5、BAL ≥ 10^4，僅供參考區分 colonization vs true infection）。\n3. 各菌種 CR 具體百分比（CR-PA 25%、CR-KP 40%、CR-AB 80%，今年未強調數字）與 mNGS 健保細節。\n4. Molnupiravir（CDC 第 30 版已移除）與 Paxlovid 細部藥物交互作用表（今年未細講）。",
-      "study_route": "先讀 p.3 掌握名詞定義與肺炎分類 → p.4–5 熟記診斷工具、CURB-65 與 ATS/IDSA 嚴重度 → p.6–7 比較 CAP 非典型肺炎與 HAP/VAP 致病菌／抗藥基因 → p.8 掌握經驗性抗生素與療程「5-7-10」→ p.9–10 攻克 2026 肺鏈疫苗（PCV20/21）與 HAP/VAP 預防 → p.11–12 搞懂 COVID-19 雙期病程、機轉與 CDC V.30 治療 → p.13–14 熟記流感結構、Shift/Drift、診斷、用藥時機與加強型疫苗 → 最後用 p.15 檢核表搭配 32 題考古題實戰驗收。"
-    },
-    {
-      "layout": "comparison_table",
-      "title": "名詞辨析與肺炎四大分類：解題第一步永遠先分類！",
-      "subtitle": "嚴格區分 Pneumonia 與 Pneumonitis；依發病前住院史與插管史鎖定 CAP、HCAP、HAP、VAP",
-      "source_ref": "PPT p.3–7｜共筆 p.3–4",
-      "headers": [
-        "分類",
-        "定義與時間條件",
-        "主要致病機轉與族群",
-        "嚴重度／抗藥性風險"
-      ],
-      "rows": [
-        [
-          "{{past:CAP}}（社區型肺炎）",
-          "發病前 @@14 天內未住院@@且未居住於照護機構（不符合 HAP/VAP/HCAP 者皆屬 CAP）",
-          "社區常見菌（肺炎鏈球菌、流感嗜血桿菌、非典型病原、病毒）；吸入或嗆入",
-          "最低（死亡率與 MDR 風險皆最小）"
-        ],
-        [
-          "{{past:HCAP}}（醫療照顧相關肺炎）",
-          "居住於@@安養機構、長照中心、護理之家或固定洗腎中心@@者所得肺炎",
-          "台灣指引沿用概念（國際近年多歸併入 CAP 討論），病人異質性高",
-          "居中（CAP ＜ HCAP ＜ HAP/VAP）"
-        ],
-        [
-          "{{past:HAP}}（院內肺炎）",
-          "@@住院 ≥ 48 小時@@後發病，或@@出院後 14 天內@@發病（未插管）",
-          "主要非空氣傳染，而是經由@@醫護手部或器械造成細菌移生後嗆入（aspiration）@@",
-          "高（革蘭氏陰性菌與 MDR 風險顯著上升）"
-        ],
-        [
-          "{{past:VAP}}（呼吸器相關肺炎）",
-          "插管使用侵襲性呼吸器@@超過 48 小時@@後發病",
-          "氣管內管繞過上呼吸道防禦，分泌物沿管壁下滑導致下呼吸道移生與吸入",
-          "最高（與 HAP 同屬院內型肺炎，預後最差）"
-        ]
-      ],
-      "footer": {
-        "kind": "tip",
-        "title": "老師特別強調的名詞區別：Pneumonia ≠ Pneumonitis",
-        "body": "- {{prof:Pneumonia}}：由細菌、病毒等@@微生物感染@@引起的肺泡發炎。\n- {{prof:Pneumonitis}}：由@@非感染性原因@@引起的肺泡發炎（如嗆入胃酸、異物刺激、藥物或自體免疫）。\n- 下呼吸道界線為@@聲帶（vocal cord）以下@@；以上屬上呼吸道。其他名詞如 bronchitis（支氣管炎）、bronchiolitis（細支氣管炎）、empyema（膿胸）、abscess（肺膿瘍）老師今年僅念過（了解即可）。"
-      }
+      "exam_focus": "馮嘉毅醫師每年在簡報放入「小卷」照片標示重點頁，四大高頻考區：\n1. ==肺炎分類與嚴重度==：{{past:HAP}}（住院 ≥ 48h 或出院 14 天內）vs CAP vs HCAP；{{past:CURB-65}} 精確計分；ATS/IDSA 嚴重肺炎標準。\n2. ==病原菌與抗藥基因==：台灣 ICU 四大 HAP/VAP 菌種（全為革蘭氏陰性）；{{past:90 天內曾用 IV 抗生素}}；{{past:CTX-M}}（ESBL）vs carbapenemase。\n3. ==診斷與治療鐵律==：給藥前先收培養；尿液抗原限{{past:肺炎鏈球菌與退伍軍人桿菌}}；{{past:不常規做 BAL}}；療程口訣「5-7-10」。\n4. ==兩大病毒與 2026 疫苗==：{{past:Spike/ACE2}} vs {{past:HA/NA}}；{{past:Antigen shift}} vs {{past:drift}}；{{past:快篩敏感度 70%／特異度 90%}}；{{prof:流感藥物看風險因子不看確診}}；{{prof:PCV20/PCV21}} 與{{prof:加強型流感疫苗}}。",
+      "skip_scope": "以下內容老師今年跳過、僅念過或未特別強調，本講義仍完整收錄並標註灰字供零基礎理解：\n1. Bronchitis、Bronchiolitis、Empyema、Abscess 與理論組織學肺炎診斷（共筆 p.3）。\n2. 定量培養 CFU 閾值（ETA ≥ 10^5、BAL ≥ 10^4 CFU/mL）與麴菌 galactomannan 抗原、mNGS 細節。\n3. 各菌種 CR 具體百分比（CR-PA 25%、CR-KP 40%、CR-AB 80%）。\n4. Molnupiravir（CDC V.30 已移除）與 Paxlovid CYP3A4 細部藥物交互作用表。",
+      "study_route": "依序精讀 p.3–4 解剖名詞與肺炎四大分類 → p.5–6 診斷工具與檢體採集 → p.7–8 CURB-65 與 ATS/IDSA 嚴重度 → p.9–10 CAP 常見菌與非典型肺炎 → p.11–13 HAP/VAP 菌種、抗藥基因與 MDR 風險 → p.14–16 經驗性抗生素、劑量與短療程新制 → p.17–18 2026 肺鏈疫苗與院內預防 → p.19–22 COVID-19 病程、藥物與 Long COVID → p.23–26 流感病毒、診斷、用藥與加強型疫苗 → p.27 考前檢核表＋32 題考古驗收。"
     },
     {
       "layout": "contrast_columns",
-      "title": "肺炎診斷工具與檢體採集：先收培養再給藥，避開三大檢驗陷阱",
-      "subtitle": "培養 vs 血清學 vs Multiplex PCR（Pneumonia Panel）與檢體侵入性分層",
-      "source_ref": "PPT p.8, 18｜共筆 p.5–6, 24",
+      "title": "下呼吸道感染名詞總解：從聲帶以下解剖到理論／臨床診斷條件",
+      "subtitle": "嚴格區分 Pneumonia 與 Pneumonitis；完整收錄支氣管炎、細支氣管炎、膿胸與肺膿瘍定義",
+      "source_ref": "PPT p.3–4｜共筆 p.3",
       "columns": [
         {
-          "title": "五大診斷檢查與適用時機",
+          "title": "老師特別強調：Pneumonia vs Pneumonitis",
           "bullets": [
             {
-              "head": "影像學（CXR / Chest CT）",
-              "body": "尋找肺部@@新出現的浸潤（infiltration）@@，是臨床診斷肺炎的必要條件（但無法區分致病菌）。"
+              "head": "解剖分界：聲帶（Vocal cord）",
+              "body": "下呼吸道感染（LRTI）的解剖界線在@@聲帶（vocal cord）以下@@，包含氣管、支氣管、細支氣管與肺泡；聲帶以上（鼻腔、咽喉）屬於上呼吸道（耳鼻喉科範疇）。"
             },
             {
-              "head": "染色與培養（Gram / AFS / Culture）",
-              "body": "{{prof:務必在給予抗生素前採集培養檢體}}！若先給抗生素才採檢，陽性率將大幅下降。台灣為肺結核盛行區，@@抗酸性染色（AFS）與結核菌培養@@在療效不佳或高風險者皆合理。"
+              "head": "{{prof:Pneumonia}}（感染性肺炎）",
+              "body": "專指由細菌、病毒、黴菌等@@微生物感染@@所引發的肺泡實質發炎。臨床上出現新浸潤、發燒、膿痰與血氧下降時，首要評估是否為感染性肺炎。"
             },
             {
-              "head": "血清學（Serology）",
-              "body": "用於難以培養的病原體：@@非典型病原（12 週內 IgM 上升 4 倍）@@、隱球菌抗原（Cryptococcal antigen），以及麴菌半乳甘露聚醣（Aspergillus galactomannan，僅供參考）。"
+              "head": "{{prof:Pneumonitis}}（非感染性肺炎症）",
+              "body": "由@@非感染性原因@@引起的肺泡發炎，例如嗆入胃酸（chemical pneumonitis）、異物刺激、特定藥物毒性、放射線照射或自體免疫反應。兩者治療邏輯截然不同，絕不可混用。"
             },
             {
-              "head": "PCR 與 Pneumonia Panel",
-              "body": "PCR 為 @@targeted diagnosis@@（先預設病原、設計 primer，約 2 小時）。@@Multiplex PCR Panel@@ 可在 1 小時內一次檢測 34 個 targets（含 15 菌、3 非典型菌、8 病毒與 KPC/OXA-48/NDM/IMP 抗藥基因），但@@陰性仍不能排除 panel 外的病原@@。"
-            },
-            {
-              "head": "Metagenomic NGS（僅供參考）",
-              "body": "非預設、廣泛搜尋檢體內所有微生物核酸，但健保不給付（約 4–5 萬元），臨床多用於疑難重症。",
-              "low_priority": true
+              "head": "臨床常見陷阱：Aspiration",
+              "body": "單純嗆入無菌胃酸造成肺損傷屬 @@aspiration pneumonitis@@（先支持治療）；但若同時吸入含有大量口腔菌的分泌物引發後續細菌繁殖，則演變為 @@aspiration pneumonia@@（需給抗生素）。"
             }
           ]
         },
         {
-          "title": "檢體來源與考古三大「最不適宜」陷阱",
+          "title": "其他下呼吸道與肋膜名詞（共筆灰字補充）",
           "bullets": [
             {
-              "head": "非侵入性首選：痰液與尿液抗原",
-              "body": "- @@Sputum（痰液）@@：常規第一線。\n- @@尿液抗原（Urine antigen）@@：僅能檢測 {{past:Streptococcus pneumoniae}} 與 {{past:Legionella pneumophila}}（限定 serogroup 1）。"
-            },
-            {
-              "head": "侵入性檢體：ETA、BAL 與切片",
-              "body": "- @@Endotracheal aspirate（ETA）@@：已插管病人經氣管內管抽吸。\n- @@BAL（支氣管肺泡沖洗液）@@：準確度高但屬侵入性，!!絕非常規第一線工具!!，僅保留於@@咳不出痰且起始治療反應不佳@@、延遲吸收或特殊免疫不全者。\n- Needle aspiration/biopsy：少數無法確診病例。"
-            },
-            {
-              "head": "定量培養門檻（參考用，區分移生 vs 感染）",
-              "body": "呼吸道並非無菌，定量培養可輔助區分 colonization（低菌量）與 true infection：ETA ≥ 10^5 CFU/mL、BAL ≥ 10^4 CFU/mL（老師註：沒有很準確，僅供參考）。",
+              "head": "Bronchitis（支氣管炎）",
+              "body": "支氣管黏膜發炎，可能與@@免疫媒介（immune-mediated）@@相關（如氣喘、COPD），或與感染相關（細菌或病毒皆可，@@但以病毒為大宗@@），一般無肺泡新浸潤。",
               "low_priority": true
             },
             {
-              "head": "歷年考古「最不適宜檢查」三連踩",
-              "body": "- =={{past:Mycoplasma urine antigen}}==（不存在此檢查）\n- =={{past:常規安排 BAL}}==（過於侵入性）\n- =={{past:SARS-CoV-2 抗體檢測}}==（抗體用於回溯調查，不能診斷急性感染）",
-              "exam": true
+              "head": "Bronchiolitis（細支氣管炎）",
+              "body": "發生在直徑 < 2 mm 細支氣管的發炎，細菌或病毒感染皆有可能，@@同樣以病毒為大宗@@（如嬰幼兒常見 RSV），容易導致小氣道阻塞與喘鳴。",
+              "low_priority": true
+            },
+            {
+              "head": "Empyema（膿胸）",
+              "body": "化膿性滲出物（pus）積聚於@@肋膜腔（pleural space）@@內，多為肺炎旁肋膜積液（parapneumonic effusion）惡化所致，除抗生素外常需引流或清創。",
+              "low_priority": true
+            },
+            {
+              "head": "Lung Abscess（肺膿瘍）",
+              "body": "肺實質（lung parenchyma）內部出現壞死與@@積膿空洞@@，常見於吸入性厭氧菌或金黃色葡萄球菌感染，治療需拉長抗生素療程。",
+              "low_priority": true
+            },
+            {
+              "head": "理論 vs 臨床肺炎診斷條件",
+              "body": "標準（理論）診斷需@@組織學證據@@證明肺泡發炎且從@@肺組織培養出病原體@@，但臨床不可能常規切片；因此實務以@@影像學出現新浸潤（必要）@@＋以下至少一項：膿痰、發燒、白血球增多（leukocytosis）或血氧下降（但易與心衰竭、肺栓塞重疊）。",
+              "low_priority": true
             }
           ]
         }
       ]
     },
     {
+      "layout": "comparison_table",
+      "title": "肺炎四大分類與嚴重度階層：解題第一步永遠先分類！",
+      "subtitle": "依發病前 14 天住院史與插管時間精準鎖定 CAP、HCAP、HAP、VAP，直接決定菌種與防範策略",
+      "source_ref": "PPT p.5–7｜共筆 p.3–4",
+      "headers": [
+        "分類",
+        "精確定義與時間切點",
+        "主要致病機轉與常見菌相",
+        "死亡率／MDR 風險階層"
+      ],
+      "rows": [
+        [
+          "{{past:CAP}}（社區型肺炎）",
+          "發病前 @@14 天內未住院@@且未居住於照護機構（老師原則：不算在 HCAP／HAP／VAP 者皆屬 CAP）",
+          "吸入社區常見病原：肺炎鏈球菌、流感嗜血桿菌、非典型病原與呼吸道病毒",
+          "最低（唯一可常規靠@@肺鏈疫苗@@預防的分類）"
+        ],
+        [
+          "{{past:HCAP}}（醫療照顧相關肺炎）",
+          "居住於@@安養機構、長照中心、護理之家或固定洗腎中心@@所得肺炎（台灣指引保留，國際多併入 CAP 討論）",
+          "病人異質性極高，視功能狀態與抗生素暴露史，介於社區菌與院內抗藥菌之間",
+          "居中（@@CAP ＜ HCAP ＜ HAP/VAP@@）"
+        ],
+        [
+          "{{past:HAP}}（院內肺炎）",
+          "@@住院 ≥ 48 小時@@後發病，或@@出院後 14 天內@@發病（未插管使用呼吸器）",
+          "非靠空氣傳染！主要經@@醫護手部或器械@@使革蘭氏陰性菌移生口咽，再由嗆入（aspiration）進入肺部",
+          "高（致病率、致死率與抗藥菌風險顯著上升）"
+        ],
+        [
+          "{{past:VAP}}（呼吸器相關肺炎）",
+          "插管使用侵襲性呼吸器（氣管內管）@@超過 48 小時@@後發生之院內肺炎",
+          "氣管內管繞過聲帶與咳嗽防禦，分泌物沿氣囊上方管壁滲漏下滑至下呼吸道造成移生與感染",
+          "最高（與 HAP 同屬院內型，ICU 預後最差）"
+        ]
+      ],
+      "footer": {
+        "kind": "exam",
+        "title": "考古高頻陷阱：為何「出院 10 天」考題不能套用 CAP 的所有觀念？",
+        "body": "- 只要題幹出現@@「10 天前剛出院」@@或@@「住院第 4 天發燒」@@，立即貼上 {{past:HAP}} 標籤。\n- 此時三大錯誤選項必避開：① 最可能菌種選肺炎鏈球菌（錯，HAP 以@@綠膿桿菌等革蘭氏陰性菌@@為主）；② 用肺鏈疫苗預防 HAP（錯，肺鏈疫苗是 CAP 預防）；③ 盲目套用 CURB-65 決定能否門診治療（注意：114 級洗腎中心 HCAP 題釋疑指出實務上急診仍會參考 CURB-65，但 HAP 原則不適用）。"
+      }
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "肺炎診斷工具全解：影像、染色培養、血清學、PCR 與 mNGS",
+      "subtitle": "培養務必先於給藥採集；釐清 Targeted（PCR／Panel）vs Non-targeted（Culture／mNGS）邏輯差異",
+      "source_ref": "PPT p.8, 18｜共筆 p.5–6",
+      "columns": [
+        {
+          "title": "傳統與免疫學診斷工具",
+          "bullets": [
+            {
+              "head": "影像學（CXR / Chest CT）",
+              "body": "偵測肺實質@@新出現的浸潤（infiltration）@@，是臨床確立肺炎診斷的必要條件；但影像型態無法單獨確診特定致病菌（如非典型 vs 典型常有重疊）。"
+            },
+            {
+              "head": "染色與培養（Gram / AFS / Culture）",
+              "body": "{{prof:務必在給予抗生素前採集培養檢體}}！若先施打抗生素才收痰或血培養，陽性率會大幅崩跌。台灣為肺結核盛行區，對高風險或療效不佳患者常規併驗@@抗酸性染色（AFS）與結核菌培養@@皆屬合理。"
+            },
+            {
+              "head": "培養屬 Non-targeted 檢測",
+              "body": "培養基不預設病原，可偵測意外長出的細菌或黴菌並做@@藥物敏感性試驗（DST）@@；缺點是耗時較長（數天），且病毒、黴漿菌等無法以常規培養長出。"
+            },
+            {
+              "head": "血清學檢測（Serology）",
+              "body": "補足培養死角：① @@非典型病原體（12 週內 IgM 抗體上升 4 倍代表急性新感染）@@；② @@隱球菌抗原（Cryptococcal antigen）@@（真菌）；③ 麴菌半乳甘露聚醣（Aspergillus galactomannan，麴菌細胞壁多醣隨生長釋放，僅供參考）。"
+            }
+          ]
+        },
+        {
+          "title": "分子診斷：PCR、Multiplex Panel 與 mNGS",
+          "bullets": [
+            {
+              "head": "PCR（聚合酶鏈式反應）",
+              "body": "屬 @@targeted diagnosis（目標式診斷）@@：須先懷疑某病原體再設計對應 primer，速度快（約 2 小時）且敏感度高，適用於肺結核（TB PCR）、流感、SARS-CoV-2、CMV、CR-pathogens 與真菌。"
+            },
+            {
+              "head": "Pneumonia Panel（Multiplex PCR）",
+              "body": "FDA 2018 核准，@@1 次檢測、1 小時內同時篩檢 34 個 targets@@（約 15 種細菌、3 種非典型菌、8 種病毒，加上 KPC／OXA-48／NDM／IMP 等抗藥基因）。一看到 KPC 或 OXA-48 就知道對 carbapenem 抗藥，應立刻升階後線新藥。"
+            },
+            {
+              "head": "Panel 的關鍵判讀限制",
+              "body": "!!Multiplex PCR 陰性絕不代表沒有病原菌!! 臨床仍有許多重要病原菌（如部分真菌、罕見菌、TB）不在 34 個 targets 清單內；陽性也須分辨是真實感染或單純移生。"
+            },
+            {
+              "head": "Metagenomic NGS（次世代宏基因定序）",
+              "body": "不需預設目標、一次廣泛定序檢體內所有微生物核酸，對疑難重症極具價值；缺點是@@健保不給付（單次自費約 4–5 萬元）@@，不列為第一線常規。",
+              "low_priority": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "肺炎檢體採集分層：侵入性梯度、尿液抗原與定量培養閾值",
+      "subtitle": "呼吸道並非無菌！學會區分 Colonization（移生）與 True Infection（真實感染），避開考古三大錯誤檢查",
+      "source_ref": "PPT p.8｜共筆 p.6, 24",
+      "headers": [
+        "檢體／檢測方式",
+        "採集方式與侵入性",
+        "臨床價值與限制",
+        "重要考點提醒"
+      ],
+      "rows": [
+        [
+          "Sputum（痰液）",
+          "病人自行咳出（非侵入性）",
+          "最便利的第一線檢體，但極易受口腔菌叢汙染",
+          "給藥前採集；品質差或病人咳不出時可靠度低"
+        ],
+        [
+          "Endotracheal Aspirate（ETA）",
+          "由氣管內管直接抽吸（插管病人）",
+          "較咳痰接近下呼吸道，但仍不知道確切病灶肺葉",
+          "定量參考值：@@≥ 10^5 CFU/mL@@ 傾向真實感染（僅供參考）"
+        ],
+        [
+          "BAL（支氣管肺泡沖洗液）",
+          "氣管鏡進入特定發炎肺葉灌洗回收（中度侵入性）",
+          "準確度高、能鎖定病灶處，但具侵入性風險",
+          "考古鐵律：{{past:不常規做 BAL}}！僅保留給@@治療反應不佳、咳不出痰或特殊免疫不全@@者（定量 ≥ 10^4 CFU/mL）"
+        ],
+        [
+          "Needle Aspiration / Biopsy",
+          "經皮細針抽吸或切片（高侵入性）",
+          "可直接取得肺實質感染組織",
+          "氣胸出血風險高，僅用於高度疑難病例"
+        ],
+        [
+          "Urine Antigen（尿液抗原）",
+          "收集尿液（非侵入性，快速）",
+          "不受短期抗生素影響，適合急性期快速篩檢",
+          "僅限{{past:肺炎鏈球菌與退伍軍人桿菌}}（serogroup 1）；!!沒有 {{past:Mycoplasma urine antigen}}!!"
+        ]
+      ],
+      "footer": {
+        "kind": "warning",
+        "title": "考古「最不適宜的檢查」必背三地雷（111–114 連年出現）",
+        "body": "1. {{past:Mycoplasma urine antigen}}：臨床上**根本沒有**這項檢驗！黴漿菌須靠血清學 IgM 或 PCR。\n2. {{past:常規安排 BAL}}：雖準確度最高，但屬侵入性檢查，不可作為一般門診／急診肺炎的第一線常規。\n3. {{past:SARS-CoV-2 抗體檢測}}：抗體代表過去感染史或疫苗免疫，用於流行病學調查，!!不能用來診斷急性活動性感染!!。"
+      }
+    },
+    {
       "layout": "figure_study",
-      "title": "CAP 嚴重度評估：CURB-65 計分與 ATS/IDSA 嚴重肺炎標準",
-      "subtitle": "馮師門診實戰與考題高頻必算指標——請逐字確認 BUN > 20、DBP ≤ 60、RR ≥ 30 與年齡 ≥ 65",
-      "source_ref": "PPT p.9｜共筆 p.6–7, 25",
-      "fig_grid": true,
+      "title": "CAP 嚴重度評估：{{prof:CURB-65}} 精確計分與 ATS/IDSA 嚴重肺炎標準",
+      "subtitle": "CURB-65 適用於 CAP 的門診／病房／ICU 三階分流；重症評估另須檢查 Major 與 Minor 標準",
+      "source_ref": "PPT p.9｜共筆 p.6–7",
+      "fig_grid": 2,
       "figures": [
         {
           "image": "lec_01_fig_1.jpg",
@@ -158,38 +260,40 @@ window.PULM_LECTURES["01"] = {
         },
         {
           "image": "lec_01_fig_2.jpg",
-          "caption": "ATS/IDSA 2007/2019 嚴重肺炎標準：符合 1 項 Major 或 ≥ 3 項 Minor 即屬嚴重肺炎，需考量 ICU 照護。注意前 4 項 Minor 與 CURB-65 高度重疊，另外 5 項則涵蓋氧合、影像與血球/體溫。"
+          "caption": "ATS/IDSA 2007/2019 嚴重肺炎標準：符合 1 項 Major 或 ≥ 3 項 Minor 即屬嚴重肺炎，需考量 ICU 照護。注意前 4 項 Minor 與 CURB-65 高度重疊，另外 5 項則涵蓋氧合、影像與血球／體溫。"
         }
       ],
-      "panel_title": "評分細則與常見計算陷阱",
-      "prose": "計算 {{past:CURB-65}} 時最容易把血壓（SBP < 90 @@或@@ DBP ≤ 60）與呼吸速率（≥ 30）看錯，請養成「五項逐一打勾」的習慣。",
+      "panel_title": "兩大評估工具逐項拆解與解題驗算",
       "bullets": [
         {
-          "head": "{{prof:CURB-65}} 五大項目（各 1 分，滿分 5 分）",
-          "body": "- @@C — Confusion@@：新發生意識混亂或定向障礙。\n- @@U — Uremia@@：BUN > 20 mg/dL（相當於 Urea > 7 mmol/L）。\n- @@R — Respiratory rate@@：呼吸速率 @@≥ 30 次/min@@。\n- @@B — Blood pressure@@：SBP < 90 mmHg @@或@@ DBP ≤ 60 mmHg（符合其一即計分）。\n- @@65 — Age@@：年齡 ≥ 65 歲。",
+          "head": "{{past:CURB-65}} 五項指標（每項 1 分，滿分 5 分）",
+          "body": "- **C（Confusion）**：新發意識混亂或定向障礙。\n- **U（Uremia）**：血清尿素氮 @@BUN ＞ 20 mg/dL@@（此項唯一需抽血檢查；注意單位是 BUN 非 Cr）。\n- **R（Respiratory rate）**：呼吸速率 @@≥ 30 次／分@@。\n- **B（Blood pressure）**：@@SBP ＜ 90 mmHg 或 DBP ≤ 60 mmHg@@（兩者符合其一即計 1 分！）。\n- **65（Age）**：年齡 @@≥ 65 歲@@。",
           "exam": true
         },
         {
-          "head": "分數判讀與處置分流",
-          "body": "- ==0–1 分==（死亡率 1.5%）：多可門診治療。\n- ==2–3 分==（死亡率 9.2%）：建議@@住院（一般病房）@@。\n- ==4–5 分==（死亡率 22%）：建議收住@@加護病房（ICU）@@。"
+          "head": "CURB-65 分數對應死亡率與處置",
+          "body": "- **0–1 分（致死率 1.5%）**：低風險，一般可門診口服抗生素治療。\n- **2–3 分（致死率 9.2%）**：中度風險，建議收治@@一般病房住院@@。\n- **4–5 分（致死率 22%）**：高風險，應評估收治@@加護病房（ICU）@@。\n- *註：解題小心「臨界值陷阱」——例如呼吸 26 次／分不計分、血壓 94/56 mmHg 因 DBP ≤ 60 要計 1 分！*"
         },
         {
-          "head": "ATS/IDSA 嚴重肺炎標準（1 Major 或 ≥ 3 Minor）",
-          "body": "- @@Major（2 項）@@：需升壓劑的敗血性休克、需呼吸器的呼吸衰竭。\n- @@Minor 與 CURB-65 重疊（4 項）@@：RR ≥ 30、意識混亂、BUN ≥ 20 mg/dL、低血壓需輸液。\n- @@Minor 其他（5 項）@@：PaO2/FiO2 ≤ 250、多葉浸潤、WBC < 4,000/μL、血小板 < 100,000/μL、核心體溫 < 36°C。",
-          "exam": true
+          "head": "ATS/IDSA 嚴重肺炎標準（1 項 Major 或 ≥ 3 項 Minor）",
+          "body": "- **2 項 Major**：① 需要血管升壓劑的敗血性休克；② 需要機械通氣（呼吸器）的呼吸衰竭。\n- **4 項與 CURB-65 重疊的 Minor**：RR ≥ 30、意識混亂、BUN ＞ 20 mg/dL、需要積極輸液的低血壓。\n- **5 項額外 Minor**：@@PaO2/FiO2 ≤ 250@@（補充：室內空氣 FiO2 = 21%、純氧約 100%）、多葉浸潤、WBC ＜ 4,000/μL、Platelet ＜ 100,000/μL、低體溫 ＜ 36°C。"
+        },
+        {
+          "head": "臨床實例演練：69 歲洗腎女病人（114-53）",
+          "body": "條件：69 歲（+1）、意識清楚（0）、體溫 35.5°C（<36°C，Minor +1）、BP 94/56（DBP ≤ 60，+1）、RR 31（+1）、BUN 47（+1）。CURB-65 共得 **4 分**；ATS/IDSA 亦符合 4 項 Minor（RR、BUN、低血壓、低體溫），達嚴重肺炎標準。*（此題當年因 HCAP 定位爭議 A、B 皆給分，臨床應掌握雙重指標判斷。）*"
         }
       ],
       "callout": {
-        "kind": "exam",
-        "title": "114-53 釋疑提醒：HCAP 病人能用 CURB-65 嗎？",
-        "body": "CURB-65 原先是針對 CAP 設計，但在台灣與美國現行肺炎指引實務上，@@固定洗腎等 HCAP 族群多被歸納於 CAP 範疇內並由急診評估@@，因此使用 CURB-65 評估嚴重度仍屬可行（114-53 釋疑後 A、B 皆給分）。"
+        "kind": "tip",
+        "title": "快速心算口訣：別漏掉 DBP ≤ 60 與 BUN ＞ 20！",
+        "body": "考場常給血壓 `94/56 mmHg`（SBP 未低於 90 但 DBP ≤ 60，一樣得 1 分），或給 `Cr 1.6、BUN 35`（要看 BUN 而不是 Cr）。若患者只有 RR 32 且 64 歲（116-16），CURB-65 只有 **1 分**（非 2 分！）。"
       }
     },
     {
-      "layout": "narrative_figure",
-      "title": "CAP 常見致病菌與「非典型肺炎（Atypical Pneumonia）」識別",
-      "subtitle": "為何 62% 的 CAP 找不到致病菌？如何抓出 Mycoplasma、Chlamydia 與致命的 Legionella？",
-      "source_ref": "PPT p.10–13｜共筆 p.7–8, 25",
+      "layout": "figure_study",
+      "title": "社區型肺炎（CAP）致病菌分布與 62% 找不到病原菌的現實",
+      "subtitle": "從門診、一般病房到 ICU 的菌種變化：兩大不敗核心菌與別遺忘的 TB／真菌",
+      "source_ref": "PPT p.10–13｜共筆 p.7–8",
       "fig_pos": "right",
       "figures": [
         {
@@ -197,66 +301,163 @@ window.PULM_LECTURES["01"] = {
           "caption": "依治療場域區分 CAP 常見致病菌（Harrison Table 121-2）：無論門診、一般病房或 ICU，S. pneumoniae 與 H. influenzae 始終名列前茅；ICU 則須額外警惕 S. aureus、Legionella 與革蘭氏陰性桿菌。"
         }
       ],
-      "prose": "NEJM 2015 美國大型研究顯示，高達 @@60%–62% 的住院 CAP 找不到明確病原菌@@，在找得到的 40% 中又有一半是病毒。不過經驗性用藥的大原則非常清晰：永遠同時涵蓋 {{past:肺炎鏈球菌（S. pneumoniae）}} 與 {{past:非典型病原（atypical pathogens）}}。",
+      "prose": "許多初學者會誤以為肺炎一定能靠培養抓出元兇，但 2015 年 NEJM 美國大型成人住院 CAP 研究證實：**高達 @@62% 的住院 CAP 找不到確切病原菌@@**；而在找得到病原菌的約 40% 中，@@又有一半是病毒感染@@（如鼻病毒、流感病毒等）。正因如此，初始治療絕不能等待培養結果，而必須依靠「經驗性抗生素」覆蓋最可能的高危菌群。",
       "bullets": [
         {
-          "head": "典型菌核心：不挑場域的兩大常客",
-          "body": "不論門診、一般病房或 ICU，@@S. pneumoniae@@ 與 @@H. influenzae（流感嗜血桿菌）@@ 都是最重要的基礎致病菌；ICU 重症患者另需涵蓋 @@Staphylococcus aureus@@、@@Legionella@@ 與革蘭氏陰性桿菌。"
+          "head": "橫跨所有場域的兩大核心細菌",
+          "body": "無論門診輕症、一般病房或 ICU 重症，@@{{past:肺炎鏈球菌（S. pneumoniae）}}@@ 與 @@流感嗜血桿菌（H. influenzae）@@ 皆穩居各場域最常見細菌病原，經驗用藥永遠要優先涵蓋。"
         },
         {
-          "head": "非典型病原體分級：輕症雙雄 vs 重症退伍軍人",
-          "body": "- @@輕症常見@@：{{past:Mycoplasma pneumoniae（黴漿菌）}}、{{past:Chlamydia pneumoniae（披衣菌）}}、呼吸道病毒。\n- @@中重症警訊@@：{{past:Legionella spp.（退伍軍人桿菌）}}，易引發需住 ICU 的嚴重肺炎。"
+          "head": "隨嚴重度上升須加防的菌種",
+          "body": "進入一般病房與 ICU 後，@@{{past:Legionella spp.（退伍軍人桿菌）}}@@、金黃色葡萄球菌（*S. aureus*）以及革蘭氏陰性桿菌（如腸桿菌科、*P. aeruginosa*，尤其在嚴重結構性肺病患者）的佔比顯著升高。"
         },
         {
-          "head": "非典型肺炎三大特徵與肺外線索",
-          "body": "- 呼吸道症狀相對輕微（乾咳為主），出現「X 光浸潤很嚴重、但病人看起來沒那麼喘」的 @@walking pneumonia@@。\n- 豐富的@@肺外表現@@：腸胃不適（GI upset）、{{past:低血鈉（hyponatremia）}}、肌肉痛（myalgia）、@@相對心跳過緩（relative bradycardia，發燒但心跳沒跟著快）@@、肝指數上升。",
-          "exam": true
+          "head": "找不到病原的兩大主因",
+          "body": "① 許多病毒與非典型菌難以在傳統瓊脂培養基生長；② 患者在就醫前可能已服用抗生素，或現有檢測方法尚未能識別全部致病微生物。"
         },
         {
-          "head": "診斷要領與兩大不忘",
-          "body": "非典型菌通常無法在 Gram stain 與常規培養看見，需依賴@@血清學（IgM 4 倍上升）@@或 {{past:Legionella 尿液抗原（serogroup 1）}}。若治療效果不佳，切記鑑別@@肺結核（TB）@@與@@真菌感染（如隱球菌 Cryptococcus）@@。"
+          "head": "台灣必記的「非典型隱形殺手」",
+          "body": "若 CAP 患者依標準抗生素治療反應遲緩，務必拉高警覺排查 @@肺結核（TB）@@ 與 @@真菌感染（特別是隱球菌 Cryptococcus）@@；台灣是 TB 盛行區，糖尿病或免疫低下者更要即早送驗 AFS／TB PCR。"
         }
       ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "非典型肺炎（Atypical Pneumonia）三大病原、肺外線索與診斷",
+      "subtitle": "症狀與 X 光嚴重度不相符（Walking pneumonia），且「低血鈉＋相對緩脈」直指退伍軍人桿菌",
+      "source_ref": "PPT p.12｜共筆 p.8, 25",
+      "headers": [
+        "非典型病原",
+        "臨床嚴重度與特色",
+        "典型肺外症狀群",
+        "標準診斷工具"
+      ],
+      "rows": [
+        [
+          "{{past:Mycoplasma pneumoniae}}（黴漿菌）",
+          "相對輕症，常見年輕族群與乾咳；CXR 浸潤常比臨床症狀嚴重（@@walking pneumonia@@）",
+          "肌肉痠痛、皮疹／多形性紅斑、輕微溶血性貧血或腸胃不適",
+          "無細胞壁故 Gram stain 不可見；靠@@血清學 IgM／PCR@@（!!無尿液抗原!!）"
+        ],
+        [
+          "{{past:Chlamydia pneumoniae（披衣菌）}}",
+          "相對輕症，常以亞急性喉嚨痛、聲音沙啞與頑固乾咳表現",
+          "疲倦、低度發燒、輕度肝功能上升",
+          "常規培養難；仰賴@@血清學 IgM（12 週內 4 倍上升）@@或 PCR"
+        ],
+        [
+          "{{past:Legionella spp.（退伍軍人桿菌）}}",
+          "!!例外：易致中重度肺炎!! 住進 ICU 的非典型肺炎首要想它（環境水塔／空調氣霧暴露）",
+          "高燒伴{{past:低血鈉（hyponatremia）}}、@@相對緩脈（relative bradycardia）@@、腹瀉／腸胃不適、肝指數異常、意識混亂",
+          "{{past:Legionella 尿液抗原}}（serogroup 1）（快速、不受短期抗生素影響）＋培養（BCYE）"
+        ],
+        [
+          "呼吸道病毒（Viruses）",
+          "症狀由上呼吸道輕症至病毒性肺炎／ARDS（如流感、COVID-19、RSV）",
+          "全身倦怠、高燒、肌肉關節痠痛",
+          "抗原快篩（快速但敏感度較低）或 @@RT-PCR@@（最準確）"
+        ]
+      ],
+      "footer": {
+        "kind": "tip",
+        "title": "臨床記憶鎖鏈：為何 β-lactam 類治不好非典型肺炎？",
+        "body": "Mycoplasma 沒有細胞壁，Chlamydia 與 Legionella 則屬胞內寄生菌，因此只攻擊細菌細胞壁的 β-lactam（青黴素、頭孢子菌素）**對非典型病原完全無效**！經驗性用藥必須搭配能穿透細胞膜、抑制蛋白質合成或 DNA 拓撲酶的 @@Macrolides（Azithromycin／Clarithromycin）@@ 或 @@Respiratory Fluoroquinolones（Moxifloxacin／Levofloxacin）@@。"
+      }
     },
     {
       "layout": "figure_study",
-      "title": "HAP/VAP 致病菌排名、MDR 危險因子與 β-lactamase 抗藥基因",
-      "subtitle": "台灣 ICU 院內肺炎前四名全數為革蘭氏陰性菌；務必分辨 ESBL（CTX-M）與 Carbapenemase",
-      "source_ref": "PPT p.14–17｜共筆 p.9–10, 26",
-      "fig_grid": true,
+      "title": "HAP/VAP 致病菌排名、CR 抗藥比例與 WHO 優先抗藥病原",
+      "subtitle": "台灣 ICU 前四大 HAP/VAP 致病菌清一色為革蘭氏陰性桿菌，且 Carbapenem 抗藥率極高",
+      "source_ref": "PPT p.14–15, 17｜共筆 p.9, 26",
+      "fig_grid": 2,
       "figures": [
         {
           "image": "lec_01_fig_4.jpg",
-          "caption": "台灣 ICU 院內肺炎致病菌監控排名（2020–2024Q3）：Klebsiella pneumoniae、Pseudomonas aeruginosa、Acinetobacter baumannii 與 Stenotrophomonas maltophilia 穩居前四，皆為革蘭氏陰性菌；Enterobacter cloacae complex 則排名較後。"
+          "caption": "台灣 ICU 院內肺炎致病菌監控排名（THAS 2020–2024Q3）：Klebsiella pneumoniae、Pseudomonas aeruginosa、Acinetobacter baumannii 與 Stenotrophomonas maltophilia 穩居前四大，全數為革蘭氏陰性桿菌。"
         },
         {
           "image": "lec_01_fig_6.jpg",
-          "caption": "腸桿菌目（Enterobacterales）β-lactamase Ambler 分類圖：綠色為窄效青黴素酶、黃色為 ESBL（如 CTX-M、SHV、TEM）、橘色為廣效 AmpC，紅色為最強的 carbapenemase（KPC、VIM、IMP、NDM、GIM、OXA-48、OXA-23）。"
+          "caption": "腸桿菌目（Enterobacterales）β-lactamase Ambler 分類圖：綠色為窄效青黴素酶、黃色為 ESBL（如 CTX-M、SHV、TEM）、橘色為廣效 AmpC，紅色為最強的 carbapenemase（KPC、VIM、IMP、NDM、OXA-48）。"
         }
       ],
-      "panel_title": "院內型肺炎關鍵病原與抗藥判讀",
-      "prose": "與 CAP 截然不同，HAP/VAP 在台灣 ICU 的前四大致病菌全為革蘭氏陰性菌（口訣：綠客買包），!!因此院內肺炎最可能的致病菌絕不是肺炎鏈球菌!!。",
+      "panel_title": "台灣 ICU 排名、CR 比例（共筆灰字）與考題排雷",
       "bullets": [
         {
-          "head": "台灣 ICU 前四大 HAP/VAP 致病菌（116-17 考點）",
-          "body": "1. {{past:Pseudomonas aeruginosa}}（綠膿桿菌）\n2. {{past:Klebsiella pneumoniae}}（克雷伯氏肺炎桿菌）\n3. {{past:S. maltophilia}}（嗜麥芽窄食單胞菌）\n4. @@Acinetobacter baumannii（鮑氏不動桿菌）@@\n（註：2024Q3 排名為 K. pneumoniae 第 1、A. baumannii 第 2、P. aeruginosa 第 3、S. maltophilia 第 4；@@Enterobacter cloacae complex@@ 排名較後。）",
+          "head": "台灣 ICU 四大 HAP/VAP 致病菌（全革蘭氏陰性）",
+          "body": "1. {{past:Pseudomonas aeruginosa}}（綠膿桿菌）\n2. {{past:Klebsiella pneumoniae}}（克雷伯氏肺炎桿菌）\n3. {{past:S. maltophilia}}（嗜麥芽窄食單胞菌，天然對 carbapenem 抗藥）\n4. *Acinetobacter baumannii*（鮑氏不動桿菌）\n*（口訣：「綠客買包」；相較之下 *Enterobacter cloacae complex* 在 ICU 排名較後、屬於考題中的較少見選項！）*",
           "exam": true
         },
         {
-          "head": "MDR 多重抗藥性風險因子（Kalil 2016）",
-          "body": "- {{prof:HAP 與 VAP 皆適用（最重要唯一共通項）}}：{{past:過去 90 天內曾使用靜脈注射（IV）抗生素}}。\n- @@僅針對 VAP 的額外 4 項@@：住院 ≥ 5 天才發生 VAP、VAP 時發生敗血性休克、VAP 前發生 ARDS、VAP 前接受急性腎臟替代療法（RRT）。"
+          "head": "Carbapenem-resistant（CR）比例差異（今年未強調數字）",
+          "body": "據過去台灣監測資料，三大院內菌種對 Carbapenem 的抗藥比率落差懸殊：@@CR-Pseudomonas（CRPA）約 25%@@、@@CR-Klebsiella（CRKP／CRE）約 40%@@、@@CR-Acinetobacter（CRAB）高達約 80%@@。一旦懷疑院內重症肺炎，經驗性覆蓋必須考量當地抗藥監測圖譜。",
+          "low_priority": true
         },
         {
-          "head": "β-lactamase 與 Carbapenem 抗藥基因（117-50 考點）",
-          "body": "β-lactam 為細菌感染第一線用藥，而 carbapenem 為其後線防線：\n- {{past:ESBL}}（黃色）：如 {{past:CTX-M}}（與 carbapenem 抗藥無關！）。\n- {{past:Carbapenemase}}（紅色，代表對 carbapenem 抗藥，需改用 novel antibiotics）：Class A 的 {{past:KPC}}、Class B 的 {{past:VIM / IMP / NDM}}、Class D 的 {{past:OXA-48}}。"
+          "head": "WHO 2024 細菌優先清單（Critical Priority）",
+          "body": "被世界衛生組織列為最高危急等級的抗藥病原包含 @@CRAB@@、@@CRE（對 carbapenem 抗藥腸桿菌）@@ 以及抗利福平結核菌（RR-MTB），凸顯後線 β-lactamase 防線失守的嚴峻威脅。"
         }
       ]
     },
     {
-      "layout": "narrative_figure",
-      "title": "MDR 危險因子總表與 CAP 經驗性抗生素治療策略",
-      "subtitle": "抗生素「越早給、先收培養、能短就短」——掌握三大類經驗性藥物與療程口訣「5-7-10」",
-      "source_ref": "PPT p.16, 19–22｜共筆 p.10–12, 26",
+      "layout": "comparison_table",
+      "title": "β-lactamase 分子抗藥基因解密：ESBL vs AmpC vs Carbapenemase",
+      "subtitle": "臨床上不必枯等藥敏兩三天！看到 Multiplex PCR 紅字基因立刻決定是否升級後線新藥",
+      "source_ref": "PPT p.17–18｜共筆 p.10, 26",
+      "headers": [
+        "酵素類別（Ambler 分型）",
+        "代表基因",
+        "可水解的抗生素範圍",
+        "臨床選藥邏輯"
+      ],
+      "rows": [
+        [
+          "窄效青黴素酶（Class A）",
+          "TEM-1, SHV-1",
+          "Penicillin、第一代頭孢子菌素",
+          "可用 β-lactam/β-lactamase 抑制劑或後代頭孢子菌素"
+        ],
+        [
+          "{{past:ESBL}}（Class A 廣效酶）",
+          "{{past:CTX-M}}、部分 SHV／TEM",
+          "Penicillin 及多數 1–3 代 Cephalosporins（@@但無法水解 Carbapenem！@@）",
+          "首選 @@Carbapenem（Meropenem／Imipenem／Ertapenem）@@"
+        ],
+        [
+          "AmpC（Class C）",
+          "AmpC（常見於 Enterobacter spp.）",
+          "1–3 代 Cephalosporins，且傳統抑制劑（如 clavulanate）效果差",
+          "可使用 Cefepime 或 Carbapenem（依基因誘導風險判斷）"
+        ],
+        [
+          "{{past:Carbapenemase}}（Class A 絲胺酸酶）",
+          "{{past:KPC}}",
+          "幾乎所有 β-lactam，@@包含 Carbapenem@@",
+          "需啟用後線新型 β-lactam/抑制劑組合（如 Ceftazidime-avibactam 等）"
+        ],
+        [
+          "{{past:Carbapenemase}}（Class B 金屬酶 MBL）",
+          "{{past:VIM / IMP / NDM}}",
+          "幾乎所有 β-lactam（含 Carbapenem），且 avibactam 無法抑制",
+          "選藥極具挑戰（常需 Aztreonam 合併搭配或新藥策略，請會診感染科）"
+        ],
+        [
+          "{{past:Carbapenemase}}（Class D 酶）",
+          "{{past:OXA-48}}",
+          "水解 Carbapenem（部分對廣效頭孢子菌素水解力較弱）",
+          "確認屬 carbapenem 抗藥，需升級後線針對性新藥"
+        ]
+      ],
+      "footer": {
+        "kind": "exam",
+        "title": "117-50 考點精華：CTX-M 不是 carbapenemase！",
+        "body": "Multiplex PCR 報告一出現 {{past:KPC}}、{{past:OXA-48}}、{{past:VIM / IMP / NDM}}，代表細菌擁有破壞最後防線 β-lactam 的 {{past:carbapenemase}}。唯獨 {{past:CTX-M}} 屬於 {{past:ESBL}}，@@與 carbapenem 抗藥無關@@，看到它用 Carbapenem 依然有效！"
+      }
+    },
+    {
+      "layout": "figure_study",
+      "title": "HAP/VAP 多重抗藥性（MDR）五大危險因子全覽",
+      "subtitle": "分辨「共通唯一鐵律（90 天內 IV 抗生素）」與「VAP 專屬四項條件」",
+      "source_ref": "PPT p.16｜共筆 p.9–10, 26",
       "fig_pos": "right",
       "figures": [
         {
@@ -264,91 +465,176 @@ window.PULM_LECTURES["01"] = {
           "caption": "IDSA/ATS 2016 HAP/VAP 多重抗藥性致病菌危險因子表：可見無論是 MDR HAP、MRSA 或 MDR Pseudomonas，「過去 90 天內曾使用靜脈注射抗生素」皆是橫跨所有類別的最關鍵指標。"
         }
       ],
-      "prose": "敗血症與嚴重肺炎病人，@@抗生素每延遲 1 小時，存活率約下降 4%@@。因此在採集培養檢體後，必須立即啟動經驗性（empirical）抗生素，待培養與藥敏結果出爐後再降階為專一性（specific）治療。",
+      "prose": "判斷院內肺炎（HAP/VAP）是否需要動用廣效抗藥性抗生素（如同時涵蓋 MDR *Pseudomonas* 或 MRSA），核心依據為 2016 年 IDSA/ATS 指引建立的危險因子清單。其中最重要的分水嶺在於：**有些因子同時適用 HAP 與 VAP，有些則主要針對 VAP**。",
       "bullets": [
         {
-          "head": "CAP 經驗性抗生素三大支柱（可單用或併用）",
-          "body": "- @@β-lactams（典型菌主力）@@：非抗綠膿桿菌類（Amoxicillin、Amp/Sul、Amox/clav、Cefuroxime、Ceftriaxone、Cefotaxime、Ertapenem）；抗綠膿桿菌類（Pip/Taz、Cefepime、Imipenem、Meropenem）。\n- @@Respiratory FQN（同時涵蓋典型與非典型）@@：Moxifloxacin、Levofloxacin、Gemifloxacin（Ciprofloxacin 偏抗綠膿桿菌）。\n- @@Advanced Macrolides（非典型主力）@@：Clarithromycin、Azithromycin（不再使用 erythromycin）。"
-        },
-        {
-          "head": "抗生素治療療程（口訣：5-7-10 我氣死）",
-          "body": "- @@原則@@：目前實證趨勢為@@能短就短@@，延長療程反會篩出抗藥性菌株與增加副作用。\n- ==CAP==：通常 @@5–7 天@@；==今年新更新：美國最新指引認為若病人狀況穩定，最少 3 天亦可==（若初始無效或併發肺外感染則須延長）。\n- ==HAP/VAP==：建議 @@7 天@@；若為 @@MDR 病菌或綠膿桿菌，則至少 10 天@@。",
+          "head": "共通核心因子：{{prof:HAP 與 VAP 皆適用}}",
+          "body": "{{past:90 天內曾用 IV 抗生素}}——這是預測 MDR HAP、MRSA 與 MDR *Pseudomonas* 最重要、也是跨類別唯一共通的危險因子！*(反過來說，若病人 4 個月前住院，已超過 90 天切點，較不列入急性 MDR 暴露。)*",
           "exam": true
         },
         {
-          "head": "用藥四大核心檢核（Timing / Regimen / Dose / Duration）",
-          "body": "時機越快越好（但先收培養）；經驗性依 CURB-65 與當地抗藥菌譜決定；劑量必須給足；療程依臨床穩定度及早收尾。"
+          "head": "VAP 專屬四大 MDR 危險因子",
+          "body": "1. 住院 @@≥ 5 天@@才發生 VAP（住院越久，院內抗藥菌移生風險越高）。\n2. 發生 VAP 時合併@@敗血性休克（Septic shock）@@。\n3. VAP 發生前曾出現 @@ARDS@@（急性呼吸窘迫症候群）。\n4. VAP 發生前接受@@急性腎臟替代療法（acute renal replacement therapy）@@。"
+        },
+        {
+          "head": "額外臨床考量（MRSA／綠膿桿菌高盛行）",
+          "body": "若所在醫院加護病房的 MRSA 盛行率高（> 10–20%）或革蘭氏陰性菌對常規藥物抗藥率 > 10%，指引亦建議經驗性治療納入雙重抗綠膿桿菌與抗 MRSA 藥物（如 Vancomycin 或 Linezolid），並於 48–72 小時培養結果出來後降階。"
+        }
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "CAP 經驗性抗生素分層：無共病／有共病、病房與 ICU 選藥全表",
+      "subtitle": "三大核心藥類單用或併用，雙軌鎖定「肺炎鏈球菌 ＋ 非典型病原」，兼顧綠膿桿菌與 MRSA 風險",
+      "source_ref": "PPT p.19–21｜共筆 p.11–12",
+      "headers": [
+        "抗生素分類／亞型",
+        "代表藥物",
+        "抗菌涵蓋目標",
+        "臨床選藥定位與提醒"
+      ],
+      "rows": [
+        [
+          "β-lactam（Non-anti-pseudomonal）",
+          "Amoxicillin、Amp/Sul、Amox/clav、Cefpodoxime、Cefuroxime、Ceftriaxone、Cefotaxime、Ertapenem",
+          "肺炎鏈球菌、流感嗜血桿菌、一般腸桿菌（@@無非典型涵蓋@@）",
+          "CAP 骨架首選；但@@必須併用 Macrolide 或 Doxycycline@@ 才能覆蓋非典型菌"
+        ],
+        [
+          "β-lactam（Anti-pseudomonal）",
+          "Pip/Taz、Cefepime、Imipenem、Meropenem",
+          "同上，另強效涵蓋@@綠膿桿菌（P. aeruginosa）@@",
+          "僅用於懷疑有綠膿桿菌風險（如支氣管擴張、重症結構性肺病、近期 IV 抗生素）或 HAP/VAP"
+        ],
+        [
+          "Respiratory FQN（呼吸系氟喹諾酮）",
+          "Moxifloxacin、Levofloxacin、Gemifloxacin",
+          "同時覆蓋@@典型菌（肺鏈）＋ 非典型病原@@",
+          "可單一用藥治療有共病門診或一般病房 CAP（注意台灣 TB 盛行，使用前須排除 TB 以免延誤診斷與誘導抗藥）"
+        ],
+        [
+          "Anti-pseudomonal FQN",
+          "Ciprofloxacin、Levofloxacin",
+          "對綠膿桿菌有效（@@Ciprofloxacin 缺肺鏈涵蓋！@@）",
+          "懷疑綠膿桿菌時作為 β-lactam 之併用藥物"
+        ],
+        [
+          "Advanced Macrolides",
+          "Clarithromycin、Azithromycin（@@不再使用 Erythromycin@@）",
+          "主要對抗@@非典型病原@@（黴漿菌／披衣菌／退伍軍人桿菌）",
+          "門診無共病者可考慮單用（視當地抗藥率）或併用 β-lactam 處理住院 CAP"
+        ]
+      ],
+      "footer": {
+        "kind": "tip",
+        "title": "治療場域分層速查（IDSA/ATS 2019 & 台灣指引整合原則）",
+        "body": "- **門診・無共病且無抗藥風險**：Amoxicillin 或 Doxycycline 或 Macrolide（視當地肺鏈抗藥率）。\n- **門診・有共病（心肝肺腎 DM、酗酒、惡性腫瘤、脾缺損）**：Amox/clav 或 Cefpodoxime／Cefuroxime ＋ Macrolide（或單用 Respiratory FQN）。\n- **一般病房（Non-ICU）**：Non-anti-pseudomonal β-lactam（如 Ceftriaxone）＋ Macrolide，**或**單用 Respiratory FQN。\n- **ICU 重症**：β-lactam ＋ Azithromycin **或** β-lactam ＋ Respiratory FQN（!!不可只給單藥!!）；若具 *Pseudomonas* 風險改用 Anti-pseudomonal β-lactam 併用；具 MRSA 風險加 Vancomycin 或 Linezolid。"
+      }
+    },
+    {
+      "layout": "pathway_steps",
+      "title": "肺炎抗生素四大原則：搶時間、給足量、降階與「5-7-10」短療程新制",
+      "subtitle": "敗血症每延遲 1 小時存活率下降約 4%！療程趨勢越短越好，前提是臨床穩定",
+      "source_ref": "PPT p.19, 22｜共筆 p.11–12, 26",
+      "steps": [
+        {
+          "title": "1. Timing（時效）",
+          "body": "越快給藥預後越好！已進入敗血性休克者，@@每延遲 1 小時給予抗生素，存活率約下降 4%@@。但務必確認「**先收培養再打針**」，避免偽陰性導致後續難以調整。"
+        },
+        {
+          "title": "2. Empirical → Specific（經驗轉專一與降階）",
+          "body": "病原未知時採經驗性廣效或雙藥合併；待培養與藥敏報告出來，應依結果進行@@降階（de-escalation）@@，縮窄抗菌光譜並保留最精準的單一藥物。"
+        },
+        {
+          "title": "3. Dosage（劑量給足）",
+          "body": "依抗生素藥物動力學（PK/PD）、感染嚴重度及病人肝腎功能給足劑量；給藥不足不僅治療失敗，更容易篩選出抗藥性菌株。"
+        },
+        {
+          "title": "4. CAP 療程：通常 5–7 天，穩定者最少 3 天",
+          "body": "@@2026 更新重點@@：最新美國指引認為若 CAP 病人@@臨床反應已穩定，最少 3 天可能已足夠@@。唯若初始療法對病原無效、退燒緩慢或併發肺外感染（如膿胸、菌血症），則必須延長。"
+        },
+        {
+          "title": "5. HAP/VAP 療程：原則 7 天，MDR／綠膿至少 10 天",
+          "body": "口訣「@@5-7-10（我氣死）@@」：CAP 5–7 天、一般 HAP/VAP **7 天**；但若感染@@多重抗藥菌（MDR）或綠膿桿菌（P. aeruginosa）@@，療程最少需 **10 天**。"
+        },
+        {
+          "title": "6. 為何「能短就短」？",
+          "body": "療程拖太長絕不會讓病人更好！過度暴露抗生素會增加@@抗藥菌移生（colonization）@@、困難梭菌感染、藥物不良反應與死亡率。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "CAP 預防核心：肺炎鏈球菌疫苗機轉與 2026 台灣／美國新政策",
-      "subtitle": "PPV23 正式退場！單劑 PCV20 或 PCV21 成為成人主軸，務必理解「PCV21 ≠ PCV20＋1」",
-      "source_ref": "PPT p.23–28｜共筆 p.12–14, 27",
-      "fig_grid": true,
+      "title": "CAP 預防核心：PPV vs PCV 免疫機轉與 {{prof:PCV21 ≠ PCV20＋1}} 血清型陷阱",
+      "subtitle": "為何 21 價不一定涵蓋所有 20 價血清型？從疫苗篩選效應與 T 細胞免疫記憶看懂真相",
+      "source_ref": "PPT p.23–25｜共筆 p.13–14, 27",
+      "fig_grid": 2,
       "figures": [
         {
           "image": "lec_01_fig_7.jpg",
-          "caption": "多醣體疫苗（PPV）vs 結合型疫苗（PCV）免疫機轉比較：PCV 將莢膜多醣體共價結合至蛋白質載體，活化 T 細胞輔助 B 細胞產生免疫記憶，效期 > 10 年且能減少鼻咽帶菌。"
+          "caption": "多醣體疫苗（PPV）vs 結合型疫苗（PCV）免疫機轉比較：PCV 將莢膜多醣體共價結合至蛋白質載體，活化 T 細胞輔助 B 細胞產生免疫記憶，效期 ＞ 10 年且能減少鼻咽帶菌。"
         },
         {
           "image": "lec_01_fig_8.jpg",
           "caption": "台灣成人公費肺炎鏈球菌疫苗新政策（115 年 8 月 10 日起）：以單劑 PCV20 或 PCV21 取代過去 PCV13＋PPV23 兩劑策略，涵蓋 65 歲以上長者、55–64 歲原住民及 19–64 歲五大 IPD 高風險族群。"
         }
       ],
-      "panel_title": "肺炎鏈球菌疫苗必懂三大更新",
-      "prose": "目前細菌性肺炎中@@唯一有疫苗可預防的仍是肺炎鏈球菌@@（且僅預防 CAP，院內肺炎沒有疫苗）。台灣兒童自 2011 年起分階段公費接種 PCV13 後，未廣泛施打的 75 歲以上長者發生率亦大幅下降，印證了@@群體免疫（herd immunity）@@的效果。",
+      "panel_title": "兩代疫苗核心差異與血清型涵蓋陷阱",
       "bullets": [
         {
-          "head": "PPV23 vs PCV（結合型疫苗完勝）",
-          "body": "- @@PPV23（多醣體疫苗）@@：T-cell independent，只活化 B cell、無免疫記憶、效期約 5–10 年，@@已逐步退出市場@@。\n- @@PCV（結合型疫苗）@@：多醣體＋carrier protein，T-cell dependent、具免疫記憶、@@效期 > 10 年且減少鼻咽帶菌@@。"
+          "head": "PPV23（多醣體）vs PCV（結合型）免疫機制",
+          "body": "- **PPV23（已逐步退場）**：僅含莢膜多醣體，屬 @@T-cell independent@@，只活化 B 細胞產生抗體、無法形成記憶 B 細胞；效期短（5–10 年），適用 ＞ 2 歲，且不能減少鼻咽帶菌。\n- **PCV（PCV7/10/13/15/20/21）**：多醣體＋@@蛋白質載體（carrier protein）@@，可誘發 @@T-cell dependent@@ 免疫與記憶 B 細胞；效期 **＞ 10 年**、＞ 2 個月嬰幼兒即可施打，還能減少鼻咽帶菌。"
         },
         {
-          "head": "{{prof:台灣成人公費新制（115 年 8 月 10 日起）}}",
-          "body": "以@@單劑 PCV20 或 PCV21@@ 取代舊制 PCV13＋PPV23 兩劑！適用對象：\n1. 65 歲（含）以上長者\n2. 55–64 歲原住民\n3. 19–64 歲五大 IPD 高風險對象：脾臟功能缺損、先天/後天免疫功能不全（如 HIV）、人工耳植入、腦脊髓液滲漏、一年內接受免疫抑制劑/放療之惡性腫瘤與器官移植者。",
+          "head": "群體免疫（Herd Immunity）實證",
+          "body": "台灣 2011 年起分階段推動嬰幼兒公費 PCV13（2–5 歲 → 1 歲 → 全嬰幼兒），不僅 5 歲以下兒童侵襲性肺鏈感染症（IPD）銳減，連當時未廣泛接種的 **≥ 75 歲長者發生率也同步下降**，證實結合型疫苗降低鼻咽帶菌與傳播的巨大威力。"
+        },
+        {
+          "head": "{{prof:PCV21 ≠ PCV20＋1}}（高頻考點陷阱！）",
+          "body": "PCV21 並非在 PCV20 上單純再加 1 型！它比 PCV20 **少了 10 型**（含原本 PCV7 的 7 型：`4, 6B, 9V, 14, 18C, 19F, 23F` 及 `1, 5, 15B`），卻 **多了 11 型**（`9N, 17F, 20A, 15A, 15C, 16F, 23A, 23B, 24F, 31, 35B`）。",
           "exam": true
         },
         {
-          "head": "{{prof:血清型涵蓋陷阱：PCV21 ≠ PCV20＋1}}",
-          "body": "PCV13 施打逾 10 年後已篩選出新血清型，故 PCV21 依流行病學捨棄部分舊型、納入新型：\n- @@PCV20＝PCV13＋7 型@@（22F, 33F, 8, 10A, 11A, 12F, 15B）。\n- @@PCV21 比 PCV20 少 10 型@@（4, 6B, 9V, 14, 18C, 19F, 23F, 1, 5, 15B）@@、多 11 型@@（9N, 17F, 20A, 15A, 15C, 16F, 23A, 23B, 24F, 31, 35B）。"
-        }
-      ]
-    },
-    {
-      "layout": "narrative_figure",
-      "title": "美國 CDC 2026 肺鏈疫苗建議與 HAP/VAP 院內預防組合",
-      "subtitle": "預防院內肺炎無疫苗可打，最重要核心在於「防止嗆入（aspiration）」與勤洗手",
-      "source_ref": "PPT p.27–29｜共筆 p.13–14, 27",
-      "fig_pos": "right",
-      "figures": [
-        {
-          "image": "lec_01_fig_9.jpg",
-          "caption": "美國 CDC 肺炎鏈球菌疫苗更新（2026 年 5 月 8 日）：除了擴大 50 歲以上全面接種單劑 PCV20/PCV21，亦詳列 50 歲以下高風險慢性病（心/肝/肺/腎/糖尿病、抽菸、酗酒等，注意不含單純高血壓）之接種建議。"
-        }
-      ],
-      "prose": "相較於台灣公費條件考量經費限縮於 65 歲以上與嚴格 IPD 族群，美國 CDC（2026 年 5 月更新）已建議 @@50 歲以上成人全面接種單劑 PCV20 或 PCV21@@，且 50 歲以下有慢性心、肝、肺、腎病、糖尿病或吸菸酗酒者亦應接種。",
-      "bullets": [
-        {
-          "head": "美國 CDC 與已完成舊劑者補充（SDM）",
-          "body": "針對 65 歲以上且先前已完成 PCV13＋PPSV23 的長者，可透過共享決策（SDM）間隔 ≥ 5 年後追加一劑 PCV20 或 PCV21（老師未特別強調此細項，了解大意即可）。"
-        },
-        {
-          "head": "HAP/VAP 預防五招（核心：防止 aspiration）",
-          "body": "1. ==勤洗手==（預防院內感染最重要措施）。\n2. {{past:床頭抬高至少 30 度}}（elevate HOB ≥ 30°）。\n3. @@會厭下抽痰@@（subglottic suction）。\n4. {{past:維持口腔清潔}}（oral care，如 chlorhexidine）。\n5. @@減少過久鎮靜@@，執行每日自發性甦醒與呼吸訓練（SAT/SBT）。"
-        },
-        {
-          "head": "考題陷阱提醒（110-51、112-7）",
-          "body": "!!若題幹病人為 HAP（如出院 10 天內再發），詢問「預防方法何者最不適當」，答案是肺炎鏈球菌疫苗注射!!，因為肺鏈疫苗是用來預防 CAP，不是 HAP！"
+          "head": "為何 PCV21 要捨棄部分舊型？",
+          "body": "台灣使用 PCV13 超過 10 年，疫苗對細菌產生強大篩選壓力（serotype replacement），導致目前成人社區流行的血清型已與舊疫苗覆蓋出現落差；PCV21 因此專為成人流行病學重新設計配方。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "COVID-19 雙階段臨床病程與 ACE2／血管內皮血栓致病機轉",
-      "subtitle": "為何輕症不能給類固醇、重症才要抗發炎？看懂第 7 天轉折點就能秒殺所有治療題",
-      "source_ref": "PPT p.31–32｜共筆 p.15–16, 28",
-      "fig_grid": true,
+      "title": "2026 台灣 vs 美國 CDC 肺鏈疫苗政策對照與 HAP/VAP 院內預防組合",
+      "subtitle": "成人單劑 PCV20/PCV21 新制上路；切記「肺鏈疫苗只防 CAP，HAP/VAP 靠預防嗆入組合！」",
+      "source_ref": "PPT p.26–29｜共筆 p.12–14, 27",
+      "fig_pos": "right",
+      "figures": [
+        {
+          "image": "lec_01_fig_9.jpg",
+          "caption": "美國 CDC 肺炎鏈球菌疫苗更新（2026 年 5 月 8 日）：除了擴大 50 歲以上全面接種單劑 PCV20/PCV21，亦詳列 50 歲以下高風險慢性病（心／肝／肺／腎／糖尿病、抽菸、酗酒等，注意不含單純高血壓）之接種建議。"
+        }
+      ],
+      "prose": "過去台灣成人公費肺鏈採 PCV13＋PPV23 兩劑接種，完成率較低；**自 115 年 8 月 10 日（2026）起，台灣全面改以單劑 {{prof:PCV20/PCV21}} 取代兩劑方案**。然而因健保預算考量，台灣公費門檻仍比美國 CDC 更嚴格。",
+      "bullets": [
+        {
+          "head": "台灣 115/8/10 成人公費新制三大族群",
+          "body": "1. **65 歲（含）以上長者**\n2. **55–64 歲原住民**\n3. **19–64 歲五大 IPD 高風險對象**：脾臟功能缺損、先天／後天免疫不全（如 HIV）、人工耳植入、腦脊髓液滲漏（CSF leak）、以及@@「一年內」接受免疫抑制劑或放射治療之惡性腫瘤與器官移植者@@。"
+        },
+        {
+          "head": "美國 CDC 2026/5/8 建議（較台灣寬鬆）",
+          "body": "- **50 歲以上成人**：全面建議單劑 PCV20 或 PCV21。\n- **19–49 歲高風險者**：含慢性心、肝、肺、腎疾病、糖尿病、抽菸與酗酒等（!!單純高血壓未列入!!）。\n- **曾完成 PCV13＋PPSV23 的 ≥ 65 歲長者**：可採醫病共同決策（SDM），間隔 ≥ 5 年後再補打 1 劑 PCV20 或 PCV21。"
+        },
+        {
+          "head": "HAP/VAP 院內預防五部曲（核心目標：減少 Aspiration）",
+          "body": "1. **勤洗手**（最重要，切斷醫護手部交叉傳染）\n2. {{past:床頭抬高至少 30 度}}（Elevate HOB ≥ 30°）\n3. **會厭下抽痰**（Subglottic suction）\n4. {{past:維持口腔清潔}}（Oral care，減少口腔菌隨唾液流入下呼吸道）\n5. **減少過度鎮定**，每日評估清醒與脫離呼吸器測試（Spontaneous Awakening & Breathing Trial）。",
+          "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "figure_study",
+      "title": "COVID-19 雙期病程、致死率比較與 ACE2／血管內皮血栓機轉",
+      "subtitle": "前 7 天病毒主導、後 7 天免疫風暴；SARS-CoV-2 靠 Spike 結合 ACE2 並直接破壞血管內皮",
+      "source_ref": "PPT p.31–32｜共筆 p.15–16, 27–28",
+      "fig_grid": 2,
       "figures": [
         {
           "image": "lec_01_fig_10.jpg",
@@ -359,153 +645,306 @@ window.PULM_LECTURES["01"] = {
           "caption": "SARS-CoV-2 病生理機轉（Nat Med 2020）：Spike protein 之 RBD 結合宿主 ACE2 進入細胞，造成直接細胞毒性、RAAS 失衡、血管內皮受損與血栓生成（D-dimer 上升），以及細胞激素風暴（CRS）。"
         }
       ],
-      "panel_title": "病毒結構、病程轉折與致死率比較",
-      "prose": "SARS-CoV-2 是 RNA 病毒，其與流感病毒最大的結構差異在於入侵與釋出機制，歷年考題（如 112-8、114-55）極愛將兩者張冠李戴！",
+      "panel_title": "關鍵流行病學數字與雙重致病機轉",
       "bullets": [
         {
-          "head": "兩階段病程與致死率定位",
-          "body": "- @@前 7 天（Antiviral phase）@@：病毒複製旺盛、症狀相對輕（發燒、咳嗽、流鼻水）→ 治療靠@@抗病毒藥@@。\n- @@7 天後（Inflammatory phase）@@：病毒量減少，但過度發炎引發 ARDS 與多重器官衰竭 → 治療靠@@免疫調節／類固醇@@。\n- @@致死率比較@@：COVID-19 整體約 @@0.4%–0.9%@@（流感 0.1%、SARS 10%、MERS 35%），尚未完全降至流感水準。"
+          "head": "冠狀病毒家族與流感整體致死率（CFR）對照",
+          "body": "- **MERS-CoV**：約 **35%**\n- **SARS-CoV**：約 **10%**\n- **COVID-19**：由初期約 0.9% 降至約 **0.4%**（仍高於流感，因此老師指出「雖流感化但還未真正等於流感」）\n- **季節性流感（Influenza）**：約 **0.1%**。"
         },
         {
-          "head": "SARS-CoV-2 四大致病機轉（老師說很重要）",
-          "body": "1. 利用表面 {{past:Spike protein}}（不是 envelope 蛋白，也沒有 neuraminidase！）結合宿主 {{past:ACE2}} 受體進入細胞（全身多器官都有，但仍以呼吸道為主）。\n2. ACE2 表現下降導致 @@RAAS 失衡@@（Ang II 上升），引發發炎、血管收縮與通透性增加。\n3. {{prof:破壞血管內皮細胞}}，促進凝血酶（thrombin）活化與纖維蛋白溶解下降，造成@@血栓生成（thrombosis）與 ARDS@@。\n4. 免疫失調造成 @@細胞激素風暴（cytokine-release syndrome, CRS）@@。"
+          "head": "雙階段病程決定何時用「抗病毒」vs「類固醇」",
+          "body": "- **前 7 天（Antiviral phase）**：病毒量高但症狀相對輕微（發燒、流鼻水、咳嗽）→ 治療核心為@@早期給予抗病毒藥物@@，此時用類固醇反而抑制抗病毒免疫而害了病人。\n- **7 天後（Inflammatory phase）**：病毒量可能已下降甚至陰性，但部分病人出現過度免疫反應導致重症肺炎、呼吸衰竭與 ARDS → 治療核心轉為@@抗發炎與免疫調節（Dexamethasone 等）@@。"
+        },
+        {
+          "head": "四大病生理機轉（{{past:Spike protein}}–{{past:ACE2}}）",
+          "body": "1. SARS-CoV-2 為 RNA 病毒，利用表面 {{past:Spike protein}}（!!非 envelope 蛋白，也無 neuraminidase！!!）結合宿主全身廣泛分布的 {{past:ACE2}} 受體進入細胞，雖可攻擊多器官但仍以呼吸道為主。\n2. **RAAS 失衡**：ACE2 表現量下降造成血管收縮、發炎、血管通透性上升與組織重塑。\n3. **{{prof:破壞血管內皮細胞}}**：內皮發炎促發 thrombin 活化導致微血栓生成（D-dimer 上升）與微血管滲漏引發 ARDS。\n4. **細胞激素風暴（CRS）**：免疫剎車失靈釋放過量 cytokine，引起多重器官衰竭。",
+          "exam": true
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "COVID-19 診斷、RECOVERY 試驗與 Taiwan CDC 第 30 版治療建議",
-      "subtitle": "Dexamethasone 救重症卻害輕症！掌握抗病毒藥機轉與 Long COVID 定義",
-      "source_ref": "PPT p.33–34｜共筆 p.16–17, 28–29",
+      "title": "COVID-19 診斷工具與 RECOVERY 試驗：Dexamethasone 救重症卻傷輕症",
+      "subtitle": "抗體絕不能診斷急性感染！Dexamethasone 6 mg/day 依吸氧需求呈現完全相反的死亡率變化",
+      "source_ref": "PPT p.33｜共筆 p.17, 28",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_01_fig_12.jpg",
-          "caption": "RECOVERY 大型開放標籤隨機試驗（NEJM 2020, n=6,425）：Dexamethasone 6 mg/day 在使用呼吸器患者大幅降低 28 天死亡率（RR 0.64）、吸氧患者亦顯著受惠（RR 0.82）；但在未吸氧的輕症患者反而有增加死亡率趨勢（RR 1.19）。"
+          "caption": "RECOVERY 大型開放標籤隨機試驗（NEJM 2020, n=6,425）：Dexamethasone 6 mg/day 在使用呼吸器患者大幅降低 28 天死亡率（RR 0.64）、吸氧患者亦顯著受惠（RR 0.82）；但在未吸氧的輕症患者死亡率反而上升（RR 1.19）。"
         }
       ],
-      "panel_title": "診斷工具、藥物機轉與分層治療",
-      "prose": "記憶口訣很簡單：@@輕症無風險 → 支持療法；輕症有重症風險 → 口服 Paxlovid（或針劑 Remdesivir）；需用氧氣 → Dexamethasone 必用（可加 Baricitinib / Tocilizumab）@@。",
+      "prose": "英國 RECOVERY 試驗是在大流行中完成的大型隨機對照試驗（n = 6,425，比較 PO/IV Dexamethasone 6 mg/day vs 常規照護）。它證實 Dexamethasone 是唯一顯著降低整體死亡率的藥物，但同時立下最關鍵的用藥紅線：**只有需要氧氣的病人才能用類固醇**。",
       "bullets": [
         {
-          "head": "三大診斷工具比較（113-15 考點）",
-          "body": "- @@快篩@@：檢測抗原，快速但敏感度有限，可能偽陰性。\n- {{past:RT-PCR}}：檢測核酸，準確度最高，用於診斷@@目前的活動性感染@@。\n- {{past:抗體檢測}}：用於@@流行病學調查或判斷過去感染@@，!!不可用於診斷急性感染!!。"
+          "head": "三大 COVID-19 診斷工具精準比較",
+          "body": "- **快篩（抗原）**：速度快、適合初步篩檢，但敏感度受限，@@可能出現偽陰性@@。\n- **RT-PCR（核酸）**：準確度最高，用於確診@@目前的活動性感染@@。\n- **{{past:抗體檢測}}**：反映過去感染史或疫苗免疫，主要用於@@流行病學調查@@，!!不可用於診斷急性活動性感染!!。"
         },
         {
-          "head": "抗新冠藥物機轉（Taiwan CDC 第 30 版）",
-          "body": "- {{past:Paxlovid}}（Nirmatrelvir/ritonavir）：口服，抑制病毒 @@3CL 蛋白酶（protease inhibitor）@@（!!非抑制 RNA 合成，115-3 考點!!）；降低住院或死亡風險約 88%，但具強 CYP450 藥物交互作用，僅適用輕症。\n- {{past:Remdesivir}}：針劑，抑制 @@RdRP（RNA 依賴性 RNA 聚合酶）@@；降低風險約 87%。插管後不常規使用。\n- @@Ensitrelvir@@：有條件使用之蛋白酶抑制劑。\n- （Molnupiravir 採誘發病毒突變，Taiwan CDC 第 30 版已移除，僅供參考。）",
+          "head": "RECOVERY 試驗四組 28 天死亡率數據",
+          "body": "- **整體重症住院患者（All patients）**：RR 0.83（約降低 **17%** 死亡率）\n- **使用呼吸器者（IMV）**：RR 0.64（約降低 **36%** 死亡率，獲益最大！）\n- **需吸氧治療者（Oxygen only）**：RR 0.82（約降低 **18%** 死亡率；共筆重點整理亦有引用 20% 近似值）\n- **未吸氧輕症患者（No oxygen）**：!!RR 1.19（死亡率反而上升 19%！）!! 因為早期免疫清除病毒受壓抑，導致病情惡化。",
           "exam": true
+        }
+      ]
+    },
+    {
+      "layout": "comparison_table",
+      "title": "COVID-19 抗病毒／免疫調節藥物總表與 Taiwan CDC 第 30 版指引",
+      "subtitle": "輕症高風險選 Paxlovid／Remdesivir；吸氧重症只剩 Remdesivir＋抗發炎；Molnupiravir 已於 V.30 移除",
+      "source_ref": "PPT p.34｜共筆 p.16–17, 28–29",
+      "headers": [
+        "藥物類別與名稱",
+        "作用機轉／給藥途徑",
+        "降低住院／死亡風險與療程",
+        "Taiwan CDC V.30 定位與重要禁忌"
+      ],
+      "rows": [
+        [
+          "{{past:Paxlovid}}（Nirmatrelvir + Ritonavir）",
+          "抑制病毒 @@3CL protease（蛋白酶）@@；口服 5 天",
+          "降低約 **88%**（共筆約 85–90%）；Ritonavir 負責抑制 CYP3A4 延緩代謝",
+          "輕症高風險（不須用氧）一線首選；!!強效 CYP450 交互作用!!（心律不整藥、TB 藥 Rifampin 等禁用，降血脂與精神科藥須評估停藥；插管或吸氧重症不適用）"
+        ],
+        [
+          "{{past:Remdesivir}}（瑞德西韋）",
+          "抑制 @@RdRP（RNA 依賴性 RNA 聚合酶）@@；靜脈注射（IV）",
+          "早期輕症高風險降低約 **87%**（3 天療程）；住院需氧氣者 5–10 天",
+          "輕症高風險及「@@一旦需吸氧@@」唯一建議之抗病毒藥（插管後不再常規使用）；無 CYP 嚴重交互作用，但須留意腎功能與肝指數"
+        ],
+        [
+          "Ensitrelvir",
+          "抑制病毒 @@3CL protease@@；口服",
+          "有條件使用（V.30 列入）",
+          "作為輕症高風險無法使用首選藥時之替代選項"
+        ],
+        [
+          "Molnupiravir（V.30 已移除）",
+          "誘發病毒 RNA 突變（viral mutagenesis）；口服",
+          "降低約 31%（與前二者各自安慰劑試驗，不可直接比較優劣）",
+          "@@民國 115 年 9 月公布之第 30 版指引已移除此藥@@；過去僅作為 Paxlovid 嚴重交互作用時的備案"
+        ],
+        [
+          "{{past:Dexamethasone}}／Tocilizumab／Baricitinib",
+          "類固醇／anti-IL-6 單株抗體／JAK 抑制劑",
+          "Dexamethasone 降低住院吸氧與插管死亡率（18%／36%）",
+          "吸氧、HFNC／NIV 與插管重症之核心治療（抗細胞激素風暴）；病況仍惡化者加用 Tocilizumab 或 Baricitinib"
+        ]
+      ],
+      "footer": {
+        "kind": "tip",
+        "title": "臨床兩大鐵律：沒有「合併使用抗病毒藥」實證、無高風險輕症不給藥！",
+        "body": "- 目前無研究證實 Paxlovid＋Remdesivir 並用更好，故採**單一抗病毒藥**治療；輕症且無重症風險因子者只需支持性療法。\n- **113-16 歷史註記**：早期考題曾以單株抗體為輕症高齡選項正解；現行 V.30 指引已不再列單株抗體，高風險輕症改以口服抗病毒藥為主。"
+      }
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "Long COVID（長新冠）完整定義、常見症狀群與危險因子",
+      "subtitle": "發病 3 個月後仍持續或新發生症狀，持續 ≥ 2 個月且無其他機轉可解釋",
+      "source_ref": "共筆 p.17, 29｜115-3 考點",
+      "columns": [
+        {
+          "title": "標準定義與臨床症狀群",
+          "bullets": [
+            {
+              "head": "WHO／課堂核心定義（{{past:Long COVID（長新冠）}}）",
+              "body": "確診 COVID-19 **@@3 個月後@@**，仍有持續存在或新發生之相關症狀，症狀持續時間 **@@≥ 2 個月@@**，且無法用其他明確病因解釋；多數患者通常於一年內逐步自發改善。",
+              "exam": true
+            },
+            {
+              "head": "神經精神症狀群",
+              "body": "記憶力減退、注意力不集中（@@腦霧 brain fog@@）、失眠與頭痛，是目前門診最常見也最影響日常功能的表現之一。"
+            },
+            {
+              "head": "全身與心肺腎肌肉症狀群",
+              "body": "慢性疲倦、活動後喘／呼吸困難、心肺微血栓風險、腎功能不良以及持續肌肉痠痛；因確切致病機轉尚未完全明朗，目前仍以@@症狀控制與復健支持治療@@為主。"
+            }
+          ]
         },
         {
-          "head": "免疫調節藥物與 RECOVERY 結論",
-          "body": "- {{past:Dexamethasone}}：唯一經大型 RCT 證實能降死亡率（整體 ↓17%、呼吸器 ↓36%、吸氧 ↓18%），但!!輕症未用氧禁用（↑19% 死亡率）!!。\n- 病況仍惡化者可加用 @@Tocilizumab（anti-IL6）@@ 或 @@Baricitinib（JAK inhibitor）@@。"
+          "title": "長新冠高危險因子與保護因子",
+          "bullets": [
+            {
+              "head": "不可逆人口學危險因子",
+              "body": "包含@@年齡（高齡）@@、@@女性@@以及白種人族群，流行病學統計顯示有較高發生率。"
+            },
+            {
+              "head": "急性期嚴重度與病毒株差異",
+              "body": "原本感染 COVID-19 的@@疾病嚴重程度越高@@，越容易演變為長新冠；病毒株方面，@@Omicron 相較早期變異株較不容易引發長新冠@@。"
+            },
+            {
+              "head": "最重要的可修正因素：疫苗接種！",
+              "body": "課堂特別強調「@@最重要是有無打疫苗@@」——完整接種 COVID-19 疫苗不僅預防重症死亡，也大幅降低進展為長新冠的風險。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "layout": "contrast_columns",
+      "title": "流感病毒結構、HA/NA 雙蛋白功能與季節性 vs 大流行",
+      "subtitle": "Orthomyxoviridae（−）ssRNA 病毒；認清誰負責「進細胞」、誰負責「出細胞」",
+      "source_ref": "PPT p.35–38｜共筆 p.19–20, 29",
+      "columns": [
+        {
+          "title": "病毒結構與命名法則",
+          "bullets": [
+            {
+              "head": "分類與遺傳物質",
+              "body": "屬 @@Orthomyxoviridae（正黏液病毒科）@@，球形、具套膜之 **@@（−）ssRNA 病毒@@**（負股 RNA 不能直接作為 mRNA，須靠病毒聚合酶轉錄）。包含 A、B、C 三屬，主要致病為 A 與 B 型。"
+            },
+            {
+              "head": "內部與外部抗原",
+              "body": "內部抗原為 @@NP 與 M1 蛋白@@；外部表面蛋白則決定 Influenza A 的亞型命名（如 H1N1 ＝ 第 1 型 HA ＋ 第 1 型 NA）。"
+            },
+            {
+              "head": "{{past:Hemagglutinin（HA）}}：負責「進」",
+              "body": "與宿主呼吸道細胞表面的 @@sialic acid（唾液酸）@@結合，協助病毒**入侵宿主細胞**。",
+              "exam": true
+            },
+            {
+              "head": "{{past:Neuraminidase（NA）}}：負責「出」",
+              "body": "水解 sialic acid，使複製組裝完成的新病毒顆粒得以**脫離宿主細胞**再去感染其他細胞（為克流感等藥物標靶）。",
+              "exam": true
+            }
+          ]
         },
         {
-          "head": "{{past:Long COVID（長新冠）}} 定義",
-          "body": "發病 @@3 個月後@@仍有持續或新發生之相關症狀，@@持續至少 2 個月@@且無其他明確機轉可解釋；最常見危險因子之一為未接種疫苗，治療目前採症狀控制。"
+          "title": "季節性流感 vs 大流行性流感",
+          "bullets": [
+            {
+              "head": "Seasonal Flu（季節性流感）",
+              "body": "- **發生頻率**：每年固定發生，秋冬為高峰期。\n- **致病型別**：@@Influenza A、B、C 皆可引起@@（主要仍為 A、B）。\n- **疫苗策略**：每年由 WHO 預測並挑選 3–4 個病毒株製備疫苗（台灣現行三價 2A1B，不涵蓋 C 型）。"
+            },
+            {
+              "head": "Pandemic Flu（大流行性流感）",
+              "body": "- **發生頻率**：非每年發生，約十數年至數十年一次。\n- **致病型別**：!!**只有 Influenza A** 會引發大流行！!!\n- **嚴重度**：基因發生大幅重組使人類族群缺乏既存免疫力，造成全球傳播與較高死亡率。"
+            },
+            {
+              "head": "跨病毒比較陷阱（112-8／114-55）",
+              "body": "流感病毒與 SARS-CoV-2 都是 RNA 病毒，但入侵／離開機轉完全不同：流感靠 **HA 進、NA 出**；SARS-CoV-2 靠 **Spike protein 結合 ACE2**，絕無 neuraminidase。"
+            }
+          ]
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "流感病毒結構、HA/NA 功能與 Antigenic Shift vs Drift",
-      "subtitle": "為何只有 A 型流感會引發全球大流行（Pandemic）？分清誰負責「進細胞」、誰負責「出細胞」",
-      "source_ref": "PPT p.35–41｜共筆 p.19–21, 29",
+      "title": "抗原轉變（Shift）vs 抗原漂變（Drift）與流感併發重症通報",
+      "subtitle": "豬隻是禽人病毒基因重組的混合容器；流感併發重症屬第四類傳染病，須於 1 週內通報",
+      "source_ref": "PPT p.39–40｜共筆 p.20–21, 29",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_01_fig_13.jpg",
-          "caption": "流感病毒抗原漂變（Drift）與抗原轉變（Shift）比較（Yeo JY, Viruses 2021）：Drift 為點突變小幅累積，A/B 型皆有，造成季節性流行；Shift 為不同物種病毒株在豬隻等中間宿主進行基因重組，僅見於 A 型，造成全球大流行。"
+          "caption": "流感病毒抗原漂變（Drift）與抗原轉變（Shift）比較（Yeo JY, Viruses 2021）：Drift 為點突變小幅累積，A／B 型皆有，造成季節性流行；Shift 為不同物種病毒株在豬隻等中間宿主進行基因重組，僅見於 A 型，造成大流行。"
         }
       ],
-      "panel_title": "流感基本特性、變異與併發重症",
-      "prose": "流感病毒屬正黏液病毒科（Orthomyxoviridae），為@@負股單股 RNA 病毒（−ssRNA）@@，分 A、B、C 三屬（主要致病為 A 與 B）。只有 A 型依表面抗原 HA 與 NA 再細分亞型（如 H1N1）。",
+      "prose": "流感病毒年年變異是疫苗須每年重打、甚至爆發跨世紀大流行的根本原因。考題極愛將 {{past:Antigenic Shift（抗原轉變）}} 與 {{past:Antigenic Drift（抗原漂變）}} 的定義、病毒型別與流行型態對調。",
       "bullets": [
         {
-          "head": "表面雙蛋白功能（112-8、114-55 高頻混淆）",
-          "body": "- {{past:Hemagglutinin（HA）}}：結合宿主細胞表面 sialic acid，負責協助病毒@@進入（in）@@宿主細胞。\n- {{past:Neuraminidase（NA）}}：水解 sialic acid，負責讓複製好的病毒@@離開（out）@@宿主細胞（也是克流感的攻擊標的！）。"
-        },
-        {
-          "head": "Antigenic Shift vs Antigenic Drift（年年必辨）",
-          "body": "- {{past:Antigenic Shift（抗原轉變）}}：@@僅發生於 Influenza A@@，不同物種病毒株（如人＋禽）在共同宿主（豬）內基因重組，產生大幅變異，引發@@全球大流行（Pandemic flu）@@。\n- {{past:Antigenic Drift（抗原漂變）}}：發生於 @@Influenza A 與 B@@，HA/NA 基因點突變小幅累積，引發每年秋冬季的@@季節性流感（Seasonal flu）@@。",
+          "head": "{{past:Antigenic Shift（抗原轉變）}}→ 大流行",
+          "body": "- **型別**：@@僅見於 Influenza A@@。\n- **機轉**：兩種不同宿主病毒株（如人類 H2N2 與鳥類 H3N8）同時感染共同宿主（如豬隻）並發生@@基因片段重組（reassortment）@@，產生全新表面抗原（如 H3N2）。因變異幅度極大，人體免疫系統完全不認識 → 引發 **Pandemic flu**。",
           "exam": true
         },
         {
-          "head": "流感併發重症（第四類法定傳染病）",
-          "body": "約佔流感併發症 1%–4%，須於@@一週內通報@@。表現含肺部重症、神經系統併發症、@@心肌炎／心包膜炎（最嚴重，可致休克）@@或侵襲性細菌感染。高風險族群涵蓋長者、嬰幼兒、孕婦、慢性病患、免疫不全與 @@BMI ≥ 30 過度肥胖者@@。"
+          "head": "{{past:Antigenic Drift（抗原漂變）}}→ 季節性",
+          "body": "- **型別**：@@Influenza A 與 B 皆有@@。\n- **機轉**：HA 或 NA 基因隨複製發生@@點突變（point mutation）@@並逐步累積，屬小幅度變異；既有免疫力雖未完全失效，但保護力下降 → 引發每年 **Seasonal flu**。"
+        },
+        {
+          "head": "流感併發重症：法定通報與高危險群",
+          "body": "- **發生率與通報**：佔併發症 1–4%，屬@@第四類法定傳染病，應於 1 週內完成通報@@。\n- **重症表現**：肺炎、神經系統併發症、@@心肌炎／心包膜炎（最嚴重，可導致休克）@@、侵襲性細菌感染或器官衰竭。\n- **高危險族群**：長者、嬰幼兒、孕婦、慢性疾病（精神／神經肌肉／氣喘／心肺腎／代謝）、免疫不全，以及 **@@過度肥胖（BMI ≥ 30）@@**。"
         }
       ]
     },
     {
       "layout": "figure_study",
-      "title": "流感診斷、抗病毒藥物機轉與 2026 加強型疫苗比較",
-      "subtitle": "快篩敏感度只有 70%（陰性不能排除）！給藥關鍵看「風險因子」而非「有無確診」",
-      "source_ref": "PPT p.42–47｜共筆 p.21–23, 30–31",
+      "title": "流感診斷、抗病毒藥機轉與「看風險因子不看確診」用藥時機",
+      "subtitle": "快篩敏感度 70%／特異度 90%（陰性不能排除！）；看懂 NAI vs Baloxavir 單次口服差異",
+      "source_ref": "PPT p.41–44｜共筆 p.21–22, 30",
       "fig_pos": "right",
       "figures": [
         {
           "image": "lec_01_fig_14.jpg",
-          "caption": "抗流感病毒藥物作用機轉（Shiraki K, 2020）：NA 抑制劑（Tamiflu/Peramivir/Zanamivir）阻斷病毒離開宿主細胞；Xofluza（Baloxavir）抑制核內 cap-snatching；Avigan（Favipiravir）抑制 RNA 合成。"
+          "caption": "抗流感病毒藥物作用機轉（Shiraki K, 2020）：NA 抑制劑（Tamiflu／Peramivir／Zanamivir）阻斷病毒離開宿主細胞；Xofluza（Baloxavir）抑制核內 cap-snatching；Avigan（Favipiravir）抑制 RNA 合成。"
         }
       ],
-      "panel_title": "診斷陷阱、藥物選擇與加強型疫苗新制",
-      "prose": "流感考題長年鎖定兩大誤區：把快篩的「敏感度 70%／特異度 90%」寫反，以及誤以為輕症高傳播族群不用給藥。",
+      "prose": "流感考題年年必考兩個陷阱：**快篩數字對調**與**採檢部位寫成咳痰**。由於快篩容易偽陰性，臨床開藥的黃金準則是 {{prof:流感藥物看風險因子不看確診}}——只要症狀高度疑似且具備高風險或重症跡象，就算快篩陰性也要立刻用藥！",
       "bullets": [
         {
-          "head": "診斷工具與採檢部位（110-53、116-18）",
-          "body": "- {{past:快篩（驗抗原）}}：< 30 分鐘出結果，但@@敏感度僅約 70%、特異度約 90%@@，!!陰性絕不能排除流感!!。採檢部位為@@鼻咽或口咽拭子@@（非咳痰！）。\n- {{past:RT-PCR}}：敏感度與特異度皆最高，可區分 A/B 型與 A 型亞型；病毒培養為黃金標準但耗時。"
+          "head": "快篩 vs RT-PCR（採檢部位是關鍵）",
+          "body": "- **{{past:快篩（驗抗原）}}**：30 分鐘內出結果，採檢自@@鼻咽或口咽拭子（!!非咳痰！!!）@@。數據為 {{past:快篩敏感度 70%／特異度 90%}}——因敏感度不高，@@陰性絕不能排除流感@@。\n- **{{past:RT-PCR}}**：約 6–24 小時出結果，敏感度與特異度皆最高，可精確區分 A／B 型及 A 型亞型。（病毒培養為黃金標準但耗時費工。）",
+          "exam": true
         },
         {
-          "head": "抗流感藥物機轉與給法",
-          "body": "- {{past:NA 抑制劑}}（主流，阻止離開細胞）：@@Tamiflu（Oseltamivir，口服 5 天，公費主力）@@、Peramivir（IV 1 次）、Zanamivir（吸入 5 天）。\n- @@Cap-snatching 抑制劑@@：@@Xofluza（Baloxavir，口服 1 次，自費）@@，病毒量下降快、亦可供家中高風險者預防性投藥。\n- @@Avigan（Favipiravir）@@：抑制 RNA 合成（台灣買不到）。"
+          "head": "兩大抗流感藥物機轉與給法",
+          "body": "- **{{past:NA 抑制劑}}（阻斷病毒離開細胞）**：*Tamiflu（Oseltamivir）* 口服 5 天（公費主力）、*Peramivir* 靜脈注射 1 次、*Zanamivir* 吸入 5 天。\n- **Cap-snatching 抑制劑**：*Xofluza（Baloxavir marboxil）* 阻斷病毒竊取真核 mRNA 5′ cap 合成蛋白質，@@口服僅需 1 次（≈ Tamiflu 5 天）@@，病毒量下降較快並具家中高危族群預防適應症（目前須自費）。\n- **RNA 合成抑制劑**：*Avigan（Favipiravir）* 僅日本核准，台灣未販售。（目前尚無 RCT 證實多種抗流感藥併用更佳。）"
         },
         {
-          "head": "{{prof:用藥時機（IDST 2021）}}：看風險，不看確診！",
-          "body": "- 輕症且無風險：@@不須給予@@。\n- {{past:輕症但為高傳播族群}}（軍人、住校生等）：@@可考慮給予@@（!!115-2 考「不須給藥」為錯!!）。\n- 輕症且為重症高風險族群：@@建議盡速給予@@。\n- 出現危險徵兆或重症需住 ICU：@@建議立即給予@@。"
-        },
-        {
-          "head": "{{prof:流感疫苗與 115 年加強型疫苗（新重點）}}",
-          "body": "台灣使用@@不活化三價疫苗（2A1B）@@，公費對象為 50 歲以上、6 個月至 18 歲及高風險族群。@@對蛋過敏「不是」禁忌症@@；僅曾對流感疫苗嚴重不良反應者為絕對禁忌。\n- @@佐劑型（Adjuvanted，如 Fluad）@@：15 µg HA ＋ MF59 油水乳劑 → 放大免疫訊號。\n- @@高劑量型（High-dose，如 Fluzone HD）@@：60 µg HA（標準 4 倍）→ 增加抗原輸入。\n- 兩者保護效果相當（皆優於標準劑量，但局部疼痛紅腫較常見）；115 年秋冬公費導入 20 萬劑，優先供長照機構 ≥ 65 歲長者。"
+          "head": "{{prof:用藥時機（IDST 2021）}}分層",
+          "body": "1. 疑似／確診輕症且無風險因子 → **不須給予**。\n2. 疑似／確診輕症，但屬{{past:輕症但為高傳播族群}}（軍人、住校學生、囚犯）→ **可考慮給予**。\n3. 疑似／確診輕症，且為@@流感重症高風險族群@@ → **建議盡速給予**。\n4. 已出現@@危險徵兆@@（如呼吸困難、咳血）或@@流感重症@@（生命徵象不穩定／ICU）→ **建議立即給予**。"
         }
       ]
     },
     {
+      "layout": "comparison_table",
+      "title": "流感疫苗副作用禁忌與 2026 加強型流感疫苗（MF59 vs 高劑量）",
+      "subtitle": "對蛋過敏「不是」禁忌症！115 年首波導入 20 萬劑公費加強型疫苗專供 ≥ 65 歲機構長者",
+      "source_ref": "PPT p.45–47｜共筆 p.22–23, 30–31",
+      "headers": [
+        "疫苗類型",
+        "抗原劑量與核心設計",
+        "免疫強化機轉",
+        "抗體效價、副作用與適用對象"
+      ],
+      "rows": [
+        [
+          "標準劑量三價不活化疫苗（2A1B）",
+          "每病毒株 **15 µg HA**（針對 A 與 B 型，不含 C 型）",
+          "傳統不活化抗原直接誘發抗體",
+          "建議 ≥ 6 個月全面接種；公費對象含 ≥ 50 歲成人、6 個月–18 歲學生及高風險／醫護人員"
+        ],
+        [
+          "{{prof:佐劑型}}（Adjuvanted，如 Fluad）",
+          "每病毒株 **15 µg HA ＋ MF59 佐劑**（oil-in-water emulsion）",
+          "@@放大免疫訊號@@：營造局部發炎微環境招募 APC，強化生發中心與抗體親和力成熟",
+          "長者抗體效價優於標準劑量；!!兩者加強型彼此保護力無顯著差異!!。局部疼痛紅腫／短暫發燒較多"
+        ],
+        [
+          "{{prof:高劑量型}}（High-dose，如 Fluzone HD）",
+          "每病毒株 **60 µg HA**（標準劑量之 **4 倍**）",
+          "@@放大抗原輸入量@@：提高與老化稀少 B 細胞相遇並跨越活化閾值之機率",
+          "長者抗體效價優於標準劑量；局部反應較明顯。115 年公費導入 20 萬劑，@@僅建議 ≥ 65 歲長者（優先長照／安養機構）@@"
+        ]
+      ],
+      "footer": {
+        "kind": "warning",
+        "title": "副作用與禁忌症必背觀念（PPT p.45）",
+        "body": "- **可能副作用**：注射部位局部紅腫疼痛、全身性反應（過敏、發燒、頭痛、肌肉痠痛），罕見但需認識 @@Guillain-Barré syndrome（GBS）@@ 與腦脊髓炎（encephalomyelitis）。\n- **重要禁忌判別**：@@對蛋過敏「不是」禁忌症！@@；!!曾對先前流感疫苗發生嚴重不良反應者!!才是絕對禁忌症。"
+      }
+    },
+    {
       "layout": "clinical_takeaways",
       "title": "考前檢核表與高頻記憶錨點：馮嘉毅肺炎單元必勝總結",
-      "subtitle": "考前一晚 5 分鐘速刷：確認每個分類邊界、計算數字、抗藥基因與 2026 兩大疫苗新制",
-      "source_ref": "PPT p.1–48｜共筆 p.24–31",
+      "subtitle": "融合分類鐵律、抗藥基因、2026 疫苗雙政策與雙病毒快篩／用藥紅線",
+      "source_ref": "共筆 p.24–31｜PPT p.1–47",
       "take_homes": [
-        {
-          "head": "先分類再答題",
-          "body": "住院 ≥ 48 小時或出院 14 天內即屬 HAP（革蘭氏陰性菌為主），禁用肺鏈疫苗作為預防答案；插管 > 48 小時為 VAP。",
-          "exam": true
-        },
-        {
-          "head": "CURB-65 必會計算",
-          "body": "Confusion、BUN > 20、RR ≥ 30、SBP < 90 或 DBP ≤ 60、Age ≥ 65；0–1 門診（1.5%）、2–3 住院（9.2%）、4–5 ICU（22%）。",
-          "exam": true
-        },
-        {
-          "head": "檢驗三大地雷",
-          "body": "給藥前必收培養；無 Mycoplasma 尿液抗原（僅肺鏈與退伍軍人桿菌 serogroup 1）；不常規安排 BAL；COVID-19 抗體不可診斷急性感染。",
-          "exam": true
-        },
-        {
-          "head": "HAP/VAP 病原與抗藥",
-          "body": "台灣 ICU 前四全為革蘭氏陰性菌；90 天內 IV 抗生素為共通 MDR 危險因子；CTX-M 是 ESBL（非 carbapenemase），KPC/VIM/OXA-48/NDM/IMP 才是。",
-          "exam": true
-        },
-        {
-          "head": "2026 疫苗雙焦點",
-          "body": "成人公費肺鏈改單劑 PCV20 或 PCV21（PCV21 ≠ PCV20＋1）；加強型流感疫苗（MF59 佐劑 15 µg vs 高劑量 60 µg）保護效果無差異，優先供長照 ≥ 65 歲。"
-        },
-        {
-          "head": "兩大病毒防混淆",
-          "body": "SARS-CoV-2 用 Spike–ACE2、Paxlovid 抑蛋白酶、輕症禁用類固醇；流感用 HA 進／NA 出、Shift 僅 A 型致大流行、快篩敏感度 70%／特異度 90%。"
-        }
+        "解題永遠先分類：發病前 14 天內未住院/住機構屬 CAP；住院 ≥ 48h 或出院 14 天內屬 HAP（非空氣傳染，主要為革蘭氏陰性菌）；插管 > 48h 屬 VAP。",
+        "Pneumonia（微生物感染）≠ Pneumonitis（非感染刺激）；診斷先收培養再給藥，尿液抗原僅驗肺鏈與退伍軍人桿菌（無 Mycoplasma 尿抗原），不常規做 BAL。",
+        "CURB-65 必會精算（BUN > 20、RR ≥ 30、SBP < 90 或 DBP ≤ 60、≥ 65 歲）：0–1 門診、2–3 住院、4–5 ICU；ATS/IDSA 1 Major 或 ≥ 3 Minor 為嚴重肺炎。",
+        "台灣 ICU 四大 HAP/VAP 致病菌全為革蘭氏陰性（PA、KP、SM、AB）；MDR 共通關鍵為 90 天內曾用 IV 抗生素；CTX-M 為 ESBL（非 carbapenemase），KPC/VIM/IMP/NDM/OXA-48 才是。",
+        "經驗用藥必同時覆蓋肺鏈與非典型病原（Macrolide 或 Respiratory FQN）；療程「5-7-10」（CAP 穩定期最少 3 天；HAP/VAP 7 天，MDR/綠膿 ≥ 10 天）。",
+        "2026 台灣成人公費肺鏈（115/8/10）與美國 CDC（50 歲以上）皆採單劑 PCV20/PCV21；PCV21 ≠ PCV20＋1（少 10 型、多 11 型）；HAP/VAP 預防靠防嗆入組合（勤洗手、床頭 ≥ 30°、口腔清潔）。",
+        "COVID-19（Spike–ACE2、內皮血栓）與流感（HA 進/NA 出、Shift 大流行/Drift 季節性）切勿混淆；Dexamethasone 救需氧重症卻增輕症死亡；Long COVID 為 3 月後持續 ≥ 2 月。",
+        "流感快篩敏感度 70%／特異度 90%（鼻咽／口咽取樣，陰性不能排除）；開藥看風險因子不看確診；加強型流感疫苗（MF59 15 µg vs 高劑量 60 µg）保護力相近，對蛋過敏非禁忌症。"
       ],
-      "mnemonic_title": "高頻記憶口訣與數字錨點",
-      "mnemonics": "- ==HAP/VAP 台灣前四名==：「綠客買包」（綠膿、克雷伯、麥芽窄食單胞、鮑氏不動桿菌）\n- ==肺炎治療療程==：「5-7-10 我氣死」（CAP 5–7 天［穩定最少 3 天］、HAP/VAP 7 天、MDR/綠膿 ≥ 10 天）\n- ==HA vs NA 進出==：「HA 進來（Hi, entry）、NA 離開（No, exit）」\n- ==流感變異==：「Shift 大洗牌 → 僅 A 型、Pandemic；Drift 小漂移 → A/B 型、Seasonal」\n- ==COVID-19 關鍵數字==：前 7 天抗病毒、後 7 天抗發炎；Paxlovid/Remdesivir 降風險 85–90%；Dexamethasone 降呼吸器死亡 36%／吸氧 18%、輕症反增 19%"
+      "mnemonic_title": "秒殺記憶口訣集",
+      "mnemonics": [
+        "「綠客買包」：台灣 ICU 四大 HAP/VAP 致病菌＝綠膿（PA）、克雷伯（KP）、嗜麥芽（SM）、鮑氏（AB）。",
+        "「5-7-10 我氣死」：CAP 5–7 天（穩定最短 3 天）；HAP/VAP 7 天；MDR 或綠膿至少 10 天。",
+        "「HA 進、NA 出；Shift 大流行、Drift 季節性」：搭配 SARS-CoV-2 的「Spike 抓 ACE2，沒 NA」。",
+        "「KPC、VIM、IMP、NDM、OXA-48 破後線；CTX-M 只是 ESBL」：117-50 秒解。",
+        "「快篩 70/90 鼻咽採、蛋過敏照樣打」：避開流感雙重高頻文字陷阱。"
+      ]
     }
   ],
   "quizzes": [
